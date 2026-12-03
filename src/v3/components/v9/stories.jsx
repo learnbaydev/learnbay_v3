@@ -34,7 +34,7 @@ function PolaroidCard({ p, i, copy }) {
                 and sway are unchanged. Decorative: the company is already named in the caption. */}
             {p.logo ? (<span aria-hidden className="absolute right-3 bottom-0 z-[1] inline-flex size-9 translate-y-1/2 items-center justify-center rounded-full bg-white shadow-[0_6px_14px_-6px_rgb(17_17_20/0.5)] ring-[3px] ring-white outline outline-1 outline-[#11111414]">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={p.logo} alt="" width={72} height={72} loading="lazy" decoding="async" className="size-6 rounded-[22%] object-contain"/>
+                <img src={p.logo} alt={p.company ? `${p.company} logo` : "Company logo"} width={72} height={72} loading="lazy" decoding="async" className="size-6 rounded-[22%] object-contain"/>
               </span>) : null}
           </span>
           {/* the name keeps clear of the logo badge that dips into this area */}

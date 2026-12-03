@@ -289,7 +289,7 @@ function RelatedArticles({ posts }) {
               <a href={`/blogs/${p.slug}`} className="rs-card">
                 <div className="rs-card-media">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.image.replace("&#x27;", "%27")} {...thumb(p.image.replace("&#x27;", "%27"))} alt="" width={640} height={360} loading="lazy" decoding="async"/>
+                  <img src={p.image.replace("&#x27;", "%27")} {...thumb(p.image.replace("&#x27;", "%27"))} alt={p.alt || p.title} width={640} height={360} loading="lazy" decoding="async"/>
                 </div>
                 <div className="rs-card-body">
                   <div className="rs-meta">
@@ -410,7 +410,8 @@ export function ArticleCopyPage({ a }) {
         <RelatedArticles posts={related}/>
         <CounselSection a={a} p={program}/>
       </div>
-      <FloatingActions sticky={{ label: "Book Live Demo Session" }}/>
+      {/* learnbay_v3: the WhatsApp button on every page (client, 3 Dec 2026), the same launcher as the city pages */}
+      <FloatingActions sticky={{ label: "Book Live Demo Session" }} whatsapp="https://api.whatsapp.com/send/?phone=%2B916366841343&text&type=phone_number&app_absent=0"/>
       <RevealHeads />
     </div>);
 }

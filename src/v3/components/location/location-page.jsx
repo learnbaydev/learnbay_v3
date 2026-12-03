@@ -255,7 +255,7 @@ export function LocationProgramPage({ d, batches = [], }) {
                       <span aria-hidden className="flex shrink-0 -space-x-2">
                         {HERO_FACES.map((k) => (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img key={k} src={realStories[k].photo} alt="" width={36} height={36} decoding="async" fetchpriority="low" className="size-8 rounded-full object-cover ring-2 ring-white"/>))}
+                <img key={k} src={realStories[k].photo} alt={`${realStories[k].name}, Learnbay learner`} width={36} height={36} decoding="async" fetchpriority="low" className="size-8 rounded-full object-cover ring-2 ring-white"/>))}
                       </span>
                       <span className="min-w-0">
                         {/* plain text, not a link: the rating never sends readers off the page (client, 3 Dec 2026) */}
@@ -778,6 +778,19 @@ const WORDMARK_SIZE = {
     "/images/figma/co-microsoft.webp": { width: 253, height: 54 },
 };
 
+/** a readable company name for a brand logo's alt text: "goldmansachs" or ".../co-kpmg.webp" → "Goldman Sachs" / "KPMG" */
+const BRAND_NAMES = {
+    abb: "ABB", abbvie: "AbbVie", airbnb: "Airbnb", airtel: "Airtel", axa: "AXA", bmw: "BMW", bookingdotcom: "Booking.com",
+    deloitte: "Deloitte", dhl: "DHL", fedex: "FedEx", generalelectric: "General Electric", goldmansachs: "Goldman Sachs",
+    gsk: "GSK", hsbc: "HSBC", ikea: "IKEA", jio: "Jio", kpmg: "KPMG", metlife: "MetLife", microsoft: "Microsoft",
+    paypal: "PayPal", phonepe: "PhonePe", pwc: "PwC", sap: "SAP", schneiderelectric: "Schneider Electric", tcs: "TCS",
+    ups: "UPS", youtube: "YouTube",
+};
+const brandName = (b) => {
+    const key = b.split("/").pop().replace(/\.\w+$/, "").replace(/^co-/, "");
+    return BRAND_NAMES[key] ?? key.charAt(0).toUpperCase() + key.slice(1);
+};
+
 function Brands({ list, top }) {
     if (!list?.length)
         return null;
@@ -789,7 +802,7 @@ function Brands({ list, top }) {
             const x = jitter(b + "x") * 6; // 0 to 6 px of extra gap
             return (
             // eslint-disable-next-line @next/next/no-img-element
-            <img key={b} src={/^(\/|https?:)/.test(b) ? b : `${ASSET}/images/industry-logos/${b}.svg`} alt="" 
+            <img key={b} src={/^(\/|https?:)/.test(b) ? b : `${ASSET}/images/industry-logos/${b}.svg`} alt={`${brandName(b)} logo`} 
             // a size before load (no layout shift): the icon SVGs are square, the wordmarks use their file size;
             // CSS sets the drawn height
             {...(/^(\/|https?:)/.test(b) ? (WORDMARK_SIZE[b.replace(ASSET, "")] ?? {}) : { width: 26, height: 26 })} loading="lazy" decoding="async" style={{ transform: `translateY(${y.toFixed(1)}px) rotate(${r.toFixed(1)}deg) scale(${k.toFixed(2)})`, marginLeft: `${x.toFixed(1)}px` }}/>);
@@ -833,7 +846,7 @@ function Projects({ sec }) {
             <div className="flex items-center gap-3">
               {p.logo ? (<span className="inline-flex h-11 w-16 shrink-0 items-center justify-center rounded-[0.75rem] bg-canvas p-2">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.logo} alt="" width={96} height={48} loading="lazy" decoding="async" className="max-h-full w-auto object-contain"/>
+                  <img src={p.logo} alt={p.title ? `${p.title} logo` : "Project logo"} width={96} height={48} loading="lazy" decoding="async" className="max-h-full w-auto object-contain"/>
                 </span>) : null}
               {p.title ? (<h3 className="m-0! text-[1.0625rem]! leading-snug font-bold tracking-[-0.015em]">
                   {p.title}
@@ -979,7 +992,7 @@ function ToolStack({ groups }) {
                 <span aria-hidden className={cn("loc-tool-ic", t.fill && "loc-tool-ic--fill", !t.logo && "loc-tool-ic--mono")}>
                   {t.logo ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={t.logo} alt="" width={24} height={24} loading="lazy" decoding="async"/>) : ((t.mono ?? t.name[0]))}
+                <img src={t.logo} alt={`${t.name} logo`} width={24} height={24} loading="lazy" decoding="async"/>) : ((t.mono ?? t.name[0]))}
                 </span>
                 {t.name}
               </li>))}

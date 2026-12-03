@@ -40,7 +40,7 @@ export function ReviewCard({ quote, name, role, source, stars, photo, initials, 
       <figcaption className="mt-6 flex items-center gap-3 border-t border-hair pt-4">
         {photo ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={photo} alt="" width={80} height={80} loading="lazy" decoding="async" className="size-10 shrink-0 rounded-full bg-canvas object-cover object-top"/>) : (<span aria-hidden className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-sapphire/10 text-[0.8125rem] font-bold text-sapphire">
+        <img src={photo} alt={`${name}, Learnbay learner`} width={80} height={80} loading="lazy" decoding="async" className="size-10 shrink-0 rounded-full bg-canvas object-cover object-top"/>) : (<span aria-hidden className="inline-flex size-10 shrink-0 items-center justify-center rounded-full bg-sapphire/10 text-[0.8125rem] font-bold text-sapphire">
             {initials ?? initialsOf(name)}
           </span>)}
         <span className="min-w-0 leading-tight">
