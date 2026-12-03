@@ -149,6 +149,12 @@ export const skillJumps = {
         to: "GenAI Engineer",
         skills: [s("Python for GenAI", "code"), s("RAG & LLMs", "database"), s("Agentic AI", "brain"), s("AI Automation", "zap")],
     },
+    // the Bangalore FDE city page: FDE needs 1+ year of IT experience, so it starts from an IT role
+    "loc-bangalore-fde": {
+        from: "IT professional",
+        to: "Forward Deployed Engineer",
+        skills: [s("Python for AI", "code"), s("Enterprise RAG", "database"), s("Agentic AI", "brain"), s("Client Deployment", "zap")],
+    },
     "loc-cloud-and-devops": cloud("IT professional"),
     "loc-fullstack": {
         from: "Software professional",

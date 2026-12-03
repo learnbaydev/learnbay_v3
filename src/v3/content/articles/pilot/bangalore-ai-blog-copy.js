@@ -1,6 +1,8 @@
 import { ASSET } from "@/v3/lib/asset";
 import { fixArticle } from "./bangalore-ai-blog-fixes";
 import { polishBlog } from "./bangalore-ai-blog-polish";
+import { addInterlinks } from "./blog-interlinks";
+import { AI_BLOG_LINKS, AI_BLOG_PANEL } from "./bangalore-ai-blog-links";
 
 /**
  * The final redesign of /blogs/best-ai-courses-in-bangalore-with-placement-assistance (was the "-1" working
@@ -200,7 +202,10 @@ export function applyBlogCopy(source) {
     return {
         ...done,
         slug: BLOG_SLUG,
+        // read time from the copy before the interlinking sentences, so the "min read" label is unchanged
         readTime: readTime(done.blocks),
+        // 11. interlinking (client, 3 Dec 2026): bangalore-ai-blog-links.ts
+        blocks: addInterlinks(done.blocks, AI_BLOG_LINKS, AI_BLOG_PANEL),
         // the author's real photo, from her byline on the live blog (Learnbay's own image)
         author: { ...done.author, photo: `${ASSET}/images/authors/sonalisha-mohanty.webp` },
         // client, 3 Dec 2026: shown as "AI Expert", with no mention of Learnbay. Background: Analytics Insight

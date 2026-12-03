@@ -1,4 +1,4 @@
-import { responsive } from "./responsive";
+import { responsive, thumb } from "./responsive";
 import { ArrowUpRight, BadgeCheck, Check, ChevronDown, Clock3, MonitorPlay } from "@/v3/components/icons";
 import { DemoDialogButton } from "./lead/skill-gap-cta";
 import { DEMO_FORM, SIDEBAR_FORM } from "@/v3/content/articles/pilot/blog-forms";
@@ -187,7 +187,7 @@ function Hero({ a, post }) {
           <div className="arc-hero-card">
             <p className="arc-hero-card-title">Not sure which of these {a.leads?.compared ?? 10} fits you?</p>
             <p className="arc-hero-card-text">Get the fees, EMI and batch dates for Learnbay’s program on one short call.</p>
-            <DemoDialogButton label="Book Live Demo Session" form={{ ...DEMO_FORM, title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_hero" }} className="arc-btn"/>
+            <DemoDialogButton label="Book Live Demo Session" form={{ ...DEMO_FORM, ...(a.leads ? { program: a.leads.program } : {}), title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_hero" }} className="arc-btn"/>
           </div>
         </div>
         {a.facts?.length ? (<dl className="ar-facts arc-facts">
@@ -289,7 +289,7 @@ function RelatedArticles({ posts }) {
               <a href={`/blogs/${p.slug}`} className="rs-card">
                 <div className="rs-card-media">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={p.image.replace("&#x27;", "%27")} alt="" width={640} height={360} loading="lazy" decoding="async"/>
+                  <img src={p.image.replace("&#x27;", "%27")} {...thumb(p.image.replace("&#x27;", "%27"))} alt="" width={640} height={360} loading="lazy" decoding="async"/>
                 </div>
                 <div className="rs-card-body">
                   <div className="rs-meta">
@@ -367,7 +367,7 @@ export function ArticleCopyPage({ a }) {
                       </li>))}
                   </ol>
                 </details>) : null}
-              <ArticleBody blocks={a.blocks} ctx={{ interest: program.interest, programTitle: program.title }}/>
+              <ArticleBody blocks={a.blocks} ctx={{ interest: program.interest, programTitle: program.title, slug: a.slug, leads: a.leads }}/>
               <footer className="ar-author">
                 <Avatar name={a.author.name} photo={a.author.photo} initials={a.author.initials}/>
                 <p>
@@ -399,7 +399,7 @@ export function ArticleCopyPage({ a }) {
                     Book a Live Demo Session
                   </p>
                   <p className="arc-side-sub">Get the fees, EMI and batch dates on one call.</p>
-                  <DemoForm f={SIDEBAR_FORM} note={[]} source={`blog:${a.slug}`}/>
+                  <DemoForm f={a.leads ? { ...SIDEBAR_FORM, program: a.leads.program } : SIDEBAR_FORM} note={[]} source={`blog:${a.slug}`}/>
                 </div>
               </div>
             </aside>

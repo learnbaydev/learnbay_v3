@@ -2,19 +2,22 @@
  * learnbay_v3 port of the source's app/blogs/[slug]/page.tsx generateMetadata (Next app-router Metadata
  * object; rendered to <Head> by lib/meta-head.jsx).
  */
-import { BLOG_SLUG } from "@/v3/content/articles";
+import { BLOG_SLUG, FDE_BLOG_SLUG } from "@/v3/content/articles";
 
 const LIVE = "https://www.learnbay.co";
+/** blogs the client approved for indexing (3 Dec 2026) */
+const INDEXABLE_SLUGS = new Set([BLOG_SLUG, FDE_BLOG_SLUG]);
 
 export function articleMetadata(a) {
     return {
         title: { absolute: a.title },
         description: a.description,
-        keywords: a.keywords ?? undefined,
+        // the finished Bangalore blogs carry no <meta name="keywords"> (client, 3 Dec 2026)
+        keywords: INDEXABLE_SLUGS.has(a.slug) ? undefined : (a.keywords ?? undefined),
         // self-canonical (each article's own URL)
         alternates: { canonical: a.canonical },
-        // the finished Bangalore AI blog is indexable (client, 3 Dec 2026)
-        ...(a.slug === BLOG_SLUG
+        // the finished Bangalore AI and FDE blogs are indexable (client, 3 Dec 2026)
+        ...(INDEXABLE_SLUGS.has(a.slug)
             ? {
                 robots: {
                     index: true,

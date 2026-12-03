@@ -2,12 +2,25 @@ import { ASSET } from "@/v3/lib/asset";
 import { labsSection } from "@/v3/content/contact";
 import { locationIndex } from "./registry";
 import { applyBangaloreAi, BANGALORE_AI_PATH } from "./pilot/bangalore-ai";
+import { applyBangaloreFde, BANGALORE_FDE_PATH } from "./pilot/bangalore-fde";
 
 /**
  * The Bangalore AI city page is final (client, 3 Dec 2026): one version, pilot/bangalore-ai.ts. The V2
  * working copies (URL + "-1" / "-2"), the V1/V2 toggle and the /preview/bangalore-ai routes were removed.
  */
-export { BANGALORE_AI_PATH };
+export { BANGALORE_AI_PATH, BANGALORE_FDE_PATH };
+
+/**
+ * The Bangalore FDE city page is built on the Bangalore AI page's live data (its sibling), rewritten by
+ * pilot/bangalore-fde.ts. It lives at /artificial-intelligence/forward-deployed-engineer-course-in-bangalore.
+ */
+const FDE_BASE_SLUG = "artificial-intelligence-ai-course-training-bangalore";
+
+/** Synchronous in the learnbay_v3 port (pages router), like getLocation. */
+export function getBangaloreFde() {
+    const base = locationIndex.find((x) => x.area === "datascience" && x.place === "bangalore" && x.slug === FDE_BASE_SLUG);
+    return base ? applyBangaloreFde(structuredClone(base.load())) : null;
+}
 
 export function locationParams(area) {
     return locationIndex.filter((e) => e.area === area).map(({ place, slug }) => ({ place, slug }));

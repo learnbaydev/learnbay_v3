@@ -20,6 +20,47 @@ const CITY = "/datascience/bangalore/artificial-intelligence-ai-course-training-
 const PROGRAM = "/genai-and-agentic-ai-master-program";
 const LB_CLAIM = "end-to-end Agentic AI coverage and the strongest project tracks";
 
+/**
+ * The criteria, program by program (client, 3 Dec 2026: a scorecard, "we shall be best in it"). No invented
+ * numbers: every cell is read off this article's own tables. Five of the 7 criteria are checked the same way on
+ * every official page; engineering depth and project depth are compared in each program's review.
+ *  GenAI stack: the RAG, fine-tuning, AI agents and MCP columns (all Yes = Yes, all No = No, else Partly).
+ *  Production: the MLOps, LLMOps and Responsible AI columns (same rule). Bangalore classroom: the classroom
+ *  table. INR fee published: the fees table. Rated 4.5+ by 100+ reviewers: the ratings table.
+ */
+const CRITERIA_ROWS = [
+    ["Learnbay + IBM + IIT Patna", "Yes", "Yes", "Yes", "Yes", "Yes"],
+    ["TalentSprint + IISc Bangalore", "Partly", "Partly", "Partly, 4 campus days", "Yes", "Yes"],
+    ["upGrad + IIIT Bangalore", "Partly", "Partly", "Partly, immersion only", "Yes", "Yes"],
+    ["Edureka + Illinois Tech", "Yes", "Yes", "No", "Yes", "No"],
+    ["AnalytixLabs", "Yes", "Partly", "No", "Yes", "Yes"],
+    ["Great Learning + UT Austin", "Partly", "Partly", "No", "No, USD only", "Yes"],
+    ["DataMites", "No", "Partly", "Yes", "Yes", "No"],
+    ["Simplilearn + Michigan Engineering + IBM", "Partly", "No", "No", "No, USD only", "No"],
+    ["Intellipaat + IIT Indore", "Partly", "No", "No", "No", "Not shown"],
+    ["Besant Technologies", "No", "No", "Yes", "Yes", "No rating found"],
+];
+const CRITERIA_BLOCKS = (() => {
+    const yes = (r) => r.slice(1).filter((c) => c === "Yes").length;
+    if (CRITERIA_ROWS.filter((r) => yes(r) === 5).length !== 1 || yes(CRITERIA_ROWS[0]) !== 5)
+        fail("Learnbay as the only program meeting every criterion");
+    const next = Math.max(...CRITERIA_ROWS.slice(1).map(yes));
+    return [
+        { type: "h3", id: "how-the-10-programs-score-on-the-criteria", text: "How the 10 Programs Score on the Criteria", live: "" },
+        {
+            type: "p",
+            html: `Learnbay is the only program here that fully meets every criterion below. No other program fully meets more than ${next} of the 5. Every cell is taken from the syllabus, fees, classroom and ratings tables in this article:`,
+        },
+        {
+            type: "table",
+            head: ["Program", "GenAI stack", "Production", "Bangalore classroom", "INR fee published", "Rated 4.5+ by 100+ reviewers"],
+            rows: CRITERIA_ROWS,
+            highlight: [0],
+            caption: "GenAI stack: RAG, fine-tuning, AI agents and MCP. Production: MLOps, LLMOps and responsible AI. Yes: fully met. Partly: some of it. No: none. Engineering and project depth are compared in each review. Read from each official page, September to December 2026.",
+        },
+    ];
+})();
+
 const ID = {
     intro: "best-ai-courses-in-bangalore-in-2026-what-the-syllabus-actually-says",
     scenario: "pick-your-scenario-first",
@@ -237,6 +278,13 @@ export function polishBlog(a) {
     swap(blocks, "official pages in September 2026.", "official pages between September and December 2026.");
     swap(blocks, "Syllabus depth on the 2026 stack", "Syllabus depth on the current stack");
     swap(blocks, "Is the price published in INR or hidden behind a form", "A price published in INR, with EMI options");
+    // the criteria, program by program, right under the 7-criteria checklist (client, 3 Dec 2026)
+    {
+        const intro = at(blocks, pWith("Seven criteria decided the order:"), "the criteria intro");
+        if (blocks[intro + 1]?.type !== "checklist")
+            fail("the criteria checklist");
+        blocks.splice(intro + 2, 0, ...CRITERIA_BLOCKS);
+    }
 
     // ---- side-by-side table ----
     swap(blocks, "Learnbay leads on combined coverage, production operations depth and a Bangalore classroom. IISc Bangalore leads on academic depth. Edureka leads on pure agent tooling.", "Learnbay ranks #1, with end-to-end Agentic AI coverage, the strongest project tracks, production operations depth and a Bangalore classroom. IISc Bangalore suits research depth on agents, and AnalytixLabs a budget under INR 1 lakh.");

@@ -213,6 +213,21 @@ export function LocationProgramPage({ d, batches = [], }) {
         <div className="v9-wrap pt-8 pb-[clamp(3.4rem,6.8vw,6.375rem)] sm:pt-10">
           <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14">
             <div className="@container flex flex-col items-start">
+              {/* visible breadcrumb, the same trail as the BreadcrumbList schema */}
+              {x?.breadcrumb ? (<nav aria-label="Breadcrumb" className="mb-4">
+                  <ol className="m-0 flex list-none flex-wrap items-center gap-x-1.5 gap-y-1 pl-0 text-[0.8125rem] text-smoke">
+                    {x.breadcrumb.map((c, i, all) => (<li key={c.href} className="inline-flex items-center gap-1.5">
+                        {i < all.length - 1 ? (<>
+                            <a href={c.href} className="underline-offset-4 hover:text-sapphire hover:underline">
+                              {c.name}
+                            </a>
+                            <span aria-hidden>›</span>
+                          </>) : (<span aria-current="page" className="font-semibold text-char">
+                            {c.name}
+                          </span>)}
+                      </li>))}
+                  </ol>
+                </nav>) : null}
               {d.hero.eyebrow ? (<p className="v9-tag inline-flex items-center gap-1.5">
                   {x?.heroFacts ? <MapPin aria-hidden strokeWidth={2.2} className="size-4 shrink-0"/> : null}
                   {d.hero.eyebrow}
@@ -619,7 +634,7 @@ function Stories({ d }) {
           <div className="v9-fade-x relative mt-8">
             <Marquee lean repeat={2} pauseOnHover reverse className="items-stretch p-0 py-4 [--duration:240s] [--gap:1rem]">
               <ul className="flex items-stretch gap-4" aria-label="Learner reviews from Google, Course Report, Trustpilot and MouthShut">
-                {realReviews.map((r) => (<li key={r.source + r.name} className="w-[min(82vw,21rem)] shrink-0">
+                {shuffled(realReviews, d.extra?.reviewShuffle).map((r) => (<li key={r.source + r.name} className="w-[min(82vw,21rem)] shrink-0">
                     <ReviewCard quote={r.quote} name={r.name} role={r.role} source={r.source} stars={r.stars} initials={r.initials}/>
                   </li>))}
               </ul>
@@ -754,6 +769,15 @@ const jitter = (key) => {
  * Industry logos for a project card's empty corner (decorative): each one scattered at its own
  * tilt, height offset and size, so the pair reads loose rather than lined up.
  */
+/** pixel sizes of the wordmark logos used as project-card brands (public/images/figma) */
+const WORDMARK_SIZE = {
+    "/images/figma/co-axa.webp": { width: 123, height: 54 },
+    "/images/figma/co-deloitte.webp": { width: 289, height: 54 },
+    "/images/figma/co-kpmg.webp": { width: 136, height: 54 },
+    "/images/figma/co-pwc.webp": { width: 112, height: 54 },
+    "/images/figma/co-microsoft.webp": { width: 253, height: 54 },
+};
+
 function Brands({ list, top }) {
     if (!list?.length)
         return null;
@@ -766,10 +790,25 @@ function Brands({ list, top }) {
             return (
             // eslint-disable-next-line @next/next/no-img-element
             <img key={b} src={/^(\/|https?:)/.test(b) ? b : `${ASSET}/images/industry-logos/${b}.svg`} alt="" 
-            // a size before load (no layout shift): the icon SVGs are square; CSS sets the drawn height
-            {...(/^(\/|https?:)/.test(b) ? {} : { width: 26, height: 26 })} loading="lazy" decoding="async" style={{ transform: `translateY(${y.toFixed(1)}px) rotate(${r.toFixed(1)}deg) scale(${k.toFixed(2)})`, marginLeft: `${x.toFixed(1)}px` }}/>);
+            // a size before load (no layout shift): the icon SVGs are square, the wordmarks use their file size;
+            // CSS sets the drawn height
+            {...(/^(\/|https?:)/.test(b) ? (WORDMARK_SIZE[b.replace(ASSET, "")] ?? {}) : { width: 26, height: 26 })} loading="lazy" decoding="async" style={{ transform: `translateY(${y.toFixed(1)}px) rotate(${r.toFixed(1)}deg) scale(${k.toFixed(2)})`, marginLeft: `${x.toFixed(1)}px` }}/>);
         })}
     </span>);
+}
+
+/** a fixed reorder from a seed (same on server and client, so no hydration mismatch); no seed keeps the order */
+function shuffled(list, seed) {
+    if (!seed)
+        return list;
+    const out = [...list];
+    let s = seed;
+    const rand = () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
+    for (let i = out.length - 1; i > 0; i--) {
+        const j = Math.floor(rand() * (i + 1));
+        [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
 }
 
 function Projects({ sec }) {
@@ -788,8 +827,8 @@ function Projects({ sec }) {
                 {/* multinationals in this industry, in the empty corners: soft focus, sharpening on hover (decorative, not clients or partners) */}
                 <Brands list={p.brands?.slice(0, 2)} top/>
               </div>) : null}
-            {p.result ? (<span className="mb-1.5 text-[0.75rem] font-bold tracking-[0.08em] text-sapphire uppercase">
-                Capstone {String(i + 1).padStart(2, "0")}
+            {p.kicker || p.result ? (<span className="mb-1.5 text-[0.75rem] font-bold tracking-[0.08em] text-sapphire uppercase">
+                {p.kicker ?? `Capstone ${String(i + 1).padStart(2, "0")}`}
               </span>) : null}
             <div className="flex items-center gap-3">
               {p.logo ? (<span className="inline-flex h-11 w-16 shrink-0 items-center justify-center rounded-[0.75rem] bg-canvas p-2">

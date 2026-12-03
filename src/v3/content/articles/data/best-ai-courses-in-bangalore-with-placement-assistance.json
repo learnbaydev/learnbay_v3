@@ -1418,45 +1418,38 @@
    "head": [
     "Your current role",
     "Program",
-    "Duration",
-    "Fee"
+    "Duration"
    ],
    "rows": [
     [
      "Working professional, 1+ years IT",
      "GenAI and Agentic AI Master Program",
-     "9 months",
-     "INR 1,59,000 + GST"
+     "9 months"
     ],
     [
      "Software developer or SDE",
      "SDE Master Program, GenAI and Agentic AI",
-     "7 to 8 months",
-     "INR 1,59,000 + GST"
+     "7 to 8 months"
     ],
     [
      "Software developer, shorter track",
      "GenAI and Agentic AI for Software Developers",
-     "5 months",
-     "INR 1,20,000 + GST"
+     "5 months"
     ],
     [
      "AI or platform engineer",
      "AI Engineering Master Program",
-     "9 months",
-     "INR 1,59,000 + GST"
+     "9 months"
     ],
     [
      "Cloud, DevOps or SRE",
      "GenAI and Agentic AI for Cloud and DevOps",
-     "7 to 8 months",
-     "INR 1,59,000 + GST"
+     "7 to 8 months"
     ],
     [
      "Manager or team lead",
      "GenAI and Agentic AI for Managers and Leaders",
-     "6 to 7 months",
-     "INR 1,20,000 + GST"
+     "6 to 7 months"
     ]
    ],
    "highlight": [
@@ -1493,7 +1486,7 @@
      "href": "/artificial-intelligence/forward-deployed-engineer-course",
      "cohort": "Live Cohort",
      "name": "Forward Deployed AI Engineer",
-     "certified": "IBM & MICROSOFT CERTIFIED",
+     "certified": "IIT PATNA, IBM & MICROSOFT CERTIFIED",
      "meta": "12 MONTHS • LIVE + HYBRID",
      "pitch": "For engineers delivering enterprise AI from design to deployment",
      "points": [
@@ -1548,6 +1541,21 @@
      ],
      "cta": "View Program",
      "accent": "#2664ec"
+    },
+    {
+     "href": "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+     "cohort": "Live Cohort",
+     "name": "SDE Master Program, GenAI & Agentic AI",
+     "certified": "IBM & MICROSOFT CERTIFIED",
+     "meta": "8 MONTHS • LIVE + HYBRID",
+     "pitch": "For software developers adding GenAI and agents to their stack",
+     "points": [
+      "Integrate GenAI into your existing software stack.",
+      "Build autonomous AI agents.",
+      "DSA and system design for top SDE roles."
+     ],
+     "cta": "View Program",
+     "accent": "#0e7490"
     }
    ],
    "stats": [

@@ -31,6 +31,8 @@ const hasBottomBar = (pathname) =>
 const V3_PAGES = new Set([
   "/datascience/bangalore/artificial-intelligence-ai-course-training-bangalore",
   "/blogs/best-ai-courses-in-bangalore-with-placement-assistance",
+  "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore",
+  "/blogs/best-forward-deployed-engineer-courses-in-bangalore",
 ]);
 const isV3Page = (asPath = "") => V3_PAGES.has(asPath.split(/[?#]/)[0]);
 

@@ -3,6 +3,7 @@ import { HIKE_NOTE } from "@/v3/content/figma-home";
 import { ASCI_LINE } from "@/v3/content/home";
 import { genaiMasterProgram } from "@/v3/content/programs/genai-and-agentic-ai-master-program";
 import { mentorsLive } from "@/v3/content/people";
+import { LOGO, ORG_ID } from "@/v3/components/article-copy/json-ld";
 
 /**
  * The final Bangalore AI city page (client, 3 Dec 2026: "just final is V1"; the earlier drafts and the
@@ -65,7 +66,7 @@ const TITLE = "AI Courses & Training in Bangalore with Placement | Learnbay";
 /** last content update: shown on the page and in the schema (dateModified) */
 const UPDATED = "2026-12-02";
 const UPDATED_TEXT = "2 December 2026";
-const DESCRIPTION = "Learnbay's AI courses in Bangalore: live AI training in Bangalore with GenAI & Agentic AI projects, BTM Layout classroom, placement support. From ₹7,999/month.";
+const DESCRIPTION = "Learnbay's AI course in Bangalore: live artificial intelligence training with GenAI & Agentic AI projects, BTM classroom, placement support. From ₹7,999/month.";
 const OG_DESCRIPTION = "Live AI & ML training in Bangalore: ship GenAI and Agentic AI projects, learn online or at BTM Layout, get placement support. From ₹7,999/month + GST.";
 const KEYWORDS = [
     "AI course in Bangalore",
@@ -96,7 +97,7 @@ const about = [
     { k: "h2", t: "About the AI Course in Bangalore" },
     {
         k: "p",
-        r: ["Learnbay's ", k("AI course in Bangalore"), " is a 9-month live artificial intelligence and machine learning program for working professionals, taught as Learnbay's ", link("GenAI and Agentic AI Master Program", MASTER), ". You finish with three things you have built and shipped:"],
+        r: ["Learnbay's ", k("AI course in Bangalore"), " is a 9-month live AI and ML (artificial intelligence and machine learning) program for working professionals, taught as Learnbay's ", link("GenAI and Agentic AI Master Program", MASTER), ". You finish with three things you have built and shipped:"],
     },
     {
         k: "cards",
@@ -126,6 +127,9 @@ const about = [
             "). Worldwide, AI job postings have grown 21% a year since 2019, and AI pay 11% a year.",
         ],
     },
+    // interlinking (client, 3 Dec 2026): in-content links to related blogs and programs; anchors name the target
+    // page and never reuse this page's own keywords ("AI course / training in Bangalore")
+    { k: "p", r: ["To see where the field is heading, read about the ", link("next big trends in AI", "/blogs/top-ai-trends"), ", or start with ", link("what generative AI is", "/blogs/generative-ai-complete-guide"), "."] },
     {
         k: "stats",
         items: [
@@ -196,6 +200,20 @@ const why = [
             { icon: "brain", title: "Freshers", body: "No prerequisites. Start with Python basics, with extra mentor support." },
         ],
     },
+    {
+        k: "p",
+        r: [
+            "Already a software developer? See ",
+            link("Generative AI and Agentic AI for Software Developers", "/artificial-intelligence/genai-software-developers"),
+            " or the ",
+            link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"),
+            ". Leading a team? Try the ",
+            link("GenAI and Agentic AI Program for Managers and Leaders", "/genai-agentic-ai-managers-leaders"),
+            ". Working in cloud or DevOps? See ",
+            link("GenAI and Agentic AI for Cloud and DevOps", "/genai-agentic-ai-for-cloud-devops"),
+            ".",
+        ],
+    },
     { k: "h3", t: "Is this AI course right for you?" },
     {
         k: "fit",
@@ -237,7 +255,7 @@ const why = [
 const domain = (live) => {
     const list = live.find((b) => b.k === "ul");
     return [
-        { k: "h2", t: "Why Does Domain Specialisation Matter in AI Training in Bangalore?" },
+        { k: "h2", t: "Why Does Domain Specialisation Matter in AI Training?" },
         {
             k: "p",
             r: [
@@ -256,11 +274,23 @@ const domain = (live) => {
                 [link("HR", "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Sales,+Marketing+and+HR+Domain.pdf")],
             ],
         },
+        {
+            k: "p",
+            r: [
+                "Prefer a program built around one domain? Learnbay also runs programs for ",
+                link("BFSI professionals", "/datascience/data-science-for-bfsi-professional"),
+                ", ",
+                link("HR analytics", "/datascience/hr-analytics"),
+                " and ",
+                link("marketing analytics", "/datascience/marketing-analytics"),
+                ".",
+            ],
+        },
     ];
 };
 
 const certification = [
-    { k: "h2", t: "AI (Artificial Intelligence) Certification in Bangalore: IBM, Microsoft and IIT Patna" },
+    { k: "h2", t: "AI (Artificial Intelligence) Certification: IBM, Microsoft and IIT Patna" },
     { k: "p", r: ["Three names recruiters recognise, on one artificial intelligence program:"] },
     {
         k: "ul",
@@ -391,6 +421,32 @@ const PROGRAM_MODULES = genaiMasterProgram.syllabus.modules.map((m, i) => ({
     chapters: m.chapters.map((c) => ({ title: tidy(c.title), topics: c.topics.map(tidy) })),
 }));
 
+/**
+ * SEO audit (client approved, 3 Dec 2026): "generative ai course in bangalore" and "agentic ai course in bangalore"
+ * had no heading of their own. Built only from this course's Modules 3 and 4 (names and durations read from the
+ * program data, topics from MODULE_COPY), so it never drifts from the syllabus above it.
+ */
+const GENAI_M = PROGRAM_MODULES[3];
+const AGENTIC_M = PROGRAM_MODULES[4];
+const genaiAgentic = [
+    { k: "h2", t: "Generative AI and Agentic AI Training in Bangalore" },
+    {
+        k: "p",
+        r: [
+            `Two modules carry the course's GenAI and agentic depth. In ${GENAI_M.title} (${GENAI_M.duration.toLowerCase()}) you prompt LLMs such as GPT, LLaMA and Claude, ground them in your own data with RAG and vector databases, fine-tune them with LoRA and QLoRA, and build with LangChain, LlamaIndex, Hugging Face and Azure OpenAI.`,
+            ` In ${AGENTIC_M.title} (${AGENTIC_M.duration.toLowerCase()}) you design agents that plan and call tools, build multi-agent systems with LangGraph, CrewAI and AutoGen, connect them through MCP and run them on AWS Bedrock.`,
+        ],
+    },
+    {
+        k: "p",
+        r: [
+            "Learn it live online, or build your agent projects with mentors at our BTM Layout lab. Every topic is listed in the ",
+            link("GenAI and Agentic AI Master Program", MASTER),
+            " syllabus.",
+        ],
+    },
+];
+
 /** the live GenAI Master Program page's "Alumni in 350+ Companies" logos */
 const ALUMNI_COMPANIES = [
     ["micro_ss1", "Microsoft"], ["amaz-a", "Amazon"], ["meta-1", "Meta"], ["razorpa", "Razorpay"], ["frac-1", "Fractal"], ["mu-2", "Mu Sigma"],
@@ -426,6 +482,16 @@ const placement = [
         items: ["AI Engineer", "Generative AI Engineer", "Agentic AI Engineer", "AI Automation Engineer", "Machine Learning Engineer", "MLOps / LLMOps Engineer"].map((t) => [t]),
     },
     { k: "p", r: ["See which of these roles employers are hiring for most in ", link("high-value AI jobs in India", "/blogs/ai-jobs-in-india"), ", and how AI is reshaping work in ", link("India's job market", "/blogs/impact-of-ai-on-indias-job-market"), "."] },
+    {
+        k: "p",
+        r: [
+            "Before you apply, check the ",
+            link("generative AI skills practitioners need", "/blogs/top-generative-ai-skills-for-genai-practitioners"),
+            ". Coming from data science? Read whether ",
+            link("AI agents are replacing data scientist jobs", "/blogs/will-ai-replace-data-scientists"),
+            ".",
+        ],
+    },
     { k: "h3", t: "AI Salaries in Bangalore by Role" },
     {
         k: "p",
@@ -606,7 +672,7 @@ const projects = (live) => ({
     ...live,
     label: "Real-Time AI Projects",
     blocks: [
-        { k: "h2", t: "Real-Time Artificial Intelligence Projects in Bangalore" },
+        { k: "h2", t: "Real-Time Artificial Intelligence Projects" },
         {
             k: "p",
             r: [
@@ -676,6 +742,7 @@ const guides = {
                         { label: "How to Choose an AI Course with Placement", href: B("how-to-choose-best-ai-course-in-india-with-placement") },
                         { label: "Generative AI and Agentic AI Courses Compared", href: B("best-generative-ai-agentic-ai-courses") },
                         { label: "Best Forward Deployed Engineer Courses in India", href: B("best-forward-deployed-engineer-courses-in-india") },
+                        { label: "Best Forward Deployed Engineer Courses in Bangalore", href: B("best-forward-deployed-engineer-courses-in-bangalore") },
                     ],
                 },
                 {
@@ -685,6 +752,8 @@ const guides = {
                         { label: "How AI Is Changing India's Job Market", href: B("impact-of-ai-on-indias-job-market") },
                         { label: "Tech and Non-Tech Careers in Bangalore", href: B("tech-non-tech-careers-bangalore-guide") },
                         { label: "Best Domains for Data Science and AI", href: B("best-domains-for-data-science-and-ai") },
+                        { label: "Data Science Careers in the Agentic AI Age", href: B("accelerate-data-science-careers-in-agentic-ai") },
+                        { label: "Skills to Survive Tech Layoffs", href: B("master-tech-layoffs-survival-skills") },
                     ],
                 },
                 {
@@ -697,14 +766,49 @@ const guides = {
                     ],
                 },
             ],
-            more: {
-                lead: "Other AI programs at Learnbay:",
-                items: [
-                    { label: "Forward Deployed AI Engineer Course", href: "/artificial-intelligence/forward-deployed-engineer-course" },
-                    { label: "GenAI and Agentic AI for Software Developers", href: "/artificial-intelligence/genai-software-developers" },
-                    { label: "Applied AI Practitioner Program (no coding)", href: "/artificial-intelligence/applied-ai-practitioner-program" },
-                ],
-            },
+            // interlinking (client, 3 Dec 2026): every relevant course page on the site; the software developers
+            // program moved into "Who Is This For?" so it is linked once
+            more: [
+                {
+                    lead: "Other AI programs",
+                    items: [
+                        { label: "Forward Deployed AI Engineer Course", href: "/artificial-intelligence/forward-deployed-engineer-course" },
+                        // the sibling Bangalore city page for FDE (3 Dec 2026)
+                        { label: "Forward Deployed Engineer Course in Bangalore", href: "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore" },
+                        { label: "Generative AI and Agentic AI Program", href: "/genai-agentic-ai-program" },
+                        { label: "AI Engineering Master Program", href: "/ai-engineering-master-program" },
+                        { label: "Generative AI and Machine Learning Program for Tech Professionals", href: "/datascience/artificial-intelligence-certification-course" },
+                        { label: "Data Analytics with Generative AI", href: "/artificial-intelligence/generative-ai-analytics-course" },
+                        { label: "Applied AI Practitioner Program (no coding)", href: "/artificial-intelligence/applied-ai-practitioner-program" },
+                    ],
+                },
+                {
+                    lead: "More in Bangalore",
+                    items: [
+                        { label: "Data Analytics Course in Bangalore", href: "/datascience/bangalore/data-analytics-course-training-in-bangalore" },
+                        { label: "Business Analytics Course in Bangalore", href: "/datascience/bangalore/business-analytics-course-training-in-bangalore" },
+                        { label: "Cloud Computing Course in Bangalore", href: "/cloud-and-devops/bangalore/online-cloud-computing-course-bangalore" },
+                    ],
+                },
+                {
+                    lead: "Course comparisons",
+                    items: [
+                        { label: "Best Data Analytics Courses in Bangalore", href: B("best-data-analytics-course-in-bangalore") },
+                        { label: "Best AI Courses in Delhi NCR", href: B("best-ai-courses-in-delhi") },
+                        { label: "Best AI Courses in Pune", href: B("best-ai-courses-in-pune") },
+                    ],
+                },
+                {
+                    lead: "Other cities",
+                    items: [
+                        { label: "AI Course in Hyderabad", href: "/datascience/hyderabad/artificial-intelligence-ai-course-training-hyderabad" },
+                        { label: "AI Course in Chennai", href: "/datascience/chennai/artificial-intelligence-ai-course-training-chennai" },
+                        { label: "AI Course in Delhi", href: "/datascience/delhi/artificial-intelligence-ai-course-training-delhi" },
+                        { label: "AI Course in Mumbai", href: "/datascience/mumbai/artificial-intelligence-ai-course-training-mumbai" },
+                        { label: "AI Course in Pune", href: "/datascience/pune/artificial-intelligence-ai-course-training-pune" },
+                    ],
+                },
+            ],
         },
     ],
 };
@@ -793,6 +897,13 @@ const WEEKLY = (hours, byDay, start, end) => ({
     scheduleTimezone: "Asia/Kolkata",
 });
 
+/** breadcrumb trail: shown above the hero and in the BreadcrumbList schema */
+const CRUMBS = [
+    { name: "Home", href: "/" },
+    { name: "AI Courses", href: "/datascience/artificial-intelligence-certification-course" },
+    { name: "AI Course in Bangalore", href: BANGALORE_AI_PATH },
+];
+
 function schema(next = { onsite: null, online: null }) {
     const start = (m) => (next[m] ? { startDate: next[m] } : {});
     const org = `https://www.learnbay.co/#bangalore`;
@@ -873,7 +984,9 @@ function schema(next = { onsite: null, online: null }) {
                     ],
                     name: "Learnbay - Bangalore",
                     url: "https://www.learnbay.co/",
-                    logo: "https://learnbay-wb.s3.ap-south-1.amazonaws.com/main/learnbayMain/learnbay-logo.png",
+                    // the brand logo on Learnbay's CDN (not a raw S3 URL), and the centre tied to the one Learnbay Organization
+                    logo: LOGO,
+                    parentOrganization: { "@id": ORG_ID },
                     telephone: "+91-7795687988",
                     email: "contacts@learnbay.co",
                     address: {
@@ -897,16 +1010,14 @@ function schema(next = { onsite: null, online: null }) {
                     duration: "PT5M33S",
                     embedUrl: `https://www.youtube.com/embed/${YT_ID}`,
                     contentUrl: `https://www.youtube.com/watch?v=${YT_ID}`,
-                    publisher: { "@type": "Organization", name: "Learnbay", url: "https://www.learnbay.co/" },
+                    publisher: { "@id": ORG_ID },
                 },
+                { "@type": "Organization", "@id": ORG_ID, name: "Learnbay", url: "https://www.learnbay.co/", logo: { "@type": "ImageObject", url: LOGO } },
                 {
                     "@type": "BreadcrumbList",
                     "@id": `${URL}#breadcrumb`,
-                    itemListElement: [
-                        { "@type": "ListItem", position: 1, name: "Home", item: "https://www.learnbay.co/" },
-                        { "@type": "ListItem", position: 2, name: "AI Courses", item: "https://www.learnbay.co/datascience/artificial-intelligence-certification-course" },
-                        { "@type": "ListItem", position: 3, name: "AI Course in Bangalore", item: URL },
-                    ],
+                    // the same trail as the visible breadcrumb (CRUMBS)
+                    itemListElement: CRUMBS.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: `https://www.learnbay.co${c.href}` })),
                 },
             ],
         },
@@ -936,11 +1047,18 @@ export function applyBangaloreAi(d) {
 
     return {
         ...d,
-        meta: { ...d.meta, title: TITLE, description: DESCRIPTION, ogTitle: TITLE, ogDescription: OG_DESCRIPTION, ogImage: OG_IMAGE, keywords: KEYWORDS.join(", "), robots: "index, follow" },
+        meta: { ...d.meta, title: TITLE, description: DESCRIPTION, ogTitle: TITLE, ogDescription: OG_DESCRIPTION, ogImage: OG_IMAGE, keywords: null, robots: "index, follow" },
+        // no <meta name="keywords"> (client, 3 Dec 2026): Google ignores it and it shows competitors the targets;
+        // KEYWORDS stays as the page's target list and in the Course schema
         hero: {
             ...d.hero,
             eyebrow: "AI & ML Program · Live Online + Classroom in Bangalore",
-            h1: "AI Course & Training in Bangalore",
+            // "artificial intelligence" back in the H1 (client, 3 Dec 2026): Search Console, Sep-Nov 2026, shows 276
+            // impressions for "artificial intelligence course in bangalore" and 125 for "...institute in bangalore"
+            // SEO audit (client approved, 3 Dec 2026): "Course in Bangalore Training" did not read as a sentence. The H1
+            // keeps "AI course in Bangalore" and "Artificial Intelligence Course in Bangalore" unbroken; "AI training in
+            // Bangalore" is in the title and the bold lede
+            h1: "AI (Artificial Intelligence) Course in Bangalore",
             h1Span: "with Placement Assistance",
             // both head terms once each, right after the H1: "AI training in Bangalore" (bold) and "AI courses in Bangalore"
             lede: ["Live ", k("AI training in Bangalore"), " for working professionals. Learnbay's AI courses in Bangalore teach GenAI, Agentic AI and machine learning through real projects, online or in our classroom, with mock interviews and placement support."],
@@ -985,7 +1103,8 @@ export function applyBangaloreAi(d) {
             },
             {
                 ...sec("Module"),
-                blocks: syllabus,
+                // the syllabus intro and modules, then the GenAI and Agentic AI H2, then mentors and the syllabus buttons
+                blocks: [...syllabus.slice(0, 3), ...genaiAgentic, ...syllabus.slice(3)],
                 // all 7 modules of the GenAI and Agentic AI Master Program (structure synced, copy unique)
                 modules: PROGRAM_MODULES,
             },
@@ -1011,6 +1130,8 @@ export function applyBangaloreAi(d) {
         ],
         faq: { ...d.faq, sub: "Quick answers about fees, timings, seats and placement", groups: FAQ },
         // the original areas and locations list, word for word (spacing tidied), as small print above the footer
+        // the live page's full areas list and its "Locations Offered" list, both kept (client, 3 Dec 2026: "don't
+        // remove - add all", "add back")
         cityText: tidyAreas(d.cityText),
         extra: {
             // this page is the GenAI and Agentic AI course: its counselling and brochure forms send "Generative AI"
@@ -1110,6 +1231,7 @@ export function applyBangaloreAi(d) {
             batches: BATCHES,
             collab: ["ibm", "microsoft", "iitPatna", "nasscom"],
             skillJump: "loc-bangalore-ai",
+            breadcrumb: CRUMBS,
             stripCta: {
                 title: "This could be you!",
                 caption: "Your role today → AI Engineer, next",

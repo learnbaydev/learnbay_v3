@@ -8092,6 +8092,16 @@
     .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.hover\:ring-char:hover) {
       --tw-ring-color: #111114;
     }
+
+    .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.hover\:ring-sapphire\/35:hover) {
+      --tw-ring-color: #1f4fe059;
+    }
+
+    @supports (color: lab(0% 0 0)) {
+      .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.hover\:ring-sapphire\/35:hover) {
+        --tw-ring-color: lab(38.601% 29.1446 -79.5117 / .35);
+      }
+    }
   }
 .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.focus\:border-sapphire:focus) {
     border-color: #1f4fe0;
@@ -9162,6 +9172,10 @@
       grid-template-columns: 1fr 1.2fr 1.2fr;
     }
 
+    .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.md\:grid-cols-\[11rem_minmax\(0\,1fr\)\]) {
+      grid-template-columns: calc(11 * var(--lb3-rem)) minmax(0, 1fr);
+    }
+
     .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.md\:grid-cols-\[minmax\(0\,0\.92fr\)_minmax\(0\,1fr\)\]) {
       grid-template-columns: minmax(0, .92fr) minmax(0, 1fr);
     }
@@ -9180,6 +9194,10 @@
 
     .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.md\:items-center) {
       align-items: center;
+    }
+
+    .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.md\:items-start) {
+      align-items: flex-start;
     }
 
     .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3) :global(.md\:justify-between) {

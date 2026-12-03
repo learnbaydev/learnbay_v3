@@ -1,3 +1,6 @@
+import { ASSET } from "@/v3/lib/asset";
+/** absolute URL of one of our own images (og:image needs an absolute URL) */
+const OWN = (p) => (/^https?:/.test(ASSET) ? `${ASSET}${p}` : `https://www.learnbay.co${ASSET}${p}`);
 
 /**
  * Accuracy and SEO fixes for the Bangalore AI blog copy (-1), applied before the lead blocks.
@@ -23,7 +26,10 @@ const UPDATED = "2026-12-02T00:00:00+05:30";
 export const BLOG_TITLE = "10 Best AI Courses in Bangalore with Placement (2027)";
 const H1 = "Best AI Courses in Bangalore with Placement (2027): 10 Compared";
 const H1_HIGHLIGHT = "10 Compared";
-const DESCRIPTION = "We compared syllabus, fees, placement support and reviews of 10 AI courses in Bangalore, module by module. See which fits your role, and which to skip.";
+const DESCRIPTION = 
+// leads with the blog's own keyword, "best AI courses in Bangalore" (client, 3 Dec 2026); GenAI and agentic depth
+// and classrooms named (SEO audit, client approved, 3 Dec 2026)
+"We compared the 10 best AI courses in Bangalore on GenAI and agentic depth, fees, placement support and classrooms. See which fits your role.";
 const DISCLOSURE = "Learnbay runs program #1. All 10, ours included, were scored on the same 7 criteria.";
 // meta keywords (also the Article schema's keywords): the blog's own "best / compare" terms only
 const KEYWORDS = "best ai courses in bangalore, best ai course in bangalore with placement, top 10 ai courses in bangalore, ai course comparison bangalore, genai course bangalore, agentic ai course bangalore";
@@ -330,7 +336,9 @@ export function fixArticle(live) {
 
     // ---- 1d + 5b. Besant's review (after #9), then the GenAI & Agentic AI section, before the budget section ----
     const budget = at(blocks, heading("budget-ai-training-institutes-in-bangalore-what-inr-20000-buys"), "the budget section");
-    blocks.splice(budget, 0, ...besantReview, { type: "h2", id: H2_GENAI, text: "Best GenAI and Agentic AI Courses in Bangalore", live: "" }, {
+    blocks.splice(budget, 0, ...besantReview, 
+    // the full phrase searchers type, "generative ai" (SEO audit, client approved, 3 Dec 2026); id unchanged
+    { type: "h2", id: H2_GENAI, text: "Best Generative AI and Agentic AI Courses in Bangalore", live: "" }, {
         type: "note",
         html: "<p><strong>Quick answer:</strong> Four of the ten programs teach RAG, fine-tuning and AI agents together: Learnbay, IIIT Bangalore with upGrad, Edureka with Illinois Tech and AnalytixLabs. Learnbay and Edureka also run a full LLMOps module.</p>",
     }, { type: "p", html: "If GenAI and agents are the reason you are switching, these are the five to shortlist, ranked from the syllabus table above:" }, {
@@ -368,6 +376,16 @@ export function fixArticle(live) {
         {
             q: "Which of these programs teach agentic AI in depth?",
             a: "Learnbay (a 1.5-month agents module with MCP, ACP and A2A), IISc Bangalore with TalentSprint (a full agents module), IIIT Bangalore with upGrad (15 weeks), Great Learning (a full agents course), AnalytixLabs (CrewAI and AutoGen) and Edureka with Illinois Tech. Simplilearn offers agents only as an elective, and DataMites, Besant Technologies and Intellipaat’s main track do not teach them.",
+        },
+        // SEO audit (client approved, 3 Dec 2026): questions the ranking lists answer; every fact is from the
+        // placement table and the fees table above, and the wording avoids the city page's "AI course in Bangalore"
+        {
+            q: "Which of these AI programs has the best placement support?",
+            a: "Learnbay’s Career Services Pro: it is the only support in this comparison that names job referrals and interview calls from a partner network, with 350+ industry partners, alongside 1:1 mock interviews and resume build-up sessions. Most of the other nine offer mock interviews, resume help and a job portal.",
+        },
+        {
+            q: "Is placement assistance the same as a job guarantee?",
+            a: "No. Placement assistance helps you reach interviews: mock interviews, resume help, a job portal and, at Learnbay, referrals and interview calls from 350+ industry partners. A job guarantee would promise an offer, and none of the ten publishes one for the course reviewed here.",
         },
     ];
     const faq = { ...live.faq, items: [...items, ...extraFaq] };
@@ -409,6 +427,9 @@ export function fixArticle(live) {
         title: BLOG_TITLE,
         h1: H1,
         description: DESCRIPTION,
+        // 1200x630 share image (client approved, 3 Dec 2026): the cover fitted to 1200 wide with its own edges carried
+        // up and down, nothing cropped; 94 KB jpg, in place of the 4800 px, 244 KB CDN webp
+        ogImage: OWN("/images/blog/best-ai-courses-bangalore-og.jpg"),
         keywords: KEYWORDS,
         eyebrow: "AI careers · Bangalore · 2027",
         standfirst: STANDFIRST,

@@ -1,3 +1,4 @@
+import { ASSET } from "@/v3/lib/asset";
 
 export const blogMeta = {
     title: "Learnbay Blog: AI Career Guides, Reports & Roadmaps",
@@ -31,6 +32,18 @@ export const blogFilters = [
 ];
 
 export const blogPosts = [
+    {
+        "slug": "best-forward-deployed-engineer-courses-in-bangalore",
+        "title": "9 Best Forward Deployed Engineer Courses in Bangalore (2027)",
+        "excerpt": "Learnbay, upGrad + IIIT Bangalore, Scaler, Interview Kickstart, Varsity + IIT Delhi CEP and four more FDE programs, compared on client work, deployment depth, fees, Bangalore classrooms and placement terms.",
+        "image": `${ASSET}/images/blog/best-fde-courses-bangalore-cover-1200.webp`,
+        "alt": "Best Forward Deployed Engineer courses in Bangalore 2027: nine programs compared on client work, deployment and placement.",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "19 min",
+        "date": "2026-12-03",
+        "author": "Sonalisha Mohanty"
+    },
     {
         "slug": "best-ai-courses-in-india-compared",
         "title": "After comparing 50+ AI courses in India, here are the 9 that stand out.",

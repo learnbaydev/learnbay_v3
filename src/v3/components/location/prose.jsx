@@ -24,7 +24,6 @@ const CARD_ICON = {
     cpu: Cpu,
 };
 import { cn } from "@/v3/lib/utils";
-import { Fragment } from "react";
 
 function Mark({ s }) {
     let node = s.t;
@@ -217,14 +216,27 @@ export function ProseBlock({ b, special, slots }) {
                 </ul>
               </nav>))}
           </div>
-          {b.more ? (<p className="mt-4! text-[0.9375rem] leading-relaxed text-smoke">
-              {b.more.lead}{" "}
-              {b.more.items.map((l, i) => (<Fragment key={l.href}>
-                  {i ? (i === b.more.items.length - 1 ? " and " : ", ") : null}
-                  <a href={l.href}>{l.label}</a>
-                </Fragment>))}
-              .
-            </p>) : null}
+          {/* extra rows of links under the cards ("Other AI programs", "More courses in Bangalore", ...): one white
+                    panel, a label column and quiet pill links per row, hairlines between rows. Same <a> links as before
+                    (same anchors, same tab, dofollow); phones stack the label above its pills. */}
+          {(() => {
+                    const rows = Array.isArray(b.more) ? b.more : b.more ? [b.more] : [];
+                    return rows.length ? (<div className="mt-3! rounded-[1.25rem] bg-white px-5 py-1 shadow-[var(--shadow-v9)] ring-1 ring-hair">
+                {rows.map((row, r) => {
+                            const label = row.lead.replace(/:\s*$/, "");
+                            return (<nav key={row.lead} aria-label={label} className={`grid gap-x-6 gap-y-2.5 py-4 md:grid-cols-[11rem_minmax(0,1fr)] md:items-start ${r ? "border-t border-hair" : ""}`}>
+                      <p className="m-0! pt-1.5 text-[0.75rem] leading-snug font-bold tracking-[0.08em] text-sapphire uppercase">{label}</p>
+                      <ul className="m-0! flex! list-none! flex-row! flex-wrap! gap-2! pl-0!">
+                        {row.items.map((l) => (<li key={l.href} className="pl-0! before:hidden!">
+                            <a href={l.href} className="inline-flex min-h-9 items-center rounded-full bg-canvas px-3.5 py-1.5 text-[0.8125rem] leading-tight font-semibold text-char! no-underline! ring-1 ring-hair transition-colors hover:bg-white hover:text-sapphire-deep! hover:ring-sapphire/35">
+                              {l.label}
+                            </a>
+                          </li>))}
+                      </ul>
+                    </nav>);
+                        })}
+              </div>) : null;
+                })()}
         </div>);
         case "gallery":
             return (

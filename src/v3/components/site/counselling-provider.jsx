@@ -25,6 +25,10 @@ const EXIT_INTENT_ONLY = new Set([
     "/datascience/bangalore/artificial-intelligence-ai-course-training-bangalore",
     // the redesigned blog, now at its real URL (the -1 working copy redirects here)
     "/blogs/best-ai-courses-in-bangalore-with-placement-assistance",
+    // the Bangalore FDE city page (3 Dec 2026): same hero form, same exit-intent-only popup as the AI page
+    "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore",
+    // the Bangalore FDE blog (3 Dec 2026): same template and popup rule as the Bangalore AI blog
+    "/blogs/best-forward-deployed-engineer-courses-in-bangalore",
 ]);
 const wasShown = () => {
     try {

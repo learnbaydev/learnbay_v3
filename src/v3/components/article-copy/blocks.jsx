@@ -10,6 +10,16 @@ import { DemoForm } from "./lead/demo-form";
 
 const H = ({ html, as: Tag = "div", className }) => (<Tag className={className} dangerouslySetInnerHTML={{ __html: html }}/>);
 
+/** a lead form, asked about the article's own program (the GenAI defaults when the article sets none) */
+const forProgram = (f, ctx) => (ctx.leads ? { ...f, program: ctx.leads.program } : f);
+/** the salary & ROI form, worded for the article's program */
+function roiForm(ctx) {
+    const r = ctx.leads?.roi;
+    if (!r)
+        return AI_ROI_FORM;
+    return { ...forProgram(AI_ROI_FORM, ctx), submit: r.submit, intent: r.intent, formLocation: r.formLocation, done: { ...AI_ROI_FORM.done, body: r.doneBody } };
+}
+
 /** One body block. All copy is live; CTAs that opened a popup on live open the shared counselling dialog. */
 function BlockView({ b, ctx, first }) {
     switch (b.type) {
@@ -70,6 +80,19 @@ function BlockView({ b, ctx, first }) {
               </li>))}
           </ul>
         </nav>);
+        case "linkPanel":
+            // related guides and courses (internal links, same tab, dofollow); the label is not a heading
+            return (<aside className="arc-links" aria-label={b.label}>
+          <p className="arc-links-label">{b.label}</p>
+          {b.rows.map((r) => (<nav key={r.title} className="arc-links-row" aria-label={r.title}>
+              <p className="arc-links-title">{r.title}</p>
+              <ul>
+                {r.items.map((l) => (<li key={l.href}>
+                    <a href={l.href}>{l.label}</a>
+                  </li>))}
+              </ul>
+            </nav>))}
+        </aside>);
         case "img":
             return (<figure className="ar-fig">
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -205,7 +228,7 @@ function BlockView({ b, ctx, first }) {
                 </li>))}
             </ul>) : null}
           <div className="arc-pick-actions">
-            {b.primary ? (<DemoDialogButton label={b.primary} form={{ ...DEMO_FORM, title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_toppick" }} className="arc-btn"/>) : null}
+            {b.primary ? (<DemoDialogButton label={b.primary} form={{ ...forProgram(DEMO_FORM, ctx), title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_toppick" }} className="arc-btn"/>) : null}
             {b.secondary ? (<a href={b.secondary.href} className="arc-ghost">
                 {b.secondary.label}
                 <ArrowRight aria-hidden strokeWidth={2.25}/>
@@ -299,7 +322,7 @@ function BlockView({ b, ctx, first }) {
               </ul>
             </div>
             <div className="arc-ov-feat-cta">
-              <DemoDialogButton label={b.featured.cta} form={{ ...DEMO_FORM, title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_overview" }} className="arc-btn"/>
+              <DemoDialogButton label={b.featured.cta} form={{ ...forProgram(DEMO_FORM, ctx), title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_overview" }} className="arc-btn"/>
               <a href={b.featured.href} className="arc-ov-more">
                 Read the full review
                 <ArrowRight aria-hidden strokeWidth={2.25}/>
@@ -354,11 +377,11 @@ function BlockView({ b, ctx, first }) {
                 <FileText strokeWidth={2}/>
               </span>
               <div>
-                <p className="arc-roi-ftitle">Get your salary band &amp; course ROI</p>
+                <p className="arc-roi-ftitle">{ctx.leads?.roi.title ?? "Get your salary band & course ROI"}</p>
                 <p className="arc-roi-fsub">A counsellor calls you back</p>
               </div>
             </div>
-            <DemoForm f={AI_ROI_FORM} note={[]} source="blog:best-ai-courses-in-bangalore-with-placement-assistance"/>
+            <DemoForm f={roiForm(ctx)} note={[]} source={`blog:${ctx.slug}`}/>
           </div>
         </aside>);
         case "skillGapCta":
@@ -370,7 +393,7 @@ function BlockView({ b, ctx, first }) {
             <p className="arc-lead-title">{b.title}</p>
             <p>{b.text}</p>
           </div>
-          <DemoDialogButton label={b.cta} form={{ ...SKILL_GAP_FORM, formLocation: b.formLocation ?? "blog_skillgap" }} className="arc-btn"/>
+          <DemoDialogButton label={b.cta} form={{ ...forProgram(SKILL_GAP_FORM, ctx), formLocation: b.formLocation ?? "blog_skillgap" }} className="arc-btn"/>
         </aside>);
         case "demoCta":
             return (<aside className="arc-lead" data-lead={b.lead}>
@@ -388,10 +411,10 @@ function BlockView({ b, ctx, first }) {
               </ul>) : null}
           </div>
           <DemoDialogButton label={b.cta} form={b.lead === "compare"
-                    ? COMPARE_FORM
+                    ? forProgram(COMPARE_FORM, ctx)
                     : b.lead === "emi"
-                        ? EMI_FORM
-                        : { ...DEMO_FORM, title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: b.formLocation ?? "blog_demo" }} className="arc-btn"/>
+                        ? { ...forProgram(EMI_FORM, ctx), ...(ctx.leads ? { lead: ctx.leads.emiLead } : {}) }
+                        : { ...forProgram(DEMO_FORM, ctx), title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: b.formLocation ?? "blog_demo" }} className="arc-btn"/>
         </aside>);
         case "cityCta":
             return (<aside className="arc-city">

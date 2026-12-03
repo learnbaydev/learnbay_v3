@@ -1,9 +1,9 @@
 import { FloatingActions } from "@/v3/components/site/floating-actions";
 import { RevealHeads } from "@/v3/components/home/reveal-heads";
-import { BANGALORE_AI_PATH, getLocation } from "@/v3/content/locations";
+import { BANGALORE_AI_PATH, BANGALORE_FDE_PATH, getBangaloreFde, getLocation } from "@/v3/content/locations";
 
 /** overrides the root layout's preview noindex for a finished page */
-const INDEXABLE = {
+export const INDEXABLE = {
     index: true,
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
@@ -23,9 +23,14 @@ export function getLocationPage(area, place, slug) {
     return getLocation(area, place, slug);
 }
 
+/** the Bangalore FDE city page (its own route, built on the AI page's data) */
+export function getFdeLocationPage() {
+    return getBangaloreFde();
+}
+
 export function locationPageMetadata(d) {
-    // the finished Bangalore AI page is indexable now (client, 3 Dec 2026)
-    return d.path === BANGALORE_AI_PATH ? { ...locationMetadata(d), robots: INDEXABLE } : locationMetadata(d);
+    // the finished Bangalore AI and FDE pages are indexable (client, 3 Dec 2026)
+    return d.path === BANGALORE_AI_PATH || d.path === BANGALORE_FDE_PATH ? { ...locationMetadata(d), robots: INDEXABLE } : locationMetadata(d);
 }
 
 /** next batch dates (the next 3 months), from the page's own list; recomputed hourly (ISR). */
