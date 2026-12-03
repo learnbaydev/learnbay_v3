@@ -46,7 +46,7 @@ export function articleJsonLd(a) {
             mainEntityOfPage: { "@type": "WebPage", "@id": url },
             headline: a.h1,
             description: a.description,
-            image: a.cover.src,
+            image: abs(a.cover.src),
             author: {
                 "@type": "Person",
                 name: a.author.name,
