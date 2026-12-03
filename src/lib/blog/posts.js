@@ -12,7 +12,7 @@ export const BLOG_DIR = path.join(process.cwd(), 'src/blog');
 // Every layout a post may opt into. An unknown or misspelled `layout` falls
 // back to v1 rather than failing the build — `fallback: 'blocking'` means a bad
 // value would otherwise surface as a 500 on a freshly requested path.
-export const LAYOUTS = ['v1', 'v2'];
+export const LAYOUTS = ['v1', 'v2', 'v3'];
 export const DEFAULT_LAYOUT = 'v1';
 
 export function resolveLayout(value) {
@@ -159,6 +159,9 @@ export function loadPost(slug) {
     postData.editorsPicks = summarize(data.editorsPicks);
     postData.relatedPosts = summarize(data.relatedPosts);
   }
+
+  // v3 renders from the article data in src/v3/content/articles, keyed by slug.
+  if (layout === 'v3') postData.slug = slug;
 
   return postData;
 }
