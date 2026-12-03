@@ -1,0 +1,224 @@
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "Course List",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "item": {
+    "@type": "Course",
+    "name": "Advanced Data Science & GenAI Master Program",
+    "description": "Enhance your career with Learnbay's Data Science & GenAI Master Certification. Develop your skills through live training, hands-on projects, and more. Join now!",
+    "provider": {
+     "@type": "Organization",
+     "name": "Learnbay",
+     "sameAs": "https://www.learnbay.co"
+    },
+    "educationalCredentialAwarded": "Advanced Data Science & GenAI Master Certification",
+    "url": "https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program",
+    "offers": {
+     "@type": "Offer",
+     "price": "159000",
+     "priceCurrency": "INR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program",
+     "category": "Data Science & GenAI"
+    },
+    "hasCourseInstance": {
+     "@type": "CourseInstance",
+     "startDate": "2026-02-20",
+     "endDate": "2026-12-20",
+     "courseMode": "Online",
+     "courseWorkload": "P43W"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "item": {
+    "@type": "Course",
+    "name": "AI-Powered Cloud & DevOps Master Program",
+    "description": "Advance your career with Learnbay’s AI-Powered Cloud DevOps Master Certification Program. Attend live classes, projects, and multi-cloud training. Enrol now!",
+    "provider": {
+     "@type": "Organization",
+     "name": "Learnbay",
+     "sameAs": "https://www.learnbay.co"
+    },
+    "educationalCredentialAwarded": "AI-Powered Cloud & DevOps Master Certification",
+    "url": "https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
+    "offers": {
+     "@type": "Offer",
+     "price": "159000",
+     "priceCurrency": "INR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
+     "category": "Cloud & DevOps"
+    },
+    "hasCourseInstance": {
+     "@type": "CourseInstance",
+     "startDate": "2026-02-20",
+     "endDate": "2026-12-20",
+     "courseMode": "Online",
+     "courseWorkload": "P43W"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "item": {
+    "@type": "Course",
+    "name": "GenAI & AgenticAI for Cloud & DevOps",
+    "description": "Become an AI-ready Cloud & DevOps engineer with Learnbay’s GenAI & Agentic AI program. Learn LLMs, agents, & build AI-powered CICD & ops workflows. Apply now.",
+    "provider": {
+     "@type": "Organization",
+     "name": "Learnbay",
+     "sameAs": "https://www.learnbay.co"
+    },
+    "educationalCredentialAwarded": "GenAI & AgenticAI for Cloud & DevOps Certification",
+    "url": "https://www.learnbay.co/genai-agentic-ai-for-cloud-devops",
+    "offers": {
+     "@type": "Offer",
+     "price": "120000",
+     "priceCurrency": "INR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.learnbay.co/genai-agentic-ai-for-cloud-devops",
+     "category": "GenAI & Agentic AI"
+    },
+    "hasCourseInstance": {
+     "@type": "CourseInstance",
+     "startDate": "2026-02-20",
+     "endDate": "2026-12-20",
+     "courseMode": "Online",
+     "courseWorkload": "P43W"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "item": {
+    "@type": "Course",
+    "name": "AI Engineering Master Program",
+    "description": "Accelerate your tech career with Learnbay’s AI Engineering Master Program. Learn GenAI, Agentic AI, RAG, and production AI through real projects. Join Now.",
+    "provider": {
+     "@type": "Organization",
+     "name": "Learnbay",
+     "sameAs": "https://www.learnbay.co"
+    },
+    "educationalCredentialAwarded": "AI Engineering Master Certification",
+    "url": "https://www.learnbay.co/ai-engineering-master-program",
+    "offers": {
+     "@type": "Offer",
+     "price": "159000",
+     "priceCurrency": "INR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.learnbay.co/ai-engineering-master-program",
+     "category": "Software Developer Program"
+    },
+    "hasCourseInstance": {
+     "@type": "CourseInstance",
+     "startDate": "2026-02-20",
+     "endDate": "2026-12-20",
+     "courseMode": "Online",
+     "courseWorkload": "P43W"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 5,
+   "item": {
+    "@type": "Course",
+    "name": "GenAI & Agentic AI Master Program",
+    "description": "Advance your career with Learnbay’s GenAI & Agentic AI Master Program for Working Professionals. Build AI agents, RAG, & LLMOps projects with career support.",
+    "provider": {
+     "@type": "Organization",
+     "name": "Learnbay",
+     "sameAs": "https://www.learnbay.co"
+    },
+    "educationalCredentialAwarded": "GenAI & Agentic AI Master Certification",
+    "url": "https://www.learnbay.co/genai-and-agentic-ai-master-program",
+    "offers": {
+     "@type": "Offer",
+     "price": "159000",
+     "priceCurrency": "INR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.learnbay.co/genai-and-agentic-ai-master-program",
+     "category": "GenAI & Agentic AI "
+    },
+    "hasCourseInstance": {
+     "@type": "CourseInstance",
+     "startDate": "2026-02-20",
+     "endDate": "2026-12-20",
+     "courseMode": "Online",
+     "courseWorkload": "P43W"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 6,
+   "item": {
+    "@type": "Course",
+    "name": "SDE Master Program With GenAI & Agentic AI",
+    "description": "Master GenAI, Agentic AI, DSA & system design to crack top SDE roles. Build real-world AI projects and become industry-ready. Enroll now!",
+    "provider": {
+     "@type": "Organization",
+     "name": "Learnbay",
+     "sameAs": "https://www.learnbay.co"
+    },
+    "educationalCredentialAwarded": "SDE Master Certification With GenAI & Agentic AI",
+    "url": "https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai",
+    "offers": {
+     "@type": "Offer",
+     "price": "159000",
+     "priceCurrency": "INR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai",
+     "category": "Software Developer Program"
+    },
+    "hasCourseInstance": {
+     "@type": "CourseInstance",
+     "startDate": "2026-02-20",
+     "endDate": "2026-12-20",
+     "courseMode": "Online",
+     "courseWorkload": "P43W"
+    }
+   }
+  },
+  {
+   "@type": "ListItem",
+   "position": 7,
+   "item": {
+    "@type": "Course",
+    "name": "Applied AI Practitioner Program",
+    "description": "Master 35+ AI tools with IIT Patna certification. 4-month applied AI practitioner program for professionals. Real startup projects, no coding required. Enroll now.",
+    "provider": {
+     "@type": "Organization",
+     "name": "Learnbay",
+     "sameAs": "https://www.learnbay.co"
+    },
+    "educationalCredentialAwarded": "Applied AI Practitioner Certification",
+    "url": "https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program",
+    "offers": {
+     "@type": "Offer",
+     "price": "120000",
+     "priceCurrency": "INR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program",
+     "category": "GenAI & Agentic AI"
+    },
+    "hasCourseInstance": {
+     "@type": "CourseInstance",
+     "startDate": "2026-02-20",
+     "endDate": "2026-12-20",
+     "courseMode": "Online",
+     "courseWorkload": "P43W"
+    }
+   }
+  }
+ ]
+}

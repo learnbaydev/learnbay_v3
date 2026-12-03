@@ -1,0 +1,58 @@
+/**
+ * learnbay_v3 port of the source's app/blogs/[slug]/page.tsx generateMetadata (Next app-router Metadata
+ * object; rendered to <Head> by lib/meta-head.jsx).
+ */
+import { BLOG_SLUG, FDE_BLOG_SLUG } from "@/v3/content/articles";
+
+const LIVE = "https://www.learnbay.co";
+/** blogs the client approved for indexing (3 Dec 2026) */
+const INDEXABLE_SLUGS = new Set([BLOG_SLUG, FDE_BLOG_SLUG]);
+
+export function articleMetadata(a) {
+    return {
+        title: { absolute: a.title },
+        description: a.description,
+        // the finished Bangalore blogs carry no <meta name="keywords"> (client, 3 Dec 2026)
+        keywords: INDEXABLE_SLUGS.has(a.slug) ? undefined : (a.keywords ?? undefined),
+        // self-canonical (each article's own URL)
+        alternates: { canonical: a.canonical },
+        // the finished Bangalore AI and FDE blogs are indexable (client, 3 Dec 2026)
+        ...(INDEXABLE_SLUGS.has(a.slug)
+            ? {
+                robots: {
+                    index: true,
+                    follow: true,
+                    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
+                },
+            }
+            : {}),
+        authors: [{ name: a.author.name, url: a.author.url ? `${LIVE}${a.author.url}` : undefined }],
+        openGraph: {
+            url: a.canonical,
+            type: "article",
+            siteName: "Learnbay",
+            title: a.title,
+            description: a.description,
+            locale: "en_IN",
+            // the cover's size when the share image is the cover (as on every article today)
+            images: [{ url: a.ogImage, alt: a.cover.alt || a.h1, ...(a.ogImage === a.cover.src ? { width: a.cover.width, height: a.cover.height } : {}) }],
+            publishedTime: a.published,
+            modifiedTime: a.modified,
+            authors: [a.author.name],
+        },
+        twitter: {
+            card: "summary_large_image",
+            site: "@Learnbay",
+            creator: "@Learnbay",
+            title: a.title,
+            description: a.description,
+            images: [{ url: a.ogImage, alt: a.cover.alt || a.h1 }],
+        },
+        // tags the live site also sends, so nothing is lost at launch
+        other: {
+            "twitter:domain": "learnbay.co",
+            "twitter:url": a.canonical,
+            copyright: "Learnbay: Artificial Intelligence Courses Certification Training India",
+        },
+    };
+}

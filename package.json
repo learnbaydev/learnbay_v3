@@ -12,7 +12,9 @@
     "format": "prettier --write ."
   },
   "dependencies": {
+    "@base-ui/react": "^1.9.0",
     "@fontsource/inter": "^5.2.6",
+    "@hookform/resolvers": "^7.0.9",
     "@next/bundle-analyzer": "^14.2.5",
     "@next/third-parties": "^14.0.2",
     "@radix-ui/react-slot": "^1.2.3",
@@ -24,6 +26,7 @@
     "axios": "^1.6.7",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "cn": "^0.5.2",
     "dotenv": "^16.3.1",
     "framer-motion": "^11.0.6",
     "fs": "^0.0.1-security",
@@ -32,8 +35,10 @@
     "js-cookie": "^3.0.5",
     "latest": "^0.2.0",
     "lucide-react": "^0.513.0",
+    "lucide-react-v1": "npm:lucide-react@^1.79.0",
     "mime-types": "^2.1.35",
     "mongodb": "^6.3.0",
+    "motion": "^14.14.0",
     "net": "^1.0.2",
     "next": "^14.2.35",
     "next-cookies": "^2.0.3",
@@ -43,7 +48,9 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-gtm-module": "^2.0.11",
+    "react-hook-form": "^7.92.0",
     "react-icons": "^4.12.0",
+    "react-icons-v5": "npm:react-icons@^5.7.0",
     "react-markdown": "^10.1.0",
     "react-modal": "^3.16.1",
     "react-phone-input-2": "^2.15.1",
@@ -63,7 +70,8 @@
     "swiper": "^9.4.1",
     "tailwind-merge": "^3.3.0",
     "tls": "^0.0.1",
-    "typed.js": "^2.1.0"
+    "typed.js": "^2.1.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.21",
