@@ -163,7 +163,7 @@ const about = [
         shared: ["Same mentors and syllabus", "Same projects and certificates", `${SEATS} seats per batch`],
         gap: {
             title: "Not sure you're ready for an AI role?",
-            note: "Check your AI skill gap. A counsellor walks you through it on a quick call.",
+            note: "Check your AI skill gap in 10 minutes now, with a short online test.",
             label: "Check Your AI Skill Gap",
         },
     },
@@ -329,9 +329,9 @@ const syllabus = [
         label: "Download Syllabus",
         href: null,
         demo: {
-            label: "Book a Free Demo Class",
+            label: "Book a Demo Class",
             form: {
-                title: "Book a Free Demo Class",
+                title: "Book a Demo Class",
                 lead: "Sit in on a live AI class, online or at our BTM Layout centre, before you enroll.",
                 submit: "Book Now",
                 program: PROGRAM,
@@ -739,7 +739,7 @@ const FAQ = [
         items: [
             { q: "What is the cost of an AI course in Bangalore?", a: "AI courses in Bangalore cost from about ₹16,000 for short classroom courses to ₹1.4-2.25 lakh for university and executive programs (institute websites, December 2026). Learnbay's 9-month AI course is ₹1,59,000 + GST, with EMIs from ₹7,999 a month and up to 25% scholarship." },
             { q: "What is the cost of AI training?", a: "It depends on length and format: short tool courses cost less, while 6-12 month programs with live mentors, projects and placement support cost more. Learnbay's live AI training in Bangalore is ₹1,59,000 + GST, or from ₹7,999 a month on no-cost EMI." },
-            { q: "Can I pay the AI course fee in instalments?", a: "Yes. EMIs start at ₹7,999 a month, with 6, 9 and 12-month no-cost EMI plans, or an interest-free loan with your Aadhaar, PAN and 3 months' salary slips." },
+            { q: "Can I pay the AI course fee in instalments?", a: "Yes. EMIs start at ₹7,999 a month, with 6, 9 and 12-month no-cost EMI plans, or a zero-interest loan with your Aadhaar, PAN and 3 months' salary slips." },
             { q: "Is there a scholarship or group discount?", a: "Up to 25% scholarship on profile review. Joining with friends adds a group discount: 5% for 2, 8% for 3 and up to 10% for 4 or more." },
             { q: "What is the 3-year Flexi Pass?", a: "Access to every live batch for 3 years, so you can repeat topics or switch batches. Ideal for shift or weekend workers." },
             { q: "What is the refund policy?", a: "Refunds follow Learnbay's refund and cancellation policy, published at learnbay.co/refund-cancellation-policy." },
@@ -1039,7 +1039,7 @@ export function applyBangaloreAi(d) {
             heroTrust: { rating: "4.7", source: "on Google", learners: "35,000+ learners since 2015", href: "https://maps.app.goo.gl/Zoq3cu9uC1R9R6iz9" },
             heroForm: {
                 title: "Request a Demo Session",
-                perks: ["Fees & EMI", "Batch dates", "Free demo"],
+                perks: ["Fees & EMI", "Batch dates", "Live demo"],
                 submit: "Book Live Demo Session",
                 program: PROGRAM,
                 experience: [],
@@ -1050,14 +1050,15 @@ export function applyBangaloreAi(d) {
             },
             demoForm: {
                 title: "Check Your AI Skill Gap",
-                submit: "Check Your Skill Gap",
+                submit: "Start My 10-Minute Test",
                 program: PROGRAM,
                 experience: EXPERIENCE,
                 formLocation: "city_hero",
                 intent: "skill-gap",
                 noMode: 1,
                 redirect: SKILLSNXT,
-                done: { title: "Your skill gap check is booked", body: "A counsellor will call {phone} on WhatsApp shortly to go through your AI skill gap." },
+                lead: "Take the test now and see how AI-ready you are, based on your background.",
+                done: { title: "Opening your 10-minute test", body: "Taking you to your AI skill gap test on SkillsNxt now." },
             },
             scholarshipForm: {
                 title: null,
@@ -1116,8 +1117,8 @@ export function applyBangaloreAi(d) {
                 redirect: SKILLSNXT,
             },
             closing: {
-                title: "Still deciding? Start with a free skill-gap check.",
-                body: "A mentor maps where you are today to the AI roles hiring in Bangalore. Prefer to talk first? WhatsApp or call us.",
+                title: "Still deciding? Check your AI skill gap in 10 minutes.",
+                body: "Take a 10-minute online test and see where you stand against the AI roles hiring in Bangalore. Prefer to talk first? WhatsApp or call us.",
                 related: ["Still comparing AI courses in Bangalore? See ", link("how 10 Bangalore AI programs compare", BLOG), ". Want data science instead? Explore the ", link("Data Science Course in Bangalore", DS_BANGALORE), "."],
             },
             feeAfter: "Projects",
@@ -1125,6 +1126,8 @@ export function applyBangaloreAi(d) {
                 { id: "Program", label: "About" },
                 { id: "Module", label: "Syllabus" },
                 { id: "Job", label: "Placement" },
+                // client, 3 Dec 2026: "add projects tab"; same place as on the page (after Placement, before Fees)
+                { id: "Projects", label: "Projects" },
                 { id: "fees", label: "Fees & Batches" },
                 { id: "Classroom", label: "Classroom" },
                 { id: "Alumni", label: "Reviews" },

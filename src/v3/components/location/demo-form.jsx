@@ -244,7 +244,7 @@ export function DemoForm({ f, note, source, className, redirectTo, headingLevel:
               {next ? (<>
                   {" "}
                   <a href={next} className="font-semibold text-sapphire-deep underline underline-offset-2">
-                    {/\.pdf($|\?)/i.test(next) ? "Open the ebook" : "Continue to the skill-gap check"}
+                    {/\.pdf($|\?)/i.test(next) ? "Open the ebook" : "Continue to your 10-minute test"}
                   </a>
                 </>) : null}
             </span>

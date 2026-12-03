@@ -118,7 +118,7 @@ export function applyBlogCopy(source) {
     blocks[skillImg] = {
         type: "skillGapCta",
         title: "Not sure which of these skills you are missing?",
-        text: "Check your AI skill gap against the roles above. A counsellor walks you through it on a quick call.",
+        text: "Check your AI skill gap against the roles above in 10 minutes now, with a short online test.",
         cta: "Check Your AI Skill Gap",
     };
 
@@ -137,7 +137,7 @@ export function applyBlogCopy(source) {
             type: "cityCta",
             title: "Learning in Bangalore?",
             text: "The Bangalore page has the fees, EMI and timings for this program, and the BTM Layout classroom.",
-            points: ["Classroom at BTM Layout or live online", "From ₹7,999/month on no-cost EMI", "Free live demo session"],
+            points: ["Classroom at BTM Layout or live online", "From ₹7,999/month on no-cost EMI", "Live demo session"],
             href: CITY,
             cta: "See fees, classroom & demo",
         },
@@ -150,7 +150,7 @@ export function applyBlogCopy(source) {
         block: {
             type: "demoCta",
             title: "Want to move into an AI role at these salaries?",
-            text: "See how the GenAI and Agentic AI Master Program teaches the skills behind them in a free live demo session.",
+            text: "See how the GenAI and Agentic AI Master Program teaches the skills behind them in a live demo session.",
             cta: "Book Live Demo Session",
         },
     });

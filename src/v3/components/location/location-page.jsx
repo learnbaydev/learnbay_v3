@@ -528,7 +528,7 @@ export function LocationProgramPage({ d, batches = [], }) {
       </section>)}
 
       {/* SEO-brief pages: the areas served, as quiet small print just above the footer */}
-      {d.cityText.length && x ? <AreasServed blocks={d.cityText} city={d.placeName || lab?.city || "your city"}/> : null}
+      {d.cityText.length && x ? <AreasServed blocks={d.cityText} city={d.placeName || lab?.city || "your city"} head={x.areasHead}/> : null}
     </>);
 }
 
@@ -877,7 +877,7 @@ const AREAS_SHOWN = 24;
  * with their PIN codes, the first few shown and the rest behind "Show all", then the "Locations
  * offered" phrases as quieter tags. Every chip is in the HTML, so crawlers read the full list.
  */
-function AreasServed({ blocks, city }) {
+function AreasServed({ blocks, city, head }) {
     const [areasP, offeredP] = blocks.map(paraParts);
     const areas = areasP ? [...areasP.body.matchAll(/\s*([^,\[\]]+?)\s*\[(\d{6})\]/g)].map((m) => ({ name: m[1].trim(), pin: m[2] })) : [];
     const offered = offeredP ? offeredP.body.replace(/\.$/, "").split(/\s*,\s*/).filter(Boolean) : [];
@@ -896,7 +896,7 @@ function AreasServed({ blocks, city }) {
         {/* the heading stays in view while the area list scrolls (desktop), like the FAQ */}
         <div>
           <div className="lg:sticky lg:top-[9.5rem]">
-            <SectionHead id="areas-title" tag="Areas we serve" title={`AI Classes Near You in ${city}`} lede={`Learners join our BTM Layout lab and live online classes from ${areas.length}+ localities across ${city}.`}/>
+            <SectionHead id="areas-title" tag="Areas we serve" title={head?.title ?? `AI Classes Near You in ${city}`} lede={head?.lede ?? `Learners join our BTM Layout lab and live online classes from ${areas.length}+ localities across ${city}.`}/>
           </div>
         </div>
         <div className="loc-areas-wrap min-w-0">

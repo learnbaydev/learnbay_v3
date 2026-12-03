@@ -9,6 +9,7 @@ import { ASSET } from "@/v3/lib/asset";
 import { fig } from "./assets";
 import { stories } from "./home";
 import { realAlumni } from "@/v3/content/alumni-real";
+import { companyLogo } from "@/v3/content/company-logos";
 
 import { tileBg } from "@/v3/content/tiles";
 export { tileBg };
@@ -116,17 +117,20 @@ export const mentorsLive = [
     { name: "Disha M.", photo: `${CDN}/web/s3_main/mentor-sec-min.webp`, tile: "sand" },
 ];
 export const polaroids = [
-    ...alumni.map((a) => ({ name: a.name, caption: `${a.from} → ${a.to}${a.employer ? ` · ${a.employer}` : ""}`, src: a.photo.replace(/\.webp$/, "-440.webp"), crop: "photo", href: a.linkedin ?? "/reviews" })),
+    ...alumni.map((a) => ({ name: a.name, caption: `${a.from} → ${a.to}${a.employer ? ` · ${a.employer}` : ""}`, src: a.photo.replace(/\.webp$/, "-440.webp"), crop: "photo", href: a.linkedin ?? "/reviews", company: a.employer, logo: companyLogo(a.employer) })),
     ...featuredAlumni.map((a) => ({
         name: a.name,
         caption: `${a.from} → ${a.to}${a.employer ? ` · ${a.employer}` : ""}`,
         src: a.portrait,
         crop: "photo",
         href: a.linkedin ?? "/reviews",
+        company: a.employer,
+        logo: companyLogo(a.employer),
     })),
     ...stories.cards.map((c) => {
         const [name, ...rest] = c.alt.split(", ");
         const [role, ...org] = rest;
-        return { name, caption: org.length ? `${role} @${org.join(", ")}` : role, src: c.src, crop: "card", href: "/reviews", video: true };
+        const company = org.length ? org.join(", ") : undefined;
+        return { name, caption: company ? `${role} @${company}` : role, src: c.src, crop: "card", href: "/reviews", video: true, company, logo: companyLogo(company) };
     }),
 ];

@@ -355,7 +355,7 @@ function BlockView({ b, ctx, first }) {
               </span>
               <div>
                 <p className="arc-roi-ftitle">Get your salary band &amp; course ROI</p>
-                <p className="arc-roi-fsub">Free · a counsellor calls you back</p>
+                <p className="arc-roi-fsub">A counsellor calls you back</p>
               </div>
             </div>
             <DemoForm f={AI_ROI_FORM} note={[]} source="blog:best-ai-courses-in-bangalore-with-placement-assistance"/>

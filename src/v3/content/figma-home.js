@@ -745,5 +745,5 @@ export const ctaStrip = {
     eyebrow: "Start your AI career",
     h2: "Ready to become AI-ready?",
     lede: "Talk to an expert and find the right program for your background, goals and timeline.",
-    button: "Book Free Counselling",
+    button: "Book a Counselling Session",
 };

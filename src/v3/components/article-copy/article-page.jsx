@@ -185,8 +185,8 @@ function Hero({ a, post }) {
             {a.caption ? <figcaption>{a.caption}</figcaption> : null}
           </figure>
           <div className="arc-hero-card">
-            <p className="arc-hero-card-title">Not sure which of these 10 fits you?</p>
-            <p className="arc-hero-card-text">Get the fees, EMI and batch dates for Learnbay’s program on one free call.</p>
+            <p className="arc-hero-card-title">Not sure which of these {a.leads?.compared ?? 10} fits you?</p>
+            <p className="arc-hero-card-text">Get the fees, EMI and batch dates for Learnbay’s program on one short call.</p>
             <DemoDialogButton label="Book Live Demo Session" form={{ ...DEMO_FORM, title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_hero" }} className="arc-btn"/>
           </div>
         </div>

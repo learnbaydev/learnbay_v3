@@ -382,13 +382,13 @@ export function polishBlog(a) {
             lead: "emi",
             title: "Is the fee deciding your shortlist?",
             text: "Learnbay’s programs start from INR 1,20,000 + GST, with no-cost EMI from ₹7,999 a month. Get your exact fee and EMI plan on a quick call.",
-            points: ["No-cost EMI", "Full fee breakdown", "Free call"],
+            points: ["No-cost EMI", "Full fee breakdown", "One short call"],
             cta: "Get My EMI Plan",
         });
         blocks.splice(review(6), 0, {
             type: "skillGapCta",
             title: "Not sure which of these fits your profile?",
-            text: "Check your AI skill gap against these syllabi. A counsellor maps it to the right program on a quick call.",
+            text: "Check your AI skill gap against these syllabi in 10 minutes now, with a short online test.",
             cta: "Check Your AI Skill Gap",
             formLocation: "blog_review_skillgap",
         });
@@ -397,7 +397,7 @@ export function polishBlog(a) {
             lead: "compare",
             title: "Shortlisted a university-branded program?",
             text: "A counsellor compares it with Learnbay on one call: syllabus, fees, EMI and placement support, module by module.",
-            points: ["Module-by-module comparison", "Fees and EMI side by side", "Free, about 15 minutes"],
+            points: ["Module-by-module comparison", "Fees and EMI side by side", "About 15 minutes"],
             cta: "Compare My Shortlist",
         });
         // "Why Learnbay ranks #1", under its program line; jump chips under the section's quick answer
@@ -426,7 +426,7 @@ export function polishBlog(a) {
         blocks.splice(i + 1, 0, {
             type: "demoCta",
             title: "See the agents module in a live class",
-            text: "Watch how Learnbay teaches AI agents with MCP, ACP and A2A in a free live demo session.",
+            text: "Watch how Learnbay teaches AI agents with MCP, ACP and A2A in a live demo session.",
             cta: "Book Live Demo Session",
             formLocation: "blog_genai",
         });

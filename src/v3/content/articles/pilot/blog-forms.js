@@ -44,7 +44,7 @@ const SKILLSNXT = "https://skillsnxt.learnbay.academy/";
 export const DEMO_FORM = {
     title: "Request a Demo Session",
     // what the call gets you, as three ticks (scans faster than a sentence)
-    perks: ["Fees & EMI", "Batch dates", "Free demo"],
+    perks: ["Fees & EMI", "Batch dates", "Live demo"],
     submit: "Book Live Demo Session",
     program: PROGRAM,
     experience: [],
@@ -56,14 +56,15 @@ export const DEMO_FORM = {
 /** The skill-gap check (redirects to SkillsNxt) */
 export const SKILL_GAP_FORM = {
     title: "Check Your AI Skill Gap",
-    submit: "Check Your Skill Gap",
+    submit: "Start My 10-Minute Test",
     program: PROGRAM,
     experience: EXPERIENCE,
     formLocation: "city_hero",
     intent: "skill-gap",
     noMode: 1,
     redirect: SKILLSNXT,
-    done: { title: "Your skill gap check is booked", body: "A counsellor will call {phone} on WhatsApp shortly to go through your AI skill gap." },
+    lead: "Take the test now and see how AI-ready you are, based on your background.",
+    done: { title: "Opening your 10-minute test", body: "Taking you to your AI skill gap test on SkillsNxt now." },
 };
 
 /** Inside the reviews, after #3: compare a shortlisted program with Learnbay on a call */

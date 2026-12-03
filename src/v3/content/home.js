@@ -562,7 +562,7 @@ export const contactSection = {
     h2: "Talk to our team directly",
     lead: "Got more questions?",
     body: "Contact us and our academic counsellor will get in touch with you shortly",
-    formTitle: "Free Counselling with Experts",
+    formTitle: "Counselling with Experts",
     consent: "By submitting the form, you agree to our Terms and Conditions and our Privacy Policy.",
     marketing: "Send me program updates on WhatsApp and email",
     submit: "Apply For Counselling",

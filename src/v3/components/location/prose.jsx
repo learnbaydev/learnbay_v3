@@ -172,7 +172,7 @@ export function ProseBlock({ b, special, slots }) {
             return (<div className="loc-wide loc-fit">
           <div>
             <p className="loc-fit-head">
-              <span aria-hidden className="loc-fit-mark"><Check strokeWidth={3} style={{ width: "62%", height: "62%" }}/></span>This course is for you if
+              <span aria-hidden className="loc-fit-mark"><Check size={14} strokeWidth={3}/></span>This course is for you if
             </p>
             <ul>
               {b.yes.map((t) => (<li key={t} data-yes>
@@ -182,7 +182,7 @@ export function ProseBlock({ b, special, slots }) {
           </div>
           <div>
             <p className="loc-fit-head">
-              <span aria-hidden className="loc-fit-mark loc-fit-mark--no"><XMark strokeWidth={3} style={{ width: "62%", height: "62%" }}/></span>Skip it if
+              <span aria-hidden className="loc-fit-mark loc-fit-mark--no"><XMark size={14} strokeWidth={3}/></span>Skip it if
             </p>
             <ul>
               {b.no.map((t) => (<li key={t}>{t}</li>))}

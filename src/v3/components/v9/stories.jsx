@@ -21,14 +21,24 @@ function PolaroidCard({ p, i, copy }) {
       <div className="v9-pol-sway" style={{ "--d": `${-(i * 0.9) % 5.5}s` }}>
         {/* not a link: alumni cards never send readers to LinkedIn or another page (client, 3 Dec 2026) */}
         <div className="block w-[12.5rem] rounded-[1rem] bg-white p-2.5 pb-4 shadow-[0_14px_30px_-14px_rgb(17_17_20/0.35),0_1px_2px_rgb(17_17_20/0.08)] sm:w-[13.75rem]">
-          <span className="relative block aspect-[1/0.95] overflow-hidden rounded-[0.625rem] bg-canvas">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={p.src} alt={copy ? "" : `${p.name}, ${p.caption}`} width={440} height={418} loading="lazy" decoding="async" className="size-full object-cover object-top"/>
-            {p.video ? (<span className="absolute top-2 right-2 inline-flex items-center gap-1 rounded-full bg-white/95 px-2 py-0.5 text-[0.6875rem] font-semibold text-char">
-                <Play aria-hidden className="size-3 fill-current"/> Watch
+          <span className="relative block">
+            <span className="relative block aspect-[1/0.95] overflow-hidden rounded-[0.625rem] bg-canvas">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={p.src} alt={copy ? "" : `${p.name}, ${p.caption}`} width={440} height={418} loading="lazy" decoding="async" className="size-full object-cover object-top"/>
+              {p.video ? (<span className="absolute top-2 right-2 inline-flex items-center gap-1 rounded-full bg-white/95 px-2 py-0.5 text-[0.6875rem] font-semibold text-char">
+                  <Play aria-hidden className="size-3 fill-current"/> Watch
+                </span>) : null}
+            </span>
+            {/* current employer's logo (client, 3 Dec 2026): a round badge sitting on the photo's bottom edge near the
+                right corner, half over the photo and half over the details (client's wireframe). The card's size, tilt
+                and sway are unchanged. Decorative: the company is already named in the caption. */}
+            {p.logo ? (<span aria-hidden className="absolute right-3 bottom-0 z-[1] inline-flex size-9 translate-y-1/2 items-center justify-center rounded-full bg-white shadow-[0_6px_14px_-6px_rgb(17_17_20/0.5)] ring-[3px] ring-white outline outline-1 outline-[#11111414]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={p.logo} alt="" width={72} height={72} loading="lazy" decoding="async" className="size-6 rounded-[22%] object-contain"/>
               </span>) : null}
           </span>
-          <span className="mt-3 block px-1 text-[0.9375rem] leading-tight font-bold tracking-[-0.015em] text-char">{p.name}</span>
+          {/* the name keeps clear of the logo badge that dips into this area */}
+          <span className={`mt-3 block px-1 text-[0.9375rem] leading-tight font-bold tracking-[-0.015em] text-char ${p.logo ? "pr-12" : ""}`}>{p.name}</span>
           <span className="mt-1 block px-1 text-[0.8125rem] leading-snug text-smoke">{p.caption}</span>
         </div>
       </div>

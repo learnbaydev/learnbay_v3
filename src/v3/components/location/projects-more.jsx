@@ -22,7 +22,7 @@ export function ProjectsMore({ target, more }) {
     };
     return (<div className="loc-wide mt-6! flex justify-center">
       <button ref={btn} type="button" aria-controls={target} aria-expanded={open} onClick={toggle} className="inline-flex items-center gap-2 rounded-full border border-hair bg-white px-5 py-2.5 text-[0.9375rem] font-semibold text-char shadow-[var(--shadow-v9)] transition-colors hover:border-sapphire hover:text-sapphire-deep">
-        {open ? "Show fewer projects" : `View ${more} more capstone projects`}
+        {open ? "Show fewer projects" : `View ${more} more projects`}
         <ChevronDown aria-hidden className={cn("size-4 transition-transform", open && "rotate-180")}/>
       </button>
     </div>);
