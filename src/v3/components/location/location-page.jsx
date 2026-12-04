@@ -5,7 +5,7 @@ import { ProjectsMore } from "./projects-more";
 
 /** alumni faces beside the hero's Google rating (real learners from the alumni pack) */
 const HERO_FACES = ["jaya", "shubham", "preksha", "arvind"];
-import { CounsellingButton } from "@/v3/components/site/counselling-provider";
+import { AutoPopupProgram, CounsellingButton } from "@/v3/components/site/counselling-provider";
 import { PaymentMethods } from "@/v3/components/site/payment-methods";
 import { CertMotion } from "@/v3/components/v9/cert-motion";
 import { ProgramNav } from "@/v3/components/program/program-nav";
@@ -206,6 +206,7 @@ export function LocationProgramPage({ d, batches = [], }) {
       </section>) : null;
 
     return (<>
+      <AutoPopupProgram program={interest}/>
       {/* ---------------- Hero ---------------- */}
       <section id="hero" aria-labelledby="loc-title" className="v9-panel overflow-hidden">
         {/* bottom padding = the standard section padding (v9-pad), so the hero, the skill-gap panel and the

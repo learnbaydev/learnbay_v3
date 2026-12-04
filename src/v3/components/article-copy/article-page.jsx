@@ -4,6 +4,7 @@ import { DemoDialogButton } from "./lead/skill-gap-cta";
 import { DEMO_FORM, SIDEBAR_FORM } from "@/v3/content/articles/pilot/blog-forms";
 import { DemoForm } from "./lead/demo-form";
 import { FloatingActions } from "@/v3/components/site/floating-actions";
+import { AutoPopupProgram } from "@/v3/components/site/counselling-provider";
 import { RevealHeads } from "@/v3/components/home/reveal-heads";
 import { FaqTabs } from "@/v3/components/v9/faq";
 import { FormPhotoSplit } from "@/v3/components/v9/contact";
@@ -368,6 +369,7 @@ export function ArticleCopyPage({ a }) {
                       </li>))}
                   </ol>
                 </details>) : null}
+              <AutoPopupProgram program={program.interest}/>
               <ArticleBody blocks={a.blocks} ctx={{ interest: program.interest, programTitle: program.title, slug: a.slug, leads: a.leads }}/>
               <footer className="ar-author">
                 <Avatar name={a.author.name} photo={a.author.photo} initials={a.author.initials}/>

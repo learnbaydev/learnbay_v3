@@ -4,7 +4,7 @@ import dynamic from "next/dynamic";
 import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 
-const CounsellingContext = createContext({ open: () => { } });
+const CounsellingContext = createContext({ open: () => { }, setAutoProgram: () => { } });
 
 // Speed: the dialog (Base UI + form) is fetched only when first opened.
 const CounsellingDialog = dynamic(() => import("@/v3/components/site/counselling-dialog"), { ssr: false });
@@ -17,19 +17,8 @@ const AUTO_MS = 5000;
 const AUTO_KEY = "lb-form-shown";
 /** pages that are the form already, legal text, or the separate Projects showcase */
 const NO_AUTO = /^\/(submit-info|contact-us|privacy-policy|terms-conditions|refund-cancellation-policy|student-projects|preview)(\/|$)/;
-/**
- * Pages whose SEO brief rules out a timed popup (they carry their own hero form): no popup on
- * phones or tablets, and on desktop only when the pointer leaves the window (exit intent).
- */
-const EXIT_INTENT_ONLY = new Set([
-    "/datascience/bangalore/artificial-intelligence-ai-course-training-bangalore",
-    // the redesigned blog, now at its real URL (the -1 working copy redirects here)
-    "/blogs/best-ai-courses-in-bangalore-with-placement-assistance",
-    // the Bangalore FDE city page (3 Dec 2026): same hero form, same exit-intent-only popup as the AI page
-    "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore",
-    // the Bangalore FDE blog (3 Dec 2026): same template and popup rule as the Bangalore AI blog
-    "/blogs/best-forward-deployed-engineer-courses-in-bangalore",
-]);
+// The Bangalore AI and FDE city pages and blogs were exit-intent only (no popup on phones); since 4 Dec 2026
+// (client) they open the form 5 seconds into a visit, on every device, like the source site's other pages.
 const wasShown = () => {
     try {
         return sessionStorage.getItem(AUTO_KEY) === "1";
@@ -65,7 +54,12 @@ export function CounsellingProvider({ children }) {
         setOpen(true);
     }, []);
 
-    const value = useMemo(() => ({ open }), [open]);
+    // the page's own program (set by <AutoPopupProgram>), so the auto popup skips the course question
+    const autoProgram = useRef(undefined);
+    const setAutoProgram = useCallback((p) => {
+        autoProgram.current = p;
+    }, []);
+    const value = useMemo(() => ({ open, setAutoProgram }), [open, setAutoProgram]);
 
     // Auto popup (client request, 2026-11-30): open the form 5 seconds into a visit. Once per browser
     // session; skipped if the reader already opened it, on the pages that are the form or legal text,
@@ -74,34 +68,14 @@ export function CounsellingProvider({ children }) {
     const path = useRef(pathname);
     path.current = pathname;
     useEffect(() => {
-        if (wasShown() || !EXIT_INTENT_ONLY.has(pathname ?? ""))
-            return;
-        if (!window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches)
-            return;
-        const onOut = (e) => {
-            if (e.relatedTarget || e.clientY > 0 || wasShown())
-                return;
-            if (document.querySelector('[role="dialog"]:not([hidden])'))
-                return;
-            open({ intent: "callback" });
-        };
-        // give the reader time with the page before exit intent can fire
-        const arm = window.setTimeout(() => document.addEventListener("mouseout", onOut), 8000);
-        return () => {
-            window.clearTimeout(arm);
-            document.removeEventListener("mouseout", onOut);
-        };
-    }, [open, pathname]);
-
-    useEffect(() => {
-        if (wasShown() || EXIT_INTENT_ONLY.has(path.current ?? ""))
+        if (wasShown())
             return;
         const t = window.setTimeout(() => {
-            if (wasShown() || document.hidden || NO_AUTO.test(path.current ?? "") || EXIT_INTENT_ONLY.has(path.current ?? ""))
+            if (wasShown() || document.hidden || NO_AUTO.test(path.current ?? ""))
                 return;
             if (document.querySelector('[role="dialog"]:not([hidden])'))
                 return;
-            open({ intent: "callback" });
+            open({ intent: "callback", program: autoProgram.current });
         }, AUTO_MS);
         return () => window.clearTimeout(t);
     }, [open]);
@@ -110,6 +84,16 @@ export function CounsellingProvider({ children }) {
       {children}
       {mounted ? <CounsellingDialog isOpen={isOpen} setOpen={setOpen} opts={opts} version={version}/> : null}
     </CounsellingContext.Provider>);
+}
+
+/** Tells the auto popup which program this page is about (renders nothing). */
+export function AutoPopupProgram({ program }) {
+    const { setAutoProgram } = useCounselling();
+    useEffect(() => {
+        setAutoProgram(program);
+        return () => setAutoProgram(undefined);
+    }, [program, setAutoProgram]);
+    return null;
 }
 
 /** A button that opens the counselling dialog. Usable from server components. */
