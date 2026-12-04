@@ -10,7 +10,8 @@ export function locationMetadata(d) {
     const ogDescription = m.ogDescription || m.description;
     // our own 1200x630 share images carry their size; live CDN images keep just the URL
     const own = m.ogImage && /\/images\/.*og-/.test(m.ogImage);
-    const images = m.ogImage ? [{ url: m.ogImage, alt: ogTitle, ...(own ? { width: 1200, height: 630 } : {}) }] : undefined;
+    const type = m.ogImage && /\.webp$/.test(m.ogImage) ? { type: "image/webp" } : {};
+    const images = m.ogImage ? [{ url: m.ogImage, alt: ogTitle, ...type, ...(own ? { width: 1200, height: 630 } : {}) }] : undefined;
     return {
         title: m.title,
         description: m.description,

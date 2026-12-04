@@ -429,7 +429,7 @@ export function fixArticle(live) {
         description: DESCRIPTION,
         // 1200x630 share image (client approved, 3 Dec 2026): the cover fitted to 1200 wide with its own edges carried
         // up and down, nothing cropped; 94 KB jpg, in place of the 4800 px, 244 KB CDN webp
-        ogImage: OWN("/images/blog/best-ai-courses-bangalore-og.jpg"),
+        ogImage: OWN("/images/blog/best-ai-courses-bangalore-og.webp"),
         keywords: KEYWORDS,
         eyebrow: "AI careers · Bangalore · 2027",
         standfirst: STANDFIRST,

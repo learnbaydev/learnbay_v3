@@ -56,6 +56,7 @@ export function MetaHead({ m, preloads = [], children }) {
     if (og.locale) meta("og:locale", { property: "og:locale", content: og.locale });
     ogImages.forEach((im, i) => {
         meta(`ogi${i}`, { property: "og:image", content: abs(im.url) });
+        if (im.type) meta(`ogit${i}`, { property: "og:image:type", content: im.type });
         if (im.width) meta(`ogiw${i}`, { property: "og:image:width", content: String(im.width) });
         if (im.height) meta(`ogih${i}`, { property: "og:image:height", content: String(im.height) });
         if (im.alt) meta(`ogia${i}`, { property: "og:image:alt", content: im.alt });

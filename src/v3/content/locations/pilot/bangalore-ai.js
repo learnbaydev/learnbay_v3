@@ -28,7 +28,7 @@ export const BANGALORE_AI_PATH = "/datascience/bangalore/artificial-intelligence
 const URL = `https://www.learnbay.co${BANGALORE_AI_PATH}`;
 /** share image (Open Graph / Twitter, 1200x630): a live class at the BTM Layout lab, from Learnbay's own Google listing */
 // learnbay_v3: served with the page's other images (public/adlearnbay/v3, later the CDN)
-const OG_IMAGE = /^https?:/.test(ASSET) ? `${ASSET}/images/btm/og-btm-classroom.jpg` : `https://www.learnbay.co${ASSET}/images/btm/og-btm-classroom.jpg`;
+const OG_IMAGE = /^https?:/.test(ASSET) ? `${ASSET}/images/btm/og-btm-classroom.webp` : `https://www.learnbay.co${ASSET}/images/btm/og-btm-classroom.webp`;
 const BLOG = "/blogs/best-ai-courses-in-bangalore-with-placement-assistance";
 const MASTER = "/genai-and-agentic-ai-master-program";
 const DS_BANGALORE = "/datascience/bangalore/data-science-course-training-in-bangalore";
@@ -66,7 +66,8 @@ const TITLE = "AI Courses & Training in Bangalore with Placement | Learnbay";
 /** last content update: shown on the page and in the schema (dateModified) */
 const UPDATED = "2026-12-02";
 const UPDATED_TEXT = "2 December 2026";
-const DESCRIPTION = "Learnbay's AI course in Bangalore: live artificial intelligence training with GenAI & Agentic AI projects, BTM classroom, placement support. From ₹7,999/month.";
+// SEO audit (4 Dec 2026): kept under the 960 px SERP limit; text from the client's sheet
+const DESCRIPTION = "Learnbay’s AI course in Bangalore offers live AI training, GenAI & Agentic AI projects, BTM classroom learning and placement support from ₹7,999/month.";
 const OG_DESCRIPTION = "Live AI & ML training in Bangalore: ship GenAI and Agentic AI projects, learn online or at BTM Layout, get placement support. From ₹7,999/month + GST.";
 const KEYWORDS = [
     "AI course in Bangalore",

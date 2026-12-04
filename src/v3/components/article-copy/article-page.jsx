@@ -12,7 +12,7 @@ import { formatDate } from "@/v3/components/resources/bits";
 import { blogPosts } from "@/v3/content/blogs";
 import { resourcesMeta } from "@/v3/content/resources";
 import { ArticleBody } from "./blocks";
-import { articleJsonLd, crumbName, ld } from "./json-ld";
+import { articleJsonLd, breadcrumbJsonLd, crumbName, ld } from "./json-ld";
 import { programFor, relatedCoursePrograms } from "./programs";
 import { ReadingProgress, TocRail } from "./toc";
 const day = (iso) => iso.slice(0, 10);
@@ -344,6 +344,7 @@ export function ArticleCopyPage({ a }) {
 
     return (<div className="v9 rs ar">
       <script type="application/ld+json" dangerouslySetInnerHTML={ld(articleJsonLd(a))}/>
+      <script type="application/ld+json" dangerouslySetInnerHTML={ld(breadcrumbJsonLd(a))}/>
       <ReadingProgress />
       <div id="main">
         <Hero a={a} post={post}/>

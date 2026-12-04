@@ -186,6 +186,12 @@ export const CityFooterData = [
             url: '/datascience/bangalore/artificial-intelligence-ai-course-training-bangalore',
           },
           {
+            // SEO audit, 4 Dec 2026: footer link to the Bangalore FDE city page
+            id: 8,
+            name: 'Forward Deployed Engineer course in Bangalore',
+            url: '/artificial-intelligence/forward-deployed-engineer-course-in-bangalore',
+          },
+          {
             id: 6,
             name: 'Full stack software developer course in Bangalore',
             url: '/fullstack/bangalore/full-stack-software-developer-course-in-bangalore',
