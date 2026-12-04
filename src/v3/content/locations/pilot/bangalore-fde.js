@@ -60,7 +60,7 @@ const CRUMBS = [
     { name: "Forward Deployed Engineer Course", href: "/artificial-intelligence/forward-deployed-engineer-course" },
     { name: "FDE Course in Bangalore", href: BANGALORE_FDE_PATH },
 ];
-const OG_IMAGE = OWN("/images/btm/og-btm-classroom.jpg");
+const OG_IMAGE = OWN("/images/btm/og-btm-classroom.webp");
 const FDE_PROGRAM = "/artificial-intelligence/forward-deployed-engineer-course";
 const FDE_BLOG = "/blogs/best-forward-deployed-engineer-courses-in-india";
 // the Bangalore FDE comparison: the video button, hero links and closing line point here, not to the India blog
@@ -91,7 +91,8 @@ const SKILLSNXT = "https://skillsnxt.learnbay.academy/";
 // the exact phrase "Forward Deployed Engineer Course in Bangalore" kept together, then "(FDE)" + brand; 62 characters
 const TITLE = "Forward Deployed Engineer Course in Bangalore (FDE) | Learnbay";
 const UPDATED = "2026-12-03";
-const DESCRIPTION = "Learnbay's Forward Deployed Engineer course in Bangalore: 12-month live FDE training to build and deploy AI in client systems. Fees, syllabus, placement.";
+// SEO audit (4 Dec 2026): kept under the 960 px SERP limit; text from the client's sheet
+const DESCRIPTION = "Learnbay’s Forward Deployed Engineer course in Bangalore offers live training, AI deployment projects, industry-focused learning and placement support.";
 const OG_DESCRIPTION = "Live FDE training in Bangalore for IT professionals: scope, build and deploy AI inside client systems. IIT Patna, IBM and Microsoft certified, with placement support.";
 const KEYWORDS = [
     "forward deployed engineer course in Bangalore",

@@ -62,7 +62,6 @@ export function articleJsonLd(a) {
             inLanguage: "en-IN",
             ...(a.category ? { articleSection: a.category } : {}),
             ...(a.keywords ? { keywords: a.keywords } : {}),
-            breadcrumb: { "@id": `${url}#breadcrumb` },
         },
         // the page, with its expert reviewer (schema.org puts reviewedBy on WebPage)
         {
@@ -73,6 +72,8 @@ export function articleJsonLd(a) {
             description: a.description,
             inLanguage: "en-IN",
             dateModified: a.modified,
+            // schema.org allows breadcrumb on WebPage, not on Article (SEO audit, 4 Dec 2026)
+            breadcrumb: { "@id": `${url}#breadcrumb` },
             ...(a.reviewer
                 ? {
                     reviewedBy: {
@@ -86,15 +87,6 @@ export function articleJsonLd(a) {
                     lastReviewed: a.modified.slice(0, 10),
                 }
                 : {}),
-        },
-        {
-            "@type": "BreadcrumbList",
-            "@id": `${url}#breadcrumb`,
-            itemListElement: [
-                { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
-                { "@type": "ListItem", position: 2, name: "Blogs", item: `${SITE}/blogs` },
-                { "@type": "ListItem", position: 3, name: crumbName(a), item: url },
-            ],
         },
     ];
     if (a.faq?.items.length) {
@@ -128,6 +120,21 @@ export function articleJsonLd(a) {
         graph.push(rest);
     }
     return { "@context": "https://schema.org", "@graph": graph };
+}
+
+/** The page's BreadcrumbList as its own JSON-LD block (SEO audit, 4 Dec 2026: kept out of the Article). */
+export function breadcrumbJsonLd(a) {
+    const url = a.canonical;
+    return {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": `${url}#breadcrumb`,
+        itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: `${SITE}/` },
+            { "@type": "ListItem", position: 2, name: "Blogs", item: `${SITE}/blogs` },
+            { "@type": "ListItem", position: 3, name: crumbName(a), item: url },
+        ],
+    };
 }
 
 /** Serialises JSON-LD safely (no closing script tags inside the payload). */

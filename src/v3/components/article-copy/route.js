@@ -8,6 +8,14 @@ const LIVE = "https://www.learnbay.co";
 /** blogs the client approved for indexing (3 Dec 2026) */
 const INDEXABLE_SLUGS = new Set([BLOG_SLUG, FDE_BLOG_SLUG]);
 
+/** The share image: the cover's size when it is the cover, else our own 1200x630 card; its type when WebP. */
+function ogImage(a) {
+    const size = a.ogImage === a.cover.src
+        ? { width: a.cover.width, height: a.cover.height }
+        : /\/images\/.*-og\.(webp|jpg)$/.test(a.ogImage) ? { width: 1200, height: 630 } : {};
+    return { url: a.ogImage, alt: a.cover.alt || a.h1, ...(/\.webp$/.test(a.ogImage) ? { type: "image/webp" } : {}), ...size };
+}
+
 export function articleMetadata(a) {
     return {
         title: { absolute: a.title },
@@ -34,8 +42,7 @@ export function articleMetadata(a) {
             title: a.title,
             description: a.description,
             locale: "en_IN",
-            // the cover's size when the share image is the cover (as on every article today)
-            images: [{ url: a.ogImage, alt: a.cover.alt || a.h1, ...(a.ogImage === a.cover.src ? { width: a.cover.width, height: a.cover.height } : {}) }],
+            images: [ogImage(a)],
             publishedTime: a.published,
             modifiedTime: a.modified,
             authors: [a.author.name],
@@ -46,7 +53,7 @@ export function articleMetadata(a) {
             creator: "@Learnbay",
             title: a.title,
             description: a.description,
-            images: [{ url: a.ogImage, alt: a.cover.alt || a.h1 }],
+            images: [ogImage(a)],
         },
         // tags the live site also sends, so nothing is lost at launch
         other: {

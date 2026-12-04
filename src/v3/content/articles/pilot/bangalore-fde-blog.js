@@ -1076,7 +1076,7 @@ export const fdeBangaloreBlog = {
     // approved, 3 Dec 2026)
     description: `We compared the ${N} best forward deployed engineer (FDE) courses in Bangalore on syllabus, client projects, fees, placement and classroom access.`,
     canonical: URL,
-    ogImage: OWN("/images/blog/best-fde-courses-bangalore-og.jpg"),
+    ogImage: OWN("/images/blog/best-fde-courses-bangalore-og.webp"),
     keywords: "best forward deployed engineer courses in bangalore, best fde course in bangalore, top fde courses in bangalore, fde course comparison bangalore, forward deployed engineer institutes in bangalore, fde course fees in bangalore, forward deployed engineer certification bangalore",
     h1: `Best Forward Deployed Engineer Courses in Bangalore (2027): ${N} Compared`,
     h1Highlight: `${N} Compared`,
