@@ -15,6 +15,9 @@ const RATED = ratings.items.filter((r) => /^\d/.test(r.value));
 const ILLUS_BLUE = "#1a53dd";
 
 /**
+ * learnbay_v3: the lb3-dlg-* classes are hooks for the phone layout in scripts/v3/scope-css.js (the popup fits one
+ * phone screen: a slim trust strip, a tighter form). Desktop is unchanged.
+ *
  * The counselling dialog (also the 5-second auto popup). Two panels: a bold line illustration on blue
  * (client reference) carrying light trust touches, and the form (unchanged). Trust content is real:
  * learners, the rating, the certification & industry partners.
@@ -29,7 +32,7 @@ export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
         <DialogPrimitive.Backdrop className="fixed inset-0 z-[400] bg-scrim backdrop-blur-[2px] transition-opacity duration-300 ease-brand data-[ending-style]:opacity-0 data-[starting-style]:opacity-0"/>
         <DialogPrimitive.Popup className="v9 fixed top-1/2 left-1/2 z-[400] grid max-h-[calc(100dvh-24px)] w-[calc(100%-1.5rem)] max-w-[31.25rem] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-[1.75rem] bg-white! text-char shadow-[0_40px_90px_-30px_rgb(17_17_20/0.55)] transition-[opacity,transform] duration-300 ease-brand data-[ending-style]:scale-[0.97] data-[ending-style]:opacity-0 data-[starting-style]:scale-[0.97] data-[starting-style]:opacity-0 md:max-w-[60rem] md:grid-cols-[minmax(0,0.92fr)_minmax(0,1fr)] md:overflow-hidden">
           {/* ---------- trust panel: a bold line illustration on blue (client reference), with two trust touches ---------- */}
-          <aside aria-label="Why learners trust Learnbay" className="relative isolate flex flex-col overflow-hidden px-5 pt-5 pb-5 text-white sm:px-7 md:min-h-[36rem] md:px-8 md:pt-9 md:pb-8" style={{ backgroundColor: ILLUS_BLUE }}>
+          <aside aria-label="Why learners trust Learnbay" className="lb3-dlg-aside relative isolate flex flex-col overflow-hidden px-5 pt-5 pb-5 text-white sm:px-7 md:min-h-[36rem] md:px-8 md:pt-9 md:pb-8" style={{ backgroundColor: ILLUS_BLUE }}>
             {brochure ? (
         // syllabus downloads: a photoreal printed brochure on a desk (AI-generated, see MANIFEST),
         // with a deep-blue wash at the top for the white text and a light one at the foot
@@ -59,7 +62,7 @@ export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
             <p className="mt-4 max-w-[13ch] text-[1.625rem] leading-[1.1] font-extrabold tracking-[-0.03em] max-md:hidden">
               Launch your career with <span className="text-t-yellow">certified skills</span>
             </p>
-            <p className="mt-3 max-w-[15rem] text-[0.8125rem] leading-snug text-white/85 max-md:max-w-none">
+            <p className="lb3-dlg-rating mt-3 max-w-[15rem] text-[0.8125rem] leading-snug text-white/85 max-md:max-w-none">
               <Star aria-hidden strokeWidth={0} className="mr-1 inline size-4 -translate-y-px fill-[#f5a623]"/>
               {/* each platform with its own score (Course Report is 4.5, not the others' 4.7) */}
               Rated{" "}
@@ -71,9 +74,9 @@ export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
 
             {/* partners: one clean white bar at the foot */}
             <div className="mt-4 md:mt-auto">
-              <div className="rounded-[1rem] bg-white px-3.5 pt-2.5 pb-3.5 shadow-[0_0.75rem_1.5rem_-0.75rem_rgb(8_20_70/0.55)]">
-              <p className="text-center text-[0.6875rem] font-semibold tracking-[0.08em] text-smoke uppercase">{heroV2.partnersLabel}</p>
-              <ul className="mt-2.5 grid grid-cols-5 items-center justify-items-center gap-3 max-sm:grid-cols-3 max-sm:gap-y-3.5">
+              <div className="lb3-dlg-partners rounded-[1rem] bg-white px-3.5 pt-2.5 pb-3.5 shadow-[0_0.75rem_1.5rem_-0.75rem_rgb(8_20_70/0.55)]">
+              <p className="lb3-dlg-plabel text-center text-[0.6875rem] font-semibold tracking-[0.08em] text-smoke uppercase">{heroV2.partnersLabel}</p>
+              <ul className="lb3-dlg-plist mt-2.5 grid grid-cols-5 items-center justify-items-center gap-3 max-sm:grid-cols-3 max-sm:gap-y-3.5">
                 {heroV2.partners.map((p) => (<li key={p.alt} className="flex min-w-0 justify-center">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={p.src} alt={p.alt} width={p.width} height={p.height} decoding="async" className="h-auto max-w-full object-contain" style={{ maxHeight: Math.round(p.h * 0.62) }}/>
@@ -84,15 +87,15 @@ export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
           </aside>
 
           {/* ---------- form ---------- */}
-          <div className="relative p-6 sm:p-8 md:overflow-y-auto">
+          <div className="lb3-dlg-form relative p-6 sm:p-8 md:overflow-y-auto">
             <DialogPrimitive.Title className="visually-hidden">{brochure ? "Download Syllabus" : emi ? "Speak with Admissions Team" : contactSection.formTitle}</DialogPrimitive.Title>
-            <DialogPrimitive.Description className="mb-5 pr-10 text-sm text-smoke">
+            <DialogPrimitive.Description className="lb3-dlg-desc mb-5 pr-10 text-sm text-smoke">
               {brochure && opts.programTitle ? `Share your details and a counsellor will send the ${opts.programTitle} syllabus.` : emi ? "Share your details and our admissions team will walk you through the EMI plans." : contactSection.body}
             </DialogPrimitive.Description>
             <CounsellingForm key={version} defaultProgram={opts.program} title={brochure ? "Download Syllabus" : emi ? "Speak with Admissions Team" : contactSection.formTitle} submitLabel={brochure ? "Download Syllabus" : emi ? "My EMI Options" : undefined} contactOnly={emi} headingLevel="h2" source={brochure ? "brochure" : emi ? "emi" : "dialog"}/>
           </div>
 
-          <DialogPrimitive.Close className="absolute top-3 right-3 z-10 inline-flex size-11 items-center justify-center rounded-full text-smoke transition-colors duration-200 hover:bg-canvas hover:text-char max-md:bg-white/90 max-md:shadow-[var(--shadow-v9-chip)]" aria-label="Close">
+          <DialogPrimitive.Close className="lb3-dlg-close absolute top-3 right-3 z-10 inline-flex size-11 items-center justify-center rounded-full text-smoke transition-colors duration-200 hover:bg-canvas hover:text-char max-md:bg-white/90 max-md:shadow-[var(--shadow-v9-chip)]" aria-label="Close">
             <X aria-hidden strokeWidth={1.5} className="size-5"/>
           </DialogPrimitive.Close>
         </DialogPrimitive.Popup>

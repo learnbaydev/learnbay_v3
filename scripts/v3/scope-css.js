@@ -128,6 +128,31 @@ ${ROOT}${ROOT} { --nav-h: 80px; padding-top: calc(var(--nav-h) + 1.5 * var(--lb3
 .portal { position: relative; z-index: 1003; }
 /* the blog's reading-progress bar runs along the very top, over the Navbar, as it does over the source header */
 ${prefix(10)} :global(.ar-progress) { z-index: 1003; }
+/* the counselling popup on phones (client, 4 Dec 2026: "fit it in a screen"): a slim trust strip (learners and the
+   partner logos in one row, no rating line or partners label) and a tighter form, so the whole form shows without
+   scrolling. Desktop is unchanged. */
+@media (max-width: 767.98px) {
+  ${prefix(12)} :global(.lb3-dlg-aside) { min-height: 0; padding: 12px 16px; }
+  ${prefix(12)} :global(.lb3-dlg-rating), ${prefix(12)} :global(.lb3-dlg-plabel) { display: none; }
+  ${prefix(12)} :global(.lb3-dlg-partners) { padding: 8px 10px; border-radius: 12px; }
+  ${prefix(12)} :global(.lb3-dlg-aside .mt-4) { margin-top: 10px; }
+  ${prefix(12)} :global(.lb3-dlg-plist) { margin-top: 0; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  ${prefix(12)} :global(.lb3-dlg-plist img) { max-height: 18px !important; }
+  ${prefix(12)} :global(.lb3-dlg-form) { padding: 14px 18px 16px; }
+  ${prefix(12)} :global(.lb3-dlg-desc) { margin-bottom: 6px; padding-right: 0; font-size: 13px; line-height: 1.4; }
+  ${prefix(12)} :global(.lb3-dlg-close) { top: 8px; right: 8px; width: 36px; height: 36px; }
+  ${prefix(12)} :global(.lb3-dlg-form form) { gap: 12px; }
+  ${prefix(12)} :global(.lb3-dlg-form form h2) { font-size: 20px; }
+  ${prefix(12)} :global(.lb3-dlg-form form > .grid) { row-gap: 10px; }
+  ${prefix(12)} :global(.lb3-dlg-form .v9-label) { margin-bottom: 4px; font-size: 13px; }
+  ${prefix(12)} :global(.lb3-dlg-form .v9-field), ${prefix(12)} :global(.lb3-dlg-form .min-h-12) { min-height: 42px; }
+  ${prefix(12)} :global(.lb3-dlg-form .min-h-10) { min-height: 34px; }
+  ${prefix(12)} :global(.lb3-dlg-form form p.text-center) { font-size: 11.5px; line-height: 1.4; }
+}
+/* short phones (under 700 px tall): the heading says it all, so the line above it goes */
+@media (max-width: 767.98px) and (max-height: 700px) {
+  ${prefix(12)} :global(.lb3-dlg-desc) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
+}
 `);
 for (const { media, decls } of htmlRules) {
   let rule = postcss.rule({ selector: `:global(html):has(${ROOT}), :global(body):has(${ROOT})` });
