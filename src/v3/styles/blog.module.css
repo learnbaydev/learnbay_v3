@@ -18221,3 +18221,8 @@
 @media (max-width: 767.98px) and (max-height: 700px) {
   .root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.lb3-dlg-desc) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
 }
+/* the phone/tablet sticky bar (Book a Demo + WhatsApp) is on screen from the first paint, so the page keeps room
+   for it at the very bottom and the footer's last line is never hidden under it */
+@media (max-width: 1023.98px) {
+  :global(body):has(.root) { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+}
