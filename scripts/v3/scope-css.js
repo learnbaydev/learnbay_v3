@@ -128,6 +128,11 @@ ${ROOT}${ROOT} { --nav-h: 80px; padding-top: calc(var(--nav-h) + 1.5 * var(--lb3
 .portal { position: relative; z-index: 1003; }
 /* the blog's reading-progress bar runs along the very top, over the Navbar, as it does over the source header */
 ${prefix(10)} :global(.ar-progress) { z-index: 1003; }
+/* the phone/tablet sticky bar (Book a Demo + WhatsApp) is on screen from the first paint, so the page keeps room
+   for it at the very bottom and the footer's last line is never hidden under it */
+@media (max-width: 1023.98px) {
+  :global(body):has(${ROOT}) { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+}
 /* the counselling popup on phones (client, 4 Dec 2026: "fit it in a screen"): a slim trust strip (learners and the
    partner logos in one row, no rating line or partners label) and a tighter form, so the whole form shows without
    scrolling. Desktop is unchanged. */

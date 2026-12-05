@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 import { ArrowRight, MessageCircle } from "@/v3/components/icons";
 import { jumpToDemo, WhatsAppLink } from "@/v3/components/location/demo-form";
 import { useCounselling } from "@/v3/components/site/counselling-provider";
@@ -35,20 +35,10 @@ export function WhatsAppGlyph({ className }) {
  * (the Bangalore AI pilot; other pages keep Bayo).
  */
 export function FloatingActions({ sticky, whatsappText, whatsapp } = {}) {
-    const [pastHero, setPastHero] = useState(false);
     const [chatOpen, setChatOpen] = useState(false);
     const [chatMounted, setChatMounted] = useState(false);
     const launcherRef = useRef(null);
     const { open } = useCounselling();
-
-    useEffect(() => {
-        const hero = document.getElementById("hero");
-        if (!hero)
-            return;
-        const io = new IntersectionObserver(([e]) => setPastHero(!e.isIntersecting && e.boundingClientRect.top < 0), { threshold: 0 });
-        io.observe(hero);
-        return () => io.disconnect();
-    }, []);
 
     const openChat = () => {
         setChatMounted(true);
@@ -84,10 +74,11 @@ export function FloatingActions({ sticky, whatsappText, whatsapp } = {}) {
         {`Ask ${ASSISTANT_NAME}`}
       </button>
 
-      {/* Phones: one sticky bar */}
+      {/* Phones: one sticky bar, on screen from the first paint (client, 5 Dec 2026; it used to wait until the
+          hero scrolled away). The page keeps room for it at the bottom (scope-css.js tail), so it never covers the footer. */}
       <div className={cn("fixed inset-x-0 bottom-0 z-[200] border-t border-line bg-white px-4 pt-3 pb-[max(12px,env(safe-area-inset-bottom))]", 
         // pages with their own sticky action (e.g. "Book a Demo Session") keep the bar on tablets too
-        sticky ? "lg:hidden" : "md:hidden", "transition-[opacity,transform] duration-250 ease-brand", pastHero && !chatOpen ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-full opacity-0")} aria-hidden={!pastHero || chatOpen} inert={!pastHero || chatOpen ? "" : undefined}>
+        sticky ? "lg:hidden" : "md:hidden", "transition-[opacity,transform] duration-250 ease-brand", !chatOpen ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-full opacity-0")} aria-hidden={chatOpen || undefined} inert={chatOpen ? "" : undefined}>
         <div className="flex items-center gap-2">
           {sticky ? (<button type="button" className="btn-primary flex-1" aria-haspopup={sticky.event ? "dialog" : undefined} 
         // a page can give the bar its own popup (e.g. the demo form); otherwise it jumps to the hero form
