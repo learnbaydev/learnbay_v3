@@ -566,7 +566,7 @@ export const contactSection = {
     consent: "By submitting the form, you agree to our Terms and Conditions and our Privacy Policy.",
     marketing: "Send me program updates on WhatsApp and email",
     submit: "Apply For Counselling",
-    photo: { src: `${ASSET}/images/generated/counsellor-pro.jpg`, alt: "" },
+    photo: { src: `${ASSET}/images/generated/counsellor-pro.webp`, alt: "" },
     experience: ["Freshers", "1-3 years", "3-5 years", "5-7 years", "7+ years"],
 };
 

@@ -5,13 +5,14 @@ import { Building2, CalendarDays, Clock, MonitorPlay } from "@/v3/components/ico
 import { Dot } from "@/v3/components/v9/cta";
 import { cn } from "@/v3/lib/utils";
 import { DEMO_ID, DemoLink, VISIT_ID } from "./demo-form";
+import { DEMO_EVENT } from "./skill-gap-cta";
 
 /**
  * Batches & timings: one switch between Live Online and the BTM classroom / hybrid, each with its
  * schedule, next dates (when Learnbay has published them), the seat cap and the matching next step.
  * Both panels are in the server HTML (the inactive one is hidden), so crawlers read all timings.
  */
-export function BatchToggle({ s, dates }) {
+export function BatchToggle({ s, dates, classroomDemo, }) {
     const [tab, setTab] = useState("online");
     const uid = useId();
     const tabs = [
@@ -68,14 +69,9 @@ export function BatchToggle({ s, dates }) {
                   <span className="min-w-0 flex-1">
                     <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
                       <span className="font-bold tracking-[-0.01em]">{r.label}</span>
-                      {typeof r.seatsLeft === "number" && r.seatsLeft > 0 ? (
-                    // real seat count from ops only (never a made-up number)
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#fdecea] px-2 py-0.5 text-[0.75rem] font-bold text-[#b42318]">
-                          <span aria-hidden className="relative flex size-1.5">
-                            <span className="absolute inline-flex size-full animate-ping rounded-full bg-[#e5352b] opacity-60 motion-reduce:animate-none"/>
-                            <span className="relative inline-flex size-1.5 rounded-full bg-[#e5352b]"/>
-                          </span>
-                          Only {r.seatsLeft} {r.seatsLeft === 1 ? "seat" : "seats"} left
+                      {/* the seat cap only, which is always true (client, 7 Dec 2026: no seats-left counts) */}
+                      {r.batch && s.seats > 0 ? (<span className="inline-flex items-center rounded-full bg-sapphire-tint px-2 py-0.5 text-[0.75rem] font-bold text-sapphire-deep">
+                          {s.seats} seats per batch
                         </span>) : null}
                     </span>
                     <span className="mt-0.5 block text-[0.9375rem] leading-snug text-smoke">{r.detail}</span>
@@ -102,8 +98,11 @@ export function BatchToggle({ s, dates }) {
                 <DemoLink target={DEMO_ID} className="v9-cta v9-cta--sm">
                   Check Your AI Skill Gap
                   <Dot />
-                </DemoLink>) : (<DemoLink target={VISIT_ID} className="v9-cta v9-cta--sm">
-                  Visit BTM &amp; Hold Your Seat
+                </DemoLink>) : classroomDemo ? (<button type="button" aria-haspopup="dialog" onClick={() => window.dispatchEvent(new CustomEvent(DEMO_EVENT))} className="v9-cta v9-cta--sm">
+                  {s.classroom.cta ?? "Book a Hybrid Demo"}
+                  <Dot />
+                </button>) : (<DemoLink target={VISIT_ID} className="v9-cta v9-cta--sm">
+                  {s.classroom.cta ?? "Visit BTM & Hold Your Seat"}
                   <Dot />
                 </DemoLink>)}
             </div>

@@ -376,7 +376,7 @@ const roi = {
 
 const sideBySide = [
     h2(`Top ${N} FDE Courses in Bangalore 2027: Side-by-Side Comparison`, `Top ${N} compared`),
-    quick("Learnbay ranks #1, with the full FDE job in one track (build, deploy, secure and hand over), the most published live hours and hybrid project sessions in Bangalore. If an IIIT Bangalore-branded certificate is your priority, upGrad + IIIT Bangalore is the alternative, though it runs online with one day on campus and its career support is upGrad's, not campus placement."),
+    quick("Learnbay leads: learners rate it 4.7 on Google, and it teaches the full FDE job in one track (build, deploy, secure and hand over), with the most published live hours and hybrid project sessions in Bangalore. If an IIIT Bangalore-branded certificate is your priority, upGrad + IIIT Bangalore is the alternative, though it runs online with one day on campus and its career support is upGrad's, not campus placement."),
     {
         type: "table",
         head: ["#", "Program", "Provider", "Duration", "Listed fee", "Bangalore classroom", "Certification", "Placement"],
@@ -395,7 +395,7 @@ const sideBySide = [
     },
     {
         type: "topPick",
-        badge: "Our #1 Pick for 2027",
+        badge: "#1 Pick for 2027 · Rated 4.7 by Learners",
         title: "Learnbay Forward Deployed AI Engineer Program",
         html: "Best for <strong>IT professionals with 1+ years of experience</strong> who want to scope, build, deploy and hand over AI inside a client's systems, with live training, graded client projects and placement support.",
         points: ["Build, deploy, secure and hand over in one track", "Live weekday & weekend classes", "Hybrid project sessions at BTM Layout", "80+ guided projects plus AI Co-Lab", "Placement support across 350+ partners"],
@@ -514,7 +514,7 @@ function reviews() {
         if (i === 0) {
             out.push({
                 type: "takeaways",
-                title: "Why Learnbay ranks #1",
+                title: "Why Learnbay Leads This List",
                 items: [
                     "The full FDE job in one track: enterprise RAG, agents with MCP and A2A, fine-tuning, deployment with LLMOps and AIOps, security, system design and client delivery.",
                     "Client work graded as projects: a discovery session with a stakeholder panel, a 48-hour prototype sprint and a pilot handover package.",
@@ -1107,7 +1107,7 @@ export const fdeBangaloreBlog = {
         sameAs: ["https://www.linkedin.com/in/ravipradhan01"],
     },
     published: "2026-12-03T00:00:00+05:30",
-    modified: "2026-12-03T00:00:00+05:30",
+    modified: "2026-12-07T00:00:00+05:30",
     readTime: readTime(blocks),
     cover: { src: COVER, alt: "Best Forward Deployed Engineer Courses in Bangalore: learners at a project session in Learnbay's BTM Layout lab", width: 1200, height: 470 },
     program: {
@@ -1125,7 +1125,7 @@ export const fdeBangaloreBlog = {
         primaryCta: "Book Live Demo Session",
     },
     breadcrumbName: "Best FDE Courses in Bangalore",
-    disclosure: `Learnbay runs program #1. All ${N}, ours included, were scored on the same 7 criteria.`,
+    disclosure: `About this guide: it comes from Learnbay, the Bengaluru institute rated 4.7 on Google (2,599 reviews) that has trained 35,000+ learners since 2015, first in data science and now in GenAI, Agentic AI and FDE work. Its own program is listed first after facing the same 7 criteria as the other ${N - 1}.`,
     kicker: { label: "Course guides", href: "/blogs?topic=course-guides" },
     jump: [
         { label: "Fees", href: `#fees-compared-all-${N}-programs-lowest-to-highest` },

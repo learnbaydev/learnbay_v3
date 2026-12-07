@@ -233,6 +233,12 @@ export const CityFooterData = [
             url: '/datascience/hyderabad/artificial-intelligence-ai-course-training-hyderabad',
           },
           {
+            // FDE release, 7 Dec 2026: footer link to the Hyderabad FDE city page
+            id: 8,
+            name: 'Forward Deployed Engineer course in Hyderabad',
+            url: '/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad',
+          },
+          {
             id: 6,
             name: 'Full stack software developer course in Hyderabad',
             url: '/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad',
@@ -758,6 +764,12 @@ export const CourseData = [
         id: 77,
         name: 'Forward Deployed Engineer Course for Working Professionals',
         url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course',
+      },
+      {
+        // FDE release, 7 Dec 2026: footer link to the India FDE page
+        id: 78,
+        name: 'Forward Deployed Engineer Course in India',
+        url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india',
       },
       {
         id: 8,

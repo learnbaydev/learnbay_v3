@@ -3,6 +3,7 @@ import Footer from '@/components/Global/Footer/Footer';
 import { V3Root } from '@/v3/V3Root';
 import { MetaHead } from '@/v3/lib/meta-head';
 import { getArticle } from '@/v3/content/articles';
+import { gateFdeLinks } from '@/v3/content/fde-release';
 import { articleMetadata } from '@/v3/components/article-copy/route';
 import { ArticleCopyPage } from '@/v3/components/article-copy/article-page';
 import { responsive } from '@/v3/components/article-copy/responsive';
@@ -14,8 +15,10 @@ import styles from '@/v3/styles/blog.module.css';
  * whole <head> (title, meta, canonical, Open Graph) and JSON-LD, built from the article data.
  */
 export default function BlogV3({ post }) {
-  const a = getArticle(post.slug);
-  if (!a) return null;
+  const found = getArticle(post.slug);
+  if (!found) return null;
+  // no links to FDE pages that are not live yet (see src/v3/content/fde-release.js)
+  const a = gateFdeLinks(found);
   const cover = responsive(a.cover.src, "(min-width: 1024px) 34rem, 100vw");
   const preloads = [
     ...[a.author, a.reviewer]

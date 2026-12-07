@@ -1,15 +1,28 @@
 /**
- * learnbay_v3 port of the source's article loader: only the Bangalore AI and Bangalore FDE blogs are served
+ * learnbay_v3 port of the source's article loader: only the Bangalore AI, Bangalore FDE, India FDE and Hyderabad FDE blogs are served
  * from the v3 design (layout: v3 in src/blog/<slug>.md), so only their data is bundled. Synchronous: the page reads it
  * during render.
  */
 import bangaloreAi from "./data/best-ai-courses-in-bangalore-with-placement-assistance.json";
 import { applyBlogCopy, BLOG_COPY_SLUG, BLOG_SLUG } from "./pilot/bangalore-ai-blog-copy";
 import { FDE_BLOG_SLUG, fdeBangaloreBlog } from "./pilot/bangalore-fde-blog";
+import { fdeIndiaBlog } from "./pilot/fde-india-blog";
+import { fdeHyderabadBlog } from "./pilot/fde-hyderabad-blog";
+
+/** the FDE blogs after Bangalore (7 Dec 2026 release): India (redesigned at its live URL) and Hyderabad */
+export const FDE_MORE_BLOG_SLUGS = [
+    "best-forward-deployed-engineer-courses-in-india",
+    "best-forward-deployed-engineer-courses-in-hyderabad",
+];
 
 export { BLOG_COPY_SLUG, BLOG_SLUG, FDE_BLOG_SLUG };
 
-const sources = { [BLOG_SLUG]: bangaloreAi, [FDE_BLOG_SLUG]: fdeBangaloreBlog };
+const sources = {
+    [BLOG_SLUG]: bangaloreAi,
+    [FDE_BLOG_SLUG]: fdeBangaloreBlog,
+    "best-forward-deployed-engineer-courses-in-india": fdeIndiaBlog,
+    "best-forward-deployed-engineer-courses-in-hyderabad": fdeHyderabadBlog,
+};
 
 export const articleSlugs = Object.keys(sources);
 

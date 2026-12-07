@@ -11,7 +11,7 @@ import { DemoForm } from "./lead/demo-form";
 const H = ({ html, as: Tag = "div", className }) => (<Tag className={className} dangerouslySetInnerHTML={{ __html: html }}/>);
 
 /** a lead form, asked about the article's own program (the GenAI defaults when the article sets none) */
-const forProgram = (f, ctx) => (ctx.leads ? { ...f, program: ctx.leads.program } : f);
+const forProgram = (f, ctx) => ctx.leads ? { ...f, program: ctx.leads.program, ...(ctx.leads.noMode ? { noMode: 1 } : {}) } : f;
 /** the salary & ROI form, worded for the article's program */
 function roiForm(ctx) {
     const r = ctx.leads?.roi;

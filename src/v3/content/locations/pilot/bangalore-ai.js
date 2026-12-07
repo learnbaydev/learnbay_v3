@@ -322,7 +322,7 @@ const TOOL_GROUPS = [
     { label: "Python & ML", items: [T("Python", "python"), T("Google Colab", "colab"), T("NumPy", "numpy"), T("Pandas", "pandas"), T("Matplotlib", "matplotlib.webp"), T("Seaborn", "seaborn.webp"), T("scikit-learn", "", { mono: "sk" }), T("XGBoost", "", { mono: "XG" })] },
     { label: "Deep learning & NLP", items: [T("TensorFlow", "tensorflow"), T("PyTorch", "pytorch"), T("Hugging Face", "huggingface"), T("spaCy", "", { mono: "sp" }), T("OpenCV", "opencv")] },
     { label: "LLMs & GenAI", items: [T("OpenAI GPT", "openai"), T("Gemini", "gemini"), T("Claude", "claude"), T("Llama", "meta"), T("Mistral", "mistral"), T("Stable Diffusion", "stability"), T("Flux", "flux")] },
-    { label: "RAG & vector DBs", items: [T("LangChain", "langchain"), T("LlamaIndex", "llamaindex"), T("Pinecone", "pinecone.png"), T("FAISS", "meta"), T("Chroma", "chroma.png"), T("Weaviate", "weaviate.png"), T("Qdrant", "qdrant")] },
+    { label: "RAG & vector DBs", items: [T("LangChain", "langchain"), T("LlamaIndex", "llamaindex"), T("Pinecone", "pinecone.webp"), T("FAISS", "meta"), T("Chroma", "chroma.webp"), T("Weaviate", "weaviate.webp"), T("Qdrant", "qdrant")] },
     { label: "Agents & automation", items: [T("LangGraph", "langgraph"), T("CrewAI", "crewai"), T("AutoGen", "autogen.webp", { fill: 1 }), T("AutoGPT", "autogpt.png", { fill: 1 }), T("MCP", "mcp"), T("n8n", "n8n"), T("Make", "make")] },
     { label: "LLMOps & deployment", items: [T("FastAPI", "fastapi"), T("Docker", "docker"), T("Kubernetes", "kubernetes"), T("vLLM", "vllm"), T("LangSmith", "langsmith"), T("Langfuse", "langfuse"), T("Arize Phoenix", "arize-phoenix.png", { fill: 1 })] },
     { label: "Cloud & guardrails", items: [T("Azure OpenAI", "azure"), T("AWS Bedrock", "bedrock"), T("IBM watsonx", "", { mono: "wx" }), T("NeMo Guardrails", "nvidia"), T("Llama Guard", "meta")] },
@@ -1204,7 +1204,7 @@ export function applyBangaloreAi(d) {
             },
             feeMonthly: { amount: MONTHLY, note: "+ GST. 6, 9 and 12-month no-cost EMI plans also available." },
             feeNote: null,
-            // seats left per batch, as given by Learnbay (3 Dec 2026); update by hand as seats fill.
+            // the seat cap per batch only (client, 7 Dec 2026: "Keep 25 seats per batch").
             // Never a random or made-up number (false urgency is a banned dark pattern under India's CCPA guidelines).
             schedule: {
                 seats: SEATS,
@@ -1213,15 +1213,15 @@ export function applyBangaloreAi(d) {
                 online: {
                     title: "Live Online",
                     rows: [
-                        { label: "Weekday batch", detail: "Monday to Thursday, 8:00 - 10:30 PM IST", seatsLeft: 4 },
-                        { label: "Weekend batch", detail: "Saturday and Sunday, 8:00 AM - 12:00 PM IST", seatsLeft: 7 },
+                        { label: "Weekday batch", detail: "Monday to Thursday, 8:00 - 10:30 PM IST", batch: true },
+                        { label: "Weekend batch", detail: "Saturday and Sunday, 8:00 AM - 12:00 PM IST", batch: true },
                     ],
                 },
                 classroom: {
                     title: "Classroom / Hybrid",
                     rows: [
-                        { label: "Classroom batch", detail: `Monday to Thursday, ${CLASSROOM_TIME} at BTM Layout`, seatsLeft: 12 },
-                        { label: "Hybrid", detail: "Theory live online; builds and interview prep at the BTM lab", seatsLeft: 9 },
+                        { label: "Classroom batch", detail: `Monday to Thursday, ${CLASSROOM_TIME} at BTM Layout`, batch: true },
+                        { label: "Hybrid", detail: "Theory live online; builds and interview prep at the BTM lab", batch: true },
                     ],
                 },
             },
