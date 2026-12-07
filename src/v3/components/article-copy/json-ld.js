@@ -31,6 +31,37 @@ const VIDEOS = {
         uploadDate: "2026-10-21T05:22:46-07:00",
         duration: "PT6M56S",
     },
+    // the comparison blogs' videos (4 Dec 2026): title, upload date and length read from each YouTube watch page
+    "SO-1ISCMi0M": {
+        name: "Best AI Course in Delhi, Gurugram or Noida? Top 5 (2026) | Best AI Course Delhi NCR | Learnbay",
+        description: "Learnbay ranks the top 5 AI courses in Delhi NCR by who each one is for, and who each one is not for.",
+        uploadDate: "2026-09-10T02:58:24-07:00",
+        duration: "PT5M48S",
+    },
+    X1tVERX52W0: {
+        name: "Best AI Course in Pune? I Ranked Them All - Top 5 & Who Each Is NOT For (2026)",
+        description: "Learnbay ranks the top 5 AI courses in Pune for 2026 by the learner each one suits.",
+        uploadDate: "2026-09-21T04:10:32-07:00",
+        duration: "PT6M19S",
+    },
+    l3kTUSs0hwo: {
+        name: "Best AI Course in India? I Ranked All 9 So You Don't Have To | Learnbay",
+        description: "Learnbay ranks nine of India's top AI courses, from Learnbay and IIT programs to upGrad, Simplilearn and Coursera.",
+        uploadDate: "2026-07-23T06:49:51-07:00",
+        duration: "PT6M44S",
+    },
+    NPs6jRvIiB0: {
+        name: "Best Data Science Course in Pune With Placement (2026) | Online vs Offline vs Degree",
+        description: "Five kinds of data science course in Pune compared on one test: what you build in week six.",
+        uploadDate: "2026-10-30T07:23:04-07:00",
+        duration: "PT7M41S",
+    },
+    "G-zFif1buU0": {
+        name: "Best Data Science Course in India 2026 (Online, Offline & With Placements)",
+        description: "Online, offline and placement-backed data science courses in India, compared for working professionals.",
+        uploadDate: "2026-10-26T09:13:15-07:00",
+        duration: "PT12M3S",
+    },
 };
 
 /**
@@ -46,6 +77,7 @@ export function articleJsonLd(a) {
             mainEntityOfPage: { "@type": "WebPage", "@id": url },
             headline: a.h1,
             description: a.description,
+            // absolute, as Google's Article guidelines expect (a bare "/images/..." path is not resolved for image)
             image: abs(a.cover.src),
             author: {
                 "@type": "Person",

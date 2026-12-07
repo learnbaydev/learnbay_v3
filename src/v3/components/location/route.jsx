@@ -1,6 +1,6 @@
 import { FloatingActions } from "@/v3/components/site/floating-actions";
 import { RevealHeads } from "@/v3/components/home/reveal-heads";
-import { BANGALORE_AI_PATH, BANGALORE_FDE_PATH, getBangaloreFde, getLocation } from "@/v3/content/locations";
+import { BANGALORE_AI_PATH, BANGALORE_FDE_PATH, getBangaloreFde, getFdeCity, getLocation } from "@/v3/content/locations";
 
 /** overrides the root layout's preview noindex for a finished page */
 export const INDEXABLE = {
@@ -11,6 +11,7 @@ export const INDEXABLE = {
 import { locationJsonLd, locationMetadata } from "@/v3/content/locations/json-ld";
 import { LocationProgramPage } from "./location-page";
 import { upcoming } from "@/v3/content/locations/batches";
+import { gateFdeLinks } from "@/v3/content/fde-release";
 
 const ld = (o) => ({ __html: JSON.stringify(o).replace(/</g, "\\u003c") });
 
@@ -28,9 +29,17 @@ export function getFdeLocationPage() {
     return getBangaloreFde();
 }
 
+/** an FDE city page after Bangalore (7 Dec 2026 release: India, Hyderabad), built on its base AI page's data */
+export function getFdeCityPage(place) {
+    return getFdeCity(place);
+}
+
+const FDE_CITY_PATH = /^\/artificial-intelligence\/forward-deployed-engineer-course-in-[a-z]+$/;
+
 export function locationPageMetadata(d) {
-    // the finished Bangalore AI and FDE pages are indexable (client, 3 Dec 2026)
-    return d.path === BANGALORE_AI_PATH || d.path === BANGALORE_FDE_PATH ? { ...locationMetadata(d), robots: INDEXABLE } : locationMetadata(d);
+    // the finished Bangalore AI and FDE pages are indexable (client, 3 Dec 2026), and so is every FDE city page
+    // (India and Hyderabad: client, 7 Dec 2026)
+    return d.path === BANGALORE_AI_PATH || d.path === BANGALORE_FDE_PATH || FDE_CITY_PATH.test(d.path) ? { ...locationMetadata(d), robots: INDEXABLE } : locationMetadata(d);
 }
 
 /** next batch dates (the next 3 months), from the page's own list; recomputed hourly (ISR). */
@@ -39,7 +48,9 @@ export function locationBatches(d) {
 }
 
 /** The city page body (the learnbay_v3 Navbar / Footer wrap it in the page file). */
-export function LocationView({ d, batches }) {
+export function LocationView({ d: page, batches }) {
+    // no links to FDE pages that are not in this build (each FDE page ships from its own date branch)
+    const d = gateFdeLinks(page);
     const next = {
         onsite: batches.find((b) => b.mode !== "Live online")?.start ?? null,
         online: batches.find((b) => b.mode !== "Classroom")?.start ?? null,

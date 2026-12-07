@@ -33,6 +33,11 @@ const V3_PAGES = new Set([
   "/blogs/best-ai-courses-in-bangalore-with-placement-assistance",
   "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore",
   "/blogs/best-forward-deployed-engineer-courses-in-bangalore",
+  // FDE release, 7 Dec 2026: India and Hyderabad FDE city pages and blogs
+  "/artificial-intelligence/forward-deployed-engineer-course-in-india",
+  "/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad",
+  "/blogs/best-forward-deployed-engineer-courses-in-india",
+  "/blogs/best-forward-deployed-engineer-courses-in-hyderabad",
 ]);
 const isV3Page = (asPath = "") => V3_PAGES.has(asPath.split(/[?#]/)[0]);
 

@@ -108,8 +108,8 @@ export const enquire = {
     emailNote: "Prefer email?",
     photo: {
         /** AI-generated counsellor scene (public/images/generated/MANIFEST.md). Never named. */
-        src: `${ASSET}/images/generated/counsellor-pro.jpg`,
-        srcSet: `${ASSET}/images/generated/counsellor-pro-w640.jpg 640w, ${ASSET}/images/generated/counsellor-pro-w960.jpg 960w, ${ASSET}/images/generated/counsellor-pro.jpg 1024w`,
+        src: `${ASSET}/images/generated/counsellor-pro.webp`,
+        srcSet: `${ASSET}/images/generated/counsellor-pro-w640.webp 640w, ${ASSET}/images/generated/counsellor-pro-w960.webp 960w, ${ASSET}/images/generated/counsellor-pro.webp 1024w`,
         width: 1024,
         height: 1280,
     },

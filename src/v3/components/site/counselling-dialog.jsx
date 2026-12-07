@@ -45,7 +45,7 @@ export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
         // never named), with an angled wash that keeps the top-left dark for the text and her face clear
         <>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`${ASSET}/images/generated/counsellor-pro-w960.jpg`} srcSet={`${ASSET}/images/generated/counsellor-pro-w640.jpg 640w, ${ASSET}/images/generated/counsellor-pro-w960.jpg 960w`} sizes="(min-width: 768px) 28rem, 100vw" alt="A Learnbay admissions counsellor" width={960} height={1200} decoding="async" className="absolute inset-0 -z-20 size-full object-cover object-[68%_center]"/>
+                <img src={`${ASSET}/images/generated/counsellor-pro-w960.webp`} srcSet={`${ASSET}/images/generated/counsellor-pro-w640.webp 640w, ${ASSET}/images/generated/counsellor-pro-w960.webp 960w`} sizes="(min-width: 768px) 28rem, 100vw" alt="A Learnbay admissions counsellor" width={960} height={1200} decoding="async" className="absolute inset-0 -z-20 size-full object-cover object-[68%_center]"/>
                 <span aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(155deg,rgb(10_28_92/0.92)_0%,rgb(10_28_92/0.62)_30%,rgb(10_28_92/0.05)_55%,rgb(10_28_92/0)_70%),linear-gradient(0deg,rgb(10_28_92/0.55)_0%,rgb(10_28_92/0)_30%)]"/>
               </>) : (
         // counselling / callback: an ultra-realistic photo of a professional filling a course form at a café

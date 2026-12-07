@@ -96,6 +96,10 @@ const sectionWords = (s) => s.blocks.reduce((n, b) => {
  */
 export function LocationProgramPage({ d, batches = [], }) {
     const x = d.extra;
+    // No locality / PIN code lists on any location page (client, 7 Dec 2026). Google's spam policy names blocks of
+    // city and region names as keyword stuffing, so a cityText that carries a PIN list (and the "Locations offered"
+    // phrases beside it) is dropped whole. A short paragraph without PIN codes still shows.
+    const cityText = d.cityText.some((b) => (JSON.stringify(b).match(/\b[1-8]\d{5}\b/g) ?? []).length >= 3) ? [] : d.cityText;
     // hero line: the next batch first, once Learnbay has sent the dates
     const nextShort = nextBatchShort(batches);
     const heroNote = x ? [...(nextShort ? [nextShort] : []), ...x.heroNote] : [];
@@ -109,7 +113,7 @@ export function LocationProgramPage({ d, batches = [], }) {
               <div id={VISIT_ID} className="scroll-mt-28 rounded-[1.5rem] bg-white p-5 shadow-[var(--shadow-v9)] ring-1 ring-hair sm:p-7">
                 <DemoForm f={x.visitForm} note={[]} source={`location:${d.path}`}/>
               </div>
-              {labFor(d) ? <ProseBlock b={{ k: "map", query: labFor(d).address, title: `Map: Learnbay classroom in ${labFor(d).city}` }}/> : null}
+              {x.centre || labFor(d) ? <ProseBlock b={{ k: "map", query: x.centre?.mapQuery ?? labFor(d).address, title: x.mapTitle ?? `Map: Learnbay classroom in ${labFor(d).city}` }}/> : null}
             </div>),
             }
             : {}),
@@ -117,7 +121,13 @@ export function LocationProgramPage({ d, batches = [], }) {
     const toDates = (list) => list.map((b) => ({ start: b.start, label: formatDate(b.start, { weekday: true }), kind: kindLabel[b.kind], time: b.time }));
     const interest = d.extra?.interest ?? areaInterest[d.area];
     const preset = { program: interest, programTitle: d.hero.h1 };
-    const lab = labFor(d);
+    const labData = labFor(d);
+    // an online-only city shows its centre as a counselling address (extra.centre), not a Project Innovation Lab
+    const lab = x?.centre
+        ? { hq: false, label: x.centre.label, city: x.centre.city, address: x.centre.address, mapQuery: x.centre.mapQuery }
+        : labData
+            ? { hq: !!labData.hq, label: labData.hq ? "Head office and Project Innovation Lab" : "Project Innovation Lab", city: labData.city, address: labData.address, mapQuery: labData.address }
+            : null;
     const marks = collabMarks(d);
     const sections = d.sections.filter((s) => s.id !== "FAQ" &&
         (s.blocks.length || s.modules || s.projects || s.reviews || s.certs));
@@ -436,10 +446,10 @@ export function LocationProgramPage({ d, batches = [], }) {
           </Fragment>);
         })}
 
-      {d.cityText.length && !x ? (<section aria-label="More about this course" className="v9-panel">
+      {cityText.length && !x ? (<section aria-label="More about this course" className="v9-panel">
           <div className="v9-wrap v9-pad">
             <div className="loc-prose">
-              {d.cityText.map((b, j) => (<ProseBlock key={j} b={b}/>))}
+              {cityText.map((b, j) => (<ProseBlock key={j} b={b}/>))}
             </div>
           </div>
         </section>) : null}
@@ -520,9 +530,8 @@ export function LocationProgramPage({ d, batches = [], }) {
             {lab ? (<div className="rounded-[1.5rem] bg-white p-6 shadow-[var(--shadow-v9)] sm:p-7">
                 <p className="flex items-center gap-2 text-sm font-semibold text-smoke">
                   <MapPin aria-hidden strokeWidth={2} className="size-4 text-flame-deep"/>
-                  {lab.hq
-                    ? "Head office and Project Innovation Lab"
-                    : "Project Innovation Lab"}
+                  {lab.label}
+
                 </p>
                 <p className="mt-2 text-xl font-bold tracking-[-0.02em]">
                   {lab.city}
@@ -530,7 +539,7 @@ export function LocationProgramPage({ d, batches = [], }) {
                 <p className="mt-1 text-[0.9875rem] leading-relaxed text-smoke">
                   {lab.address}
                 </p>
-                <a href={mapsSearch(lab.address)} target="_blank" rel="nofollow noopener" className="mt-4 inline-flex min-h-10 items-center gap-1.5 text-sm font-semibold text-sapphire-deep hover:underline">
+                <a href={mapsSearch(lab.mapQuery)} target="_blank" rel="nofollow noopener" className="mt-4 inline-flex min-h-10 items-center gap-1.5 text-sm font-semibold text-sapphire-deep hover:underline">
                   Open in Google Maps
                   <ExternalLink aria-hidden strokeWidth={2} className="size-4"/>
                   <span className="visually-hidden"> (opens in a new tab)</span>
@@ -633,8 +642,8 @@ function Stories({ d }) {
                 Report, Trustpilot and MouthShut (content/reviews-real.ts), each with its own score and platform */}
           <div className="v9-fade-x relative mt-8">
             <Marquee lean repeat={2} pauseOnHover reverse className="items-stretch p-0 py-4 [--duration:240s] [--gap:1rem]">
-              <ul className="flex items-stretch gap-4" aria-label="Learner reviews from Google, Course Report, Trustpilot and MouthShut">
-                {shuffled(realReviews, d.extra?.reviewShuffle).map((r) => (<li key={r.source + r.name} className="w-[min(82vw,21rem)] shrink-0">
+              <ul className="flex items-stretch gap-4" aria-label="Learner reviews from Google, Course Report, SwitchUp, Trustpilot and MouthShut">
+                {shuffled(d.extra?.reviews ?? realReviews, d.extra?.reviewShuffle).map((r) => (<li key={r.source + r.name} className="w-[min(82vw,21rem)] shrink-0">
                     <ReviewCard quote={r.quote} name={r.name} role={r.role} source={r.source} stars={r.stars} initials={r.initials}/>
                   </li>))}
               </ul>
@@ -693,7 +702,21 @@ function Modules({ sec }) {
               {m.body ? (<p className="text-[0.9875rem] leading-relaxed text-smoke">
                   {m.body}
                 </p>) : null}
-              {m.chapters?.length ? (
+              {m.chapters?.length && sec.modulesLink ? (
+            // compact (FDE city pages, client 7 Dec 2026): chapter names only; every topic stays on the main page
+            <>
+                  <ul className="loc-chips mt-4! gap-1.5! border-t border-hair pt-4" aria-label={`${m.title}: chapters`}>
+                    {m.chapters.map((c) => (<li key={c.title} className="rounded-full bg-sapphire-tint px-3 py-1 pl-3! text-[0.8125rem] leading-snug font-semibold text-sapphire-deep before:hidden!">
+                        {c.title}
+                      </li>))}
+                  </ul>
+                  <p className="mt-3! mb-0! text-[0.875rem]">
+                    <a href={sec.modulesLink.href} className="group/lnk inline-flex items-center gap-1.5 font-semibold text-sapphire-deep underline-offset-4 hover:underline">
+                      {sec.modulesLink.label.replace("{n}", String(m.chapters.reduce((n, c) => n + c.topics.length, 0)))}
+                      <ArrowRight aria-hidden className="size-4 shrink-0 transition-transform group-hover/lnk:translate-x-0.5"/>
+                    </a>
+                  </p>
+                </>) : m.chapters?.length ? (
             // the program page's full syllabus for this module, shown in full when the module is open
             // (client, 3 Dec 2026): every chapter with every topic
             <>

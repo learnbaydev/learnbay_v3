@@ -4,9 +4,14 @@ const OWN = (p) => (/^https?:/.test(ASSET) ? `${ASSET}${p}` : `https://www.learn
 import { HIKE_NOTE } from "@/v3/content/figma-home";
 import { ASCI_LINE } from "@/v3/content/home";
 import { FDE_BROCHURE_MODULES } from "./fde-brochure-syllabus";
+import { FDE_CITY_MODULE_BODIES, FDE_CITY_PROJECTS, FDE_CITY_PROJECT_NOTE } from "./fde-city-syllabus";
 import { mentorsLive, polaroids } from "@/v3/content/people";
 import { LOGO, ORG_ID } from "@/v3/components/article-copy/json-ld";
 import { BANGALORE_AI_PATH } from "./bangalore-ai";
+import { applyFdePack } from "./fde-pack/apply";
+import { PACK } from "./fde-pack/bangalore";
+import { LOCAL } from "./fde-local/bangalore";
+import { FDE_REVIEWS } from "./fde-pack/reviews";
 
 /**
  * The Bangalore Forward Deployed Engineer (FDE) city page (client, 3 Dec 2026): same design, writing style and
@@ -81,12 +86,38 @@ const k = (t) => ({ t, b: 1 });
 const link = (t, href) => ({ t, href });
 const src = (t, href) => ({ t, href, nofollow: 1 });
 const STAR_NOTE = `*${HIKE_NOTE} ${ASCI_LINE}`;
-const FEE = "₹1,59,000 + 18% GST";
+export const FEE = "₹1,59,000 + 18% GST";
 // the monthly figure Learnbay gave for this page (client, 3 Dec 2026: "make the fee 7999/month")
-const MONTHLY = "₹7,999";
-const PROGRAM = "Forward Deployed AI Engineer Program";
-const EXPERIENCE = ["Fresher", "1-3 years", "3-8 years", "8+ years"];
-const SKILLSNXT = "https://skillsnxt.learnbay.academy/";
+export const MONTHLY = "₹7,999";
+export const PROGRAM = "Forward Deployed AI Engineer Program";
+export const EXPERIENCE = ["Fresher", "1-3 years", "3-8 years", "8+ years"];
+export const SKILLSNXT = "https://skillsnxt.learnbay.academy/";
+
+/**
+ * FDE batches & timings, shared by this page and the main FDE program page (one place to update seats).
+ * Client, 3 Dec 2026: the AI page's timings ("Use AI page's"). FDE has no full classroom batch
+ * (hybrid only), so the second tab keeps hybrid + the BTM lab. Rows show the seat cap only (client, 7 Dec 2026:
+ * "Keep 25 seats per batch"); never a seats-left count that is not live ops data.
+ */
+export const FDE_SCHEDULE = {
+    seats: 25,
+    seatsNote: "batches filling",
+    flexi: "Miss a class? Your 3-year Flexi Pass lets you rejoin any live batch.",
+    online: {
+        title: "Live Online",
+        rows: [
+            { label: "Weekday batch", detail: "Monday to Thursday, 8:00 - 10:30 PM IST", batch: true },
+            { label: "Weekend batch", detail: "Saturday and Sunday, 8:00 AM - 12:00 PM IST", batch: true },
+        ],
+    },
+    classroom: {
+        title: "Hybrid at BTM",
+        rows: [
+            { label: "Hybrid batch", detail: "Coursework live online; project sessions face to face at the BTM Layout lab", batch: true },
+            { label: "BTM Layout lab", detail: "2nd Floor, 6, Outer Ring Rd, BTM 1st Stage, Bengaluru 560068" },
+        ],
+    },
+};
 
 // the exact phrase "Forward Deployed Engineer Course in Bangalore" kept together, then "(FDE)" + brand; 62 characters
 const TITLE = "Forward Deployed Engineer Course in Bangalore (FDE) | Learnbay";
@@ -238,8 +269,8 @@ const about = [
 ];
 
 /** Learnbay YouTube: "Best Forward Deployed Engineer Courses in India 2026 | FDE Course Ranked Honestly" (21 Oct 2026, 6:56) */
-const YT_ID = "vnizuXA8V08";
-const YT_TITLE = "Best Forward Deployed Engineer Courses in India 2026 | FDE Course Ranked Honestly";
+export const YT_ID = "vnizuXA8V08";
+export const YT_TITLE = "Best Forward Deployed Engineer Courses in India 2026 | FDE Course Ranked Honestly";
 
 const why = [
     { k: "h2", t: "Why Choose Learnbay's Forward Deployed Engineer Training in Bangalore?" },
@@ -406,11 +437,11 @@ const T = (name, file, o = {}) => ({
     ...(o.fill ? { fill: o.fill } : {}),
 });
 /** every tool below is named in the FDE syllabus (content/programs/forward-deployed-engineer-course.ts) */
-const TOOL_GROUPS = [
+export const TOOL_GROUPS = [
     { label: "Python & data", items: [T("Python", "python"), T("Google Colab", "colab"), T("NumPy", "numpy"), T("Pandas", "pandas"), T("Matplotlib", "matplotlib.webp"), T("Seaborn", "seaborn.webp")] },
     { label: "Engineering & data stores", items: [T("Git", "", { mono: "Git" }), T("FastAPI", "fastapi"), T("PostgreSQL + pgvector", "", { mono: "PG" }), T("MongoDB", "", { mono: "Mo" }), T("Redis", "", { mono: "Re" }), T("Elasticsearch", "", { mono: "ES" }), T("Neo4j", "", { mono: "N4" })] },
     { label: "LLMs & GenAI", items: [T("OpenAI GPT", "openai"), T("Claude", "claude"), T("Llama", "meta"), T("Hugging Face", "huggingface"), T("vLLM", "vllm"), T("Ollama", "", { mono: "Ol" }), T("Stable Diffusion", "stability"), T("Flux", "flux")] },
-    { label: "RAG & vector DBs", items: [T("LangChain", "langchain"), T("LlamaIndex", "llamaindex"), T("FAISS", "meta"), T("Pinecone", "pinecone.png"), T("Chroma", "chroma.png"), T("Weaviate", "weaviate.png"), T("Qdrant", "qdrant")] },
+    { label: "RAG & vector DBs", items: [T("LangChain", "langchain"), T("LlamaIndex", "llamaindex"), T("FAISS", "meta"), T("Pinecone", "pinecone.webp"), T("Chroma", "chroma.webp"), T("Weaviate", "weaviate.webp"), T("Qdrant", "qdrant")] },
     { label: "Agents & protocols", items: [T("LangGraph", "langgraph"), T("CrewAI", "crewai"), T("AutoGen", "autogen.webp", { fill: 1 }), T("MCP", "mcp"), T("AWS Bedrock", "bedrock")] },
     { label: "Deployment & LLMOps", items: [T("Docker", "docker"), T("Kubernetes", "kubernetes"), T("Terraform", "", { mono: "Tf" }), T("Helm", "", { mono: "He" }), T("Ray Serve", "", { mono: "Ray" }), T("Triton", "nvidia"), T("Azure OpenAI", "azure")] },
     { label: "Prototypes & demos", items: [T("Streamlit", "", { mono: "St" }), T("Gradio", "", { mono: "Gr" }), T("Next.js", "", { mono: "N" })] },
@@ -427,7 +458,7 @@ const syllabus = [
     {
         k: "p",
         r: [
-            "This FDE course in Bangalore runs 12 modules over 4 terms (one of them an optional Python bridge), an optional DSA track and a capstone with Demo Day, with 400+ hours of live classes. Open a module to see every topic and hands-on lab. The complete brochure is on the ",
+            "This FDE course in Bangalore runs 12 modules over 4 terms (one of them an optional Python bridge), an optional DSA track and a capstone with Demo Day, with 400+ hours of live classes. Each module opens to a summary written for this page and its chapter names, with a link to every topic. The complete brochure is on the ",
             link("Forward Deployed AI Engineer Program page", FDE_PROGRAM),
             ".",
         ],
@@ -486,15 +517,18 @@ const MODULE_BODY = [
     "Take one industry brief from cold start to go-live, then defend it at Demo Day before an industry panel.",
 ];
 
-const PROGRAM_MODULES = FDE_BROCHURE_MODULES.map((m, i) => ({
+export const PROGRAM_MODULES = FDE_BROCHURE_MODULES.map((m, i) => ({
     title: m.title,
     duration: m.duration,
     body: MODULE_BODY[i] ?? null,
     chapters: m.chapters,
 }));
 
+/** this page's own module summaries (client, 7 Dec 2026, "Hybrid": fde-city-syllabus.ts); the India page keeps MODULE_BODY */
+const BLR_MODULES = PROGRAM_MODULES.map((m, i) => ({ ...m, body: FDE_CITY_MODULE_BODIES.bangalore[i] ?? m.body }));
+
 /** the live FDE program page's "Alumni in 350+ Companies" logos */
-const ALUMNI_COMPANIES = [
+export const ALUMNI_COMPANIES = [
     ["micro_ss1", "Microsoft"], ["amaz-a", "Amazon"], ["meta-1", "Meta"], ["brillo-1", "Brillio"], ["frac-1", "Fractal"], ["genp-1", "Genpact"],
     ["razorpa", "Razorpay"], ["ey-1", "EY"], ["brid-2", "Bridgei2i"], ["ola-2", "Ola"], ["mu-2", "Mu Sigma"], ["well-1", "Wells Fargo"],
 ].map(([f, alt]) => ({ src: `${CDN}/web/s3_main/new-UI/${f}.webp`, alt }));
@@ -577,9 +611,9 @@ const placement = [
 const P = (kicker, tag, brands, title, challenge, body, result, tools) => ({ kicker, tag, brands, title, challenge, body, result, uses: tools.join(" · "), logo: null });
 
 /** an AI engineering role ("Senior GenAI Engineer", "Lead AI Engineer"...), not a data role ("Data Scientist AI") */
-const AI_ROLE = /^(?!\s*data\b)(?=.*\b(ai|genai|generative ai)\b)/i;
+export const AI_ROLE = /^(?!\s*data\b)(?=.*\b(ai|genai|generative ai)\b)/i;
 
-const FDE_PROJECTS = [
+export const FDE_PROJECTS = [
     P("Term 01 · Project 01", "Finance Ops", ["sap", `${ASSET}/images/figma/co-kpmg.webp`, `${ASSET}/images/figma/co-deloitte.webp`], "Accounts Payable Automation Portal", "A SaaS company processes 2,500 invoices a month; approval takes four days and duplicate payments slip through.", "Parse invoices and match them to POs, build a role-based approval portal, and gate every release with automated tests.", "Approval in under a day, with 95%+ extraction accuracy.", ["FastAPI", "PostgreSQL", "Celery", "Next.js", "Playwright"]),
     P("Term 01 · Project 02", "Logistics", ["dhl", "fedex", "ups"], "Delivery Operations Control Tower", "A quick-commerce network's ops leads spot rider delays across 40 stores only after customers complain.", "Model delivery events in SQL, build a live API with WebSockets and ship a dashboard with alerts.", "A live dashboard under 200 ms at 500 requests a second.", ["PostgreSQL", "Redis", "FastAPI", "Next.js", "k6"]),
     P("Term 01 · Project 03", "Fintech", ["razorpay", "paypal", "stripe", "visa"], "Merchant Reconciliation Service", "At a payment gateway, settlement files, gateway logs and the ledger disagree on thousands of transactions.", "Ingest three data sources reliably, build a transaction matching engine and expose a secure, audited API.", "1 million transactions matched in 10 minutes, at 99.5% accuracy.", ["Python", "FastAPI", "PostgreSQL", "OAuth 2.0", "pytest"]),
@@ -615,10 +649,19 @@ const projects = {
                 " work with AI startups, or bring your own project.",
             ],
         },
+        { k: "p", r: FDE_CITY_PROJECT_NOTE.bangalore },
         { k: "projects" },
+        // the other 14 briefs by name; all 20 in full on the main course page (client, 7 Dec 2026, "Hybrid")
+        { k: "h3", t: `${FDE_PROJECTS.length - FDE_CITY_PROJECTS.bangalore.length} More FDE Project Briefs in the Program` },
+        {
+            k: "ul",
+            cols: 2,
+            items: FDE_PROJECTS.filter((_, i) => !FDE_CITY_PROJECTS.bangalore.includes(i)).map((p) => [k(p.title ?? ""), ` (${p.tag})`]),
+        },
+        { k: "p", r: ["Read the challenge, the build and the result to hit for every brief in the ", link(`full list of ${FDE_PROJECTS.length} FDE projects`, `${FDE_PROGRAM}#projects`), "."] },
     ],
-    projects: FDE_PROJECTS,
-    projectsVisible: 6,
+    projects: FDE_CITY_PROJECTS.bangalore.map((i) => FDE_PROJECTS[i]),
+    projectsVisible: FDE_CITY_PROJECTS.bangalore.length,
 };
 
 const classroom = {
@@ -717,6 +760,18 @@ const guides = {
                         { label: "Data Science Course in Bangalore", href: "/datascience/bangalore/data-science-course-training-in-bangalore" },
                     ],
                 },
+                // the sibling FDE pages (client, 7 Dec 2026: internal links to the India page and the other cities); listed
+                // here, not from fde-city-kit's FDE_CITY_PAGES, because the kit imports this file
+                {
+                    lead: "FDE course in other cities",
+                    items: [
+                        { label: "FDE Course in India", href: "/artificial-intelligence/forward-deployed-engineer-course-in-india" },
+                        { label: "FDE Course in Hyderabad", href: "/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad" },
+                        { label: "FDE Course in Pune", href: "/artificial-intelligence/forward-deployed-engineer-course-in-pune" },
+                        { label: "FDE Course in Delhi", href: "/artificial-intelligence/forward-deployed-engineer-course-in-delhi" },
+                        { label: "FDE Course in Chennai", href: "/artificial-intelligence/forward-deployed-engineer-course-in-chennai" },
+                    ],
+                },
             ],
         },
     ],
@@ -786,7 +841,7 @@ const FAQ = [
 /* ---------- schema ---------- */
 
 /** "1.5 Months" -> "P1M15D", "2 Weeks" -> "P2W", "3 Days" -> "P3D" (ISO 8601 for schema). */
-function isoDuration(d) {
+export function isoDuration(d) {
     const m = d.match(/([\d.]+)\s*(day|week|month)/i);
     if (!m)
         return undefined;
@@ -838,7 +893,7 @@ function schema(next = { onsite: null, online: null }) {
                     educationalCredentialAwarded: "IIT Patna (Vishlesan I-Hub Foundation) certification, IBM Generative AI Certification, Microsoft Azure AI Fundamentals and an AI Co-Lab Project Certificate",
                     financialAidEligible: "Scholarship up to 25% on profile review; no-cost EMI over 6, 9 or 12 months",
                     offers: { "@type": "Offer", category: "Paid", price: "159000", priceCurrency: "INR" },
-                    syllabusSections: PROGRAM_MODULES.map((m) => ({
+                    syllabusSections: BLR_MODULES.map((m) => ({
                         "@type": "Syllabus",
                         name: m.title,
                         ...(m.body ? { description: m.body } : {}),
@@ -922,7 +977,7 @@ function fdeAreas(blocks) {
 
 /** The FDE page, built on the AI page's live Bangalore base (areas, lab, stories, support), with all FDE content. */
 export function applyBangaloreFde(d) {
-    return {
+    const page = {
         ...d,
         path: BANGALORE_FDE_PATH,
         slug: BANGALORE_FDE_SLUG,
@@ -996,8 +1051,10 @@ export function applyBangaloreFde(d) {
                 id: "Module",
                 label: "Syllabus",
                 blocks: syllabus,
-                // the FDE program's 16 syllabus entries (structure synced from the program page, summaries unique)
-                modules: PROGRAM_MODULES,
+                // the FDE program's syllabus entries (structure synced from the program page, summaries unique); compact:
+                // chapter names here, every topic on the main course page (client, 7 Dec 2026, "Hybrid")
+                modules: BLR_MODULES,
+                modulesLink: { href: `${FDE_PROGRAM}#curriculum`, label: "See all {n} topics in the full FDE syllabus" },
             },
             { id: "Tools", label: "Tools & Tech Stack", blocks: tools },
             { id: "Job", label: "Placement", blocks: placement },
@@ -1086,25 +1143,7 @@ export function applyBangaloreFde(d) {
             // client, 3 Dec 2026: the same "Batches & timings" block as the AI page, with the AI page's timings and seats
             // left ("Use AI page's"). FDE has no full classroom batch (hybrid only), so the second tab keeps hybrid + lab.
             // Update the seat counts by hand as seats fill; never a random or made-up number.
-            schedule: {
-                seats: 25,
-                seatsNote: "batches filling",
-                flexi: "Miss a class? Your 3-year Flexi Pass lets you rejoin any live batch.",
-                online: {
-                    title: "Live Online",
-                    rows: [
-                        { label: "Weekday batch", detail: "Monday to Thursday, 8:00 - 10:30 PM IST", seatsLeft: 4 },
-                        { label: "Weekend batch", detail: "Saturday and Sunday, 8:00 AM - 12:00 PM IST", seatsLeft: 7 },
-                    ],
-                },
-                classroom: {
-                    title: "Hybrid at BTM",
-                    rows: [
-                        { label: "Hybrid batch", detail: "Coursework live online; project sessions face to face at the BTM Layout lab", seatsLeft: 9 },
-                        { label: "BTM Layout lab", detail: "2nd Floor, 6, Outer Ring Rd, BTM 1st Stage, Bengaluru 560068" },
-                    ],
-                },
-            },
+            schedule: FDE_SCHEDULE,
             faqTitle: "FAQs: FDE Course in Bangalore",
             whatsappText: "Hi, I want details of the Forward Deployed Engineer course in Bangalore - fees and next batch.",
             stickyLabel: "Book a Demo Session",
@@ -1145,4 +1184,6 @@ export function applyBangaloreFde(d) {
             ],
         },
     };
+    // this page's own wording, project briefs, list order and reviews (client, 7 Dec 2026: 70%+ unique)
+    return applyFdePack(page, { pack: PACK, local: LOCAL, seed: 7, baseProjects: FDE_PROJECTS, reviews: FDE_REVIEWS.bangalore, programHref: FDE_PROGRAM });
 }

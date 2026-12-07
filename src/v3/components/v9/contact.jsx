@@ -22,7 +22,7 @@ export function FormPhotoSplit({ program, title, lead, headingLevel = "h3", sour
             the edge, so the photo's soft edge is fully covered (clipping both left a grey hairline). */}
         <div className="absolute inset-0 -z-10 overflow-hidden rounded-[inherit]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`${ASSET}/images/generated/counsellor-pro-w960.jpg`} srcSet={`${ASSET}/images/generated/counsellor-pro-w640.jpg 640w, ${ASSET}/images/generated/counsellor-pro-w960.jpg 960w`} sizes="(min-width: 1024px) 600px, 100vw" alt="A Learnbay counsellor on a video call" width={960} height={1200} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover object-[62%_20%]"/>
+        <img src={`${ASSET}/images/generated/counsellor-pro-w960.webp`} srcSet={`${ASSET}/images/generated/counsellor-pro-w640.webp 640w, ${ASSET}/images/generated/counsellor-pro-w960.webp 960w`} sizes="(min-width: 1024px) 600px, 100vw" alt="A Learnbay counsellor on a video call" width={960} height={1200} loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover object-[62%_20%]"/>
         <div aria-hidden className="absolute inset-0 bg-[linear-gradient(to_top,rgb(17_17_20/0.78)_0%,rgb(17_17_20/0.3)_42%,transparent_65%)]"/>
         </div>
         <span aria-hidden className="v9-notch-cut v9-notch-cut--tl"/>
