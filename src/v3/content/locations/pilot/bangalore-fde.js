@@ -1113,7 +1113,6 @@ export function applyBangaloreFde(d) {
             // certification partners (IIT Patna on the client's word, 3 Dec 2026), plus NASSCOM ("add nascom logo in hero")
             collab: ["iitPatna", "ibm", "microsoft", "nasscom"],
             skillJump: "loc-bangalore-fde",
-            areasHead: { title: "FDE Training Near You in Bangalore", lede: "Learners join live online from across Bangalore, with hybrid project sessions at our BTM Layout lab." },
             breadcrumb: CRUMBS,
             // alumni strip: only learners now in AI engineering roles (client, 3 Dec 2026: content relevant to the FDE
             // role); data analyst / scientist / engineer moves stay on the AI page. No FDE alumni yet: the program is new.

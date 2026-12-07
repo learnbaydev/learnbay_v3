@@ -1130,9 +1130,9 @@ export function applyBangaloreAi(d) {
             sec("FAQ"),
         ],
         faq: { ...d.faq, sub: "Quick answers about fees, timings, seats and placement", groups: FAQ },
-        // the original areas and locations list, word for word (spacing tidied), as small print above the footer
-        // the live page's full areas list and its "Locations Offered" list, both kept (client, 3 Dec 2026: "don't
-        // remove - add all", "add back")
+        // the live page's areas list (spacing tidied). It was shown as an "Areas we serve" section above the footer
+        // (client, 3 Dec 2026: "don't remove - add all"); the section was removed (client, 7 Dec 2026), so this list
+        // is no longer rendered
         cityText: tidyAreas(d.cityText),
         extra: {
             // this page is the GenAI and Agentic AI course: its counselling and brochure forms send "Generative AI"
