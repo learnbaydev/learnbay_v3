@@ -1,6 +1,6 @@
 import { ASSET } from "@/v3/lib/asset";
 import { Fragment } from "react";
-import { Award, BadgeCheck, Briefcase, Building2, CalendarDays, Check, ExternalLink, GraduationCap, ChevronDown, MapPin, MessagesSquare, Phone, PlayCircle, Plus, Star, Target, UserRound, } from "@/v3/components/icons";
+import { Award, BadgeCheck, Briefcase, Building2, CalendarDays, Check, ExternalLink, GraduationCap, MapPin, MessagesSquare, Phone, PlayCircle, Plus, Star, Target, UserRound, } from "@/v3/components/icons";
 import { ProjectsMore } from "./projects-more";
 
 /** alumni faces beside the hero's Google rating (real learners from the alumni pack) */
@@ -543,8 +543,7 @@ export function LocationProgramPage({ d, batches = [], }) {
         </div>
       </section>)}
 
-      {/* SEO-brief pages: the areas served, as quiet small print just above the footer */}
-      {d.cityText.length && x ? <AreasServed blocks={d.cityText} city={d.placeName || lab?.city || "your city"} head={x.areasHead}/> : null}
+      {/* the "Areas we serve" localities section was removed from the Bangalore AI and FDE pages (client, 7 Dec 2026) */}
     </>);
 }
 
@@ -914,72 +913,6 @@ function TrustReviews({ sec }) {
 }
 
 /** Platform ratings, then real alumni moves into AI roles: photo, from -> to, company, LinkedIn. */
-/** The plain text of a rich paragraph's spans: [label, body] (the source puts the label in bold). */
-const paraParts = (b) => {
-    if (b.k !== "p")
-        return null;
-    const label = b.r.find((x) => typeof x !== "string");
-    const body = b.r.filter((x) => typeof x === "string").join("");
-    return { label: label && typeof label !== "string" ? label.t.trim() : "", body: body.replace(/^\s*:\s*/, "").trim() };
-};
-
-const AREAS_SHOWN = 24;
-
-/**
- * The areas this classroom serves (word for word from the live page's lists): localities as chips
- * with their PIN codes, the first few shown and the rest behind "Show all", then the "Locations
- * offered" phrases as quieter tags. Every chip is in the HTML, so crawlers read the full list.
- */
-function AreasServed({ blocks, city, head }) {
-    const [areasP, offeredP] = blocks.map(paraParts);
-    const areas = areasP ? [...areasP.body.matchAll(/\s*([^,\[\]]+?)\s*\[(\d{6})\]/g)].map((m) => ({ name: m[1].trim(), pin: m[2] })) : [];
-    const offered = offeredP ? offeredP.body.replace(/\.$/, "").split(/\s*,\s*/).filter(Boolean) : [];
-    if (areas.length < 5) {
-        return (<section aria-label={`Areas we serve in ${city}`} className="v9-panel">
-        <div className="v9-wrap py-8 sm:py-10">
-          <div className="loc-areas">
-            {blocks.map((b, j) => (<ProseBlock key={j} b={b}/>))}
-          </div>
-        </div>
-      </section>);
-    }
-    const extra = areas.length - AREAS_SHOWN;
-    return (<section aria-labelledby="areas-title" className="v9-panel" style={{ containIntrinsicSize: "auto 40rem" }}>
-      <div className="v9-wrap v9-pad grid gap-10 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)] lg:gap-16">
-        {/* the heading stays in view while the area list scrolls (desktop), like the FAQ */}
-        <div>
-          <div className="lg:sticky lg:top-[9.5rem]">
-            <SectionHead id="areas-title" tag="Areas we serve" title={head?.title ?? `AI Classes Near You in ${city}`} lede={head?.lede ?? `Learners join our BTM Layout lab and live online classes from ${areas.length}+ localities across ${city}.`}/>
-          </div>
-        </div>
-        <div className="loc-areas-wrap min-w-0">
-          <h3 className="loc-areas-label">{areasP?.label || `Locations in ${city}`}</h3>
-          <input id="areas-all" type="checkbox" className="loc-areas-toggle visually-hidden" aria-label={`Show all ${areas.length} areas`}/>
-          <ul className="loc-area-list">
-            {areas.map((a, i) => (
-        // CSS pin (.lb-pinmark in v9.css, bounces on hover): ~75 of these on the page
-        <li key={a.name + a.pin} className={cn("loc-area", i >= AREAS_SHOWN && "is-extra")}>
-                <span aria-hidden className="lb-pinmark"/>
-                {a.name}
-                <span className="loc-area-pin">{a.pin}</span>
-              </li>))}
-          </ul>
-          {extra > 0 ? (<label htmlFor="areas-all" className="loc-areas-more v9-ghost v9-ghost--sm mt-4 inline-flex cursor-pointer gap-2">
-              <span className="when-closed">Show all {areas.length} areas</span>
-              <span className="when-open">Show fewer areas</span>
-              <ChevronDown aria-hidden strokeWidth={2} className="loc-areas-chev size-4"/>
-            </label>) : null}
-          {offered.length ? (<>
-              <h3 className="loc-areas-label mt-8!">{offeredP?.label || "Locations offered"}</h3>
-              <ul className="loc-offered-list">
-                {offered.map((o) => (<li key={o}>{o}</li>))}
-              </ul>
-            </>) : null}
-        </div>
-      </div>
-    </section>);
-}
-
 /** Tools & tech stack: one card, a labelled row per group, each tool a logo chip (or a lettered tile). */
 function ToolStack({ groups }) {
     return (<div className="loc-wide mt-6! overflow-hidden rounded-[1.5rem] bg-white ring-1 ring-hair">
