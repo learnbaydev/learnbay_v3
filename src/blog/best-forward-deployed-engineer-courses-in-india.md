@@ -4,7 +4,7 @@
 # and related-post cards; title, meta and JSON-LD come from the article data, so edit the copy there.
 layout: v3
 title: 'Best Forward Deployed Engineer Courses in India (2027): 10 Compared'
-Stitle: 'Best FDE Courses in India 2027: 10 Compared on Fees & Placement'
+Stitle: 'Best FDE Courses in India 2027: Fees & Placement Review'
 description:
   India's 10 best forward deployed engineer (FDE) courses compared on fees (INR 15,999 to INR 3,99,000),
   placement support, client projects and syllabus.

@@ -1118,7 +1118,8 @@ export const fdeIndiaBlog = buildFdeBlog({
        leads with that phrase plus fees and placement (63 characters). The blog keeps the "best / compare" queries only;
        "forward deployed engineer course" and "fde course in india" belong to the main course page, salary and "fde full
        form" to their own guides. */
-    title: `Best FDE Courses in India 2027: ${N} Compared on Fees & Placement`,
+    // SEO team, 8 Dec 2026: the old title (63 chars, 615px) was over the 600px limit
+    title: "Best FDE Courses in India 2027: Fees & Placement Review",
     description: `India's ${N} best forward deployed engineer (FDE) courses compared on fees (INR 15,999 to INR 3,99,000), placement support, client projects and syllabus.`,
     canonical: URL,
     ogImage: OWN("/images/blog/best-fde-courses-india-og.webp"),
