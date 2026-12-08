@@ -35,7 +35,7 @@ export const HYDERABAD = {
     aiCity: "/datascience/hyderabad/artificial-intelligence-ai-course-training-hyderabad",
     centre: FDE_CENTRES.hyderabad,
     title: "Forward Deployed Engineer Course in Hyderabad | Learnbay",
-    description: "Live online FDE training in Hyderabad for IT professionals: 12 months, 400+ hours, IIT Patna, IBM and Microsoft certificates. See fees, syllabus and placement.",
+    description: "Live online FDE course in Hyderabad for IT professionals: 12 months, 400+ hours, IIT Patna, IBM and Microsoft certificates. See fees, syllabus, placement.",
     ogDescription: "Hyderabad IT professionals: train live online to put AI into client production systems. Certificates from IIT Patna, IBM and Microsoft; placement support included.",
     ogImage: OWN("/images/blog/fde-course-hyderabad-og.webp"),
     keywords: [
