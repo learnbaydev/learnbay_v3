@@ -509,8 +509,7 @@ const FAQ = [
 
 const COURSE_DESCRIPTION = "Forward Deployed Engineer course in India for IT professionals: 12 months of live online, mentor-led training in client solution engineering, enterprise RAG, agentic AI, LLMOps and AI security, with client-style projects and a Demo Day capstone. Certificates from IIT Patna, IBM and Microsoft; placement assistance included.";
 
-/* the five centres as places of one organisation (schema); the Bengaluru head office is also the organisation's own
-   address (SEO team, 8 Dec 2026: Rich Results Test warned "Missing field 'address'" on EducationalOrganization) */
+/* the five centres as places of one organisation (schema): the India page has no single local address */
 const CENTRES = [
     { city: "Bengaluru", region: "Karnataka", street: INDIA.centre.street, postalCode: "560068" },
     { city: "Hyderabad", region: "Telangana", street: FDE_CENTRES.hyderabad.street, postalCode: FDE_CENTRES.hyderabad.postalCode },
@@ -518,8 +517,6 @@ const CENTRES = [
     { city: "Noida", region: "Uttar Pradesh", street: FDE_CENTRES.delhi.street, postalCode: FDE_CENTRES.delhi.postalCode },
     { city: "Chennai", region: "Tamil Nadu", street: FDE_CENTRES.chennai.street, postalCode: FDE_CENTRES.chennai.postalCode },
 ];
-
-const postal = (x) => ({ "@type": "PostalAddress", streetAddress: x.street, addressLocality: x.city, addressRegion: x.region, postalCode: x.postalCode, addressCountry: "IN" });
 
 function indiaSchema(base) {
     return (next) => base(next).map((doc) => {
@@ -541,14 +538,12 @@ function indiaSchema(base) {
                         ...rest,
                         "@type": "EducationalOrganization",
                         name: "Learnbay",
-                        // the Bengaluru head office; addressCountry as the plain ISO code "IN" (not a Country object)
-                        address: postal(CENTRES[0]),
                         areaServed: { "@type": "Country", name: "India" },
                         location: CENTRES.map((x) => ({
                             "@type": "Place",
                             // same centre name as the Delhi page and the contact page's "Delhi (NCR)"; the address stays Noida
                             name: `Learnbay - ${x.city === "Noida" ? "Delhi NCR" : x.city}`,
-                            address: postal(x),
+                            address: { "@type": "PostalAddress", streetAddress: x.street, addressLocality: x.city, addressRegion: x.region, postalCode: x.postalCode, addressCountry: "IN" },
                         })),
                     };
                 }
