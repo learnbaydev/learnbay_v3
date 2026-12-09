@@ -52,7 +52,7 @@ export const FDE_CITY_MODULE_BODIES = {
         "Your capstone: one of 5 industry briefs taken from discovery to go-live in three weeks, then defended at Demo Day. The panel weights business outcome and engineering quality at 25% each, security and reliability at 20%, and client handling and your demo at 15% each.",
     ],
     delhi: [
-        "Three days to start: the role and what clients expect of an FDE, a career map drawn from your current job, a LinkedIn profile ready for AI hiring, and your lab sandbox on Colab and the cloud. The Noida Sector 3 centre takes counselling visits before you join.",
+        "Three days to start: the role and what clients expect of an FDE, a career map drawn from your current job, a LinkedIn profile ready for AI hiring, and your lab sandbox on Colab and the cloud. The Noida Sector 3 centre takes counselling visits before you join and runs optional classroom labs once you start.",
         "Two no-code weeks that teach you to talk AI with a business owner: how generation works and where it fails, prompt engineering without code, no-code product builds with error branches and fallbacks, and scoping a use case with a simple ROI estimate.",
         "Optional bridge, four weeks, for Java, JavaScript, C# and Go engineers. You cover Python core and advanced features, data libraries and production practice, then build a contract extraction service and an async bulk enrichment job.",
         "Software engineering for six weeks, with NoSQL and search stores alongside SQL (MongoDB was advertising an FDE role in Gurugram on 4 December 2026). You also cover Git, APIs, authentication and integration patterns, and AI integration in Python or TypeScript.",
@@ -104,9 +104,9 @@ export const FDE_CITY_PROJECTS = {
 
 /** the line under each city's projects intro: why these 6 (facts the page already cites, same dates) */
 export const FDE_CITY_PROJECT_NOTE = {
-    bangalore: ["Shown in full here: six briefs from consulting, banking, e-commerce and SaaS work. Below them, the remaining 14 are named, and the main course page details every one of the 20."],
-    hyderabad: ["Shown in full here: six briefs in finance operations, banking, capital markets, HR shared services, analytics and healthcare. The rest of the program's briefs are listed after these by name; read all 20 in full on the program page."],
-    pune: ["Shown in full here: six briefs on cloud go-live, security sign-off, client pilots, SaaS, private AI and manufacturing. After them comes a short list of the other 14 briefs; each is written out in full on the FDE program page."],
-    delhi: ["Shown in full here: six briefs in fintech, e-commerce, voice support, analytics, insurance and the public sector. The 14 briefs not shown here are named underneath, with all 20 described on the main FDE page."],
-    chennai: ["Shown in full here: six briefs in finance operations, logistics, cloud operations, manufacturing and energy. The other 14 appear below as titles only, and the main course page carries all 20 in detail."],
+    bangalore: ["Shown in full here: briefs from consulting, banking, e-commerce and SaaS work. Below them, the remaining briefs are named, and the main course page details every one."],
+    hyderabad: ["Shown in full here: briefs in finance operations, banking, capital markets, HR shared services, analytics and healthcare. The rest of the program's briefs are listed after these by name; read every one in full on the program page."],
+    pune: ["Shown in full here: briefs on cloud go-live, security sign-off, client pilots, SaaS, private AI and manufacturing. After them comes a short list of the other briefs; each is written out in full on the FDE program page."],
+    delhi: ["Shown in full here: briefs in fintech, e-commerce, voice support, analytics, insurance and the public sector. The briefs not shown here are named underneath, with every one described on the main FDE page."],
+    chennai: ["Shown in full here: briefs in finance operations, logistics, cloud operations, manufacturing and energy. The others appear below as titles only, and the main course page carries every one in detail."],
 };

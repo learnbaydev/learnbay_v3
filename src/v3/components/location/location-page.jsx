@@ -461,6 +461,13 @@ export function LocationProgramPage({ d, batches = [], }) {
             <div>
               <div className="lg:sticky lg:top-[9.5rem]">
                 <SectionHead id="faq-title" tag={d.faq.h4 ?? "FAQs"} title={x?.faqTitle ?? navLabel("FAQ", "Frequently Asked Questions")} lede={d.faq.sub}/>
+                {x?.faqMore ? (<p className="mt-4 text-[0.9375rem] leading-relaxed text-body">
+                    {x.faqMore.lead}
+                    <a href={x.faqMore.href} className="font-semibold text-brand-ink underline underline-offset-2">
+                      {x.faqMore.label}
+                    </a>
+                    .
+                  </p>) : null}
               </div>
             </div>
             <FaqTabs groups={d.faq.groups} idPrefix="lfaq"/>

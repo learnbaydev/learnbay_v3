@@ -1,5 +1,5 @@
 import { AIM_POSTINGS, CO_LAB, FDE_PROGRAM, FEE, MONTHLY, ROLES_LIST, ROLES_TABLE, VIDEO, VS_TABLE, buildFdeCity, centre, certification, guides, k, link, modes, placementCore, projects, salary, specialisation, src, syllabus, tools, } from "./fde-city-kit";
-import { FDE_CENTRES } from "./fde-centres";
+import { FDE_CENTRES, FDE_LABS } from "./fde-centres";
 import { FDE_CITY_MODULE_BODIES, FDE_CITY_PROJECTS, FDE_CITY_PROJECT_NOTE } from "./fde-city-syllabus";
 import { FDE_PROJECTS } from "./bangalore-fde";
 import { FDE_PROGRAM as FDE_MAIN } from "./fde-city-kit";
@@ -12,7 +12,8 @@ const OWN = (p) => (/^https?:/.test(ASSET) ? `${ASSET}${p}` : `https://www.learn
 
 /**
  * The Hyderabad FDE city page (client, 4 Dec 2026): /artificial-intelligence/forward-deployed-engineer-course-in-hyderabad.
- * Live online only; the KPHB centre is for counselling visits (client, 4 Dec 2026: "KPHB, NSL Centrum Mall", the
+ * Optional classroom labs added on 8 Dec 2026 (client), replacing the 4 Dec "counselling only" rule. Earlier:
+ * live online only; the KPHB centre is for counselling visits (client, 4 Dec 2026: "KPHB, NSL Centrum Mall", the
  * address of Learnbay's only Hyderabad Google listing, 4.4 from 37 reviews; it replaces the contact page's HITEC City
  * plus code, which has no listing). Built on the live Hyderabad AI page's data. Shared parts: fde-city-kit.ts.
  *
@@ -34,8 +35,9 @@ export const HYDERABAD = {
     blog: "/blogs/best-forward-deployed-engineer-courses-in-hyderabad",
     aiCity: "/datascience/hyderabad/artificial-intelligence-ai-course-training-hyderabad",
     centre: FDE_CENTRES.hyderabad,
+    lab: FDE_LABS.hyderabad,
     title: "Forward Deployed Engineer Course in Hyderabad | Learnbay",
-    description: "Live online FDE training in Hyderabad for IT professionals: 12 months, 400+ hours, IIT Patna, IBM and Microsoft certificates. See fees, syllabus and placement.",
+    description: "Live online FDE course in Hyderabad for IT professionals: 12 months, 400+ hours, IIT Patna, IBM and Microsoft certificates. See fees, syllabus, placement.",
     ogDescription: "Hyderabad IT professionals: train live online to put AI into client production systems. Certificates from IIT Patna, IBM and Microsoft; placement support included.",
     ogImage: OWN("/images/blog/fde-course-hyderabad-og.webp"),
     keywords: [
@@ -54,6 +56,7 @@ export const HYDERABAD = {
     // 86 localities, each PIN checked against India Post post-office data (4 Dec 2026)
     areas: ["Madhapur [500081]", "Cyberabad [500081]", "Gachibowli [500032]", "Kondapur [500084]", "Kothaguda [500084]", "Nanakramguda [500008]", "Kokapet [500075]", "Narsingi [500075]", "Gandipet [500075]", "Manikonda [500089]", "Lingampally [500019]", "Miyapur [500049]", "Chandanagar [500050]", "Tellapur [502032]", "Ameenpur [502032]", "Ramachandrapuram [502032]", "Patancheru [502319]", "Kollur [502300]", "Kukatpally [500072]", "Vivekananda Nagar Colony [500072]", "KPHB Colony [500085]", "JNTU Kukatpally [500085]", "Nizampet [500090]", "Bachupally [500090]", "Pragathi Nagar [500090]", "Moosapet [500018]", "Erragadda [500018]", "Sanathnagar [500018]", "Bharat Nagar [500018]", "Fathenagar [500018]", "Balanagar [500037]", "Jeedimetla [500055]", "Gajularamaram [500055]", "Suchitra Junction [500067]", "Kompally [500100]", "Medchal [501401]", "Begumpet [500016]", "Prakash Nagar [500016]", "S R Nagar [500038]", "Vengal Rao Nagar [500038]", "Yousufguda [500045]", "Jubilee Hills [500033]", "Banjara Hills [500034]", "Film Nagar [500096]", "Srinagar Colony [500073]", "Somajiguda [500082]", "Khairatabad [500004]", "Himayatnagar [500029]", "Narayanguda [500029]", "Tolichowki [500008]", "Golconda [500008]", "Attapur [500048]", "Rajendranagar [500030]", "Musheerabad [500020]", "Vidyanagar [500044]", "Amberpet [500013]", "Barkatpura [500027]", "Secunderabad [500003]", "Trimulgherry [500015]", "Bowenpally [500011]", "Alwal [500010]", "Bolarum [500010]", "Hakimpet [500014]", "Malkajgiri [500047]", "Neredmet [500056]", "Sainikpuri [500094]", "ECIL [500062]", "Dr A S Rao Nagar [500062]", "Kushaiguda [500062]", "Tarnaka [500007]", "Lallaguda [500017]", "Shamirpet [500101]", "Uppal [500039]", "Boduppal [500092]", "Nacharam [500076]", "Mallapur [500076]", "Dilsukhnagar [500060]", "Chaitanyapuri [500060]", "L B Nagar [500074]", "Vanasthalipuram [500070]", "Saroornagar [500035]", "Malakpet [500036]", "Hayathnagar [501505]", "Ghatkesar [501301]", "Adibatla [501510]", "Shamshabad [501218]"],
     reviewShuffle: 13,
+    h1Span: "with Live Classes and Placement Support",
 };
 
 const C = HYDERABAD;
@@ -130,8 +133,8 @@ const about = [
             "Learnbay's ",
             k("Forward Deployed Engineer course in Hyderabad"),
             " is a 12-month live online course for people already employed in IT, and it follows the syllabus of ",
-            link("Learnbay's FDE program", FDE_PROGRAM),
-            ". Most of the effort goes into the hardest stretch of an AI engagement: taking something that works on a laptop and making it run, and stay running, on a client's own systems. Three outputs go into your portfolio:",
+            link("Learnbay's FDE course", FDE_PROGRAM),
+            ". As an AI forward deployed engineer course in Hyderabad, it puts most of its effort into the hardest stretch of an AI engagement: taking something that works on a laptop and making it run, and stay running, on a client's own systems. Three outputs go into your portfolio:",
         ],
     },
     {
@@ -146,7 +149,7 @@ const about = [
         k: "p",
         r: [
             k("In short:"),
-            ` the course runs 12 months with 400+ hours of live sessions, which works out near 10 hours weekly on weekdays or 8 on weekends. Content is 12 modules in 4 terms and a Demo Day capstone. Fees are ${FEE}, or from ${MONTHLY}/month on no-cost EMI, and you earn IIT Patna, IBM and Microsoft certificates. There are no in-person classes; the KPHB centre in Kukatpally is where counselling visits happen.`,
+            ` the course runs 12 months with 400+ hours of live sessions, which works out near 10 hours weekly on weekdays or 8 on weekends. Content is 12 modules in 4 terms and a Demo Day capstone. Fees are ${FEE}, or from ${MONTHLY}/month on no-cost EMI, and you earn IIT Patna, IBM and Microsoft certificates. Classes run live online, with optional classroom labs at our HITEC City lab; the KPHB centre in Kukatpally is where counselling visits happen.`,
         ],
     },
     {
@@ -229,7 +232,7 @@ const why = [
         k: "p",
         r: ["Leaning toward general software development with a GenAI layer? The ", link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"), " is the closer match."],
     },
-    { k: "h3", t: "Is This the Right FDE Course for You?" },
+    { k: "h3", t: "Is This Program Right for You?" },
     FIT_HYD,
     { k: "p", r: ["Not in IT yet? Start instead with ", link("Learnbay's AI course in Hyderabad", AI_HYD), " or the ", link("Applied AI Practitioner Program", "/artificial-intelligence/applied-ai-practitioner-program"), ", which needs no coding."] },
     { k: "h3", t: "FDE, Solutions Engineer or AI Engineer: Where the Roles Split" },
@@ -246,7 +249,7 @@ const why = [
     },
     { k: "h3", t: "How Learnbay Compares with Other FDE Programs" },
     VS_TABLE,
-    { k: "h3", t: "Video: An Honest Ranking of FDE Courses in India" },
+    { k: "h3", t: "Video: How We Rank the Options Before You Enrol" },
     VIDEO("Eight FDE courses from across India, reviewed by Learnbay, with a clear note on who each one is wrong for."),
     { k: "button", label: "Compare FDE Courses in Hyderabad", href: C.blog },
 ];
@@ -289,26 +292,26 @@ const CITY_FAQ = [
 const COURSE_FAQ = [
     { q: "What does FDE stand for?", a: "It stands for Forward Deployed Engineer, meaning an engineer embedded with a client who builds an AI system in that client's environment, deploys it and hands it over in working order." },
     { q: "Are the FDE classes in Hyderabad live or recorded?", a: "They are live. Every online class has a mentor teaching it as it happens, whether you join from Kukatpally, Gachibowli or elsewhere in the city. Skipped a session? Thanks to the 3-year Flexi Pass, a later live batch can cover that topic for you." },
-    { q: "How many hours a week does the FDE course take?", a: "Expect around 10 live hours a week in the weekday batch, made of four 2.5-hour evenings from Monday to Thursday, or 8 hours in the weekend batch, made of two 4-hour mornings on Saturday and Sunday. Projects need extra time." },
-    { q: "How do I join the FDE course in Hyderabad?", a: `Four steps: book a demo session, pass a short eligibility test, clear the profile screening and, once admitted, pick your weekday or weekend batch. The fee is ${FEE}, or from ${MONTHLY}/month on no-cost EMI.` },
-    { q: "What does the forward deployed engineer course cover?", a: "Topics run from software engineering, full-stack engineering and testing, and generative AI and LLMs, through enterprise RAG and agentic AI, to cloud deployment with LLMOps and AIOps, security and disaster recovery, AI system design and client solution engineering. Each learner adds a specialisation in Software & SaaS, Data & Analytics, or Cloud & Enterprise. A Python bridge and a DSA track are available as optional extras." },
-    { q: "How long is the forward deployed engineer course?", a: "12 months, delivering 400+ hours of mentor-led live classes. The weekday batch runs 8:00 to 10:30 PM IST from Monday to Thursday; the weekend batch runs 8:00 AM to 12:00 PM IST on Saturday and Sunday." },
-    { q: "Who can join the FDE course in Hyderabad?", a: "Working IT professionals with 1+ year of experience who write code hands-on. Typical joiners are backend and full-stack developers, software engineers, ML and data engineers, DevOps and cloud engineers, and platform or solutions engineers. To get in, you take a short eligibility test and then go through profile screening." },
+    { q: "How many hours a week does the course take?", a: "Expect around 10 live hours a week in the weekday batch, made of four 2.5-hour evenings from Monday to Thursday, or 8 hours in the weekend batch, made of two 4-hour mornings on Saturday and Sunday. Projects need extra time." },
+    { q: "How do I join the course in Hyderabad?", a: `Four steps: book a demo session, pass a short eligibility test, clear the profile screening and, once admitted, pick your weekday or weekend batch. The fee is ${FEE}, or from ${MONTHLY}/month on no-cost EMI.` },
+    { q: "What does the course cover?", a: "Topics run from software engineering, full-stack engineering and testing, and generative AI and LLMs, through enterprise RAG and agentic AI, to cloud deployment with LLMOps and AIOps, security and disaster recovery, AI system design and client solution engineering. Each learner adds a specialisation in Software & SaaS, Data & Analytics, or Cloud & Enterprise. A Python bridge and a DSA track are available as optional extras." },
+    { q: "How long is the course?", a: "12 months, delivering 400+ hours of mentor-led live classes. The weekday batch runs 8:00 to 10:30 PM IST from Monday to Thursday; the weekend batch runs 8:00 AM to 12:00 PM IST on Saturday and Sunday." },
+    { q: "Who can join the course in Hyderabad?", a: "Working IT professionals with 1+ year of experience who write code hands-on. Typical joiners are backend and full-stack developers, software engineers, ML and data engineers, DevOps and cloud engineers, and platform or solutions engineers. To get in, you take a short eligibility test and then go through profile screening." },
     { q: "Can freshers become forward deployed engineers?", a: "Not directly. The course needs a minimum of 1 year in IT because FDE work presumes hands-on time with real systems. A fresher's usual route is a programming or AI foundation course plus a first IT job." },
-    { q: "Do I need coding experience for the FDE course?", a: "Yes. The course expects hands-on Python, Java or Node.js, plus a track record of building things like APIs, databases or cloud systems. AI or ML background is not a requirement. For people whose main language is Java, JavaScript, C# or Go, there is an optional 4-week Python bridge to make your Python production-ready." },
-    { q: "Is the FDE course in Hyderabad online or offline?", a: "It is live online. Every class, mentor session and project review takes place online, so your location in Hyderabad makes no difference. The KPHB centre exists for counselling: drop in to meet a counsellor, see the syllabus and sort out the fee plan before you commit." },
+    { q: "Do I need coding experience for the course?", a: "Yes. The course expects hands-on Python, Java or Node.js, plus a track record of building things like APIs, databases or cloud systems. AI or ML background is not a requirement. For people whose main language is Java, JavaScript, C# or Go, there is an optional 4-week Python bridge to make your Python production-ready." },
+    { q: "Is the course in Hyderabad online or offline?", a: "It is live online. Every class, mentor session and project review takes place online, so your location in Hyderabad makes no difference. Optional classroom labs at our HITEC City lab add face-to-face project sessions with mentors, and the KPHB centre handles counselling: drop in to meet a counsellor, see the syllabus and sort out the fee plan before you commit." },
     { q: "Are there weekend FDE classes in Hyderabad?", a: "Yes, there is a live online weekend batch on Saturday and Sunday from 8:00 AM to 12:00 PM IST, which leaves your weekdays for your job." },
     { q: "How many seats are there in each batch?", a: "25 per batch. The small number keeps mentors reachable for every learner." },
     { q: "What is the difference between a forward deployed engineer and a solutions engineer?", a: "The solutions engineer proves fit: mostly through demos, they show a buyer the product meets their need. The forward deployed engineer delivers: they build the working system in the client's environment, deploy it there and hand it over." },
-    { q: "Which certifications will I get after the FDE course?", a: "You earn four. IIT Patna, in collaboration with Vishlesan I-Hub Foundation, issues one certification; IBM awards its Generative AI Certification on completion; Microsoft's Azure AI Fundamentals certificate is the third; and the fourth is an AI Co-Lab project certificate for industry projects built with partner AI startups." },
+    { q: "Which certifications will I get after the course?", a: "You earn four. IIT Patna, in collaboration with Vishlesan I-Hub Foundation, issues one certification; IBM awards its Generative AI Certification on completion; Microsoft's Azure AI Fundamentals certificate is the third; and the fourth is an AI Co-Lab project certificate for industry projects built with partner AI startups." },
     { q: "What if I miss a few classes?", a: "Catching up is straightforward. Your 3-year Flexi Pass means unlimited access to classes and material, and a later batch can cover what you missed." },
-    { q: "Where is Learnbay's centre in Hyderabad?", a: `${C.centre.address}. ${C.centre.reach} It handles counselling visits only, since every class runs live online. Book a slot before you head over.` },
+    { q: "Where is Learnbay's centre in Hyderabad?", a: `${C.centre.address}. ${C.centre.reach} It handles counselling visits, since every class runs live online; the optional classroom labs run at our HITEC City lab (${C.lab.address}). Book a slot before you head over.` },
 ];
 
 const FEES_FAQ = [
     { q: "What is the FDE course fee in Hyderabad?", a: `The fee for Learnbay's Forward Deployed AI Engineer Program is ${FEE}. EMIs begin at ${MONTHLY} a month, and a scholarship of up to 25% is possible after a profile review.` },
     { q: "Can I pay the FDE course fee in EMI?", a: `Yes. Instalments begin at ${MONTHLY} a month, and you can choose a no-cost EMI plan of 6, 9 or 12 months.` },
-    { q: "Is there a scholarship for the FDE course?", a: "Yes. After a profile review, you may receive a scholarship of up to 25% of the fee." },
+    { q: "Is there a scholarship for the course?", a: "Yes. After a profile review, you may receive a scholarship of up to 25% of the fee." },
     { q: "What is the 3-year Flexi Pass?", a: "Three years of unlimited access to live classes and learning material. Learn at the pace that suits you and return to topics when the AI stack moves on." },
     { q: "What is the refund policy?", a: "Learnbay's refund and cancellation policy governs refunds; the full text is at learnbay.co/refund-cancellation-policy." },
 ];
@@ -323,7 +326,7 @@ const PLACEMENT_FAQ = [
 
 const PROJECTS_FAQ = [
     { q: "How are FDE projects done in Hyderabad?", a: "Live and online. A dedicated project mentor signs off each milestone. Projects start with something a client needs and end with work you can show." },
-    { q: "What will I build in the FDE course?", a: "You build 15 FDE projects over four terms. Two examples: a permission-aware knowledge copilot for a bank, and a real-time voice AI agent for customer support. The course closes with a capstone that you defend at Demo Day. Hands-on labs run in every module, for 350+ project hours overall." },
+    { q: "What will I build in the course?", a: "You build 80+ guided projects over four terms, 8 of them capstone and client-scenario projects. Two examples: a permission-aware knowledge copilot for a bank, and a real-time voice AI agent for customer support. The course closes with a capstone that you defend at Demo Day. Hands-on labs run in every module, for 350+ project hours overall." },
     { q: "Can I choose my capstone project?", a: "Yes. The 5 industry briefs to choose from are insurance, healthcare, manufacturing, public sector, and energy and utilities. Other routes: AI startup work on AI Co-Lab, or a bring-your-own project (BYOP)." },
     { q: "What is AI Co-Lab?", a: "It is Learnbay's open learning platform. Learners collaborate with AI startups on live business problems, working in real time on agentic AI and FDE projects." },
 ];
@@ -357,9 +360,11 @@ export function applyFdeHyderabad(d) {
             syllabus: syllabus(C, "FDE Training in Hyderabad: The 2027 Syllabus", "Over 400+ hours of live teaching, the FDE course in Hyderabad covers 12 modules in 4 terms. Module 2 is an optional Python bridge; there is also an optional DSA track, and a capstone that ends at Demo Day. Each module below opens to a short summary and its chapters, with a link to the full topic list on the program page."),
             tools: tools("tools and frameworks across the FDE syllabus, beginning with Python and APIs and ending with agents that run on Kubernetes or in a client's cloud."),
             placement,
-            projects: projects("FDE Projects You Build on the Hyderabad Course", "In FDE hiring, a deployment beats a notebook. Each project listed here is taken from the FDE program, which has 12 term projects, one specialisation-track project and a capstone set in one of 5 industries. Per learner, that adds up to 350+ project hours. Projects open with a client requirement and close with a demo-ready deliverable.", { ids: FDE_CITY_PROJECTS.hyderabad, note: FDE_CITY_PROJECT_NOTE.hyderabad }),
-            centre: centre(C, "Meet a Counsellor at Our KPHB Centre in Hyderabad", [
-                "The FDE course itself, including every project review, is delivered live online. For a face-to-face conversation first, visit our ",
+            projects: projects("FDE Projects You Build on the Hyderabad Course", "In FDE hiring, a deployment beats a notebook. Each project listed here is taken from the FDE program, which has 80+ guided projects, 8 of them capstone and client-scenario projects, with the capstone set in one of 5 industries. Per learner, that adds up to 350+ project hours. Projects open with a client requirement and close with a demo-ready deliverable.", { ids: FDE_CITY_PROJECTS.hyderabad, note: FDE_CITY_PROJECT_NOTE.hyderabad }),
+            centre: centre(C, "Counselling at KPHB and Optional Classroom Labs at HITEC City, Hyderabad", [
+                "The FDE course itself is delivered live online, and optional classroom labs at our ",
+                k("HITEC City lab"),
+                " add face-to-face project sessions with mentors. For a conversation before you join, visit our ",
                 k("KPHB centre in Kukatpally"),
                 ": a counsellor will take you through the syllabus, fees and EMI options and help you settle on a batch.",
             ]),
@@ -384,8 +389,23 @@ export function applyFdeHyderabad(d) {
             related: ["Still choosing between FDE programs? ", link("Our Hyderabad FDE course comparison", C.blog), " lays them out. For a broader AI track, look at the ", link("AI Course in Hyderabad", AI_HYD), "."],
         },
         moduleBodies: FDE_CITY_MODULE_BODIES.hyderabad,
-        areasLede: "Learners across Hyderabad and Secunderabad attend our FDE classes live online, and counselling visits take place at the KPHB centre.",
+        areasLede: "Learners across Hyderabad and Secunderabad attend our FDE classes live online, with optional classroom labs at HITEC City and counselling visits at the KPHB centre.",
     });
     // this page's own wording, project briefs, list order and reviews (client, 7 Dec 2026: 70%+ unique)
-    return applyFdePack(page, { pack: PACK, local: LOCAL, seed: C.reviewShuffle, baseProjects: FDE_PROJECTS, reviews: FDE_REVIEWS.hyderabad, programHref: FDE_MAIN });
+    return applyFdePack(page, { pack: PACK, local: LOCAL, seed: C.reviewShuffle, baseProjects: FDE_PROJECTS, reviews: FDE_REVIEWS.hyderabad, programHref: FDE_MAIN,
+        // this city's own questions; the rest are answered once on the India page (client, 9 Dec 2026)
+        cityFaq: {
+            label: "FDE Course in Hyderabad",
+            sub: "Local answers for Hyderabad: the centre, classroom labs, fees and the FDE job market",
+            keep: [
+                "Are forward deployed engineers in demand in Hyderabad?",
+                "What is the forward deployed engineer salary in Hyderabad?",
+                "Which companies hire forward deployed engineers in Hyderabad?",
+                "Which forward deployed engineer course in Hyderabad is the best?",
+                "Is the course in Hyderabad online or offline?",
+                "Where is Learnbay's centre in Hyderabad?",
+                "What is the FDE course fee in Hyderabad?",
+            ],
+        },
+    });
 }
