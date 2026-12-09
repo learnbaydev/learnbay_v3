@@ -17,7 +17,7 @@ export const FDE_HYD_BLOG_LINKS = [
         html: `Much of the build stage is now agent engineering, and our ${ln("/blogs/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics", "explainer on agentic AI frameworks, use cases and ethics")} covers the tooling.`,
     },
     {
-        section: slug("Matching an FDE Course to Your Background in Hyderabad"),
+        section: slug("Matching a Program to Your Background in Hyderabad"),
         html: `Rather skip the client-facing side? Backend developers can look at the ${ln("/artificial-intelligence/sde-master-program-genai-agentic-ai", "GenAI and Agentic AI track for SDEs")}, cloud engineers at ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud & DevOps engineers")}, and analysts at ${ln("/artificial-intelligence/generative-ai-analytics-course", "the Generative AI analytics course")}.`,
     },
     {
