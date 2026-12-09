@@ -82,6 +82,7 @@ export function articleJsonLd(a) {
             author: {
                 "@type": "Person",
                 name: a.author.name,
+                ...(a.author.jobTitle ? { jobTitle: a.author.jobTitle } : {}),
                 ...(a.author.url ? { url: abs(a.author.url) } : {}),
                 ...(a.author.photo ? { image: abs(a.author.photo) } : {}),
                 ...(a.author.bio ? { description: a.author.bio } : {}),
@@ -112,6 +113,7 @@ export function articleJsonLd(a) {
                         "@type": "Person",
                         name: a.reviewer.name,
                         jobTitle: a.reviewer.jobTitle,
+                        ...(a.reviewer.url ? { url: a.reviewer.url } : {}),
                         description: a.reviewer.bio,
                         sameAs: a.reviewer.sameAs,
                         ...(a.reviewer.photo ? { image: abs(a.reviewer.photo) } : {}),

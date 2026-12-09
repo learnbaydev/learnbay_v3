@@ -45,6 +45,8 @@ export const INDIA = {
     blog: FDE_INDIA_BLOG,
     aiCity: "/datascience/bangalore/artificial-intelligence-ai-course-training-bangalore",
     aiBlog: "/blogs/best-ai-courses-in-india-compared",
+    // the Bengaluru Project Innovation Lab, at the head office (optional classroom labs, client 8 Dec 2026)
+    lab: { area: "BTM Layout, Bengaluru", address: HQ_ADDRESS, sameAsCentre: true },
     centre: {
         area: "BTM Layout, Bengaluru",
         address: HQ_ADDRESS,
@@ -111,7 +113,7 @@ const about = [
             k("forward deployed engineer course in India"),
             " is one live online cohort for working IT professionals in every state, run on the ",
             link("Forward Deployed AI Engineer Program", FDE_PROGRAM),
-            ". It trains you for the part of AI work most teams struggle with: taking a model or agent that works in a notebook and making it run, safely and on budget, inside a client's systems. By the end you hold three things a hiring panel can test:",
+            ". As an AI forward deployed engineer course, it trains you for the part of AI work most teams struggle with: taking a model or agent that works in a notebook and making it run, safely and on budget, inside a client's systems. By the end you hold three things a hiring panel can test:",
         ],
     },
     {
@@ -320,7 +322,7 @@ const why = [
             " covers each of them.",
         ],
     },
-    { k: "h3", t: "Video: An Honest Review of 8 FDE Courses in India" },
+    { k: "h3", t: "Video: How the Programs Were Compared" },
     VIDEO("Learnbay reviews 8 forward deployed engineer courses in India and says plainly who should skip each one."),
     { k: "button", label: "Compare FDE Courses in India", href: FDE_INDIA_BLOG },
 ];
@@ -354,7 +356,7 @@ const placement = [
     },
 ];
 
-/* the centres across India (counselling visits; Bengaluru also hosts hybrid project sessions) */
+/* the centres across India (counselling visits; optional classroom labs in every city since 8 Dec 2026, Hyderabad's at HITEC City) */
 const centreRow = (city, area, address, page, use) => [city, use, `${area}: ${address}`, [link(`FDE course in ${city}`, page)]];
 
 const centre = {
@@ -376,10 +378,10 @@ const centre = {
             head: ["City", "What it offers FDE learners", "Address", "City page"],
             rows: [
                 centreRow("Bengaluru", "BTM Layout", HQ_ADDRESS, BLR_PAGE, "Head office; hybrid project sessions and counselling"),
-                centreRow("Hyderabad", FDE_CENTRES.hyderabad.area, FDE_CENTRES.hyderabad.address, CITY_PAGE.Hyderabad, "Counselling visits"),
-                centreRow("Pune", FDE_CENTRES.pune.area, FDE_CENTRES.pune.address, CITY_PAGE.Pune, "Counselling visits"),
-                centreRow("Delhi NCR", FDE_CENTRES.delhi.area, FDE_CENTRES.delhi.address, CITY_PAGE.Delhi, "Counselling visits"),
-                centreRow("Chennai", FDE_CENTRES.chennai.area, FDE_CENTRES.chennai.address, CITY_PAGE.Chennai, "Counselling visits"),
+                centreRow("Hyderabad", FDE_CENTRES.hyderabad.area, FDE_CENTRES.hyderabad.address, CITY_PAGE.Hyderabad, "Counselling visits; optional classroom labs at HITEC City"),
+                centreRow("Pune", FDE_CENTRES.pune.area, FDE_CENTRES.pune.address, CITY_PAGE.Pune, "Counselling visits and optional classroom labs"),
+                centreRow("Delhi NCR", FDE_CENTRES.delhi.area, FDE_CENTRES.delhi.address, CITY_PAGE.Delhi, "Counselling visits and optional classroom labs"),
+                centreRow("Chennai", FDE_CENTRES.chennai.area, FDE_CENTRES.chennai.address, CITY_PAGE.Chennai, "Counselling visits and optional classroom labs"),
             ],
         },
         { k: "p", r: ["Learnbay also has centres in Mumbai (Churchgate) and Kolkata (Sector 5). Use the form to book a visit at the centre nearest you."] },
@@ -450,27 +452,31 @@ const guides = {
 const INDIA_FAQ = [
     { q: "Is there a forward deployed engineer course in India for working professionals?", a: `Yes. Learnbay's Forward Deployed AI Engineer Program is built for IT professionals with 1+ year of experience. It runs live online for 12 months, on weekday evenings or weekend mornings, so you keep your job while you learn. The fee is ${FEE}, or ${MONTHLY}/month on no-cost EMI.` },
     { q: "What does forward deployed engineering mean?", a: "It means building and deploying software from the client's side. A forward deployed engineer works with one customer, understands their business problem, builds an AI or software system on their data and cloud, takes it to production and hands it over to their team." },
-    { q: "Can I join the FDE course from any city in India?", a: "Yes. Every class, mentor session and project review is live online, so you can join from any city or town with a stable internet connection. For an in-person conversation, Learnbay has centres in Bengaluru, Hyderabad, Pune, Delhi NCR and Chennai." },
+    { q: "What is a forward deployed software engineer?", a: "The same role under its longer title. Palantir, which created the job, advertises it as Forward Deployed Software Engineer (FDSE), and Indian employers use both names: in 2026 EY listed a Forward Deployed Software Engineer role for Hyderabad, Pune and Bengaluru, HCLTech one for Noida, Pune and Bengaluru, and Sarvam AI an FDSE role in Bengaluru. Search for both titles and judge each listing by its duties: client discovery, building on the client's systems, deployment and handover." },
+    { q: "Can I join the course from any city in India?", a: "Yes. Every class, mentor session and project review is live online, so you can join from any city or town with a stable internet connection. For an in-person conversation, Learnbay has centres in Bengaluru, Hyderabad, Pune, Delhi NCR and Chennai." },
     { q: "Which Indian city has the most forward deployed engineer jobs?", a: "Bengaluru, by a distance. On 4 December 2026 Naukri showed 368 FDE results for Bengaluru, then Hyderabad (151), Pune (110), Delhi NCR (87) and Chennai (72), out of 896 across India. An FDE Academy study also places 34% of India's FDE talent in Bengaluru." },
     { q: "Are forward deployed engineers in demand in India?", a: "Yes. Indeed data showed Indian FDE postings growing nearly 19x between June 2025 and June 2026, TCS and Infosys each plan about 6,000 FDE-style engineers, and Xpheno estimates India's potential FDE talent pool at only about 2,800 people (all reported by Analytics India Magazine)." },
     { q: "What is the FDE package in India?", a: "It varies by source. Glassdoor's January 2026 figure is an average base of about ₹12 LPA from 28 salaries; TeamLease Digital quotes ₹18-25 LPA at entry level and up to ₹85 LPA or more for senior roles; single submissions show ₹23-27 lakh total pay in Bengaluru at one to three years. These are market figures, not Learnbay outcomes." },
     { q: "Who is hiring forward deployed engineers in India right now?", a: "Product and cloud firms such as Google Cloud and Databricks advertised FDE-titled roles in India on 4 December 2026, and HCLTech, Accenture and Infosys were posting on Naukri. On the services side, TCS, Infosys, Cognizant and LTIMindtree have announced large FDE-style hiring plans." },
     { q: "How much does a forward deployed engineer course cost in India?", a: `Published fees ran from INR 15,999 for a self-paced exam course to INR 3,99,000 for the costliest live program (official pages, 4 December 2026). Learnbay's program is ${FEE}, with no-cost EMI and up to 25% scholarship on a profile review.` },
     { q: "Is there an FDE course in India with EMI?", a: `Yes. Learnbay's FDE course can be paid as no-cost EMI from ${MONTHLY}/month, with 6, 9 and 12-month plans, or as a one-time payment of ${FEE}. Scholarships of up to 25% are awarded on a profile review.` },
-    { q: "Can QA and testing professionals do the FDE course in India?", a: "Yes, if they code. The course needs 1+ year in IT and hands-on coding in Python, Java or Node.js, so automation testers usually qualify, subject to the eligibility test and profile screening. Manual testers should build coding skills first." },
+    { q: "Can QA and testing professionals do the course in India?", a: "Yes, if they code. The course needs 1+ year in IT and hands-on coding in Python, Java or Node.js, so automation testers usually qualify, subject to the eligibility test and profile screening. Manual testers should build coding skills first." },
     { q: "Is there an IIT forward deployed engineer course in India?", a: "Several FDE programs carry an IIT or IIT-hub name with an edtech partner, including Varsity with IIT Delhi CEP, Futurense with IIT Roorkee CEC and IITM Pravartak, and Masai with iHUB DivyaSampark, IIT Roorkee. Learnbay's program includes an IIT Patna certification with Vishlesan I-Hub Foundation, plus IBM and Microsoft certificates." },
     { q: "Is FDE a good career for Indian engineers?", a: "For engineers who like client work as much as code, it is one of the fastest-growing roles in Indian tech: postings rose nearly 19x in a year and hiring plans far exceed the available talent. It suits people who enjoy owning a result end to end, including the conversations around it." },
+    { q: "How can I become a forward deployed engineer in India?", a: "Start with at least a year of software work. Add generative AI, enterprise RAG and agents, then cloud deployment and AI security, and practise the client side of the job (discovery, scoping and handover) on projects you can demo. Learnbay's FDE course covers all of it in 12 months of live online classes, with mentor reviews and placement support." },
+    { q: "What is the difference between a forward deployed engineer and a solutions engineer?", a: "A solutions engineer shows a buyer that a product fits their need, mostly through demos. A forward deployed engineer builds and deploys the working system inside the client's environment and hands it over." },
     { q: "FDE or SDE: which is better in India?", a: "Neither is better in general; they suit different people. An SDE builds a product for many users and rarely meets them. An FDE builds for one client at a time, inside that client's systems, and talks to the business every day. Many FDEs start as SDEs." },
 ];
 
 const COURSE_FAQ = [
     { q: "What is FDE?", a: "FDE is short for Forward Deployed Engineer, the engineer who builds, deploys and hands over an AI system inside a client's own environment." },
-    { q: "Is the FDE course in India online or offline?", a: "Online and live. All classes, reviews and mentor sessions run online for every learner in India. Learnbay's centres in Bengaluru, Hyderabad, Pune, Delhi NCR and Chennai are open for counselling visits, and the Bengaluru lab also hosts hybrid project sessions." },
-    { q: "How long is the FDE course?", a: "12 months, with 400+ hours of live classes across 4 terms and a capstone presented at Demo Day." },
+    { q: "Is the course in India online or offline?", a: "Online and live. All classes, reviews and mentor sessions run online for every learner in India. Learnbay's centres in Bengaluru, Hyderabad, Pune, Delhi NCR and Chennai are open for counselling visits, and every one of those cities has optional classroom labs for face-to-face project sessions (in Hyderabad, at the HITEC City lab)." },
+    { q: "How long is the course?", a: "12 months, with 400+ hours of live classes across 4 terms and a capstone presented at Demo Day." },
     { q: "What are the FDE class timings?", a: "Weekday batch: Monday to Thursday, 8:00 to 10:30 PM IST (about 10 hours a week). Weekend batch: Saturday and Sunday, 8:00 AM to 12:00 PM IST (about 8 hours). Project work is extra." },
-    { q: "Who is eligible for the FDE course in India?", a: "IT professionals with at least 1 year of experience who code hands-on, such as software, backend and full-stack developers, cloud and DevOps engineers, data and ML engineers, and solutions or platform engineers. Admission is through an eligibility test and a profile screening." },
-    { q: "Can freshers join the FDE course?", a: "No. The course needs at least 1 year of IT experience, because FDEs work on live client systems from day one. Freshers are better served by a programming or AI foundation course and their first IT job." },
-    { q: "Do I need AI or ML experience before the FDE course?", a: "No. You need working code in Python, Java or Node.js and some experience with APIs, databases or cloud systems. GenAI is taught from the foundations, and an optional 4-week Python bridge helps Java, JavaScript, C# and Go developers." },
+    { q: "Who is eligible for the course in India?", a: "IT professionals with at least 1 year of experience who code hands-on, such as software, backend and full-stack developers, cloud and DevOps engineers, data and ML engineers, and solutions or platform engineers. Admission is through an eligibility test and a profile screening." },
+    { q: "How do I join the FDE course?", a: `Book a demo session, take a short eligibility test, then a profile screening. Once you are admitted, pick a weekday or weekend batch and pay ${FEE}, or from ${MONTHLY}/month on no-cost EMI.` },
+    { q: "Can freshers join the course?", a: "No. The course needs at least 1 year of IT experience, because FDEs work on live client systems from day one. Freshers are better served by a programming or AI foundation course and their first IT job." },
+    { q: "Do I need AI or ML experience before the course?", a: "No. You need working code in Python, Java or Node.js and some experience with APIs, databases or cloud systems. GenAI is taught from the foundations, and an optional 4-week Python bridge helps Java, JavaScript, C# and Go developers." },
     { q: "What does the FDE syllabus cover?", a: "Software and full-stack engineering, generative AI and LLMs, enterprise RAG, agentic AI, cloud deployment with LLMOps and AIOps, security and disaster recovery, AI system design and client solution engineering, plus one specialisation (Software & SaaS, Data & Analytics, or Cloud & Enterprise) and an optional DSA track." },
     { q: "Which certificates do I get?", a: "Four: an IIT Patna certification in collaboration with Vishlesan I-Hub Foundation, the IBM Generative AI Certification, the Microsoft Azure AI Fundamentals certificate, and an AI Co-Lab project certificate for startup projects." },
     { q: "How many learners are in a batch?", a: "25, so mentors can review every learner's work." },
@@ -495,7 +501,7 @@ const PLACEMENT_FAQ = [
 
 const PROJECTS_FAQ = [
     { q: "How do online learners in India do FDE projects?", a: "Online, with a project mentor reviewing each milestone. Every brief starts from a client problem and ends in a deliverable you can demo; Bengaluru learners can also work on projects at the BTM Layout lab." },
-    { q: "What projects are in the FDE course?", a: "15 projects across four terms, such as a permission-aware knowledge copilot for a bank and a real-time voice AI agent for customer support, plus a capstone defended at Demo Day: 350+ project hours in all." },
+    { q: "What projects are in the course?", a: "80+ guided projects across four terms, including 8 capstone and client-scenario projects such as a permission-aware knowledge copilot for a bank and a real-time voice AI agent for customer support; the capstone is defended at Demo Day. 350+ project hours in all." },
     { q: "Can I pick my capstone?", a: "Yes. Choose 1 of 5 industry briefs (insurance, healthcare, manufacturing, public sector, energy and utilities), an AI startup project through AI Co-Lab, or your own project (BYOP)." },
     { q: "What is AI Co-Lab?", a: "Learnbay's platform where learners work with AI startups on live business problems, building agentic AI and FDE projects in real time." },
 ];
@@ -538,6 +544,8 @@ function indiaSchema(base) {
                         ...rest,
                         "@type": "EducationalOrganization",
                         name: "Learnbay",
+                        // head office (BTM 1st Stage, Bengaluru) as the organisation's address: Google's rich results test asks for one
+                        address: { "@type": "PostalAddress", streetAddress: INDIA.centre.street, addressLocality: "Bengaluru", addressRegion: "Karnataka", postalCode: INDIA.centre.postalCode, addressCountry: "IN" },
                         areaServed: { "@type": "Country", name: "India" },
                         location: CENTRES.map((x) => ({
                             "@type": "Place",
@@ -577,7 +585,7 @@ export function applyFdeIndia(d) {
             syllabus: syllabus(C, "FDE Course Syllabus for 2027", "The program runs 12 modules over 4 terms (including an optional Python bridge), an optional DSA track and a Demo Day capstone, for 400+ hours of live classes. Open any module to see its topics and labs."),
             tools: tools("tools on the forward deployed engineer stack, from Python and APIs to agents running on Kubernetes in a client's cloud."),
             placement,
-            projects: projects("FDE Projects You Build", "FDE hiring panels in India ask what you have deployed, and a notebook does not answer that. The program gives each learner 350+ project hours: 12 term projects, a specialisation project and a capstone in one of 5 industries, each starting from a client need and ending in something you can demo."),
+            projects: projects("FDE Projects You Build", "FDE hiring panels in India ask what you have deployed, and a notebook does not answer that. The program gives each learner 80+ guided projects and 350+ project hours, including 8 capstone and client-scenario projects with a capstone in one of 5 industries, each starting from a client need and ending in something you can demo."),
             centre,
             guides,
         },
@@ -631,7 +639,7 @@ export function applyFdeIndia(d) {
                     classroom: {
                         title: "Centres in India",
                         rows: [
-                            { label: "Counselling visits", detail: "Bengaluru, Hyderabad, Pune, Delhi NCR and Chennai; classes run live online" },
+                            { label: "Counselling visits", detail: "Bengaluru, Hyderabad, Pune, Delhi NCR and Chennai; classes run live online, with optional classroom labs in each city" },
                             { label: "Hybrid project sessions", detail: "BTM Layout lab, Bengaluru" },
                         ],
                         cta: "Book a Centre Visit",

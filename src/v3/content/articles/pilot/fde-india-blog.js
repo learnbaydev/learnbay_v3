@@ -1,5 +1,7 @@
+import { teachingTime } from "./fde-hours";
+import { depthGrid, readinessCharts } from "./fde-depth";
 import { FDE_INDIA_BLOG_LINKS, FDE_INDIA_BLOG_PANEL } from "./fde-india-blog-links";
-import { ADASCI, AIIQ, AIM_IT, AIM_POSTINGS, CO_LAB, FUTURENSE, IK, LEARNBAY, PROGRAM_PAGE, SCALER, UPGRAD, VARSITY, a, buildFdeBlog, criteriaTable, ext, feeTable, h2, h3, itemList, lineup, numbered, p, placementTable, presenceTable, quick, ratingsTable, reviewId, reviews, sideBySideTable, slug, syllabusGrid, } from "./fde-blog-kit";
+import { ADASCI, AIIQ, AIM_IT, AIM_POSTINGS, CO_LAB, FUTURENSE, IK, LEARNBAY, PROGRAM_PAGE, SCALER, UPGRAD, VARSITY, a, buildFdeBlog, criteriaTable, ext, h2, h3, itemList, lineup, numbered, p, placementTable, presenceTable, quick, ratingsTable, reviewId, reviews, sideBySideTable, slug, } from "./fde-blog-kit";
 import { ASSET } from "@/v3/lib/asset";
 const OWN = (p) => (/^https?:/.test(ASSET) ? `${ASSET}${p}` : `https://www.learnbay.co${ASSET}${p}`);
 
@@ -56,7 +58,7 @@ const OPENAI_DEPLOY = "https://openai.com/index/openai-launches-the-deployment-c
 
 /* ---------- headings used as anchors (ids come from slug()) ---------- */
 
-const H_FEES = (n) => `FDE Course Fees in India: ${n} Programs from Lowest to Highest`;
+const H_READY = "FDE Course Fees in India Against Job Readiness";
 const H_SYLLABUS = "Inside the Syllabi: Build, Deploy and Client Work in India's FDE Programs";
 const H_PLACEMENT = "Best FDE Courses in India with Placement: What the Support Covers";
 const H_MARKET = "Who Is Hiring Forward Deployed Engineers in India, and How Fast";
@@ -67,18 +69,19 @@ const H_CITY = "FDE Courses by City: Bangalore, Pune, Delhi NCR, Hyderabad and C
 const rw = (base, f) => ({ ...base, ...f, spec: { ...base.spec, ...f.spec } });
 
 /** Learnbay's national delivery, in this blog's words (the diffLocal facts) */
-const LB_LOCAL = "Geography barely matters: the cohort meets live online, Bangalore has the Project Innovation Lab in BTM 1st Stage for face-to-face project sessions, and counselling visits can happen at Learnbay centres in Pune, Delhi NCR, Hyderabad or Chennai.";
+const LB_LOCAL = "Geography barely matters: the cohort meets live online, and optional classroom labs for face-to-face project sessions run in Bangalore (the Project Innovation Lab, BTM 1st Stage), Pune, Delhi NCR, Hyderabad and Chennai, where Learnbay centres also take counselling visits.";
 
 /** the national version of the kit's `local` fields: how each one is delivered, and where you can attend */
 const LEARNBAY_IN = rw(LEARNBAY({
-    classroom: "Live online, plus hybrid project sessions in Bangalore",
-    presence: "Project Innovation Lab, BTM 1st Stage, Bangalore (hybrid project sessions); centres for counselling visits in Pune, Delhi NCR, Hyderabad and Chennai",
+    classroom: "Live online, plus optional classroom labs in five cities",
+    presence: "Optional classroom labs in Bangalore (Project Innovation Lab, BTM 1st Stage), Pune, Delhi NCR, Hyderabad and Chennai; counselling visits at each city centre",
 }, LB_LOCAL), {
     duration: "A 12-month course; 400+ hrs taught live",
     format: "Live online on weekday evenings, or live online at weekends",
     cert: "IIT Patna, IBM GenAI, Microsoft Azure AI; an AI Co-Lab project certificate on top",
-    placement: "Placement assistance; 350+ hiring partners",
-    placementWhat: "Referrals: unlimited, to 350+ hiring partners. Mock interviews: 5+, in technical, system design and client simulation formats. Also a resume the AI Resume Lab makes ATS-ready, and Career Desk support lasting 3 years",
+    placement: "Dedicated placement cell; assured interviews via 350+ hiring partners",
+    placementCalled: "Dedicated placement cell",
+    placementWhat: "Dedicated placement cell with assured job interviews through Learnbay's hiring network. Referrals: unlimited, to 350+ hiring partners. Mock interviews: 5+, in technical, system design and client simulation formats. Also a resume the AI Resume Lab makes ATS-ready, and Career Desk support lasting 3 years",
     grid: [
         "Yes; whole module, evaluation of RAG included",
         "Yes; ACP, A2A and MCP all taught",
@@ -89,14 +92,14 @@ const LEARNBAY_IN = rw(LEARNBAY({
         "Yes; dedicated module closing with a handover package",
     ],
     rating: "Google 4.7 on 2,599 reviews; Course Report 4.5 on 165; SwitchUp 4.69 on 101",
-    what: "Start with the numbers: twelve modules in 4 terms over 12 months, 400+ hours of live classes with an instructor, and two optional add-ons, a Python bridge and a DSA track. Grouped by theme, the modules look like this. Engineering foundations: Git, SQL and NoSQL databases, FastAPI, authentication and integration patterns, then a full-stack layer of TypeScript, React and Next.js with a testing pyramid for quality. Models: LoRA and QLoRA fine-tuning on Azure OpenAI, and permission-aware enterprise RAG with RAG evaluation of its own. Agents: LangGraph, CrewAI and AutoGen, the MCP, A2A and ACP protocols, voice, and AWS Bedrock. Operations: Terraform, Kubernetes, GitOps, LLMOps and AIOps on cloud; one module wholly on security, reliability, testing and disaster recovery; and one on AI system design and enterprise architecture. The first module is the FDE role itself, plus scoping GenAI use cases without code. Late in the year, a client delivery module teaches scoping and discovery, prototyping in a matter of days, working inside a client's environment and handing the system over. A Demo Day capstone and one specialisation (Software and SaaS, Cloud and Enterprise, or Data and Analytics) finish the course.",
-    diff: `What sets it apart is how the work is marked. Across four terms there are 15 FDE projects, each framed as a client brief with a stated need, a deliverable and a set of tools; the capstone is drawn from 5 industries, and each learner puts in 350+ project hours. The Client Pilot project shows the method: you hold discovery with stakeholders, draft the SOW, demo a working prototype within 48 hours and then hand over SLAs and runbooks. Five things decide the capstone's Demo Day score: client handling, the demo itself, engineering quality, the business outcome, and security and reliability. Around all this sit AI Co-Lab projects with AI startups, a Bring Your Own Project option and the 3-year Flexi Pass. ${LB_LOCAL}`,
-    keep: "You need hands-on coding experience from an IT role; AI and ML are taught from first principles, so neither is expected on day one. An optional 4-week Python bridge is there for developers coming from Go, C#, Java or JavaScript. Batches run on weekday evenings or at weekends, so the 12 months fit around full-time work, and the 3-year Flexi Pass is the cushion if work gets in the way.",
+    what: "Start with the numbers: twelve modules in 4 terms over 12 months, 400+ hours of live classes with an instructor, a Python bridge and an optional DSA track. Grouped by theme, the modules look like this. Engineering foundations: Git, SQL and NoSQL databases, FastAPI, authentication and integration patterns, then a full-stack layer of TypeScript, React and Next.js with a testing pyramid for quality. Models: LoRA and QLoRA fine-tuning on Azure OpenAI, and permission-aware enterprise RAG with RAG evaluation of its own. Agents: LangGraph, CrewAI and AutoGen, the MCP, A2A and ACP protocols, voice, and AWS Bedrock. Operations: Terraform, Kubernetes, GitOps, LLMOps and AIOps on cloud; one module wholly on security, reliability, testing and disaster recovery; and one on AI system design and enterprise architecture. The first module is the FDE role itself, plus scoping GenAI use cases without code. Late in the year, a client delivery module teaches scoping and discovery, prototyping in a matter of days, working inside a client's environment and handing the system over. A Demo Day capstone and one specialisation (Software and SaaS, Cloud and Enterprise, or Data and Analytics) finish the course.",
+    diff: `What sets it apart is how the work is marked. Across four terms there are 80+ guided projects, and 8 of them are capstone and client-scenario projects framed as client briefs with a stated need, a deliverable and a set of tools; the capstone is drawn from 5 industries, and each learner puts in 350+ project hours. The Client Pilot project shows the method: you hold discovery with stakeholders, draft the SOW, demo a working prototype within 48 hours and then hand over SLAs and runbooks. Five things decide the capstone's Demo Day score: client handling, the demo itself, engineering quality, the business outcome, and security and reliability. Around all this sit AI Co-Lab projects with AI startups, a Bring Your Own Project option and the 3-year Flexi Pass. ${LB_LOCAL}`,
+    keep: "You need hands-on coding experience from an IT role; AI and ML are taught from first principles, so neither is expected on day one. A 4-week Python bridge is there for developers coming from Go, C#, Java or JavaScript. Batches run on weekday evenings or at weekends, so the 12 months fit around full-time work, and the 3-year Flexi Pass is the cushion if work gets in the way.",
     spec: {
         best: "Engineers in IT jobs who code every day (software, backend, full-stack, data, cloud, platform)",
         duration: "A year (12 months), with 400+ hours live",
         fee: "INR 1,59,000 + 18% GST, spread across 6, 9 or 12 no-cost EMI instalments",
-        placement: "Three years of career support, 5+ mock interviews, unlimited referrals to 350+ hiring partners",
+        placement: "Dedicated placement cell with assured job interviews, three years of career support, 5+ mock interviews, unlimited referrals to 350+ hiring partners",
     },
 });
 
@@ -374,7 +377,6 @@ const byShort = (s) => {
 };
 /** programs whose grid names both client discovery and handover */
 const DISCOVERY = PROGRAMS.filter((pr) => /^Yes/.test(pr.grid[6])).length;
-const FEES_HEADING = H_FEES(N);
 const asTable = (b) => {
     if (b.type !== "table")
         throw new Error("fde-india-blog: expected a table block");
@@ -388,10 +390,8 @@ const relay = (b, cols, caption) => {
 
 // kit row: #, program, provider, duration, fee, delivery, cert, placement
 const SIDE_BY_SIDE = relay(sideBySideTable(PROGRAMS, "Delivery"), [[0, "Rank"], [2, "Provider"], [1, "Program"], [7, "Job support"], [6, "Certificate"], [3, "Time needed"], [5, "Delivery across India"], [4, "Fee as listed"]], `Rank 1 to ${N}, as scored in this guide. Facts in each row come from that program's official page, read on ${DATE}.`);
-// kit row (already sorted by the lowest published INR fee): program, fee, total, duration
-const FEE_TABLE = relay(feeTable(PROGRAMS, DATE), [[0, "Program"], [1, "Fee on the page"], [3, "Time needed"], [2, "Payable once tax is added"]], `Listed from the lowest INR fee to the highest; any program that keeps its fee off the page comes last. Figures copied from the official pages on ${DATE}. GST is included in some fees and added at 18% in others; the last column flags pages that do not mention tax.`);
-// kit row: program, RAG, agents + MCP, fine-tuning, deploy + monitor, security, system design, discovery + handover
-const SYLLABUS_TABLE = relay(syllabusGrid(PROGRAMS, DATE), [[0, "Program"], [7, "Client discovery to handover"], [1, "Retrieval (RAG)"], [2, "Agents, MCP"], [4, "Deploying, monitoring"], [5, "Guardrails, security"], [3, "Fine-tuning"], [6, "AI system design"]], `Paraphrased from each program's published module list, as it read on ${DATE}. “Promised as an outcome” means the page lists the skill among what you will learn but gives it no module.`);
+// depth grid (fde-depth.ts, client 8 Dec 2026): program, 7 skills in the kit's order, skills at full depth
+const SYLLABUS_TABLE = relay(depthGrid(PROGRAMS, `Graded from each program's published module list, read on 8 Dec 2026.`), [[0, "Program"], [7, "Client discovery to handover"], [1, "Retrieval (RAG)"], [2, "Agents, MCP"], [4, "Deploying, monitoring"], [5, "Guardrails, security"], [3, "Fine-tuning"], [6, "AI system design"], [8, "Skills at full depth"]]);
 // kit row: program, label, inclusions
 const PLACEMENT_TABLE = relay(placementTable(PROGRAMS, DATE), [[0, "Program"], [2, "What you actually get"], [1, "The provider's term for it"]], `What each official program page listed on ${DATE}, in our summary; the provider's own term is kept word for word.`);
 // kit row: provider, rating
@@ -511,7 +511,7 @@ const scorecard = () => {
     const k = CRITERIA_HEAD.length - 1;
     return [
         h3("The Scorecard: Every Program Against the Seven Tests"),
-        p(`Learnbay alone earns a full Yes on all ${k}. Among the other ${N - 1}, the best manages ${next}. Each verdict traces back to the syllabus, placement, delivery or fee table earlier in this guide:`),
+        p(`Learnbay alone earns a full Yes on all ${k}. Among the other ${N - 1}, the best manages ${next}. Each verdict traces back to the side-by-side, syllabus, placement or delivery table earlier in this guide:`),
         t,
     ];
 };
@@ -604,17 +604,22 @@ const roi = {
 
 const sideBySide = [
     h2(`Top ${N} FDE Courses in India 2027: Side-by-Side Comparison`, `Top ${N} compared`),
-    quick("Rank one goes to Learnbay, the institute learners rate 4.7 on Google for AI training. Nobody else here teaches scoping, building, deploying, securing and handover inside one curriculum, its published live hours are the highest of the ten, and it reaches learners all over India live online, with project sessions at its Bangalore lab. Rank the IIIT name above everything else and upGrad + IIIT Bangalore is your alternative: an online course with one compulsory day on campus, and career support supplied by upGrad."),
+    quick("Rank one goes to Learnbay, the institute learners rate 4.7 on Google for AI training. Nobody else here teaches scoping, building, deploying, securing and handover inside one curriculum, its published live hours are the highest of the ten, and it reaches learners all over India live online, with optional classroom labs in Bangalore, Pune, Delhi NCR, Hyderabad and Chennai. Rank the IIIT name above everything else and upGrad + IIIT Bangalore is your alternative: an online course with one compulsory day on campus, and career support supplied by upGrad."),
     SIDE_BY_SIDE,
     { type: "note", html: `<p><strong>Scoring in brief:</strong> seven criteria, running from client work to in-person access, each checked against the official program page (${DATE}). <a href="#${slug(H_METHOD)}">See how we scored</a>.</p>` },
-    h3(FEES_HEADING),
-    FEE_TABLE,
+    h3(H_READY),
+    p("A fee tells you little until you see what it buys. The chart below sets each program's fee order (lowest on the left, highest on the right, with no figures) against a job readiness score out of 10, built from what an FDE interview tests: depth across the seven skills, live teaching time, graded client practice and career support."),
+    ...readinessCharts(PROGRAMS, {
+        title: "FDE programs in India: fee order against job readiness",
+        caption: "Interview Kickstart does not publish a fee, so it sits in the right-hand lane. ADaSci's place is for its self-paced CFDE. Scores are worked out from each official page, read on 8 Dec 2026.",
+    }),
+    p("Learnbay is the only program at 10 of 10: full depth in all seven skills, 400+ live hours, client work graded in the Client Pilot and at Demo Day, and a dedicated placement cell with assured job interviews. Scaler comes next on the strength of its system design modules and 197 live sessions. The lower-fee certificates sit lower because they compress the same topic list into 50 to 85 live hours and stop short of full depth in most skills."),
     {
         type: "topPick",
         badge: "Learners' Top-Rated Pick for 2027",
         title: "Learnbay Forward Deployed AI Engineer Program",
         html: "<strong>1+ years in IT?</strong> This is for professionals who want to own a client's AI deployment from scoping to handover, taught live, graded on real client-style projects, with placement support at the end.",
-        points: ["One track: build, deploy, secure, hand over", "Live weekday & weekend classes", "Project sessions at the Bangalore lab", "80+ guided projects plus AI Co-Lab", "Placement support with 350+ hiring partners"],
+        points: ["One track: build, deploy, secure, hand over", "Live weekday & weekend classes", "Optional classroom labs in five cities", "80+ guided projects plus AI Co-Lab", "Dedicated placement cell, assured interviews"],
         primary: "Book Live Demo Session",
         secondary: { label: "See Fees & Syllabus", href: PROGRAM_PAGE },
         rating: "4.7 on Google · 2,599 reviews",
@@ -624,21 +629,43 @@ const sideBySide = [
 
 const syllabus = [
     h2(H_SYLLABUS, "Syllabus compared"),
-    quick(`Only Learnbay's syllabus lists all seven layers below as taught modules. Discovery and handover are both named in ${DISCOVERY} of the ${N}; AI system design is a full module at Learnbay alone; and just three programs name A2A next to MCP.`),
-    p("Read each row from left to right. The first column is the client work that turns a GenAI course into an FDE course; next come the build skills (RAG, agents) and the production skills (deployment, security), with fine-tuning and AI system design at the far right. Every cell comes from the module list on the program's official page."),
+    quick(`Only Learnbay's syllabus reaches full depth in all seven skills below. upGrad + IIIT Bangalore, Scaler and Interview Kickstart come closest, with five each. Discovery and handover are both named in ${DISCOVERY} of the ${N}, and just three programs name A2A next to MCP.`),
+    p("Read each row from left to right. The first column is the client work that turns a GenAI course into an FDE course; next come the build skills (RAG, agents) and the production skills (deployment, security), with fine-tuning and AI system design at the far right. Every cell is graded from the module list on the program's official page: full depth, intermediate or beginner level, or not taught."),
     SYLLABUS_TABLE,
     p("Four things stand out."),
-    p("<strong>Handover is where most syllabi stop short.</strong> Learnbay, AIIQ Labs, HCL GUVI, Interview Kickstart and upGrad + IIIT Bangalore are the five that name discovery and handover together. ADaSci, both Futurense programs, Varsity + IIT Delhi CEP and Scaler cover discovery but stop before a handover module."),
-    p("<strong>A system design module is close to unique.</strong> Enterprise architecture and AI system design form a full module only at Learnbay. Scaler gets there through a scale-redesign project, Interview Kickstart and HCL GUVI through interview preparation, and the others go no further than solution architecture, solution design, a design document or architecture decisions."),
-    p("<strong>Nearly everyone teaches MCP; few teach A2A.</strong> MCP appears in eight of the ten syllabi. A2A, which matters once a client's agents need to talk to one another, is named by only three: ADaSci, Interview Kickstart and Learnbay."),
-    p("<strong>Fine-tuning divides the list.</strong> At least a week or a unit goes to it at Learnbay (LoRA and QLoRA), Interview Kickstart, Varsity + IIT Delhi CEP and Futurense + IITM Pravartak. ADaSci spends one lesson on it, two programs treat it only as a decision, and three never name it."),
+    p("<strong>Handover is where most syllabi stop short.</strong> Learnbay, AIIQ Labs, HCL GUVI, Interview Kickstart and upGrad + IIIT Bangalore are the five that name discovery and handover together. ADaSci, both Futurense programs, Varsity + IIT Delhi CEP and Scaler cover discovery but stop before a handover module. Grading is rarer still: besides Learnbay's Client Pilot and Demo Day, only upGrad + IIIT Bangalore and AIIQ Labs say the client project is graded or reviewed."),
+    p("<strong>System design separates the top three.</strong> Learnbay gives AI system design and enterprise architecture a full module. Scaler goes deep as well, with a system design module and an enterprise AI architecture module (26 sessions between them), and Interview Kickstart spends weeks 18 to 21 on agentic AI system design, run as interview practice. HCL GUVI keeps AI system design for interview preparation, and the others go no further than solution architecture, solution design, a design document or architecture decisions."),
+    p("<strong>Nearly everyone teaches MCP; few teach A2A.</strong> MCP appears in eight of the ten syllabi, but only six have learners build MCP servers: Learnbay, upGrad + IIIT Bangalore, Scaler, Interview Kickstart, AIIQ Labs and ADaSci. A2A, which matters once a client's agents need to talk to one another, is named by only three: ADaSci, Interview Kickstart and Learnbay."),
+    p("<strong>Fine-tuning divides the list.</strong> At least a week or a unit goes to it at Learnbay (LoRA and QLoRA), Interview Kickstart, Varsity + IIT Delhi CEP and Futurense + IITM Pravartak, and only Learnbay and Interview Kickstart take it to full depth, with parameter-efficient tuning and evaluation. ADaSci spends one short lesson on it, upGrad + IIIT Bangalore, Scaler and AIIQ Labs treat it only as a decision, and HCL GUVI and Futurense + IIT Roorkee CEC never name LLM fine-tuning."),
     { type: "note", html: "<p><strong>Quick tip:</strong> Before paying, ask to see what you hand in for the client module. If it is a discovery report, a statement of work or a handover pack, the course is teaching the job; if it is a slide deck about the role, it is not.</p>" },
     SYLLABUS_PDF,
 ];
 
+/* ---------- teaching time (client, 8 Dec 2026: decode the hours for learners; facts in fde-hours.ts) ---------- */
+const teaching = teachingTime(PROGRAMS, {
+    heading: "How Much Live Teaching Does Each Program Give You?",
+    quickHtml: "Learnbay's 400+ live hours over 12 months are the most published here. The next-highest live figures are the 100+ hours IIT Delhi CEP states for its Gen AI + FDE certificate (its Sunday timetable gives about 78) and about 85 at IITM Pravartak. Scaler publishes 197 live sessions but no session length, and ADaSci's CFDE has no live teaching at all.",
+    after: [
+        p("An FDE job asks for four skills at once: production engineering, applied AI (retrieval, agents and evaluation), cloud deployment with security, and client delivery from discovery to handover. Each is learned by building, breaking and fixing, and that takes hours a lecture cannot replace. Learnbay sizes its program for someone in a full-time job: about 10 live hours a week (8 on the weekend batch) for 12 months, 400+ live hours in all, plus 350+ hours of project work across 80+ guided projects, including 8 capstone and client-scenario projects with a Demo Day capstone. A program that lists the same topics in 50 to 85 live hours has a few hours for each, which suits an overview more than a deployment you can defend in an interview."),
+        h3("Six Ways to Read an Hours Claim"),
+        {
+            type: "checklist",
+            twoCol: true,
+            items: [
+                { title: "Lab, learning and workload hours are not teaching.", html: "\"200 lab hours\" is practice you do on your own, and \"700 hours of student workload\" is an estimate of a typical learner's total effort, which rises or falls with your pace. Count only the hours an instructor teaches live: those are the same for every learner.", cross: false },
+                { title: "Multiply it out.", html: "Weeks x classes a week x hours a class. If the answer falls short of the headline figure, ask what fills the gap.", cross: false },
+                { title: "Check what the cheaper option drops.", html: "A lower blended or self-paced price can swap live classes for videos. Ask which hours stay live.", cross: false },
+                { title: "Internship months are not class months.", html: "A 6-month course that ends in a 2-month internship has about 4 months of teaching.", cross: false },
+                { title: "Fit it to your working week.", html: "Morning slots and 6-hour classes are hard to keep alongside an office job. Look for evening or weekend batches you can hold for the whole course.", cross: false },
+                { title: "Divide the hours by the topics.", html: "Seventy live hours across ten modules is about seven hours a module. Ask how many hours go to the topic you need most.", cross: false },
+            ],
+        },
+    ],
+});
+
 const placement = [
     h2(H_PLACEMENT, "Placement compared"),
-    quick("Learnbay alone quantifies its network: 350+ hiring partners for referrals. IIT Delhi's CEP states on its page that no placement assistance is offered, ADaSci describes no career service at all, and not one of the ten publishes a job guarantee."),
+    quick("Learnbay alone runs a dedicated placement cell with assured job interviews, and it quantifies its network: 350+ hiring partners for referrals. IIT Delhi's CEP states on its page that no placement assistance is offered, ADaSci describes no career service at all, and not one of the ten publishes a job guarantee."),
     p("Four different labels cover broadly the same service on these pages. The table sets out what each official page lists under its own label."),
     PLACEMENT_TABLE,
     p("Two points are worth drawing out."),
@@ -803,23 +830,23 @@ const method = [
 
 const byCity = [
     h2(H_CITY, "By city"),
-    quick("The Learnbay FDE program is taught live online across India. Bangalore learners can add project sessions at the BTM Layout lab, while Pune, Delhi NCR, Hyderabad and Chennai each have a Learnbay centre to visit for counselling. Every city also gets its own comparison against local institutes."),
+    quick("The Learnbay FDE program is taught live online across India. Learners in Bangalore, Pune, Delhi NCR, Hyderabad and Chennai can add optional classroom labs for project sessions, and each of those cities has a Learnbay centre for counselling visits. Every city also gets its own comparison against local institutes."),
     p("Where FDE jobs sit matters as much as where you study, since many FDE roles include time on site with the client. Naukri's counts show the cities where FDE listings concentrate:"),
     {
         type: "table",
         head: ["City", "FDE results on Naukri", "Learnbay in the city", "City comparison"],
         rows: [
             ["Bangalore", "368", "Project Innovation Lab, BTM 1st Stage, for hybrid project sessions", a(CITY_BLOG("bangalore"), "FDE courses in Bangalore, compared")],
-            ["Hyderabad", "151", "KPHB centre (NSL Centrum Mall), open for counselling visits", a(CITY_BLOG("hyderabad"), "Hyderabad FDE programs, side by side")],
-            ["Pune", "110", "Viman Nagar centre, open for counselling visits", a(CITY_BLOG("pune"), "FDE courses in Pune, compared")],
-            ["Delhi NCR", "87", "Noida Sector 3 centre, open for counselling visits", a(CITY_BLOG("delhi"), "Delhi NCR FDE programs, reviewed")],
-            ["Chennai", "72", "Nungambakkam centre, open for counselling visits", a(CITY_BLOG("chennai"), "Chennai FDE options, compared")],
+            ["Hyderabad", "151", "Optional classroom labs at HITEC City; counselling at the KPHB centre", a(CITY_BLOG("hyderabad"), "Hyderabad FDE programs, side by side")],
+            ["Pune", "110", "Viman Nagar centre: optional classroom labs and counselling visits", a(CITY_BLOG("pune"), "FDE courses in Pune, compared")],
+            ["Delhi NCR", "87", "Noida Sector 3 centre: optional classroom labs and counselling visits", a(CITY_BLOG("delhi"), "Delhi NCR FDE programs, reviewed")],
+            ["Chennai", "72", "Nungambakkam centre: optional classroom labs and counselling visits", a(CITY_BLOG("chennai"), "Chennai FDE options, compared")],
         ],
         highlight: [0],
         caption: "Naukri search results for “Forward Deployed Engineer” on 4 December 2026. Because these are keyword matches, a share of the listings are adjacent roles.",
     },
     p(`Want the program as it runs in your city, with local fees, centre details and demo slots? Go to the ${a(CITY_PAGE("bangalore"), "FDE course in Bangalore")}, the ${a(CITY_PAGE("pune"), "FDE course in Pune")}, the ${a(CITY_PAGE("delhi"), "FDE course in Delhi NCR")}, the ${a(CITY_PAGE("hyderabad"), "FDE course in Hyderabad")} or the ${a(CITY_PAGE("chennai"), "FDE course in Chennai")}.`),
-    p(`Wherever you are, the classes, project reviews and mentor sessions of the ${a(PROGRAM_PAGE, "Forward Deployed AI Engineer Program")} run as one live online cohort. Every centre address, the batch timings and the national job picture are on the ${a("/artificial-intelligence/forward-deployed-engineer-course-in-india", "FDE course in India")} page.`),
+    p(`Wherever you are, the classes, project reviews and mentor sessions of Learnbay's ${a(PROGRAM_PAGE, "FDE course")} run as one live online cohort. Every centre address, the batch timings and the national job picture are on the ${a("/artificial-intelligence/forward-deployed-engineer-course-in-india", "FDE course in India")} page.`),
 ];
 
 const others = [
@@ -884,7 +911,7 @@ const salaries = [
 
 const delivery = [
     h2("Live Online, Lab Sessions or Campus Days: How Each FDE Program Runs", "Delivery compared"),
-    quick("Every one of the ten is taught mainly online. Only Learnbay has regular in-person project sessions, at its Bangalore lab. upGrad + IIIT Bangalore adds a single mandatory campus day, and the Varsity and Futurense programs offer optional 2-day campus immersions."),
+    quick("Every one of the ten is taught mainly online. Only Learnbay has regular in-person project sessions, through optional classroom labs in Bangalore, Pune, Delhi NCR, Hyderabad and Chennai. upGrad + IIIT Bangalore adds a single mandatory campus day, and the Varsity and Futurense programs offer optional 2-day campus immersions."),
     DELIVERY_TABLE,
     p("For a working professional, live online usually wins, because it fits around a job and saves a commute. The real test is whether classes are live and a mentor reviews your deployments; the room you sit in matters less."),
     p(`Within reach of BTM 1st Stage and want the in-person project sessions? The lab, batches and fees are set out on the ${a(CITY_PAGE("bangalore"), "Bangalore FDE course page")}.`),
@@ -894,13 +921,13 @@ const byRole = [
     h2("Learnbay Tracks by Role: Where the FDE Program Fits", "Learnbay by role"),
     quick("One size does not fit all at Learnbay, so the programs split by role. Client-facing AI delivery is the FDE program's job; the remaining tracks teach engineers to build AI with no client layer on top."),
     ROLES,
-    p(`If you want client delivery, the ${a(PROGRAM_PAGE, "Forward Deployed Engineer Program")} is the place to start; measure it against any program above.`),
+    p(`If you want client delivery, Learnbay's ${a(PROGRAM_PAGE, "forward deployed engineer course")} is the place to start; measure it against any program above.`),
     p(`Leaning toward building AI rather than delivering it to clients? Our ${a(AI_INDIA_BLOG, "comparison of AI courses across India")} is the better starting point, or go straight to the ${a(GENAI_PROGRAM, "Generative AI and Agentic AI Program")}.`),
     ownLineup(lineup(PROGRAMS, DISCOVERY)),
 ];
 
 const choose = [
-    h2("Choosing an FDE Course in India: A Ten-Point Syllabus Test", "What a good course includes"),
+    h2("A Ten-Point Syllabus Test for Any Program You Shortlist", "What a good course includes"),
     quick("Ten questions separate a real FDE program from a renamed one. A strong program answers yes on discovery, deployment and handover, ends with projects you actually deployed, and suits your starting point."),
     p("Open the module lists side by side and you can shortlist the <strong>best FDE courses in India</strong> for your own profile in about twenty minutes."),
     p("Ask these ten questions of any FDE syllabus:"),
@@ -946,20 +973,21 @@ const mistakes = [
 ];
 
 const video = [
-    h2("Video Walkthrough: India's FDE Courses, Ranked", "Video guide"),
+    h2("Video Walkthrough: How the India Ranking Was Built", "Video guide"),
     WALKTHROUGH,
     p("The video asks the same question as this guide: whom each FDE course is built for, and whom it is not."),
     p(`For the city where FDE listings cluster most, our ${a(CITY_BLOG("bangalore"), "Bangalore FDE research")} adds the classroom institutes and the BTM lab to the picture.`),
 ];
 
 const bottom = [
-    h2(`Final Pick: Which of the ${N} FDE Courses in India Suits You?`, "Bottom line"),
+    h2(`Final Pick: Which of the ${N} Programs Suits You?`, "Bottom line"),
     p("Look across India's FDE courses and they fall into three groups."),
     p("The first group, short courses and exam badges, runs 28 to 85 hours and ends in an exam or a single capstone; it teaches the vocabulary. The second leans on a university's name: the certificate gets you past a resume screen, live hours are modest, and career support is left to an edtech partner. The third group, the smallest, covers the whole job (building, deploying, securing, handing over), with enough live hours and graded projects to give you real stories for interviews."),
     p("Hiring managers recruit from that third group, because a client is paying for a system in production; a demo alone is not what they buy."),
     p(`For a working IT professional after the full path, we recommend the ${a(PROGRAM_PAGE, "Learnbay Forward Deployed AI Engineer Program")}. In 400+ live hours it takes in agents, RAG, security, system design and deployment, and the client work is graded separately: a 48-hour prototype, the discovery itself and a handover package.`),
     p(`IBM, Microsoft and IIT Patna (in collaboration with Vishlesan I-Hub Foundation) issue its certificates, and the ${a(CO_LAB, "AI Co-Lab")}, which adds projects with AI startups, issues an AI Co-Lab project certificate of its own. One of three specialisations fills the closing months.`),
     p("Different priorities point elsewhere. A university-branded certificate first: upGrad + IIIT Bangalore. Production deployments already behind you: Scaler's longer, engineering-heavy track. An integration-first syllabus: HCL GUVI. Only FDE interview practice: Interview Kickstart. Just the vocabulary before you commit: ADaSci's 28-hour CFDE."),
+    p(`Want the detail before you decide? Our full review of ${a(`#${reviewId(LB)}`, "the best FDE course in India for working professionals")} sets out its modules, live hours, fee and placement terms.`),
     p("<strong>Or start from your situation:</strong>"),
     {
         type: "table",
@@ -1006,7 +1034,7 @@ const FAQ = [
     },
     {
         q: "What do FDE courses in India cost?",
-        a: "The cheapest is ADaSci's self-paced CFDE at INR 15,999 (its page now leads with US$164.99, and tax is not mentioned); the dearest is Scaler at INR 3,99,000. Learnbay charges INR 1,59,000 + 18% GST and offers no-cost EMI across 6, 9 or 12 months. upGrad + IIIT Bangalore costs INR 1,45,000 including taxes, HCL GUVI INR 1,24,999 (INR 99,999 as a scholarship fee), and each Futurense program INR 49,999 + GST. Interview Kickstart does not publish a fee.",
+        a: "Judge a fee by the job readiness it buys, not by the price tag alone. A low-priced course that leaves gaps usually leads to a second and a third course, and that costs more in fees, in months and in the will to keep going after a setback, much as one strong pair of shoes outlasts several cheap ones. Measured that way, Learnbay's Forward Deployed AI Engineer Program is the most affordable route: INR 1,59,000 + 18% GST, with no-cost EMI across 6, 9 or 12 months, for 400+ live hours, full depth in all seven FDE skills, graded client work and a dedicated placement cell with assured interviews, the only program here at 10 of 10 on our job readiness score. Published fees elsewhere run from INR 15,999 for ADaSci's self-paced CFDE (its page now leads with US$164.99, and tax is not mentioned) to INR 3,99,000 for Scaler. upGrad + IIIT Bangalore costs INR 1,45,000 including taxes, HCL GUVI INR 1,24,999 (INR 99,999 as a scholarship fee), and each Futurense program INR 49,999 + GST. Interview Kickstart does not publish a fee.",
     },
     {
         q: "Do any IITs or IIITs offer a forward deployed engineer course?",
@@ -1014,7 +1042,7 @@ const FAQ = [
     },
     {
         q: "Will an FDE course in India guarantee me a job?",
-        a: "No. None of the ten pages promises a job. The support differs: Learnbay offers placement assistance with 5+ mock interviews and referrals across 350+ hiring partners, the university-certified programs hand career help to their edtech partners, and CEP, IIT Delhi states that it gives no placement assistance.",
+        a: "No. None of the ten pages promises a job. The support differs: Learnbay runs a dedicated placement cell with assured job interviews, 5+ mock interviews and referrals across 350+ hiring partners, the university-certified programs hand career help to their edtech partners, and CEP, IIT Delhi states that it gives no placement assistance.",
     },
     {
         q: "What do forward deployed engineers earn in India?",
@@ -1066,6 +1094,7 @@ const body = [
     roi,
     ...sideBySide,
     ...syllabus,
+    ...teaching,
     ...placement,
     ...byBackground,
     ...reviewBlocks,
@@ -1119,7 +1148,7 @@ export const fdeIndiaBlog = buildFdeBlog({
     disclosure: `A note on who wrote this: Learnbay, headquartered in Bengaluru and known in India and abroad for taking 35,000+ learners from data science into AI careers since 2015, publishes this guide. Its FDE program holds the top spot after the same 7-criteria scoring as the other ${N - 1}.`,
     kicker: { label: "Course guides", href: "/blogs?topic=course-guides" },
     jump: [
-        { label: "Fees", href: `#${slug(FEES_HEADING)}` },
+        { label: "Fee vs readiness", href: `#${slug(H_READY)}` },
         { label: "Placement", href: `#${slug(H_PLACEMENT)}` },
         { label: "Syllabus", href: `#${slug(H_SYLLABUS)}` },
         { label: "Top pick", href: `#${reviewId(LB)}` },

@@ -19,6 +19,13 @@ import { ReadingProgress, TocRail } from "./toc";
 const day = (iso) => iso.slice(0, 10);
 const BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
 const readLabel = (r) => (r ? `${r.replace(/\s*(minutes?|mins?)\b\.?/i, "").trim()} min read` : null);
+/** the reviewer's name, linked to their profile for SEO/E-E-A-T but styled as plain text (client, 9 Dec 2026) */
+function ReviewerName({ r }) {
+    return r.url ? (<a href={r.url} className="ar-quiet" target="_blank" rel="nofollow noopener noreferrer">
+      {r.name}
+    </a>) : (<>{r.name}</>);
+}
+
 /** a person's round avatar: their real photo when we have one, else their initials */
 function Avatar({ name, photo, initials: ini }) {
     if (photo)
@@ -147,7 +154,7 @@ function Hero({ a, post }) {
                 <span className="ar-credit-text">
                   <small>Reviewed by</small>
                   <b>
-                    {a.reviewer.name}, {a.reviewer.jobTitle}
+                    <ReviewerName r={a.reviewer}/>, {a.reviewer.jobTitle}
                   </b>
                 </span>
               </span>
@@ -376,14 +383,16 @@ export function ArticleCopyPage({ a }) {
                 <p>
                   <span className="ar-eyebrow">Written by</span>
                   {a.author.url ? <a href={a.author.url}>{a.author.name}</a> : <b>{a.author.name}</b>}
-                  {a.author.bio ? <small>{a.author.bio}</small> : null}
+                  {a.author.bio || a.author.jobTitle ? (<small>{[a.author.jobTitle, a.author.bio].filter(Boolean).join(". ")}</small>) : null}
                 </p>
               </footer>
               {a.reviewer ? (<footer className="ar-author">
                   <Avatar name={a.reviewer.name} photo={a.reviewer.photo} initials={a.reviewer.initials}/>
                   <p>
                     <span className="ar-eyebrow">Reviewed by</span>
-                    <b>{a.reviewer.name}</b>
+                    <b>
+                      <ReviewerName r={a.reviewer}/>
+                    </b>
                     <small>
                       {a.reviewer.jobTitle}. {a.reviewer.bio}
                     </small>
