@@ -93,7 +93,7 @@ export const labsSection = {
         { id: "mumbai", city: "Mumbai", address: "Business Centre, 2nd Floor, Apeejay House, Dinshaw Vacha Road, Churchgate, Mumbai, Maharashtra 400020", ...pos(18.93, 72.82), side: "left" },
         { id: "delhi", city: "Delhi (NCR)", address: "Office number: 3, Ground Floor, Building Number D13, Sector 3, Noida, Uttar Pradesh 201301", ...pos(28.58, 77.32), side: "right" },
         { id: "hyderabad", city: "Hyderabad", address: "C9WH+W92, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana 500081", ...pos(17.45, 78.38), side: "right" },
-        { id: "chennai", city: "Chennai", address: "Apeejay Business Centre, Phone Booth, 1st Floor, Apeejay House, 39/12 Haddows Road, Nungambakkam, Chennai 600 006", ...pos(13.06, 80.25), side: "right" },
+        { id: "chennai", city: "Chennai", address: "Apeejay Business Centre, 1st Floor, Apeejay House, 39/12 Haddows Road, Nungambakkam, Chennai, Tamil Nadu 600006", ...pos(13.06, 80.25), side: "right" },
         { id: "kolkata", city: "Kolkata", address: "Ambuja Neotia EcoCentre 15th Floor, EM-4, EM-Block, Sector 5 Kolkata 700091", ...pos(22.57, 88.43), side: "left" },
     ],
 };

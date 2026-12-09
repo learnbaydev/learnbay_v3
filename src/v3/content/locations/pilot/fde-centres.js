@@ -3,6 +3,15 @@
  * Learnbay's centres in the FDE cities, shared by each city page and the India page's centre list, so the India
  * page builds without the other city modules (each city page ships from its own date branch, 7 to 10 Dec 2026).
  */
+/** optional classroom labs (client, 8 Dec 2026): each city's Project Innovation Lab (content/contact.ts labsSection).
+ *  Pune, Delhi NCR and Chennai share the centre's address; Hyderabad's lab is in HITEC City, its centre in KPHB. */
+export const FDE_LABS = {
+    hyderabad: { area: "HITEC City", address: "C9WH+W92, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana 500081", sameAsCentre: false },
+    pune: { area: "Viman Nagar", address: "Ofc No. 408, 4th Floor, City Space, Opp To Fiserv, Viman Nagar, Pune, Maharashtra 411014", sameAsCentre: true },
+    delhi: { area: "Noida Sector 3", address: "Office No. 3, Ground Floor, Building No. D13, Sector 3, Noida, Uttar Pradesh 201301", sameAsCentre: true },
+    chennai: { area: "Nungambakkam", address: "Apeejay Business Centre, 1st Floor, Apeejay House, 39/12 Haddows Road, Nungambakkam, Chennai, Tamil Nadu 600006", sameAsCentre: true },
+};
+
 export const FDE_CENTRES = {
     hyderabad: {
         area: "KPHB",
