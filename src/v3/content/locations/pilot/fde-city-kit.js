@@ -8,9 +8,8 @@ import { ASSET } from "@/v3/lib/asset";
 /**
  * The FDE city pages after Bangalore (client, 4 Dec 2026: Pune, Delhi, Hyderabad, Chennai). Same design, sections,
  * writing style and rules as the Bangalore FDE page (pilot/bangalore-fde.ts), with one difference the client set on
- * 4 Dec 2026: in these cities the program is taught live online, and the city's Learnbay centre (labsSection,
- * content/contact.ts) takes counselling visits. 8 Dec 2026 (client): optional classroom labs added in every city
- * (`lab`): project sessions face to face at the city's Project Innovation Lab, coursework still live online.
+ * 4 Dec 2026: in these cities the program is LIVE ONLINE ONLY, and the city's Learnbay centre (labsSection,
+ * content/contact.ts) is shown as an address for counselling visits, never as a classroom or project lab.
  *
  * What is shared (boilerplate, the same course): the brochure syllabus and its module summaries, the 20 brochure
  * projects, the tools, certificates, fee, placement terms, comparison tables and the core FAQs. Every city file
@@ -44,7 +43,7 @@ export const crumbsOf = (c) => [
 
 /* ---------- shared blocks ---------- */
 
-/** the three "how you can learn" cards: two live online batches and the optional classroom lab (with counselling) */
+/** the three "how you can learn" cards: two live online batches and the centre for counselling */
 export function modes(c, intro) {
     return [
         { k: "h3", t: "How You Learn: Live Online, Weekday or Weekend" },
@@ -66,10 +65,10 @@ export function modes(c, intro) {
                 },
                 {
                     icon: "classroom",
-                    title: `Optional classroom labs in ${c.lab.area}`,
-                    when: `Coursework stays live online; project sessions can run face to face at our ${c.city} lab`,
-                    points: ["Project sessions with mentors, if you choose", c.lab.address, c.lab.sameAsCentre ? "Counselling visits at the same centre" : `Counselling visits at our ${c.centre.area} centre`],
-                    link: { label: "Book a lab or centre visit", href: "#Centre" },
+                    title: `Visit us in ${c.centre.area}`,
+                    when: `Classes stay live online; meet a counsellor at our ${c.city} centre`,
+                    points: ["Talk through the syllabus, fees and EMI in person", c.centre.address, "Book a visit before you come"],
+                    link: { label: "Book a centre visit", href: "#Centre" },
                 },
             ],
             shared: ["Same mentors and syllabus", "Same projects and certificates", "3-year Flexi Pass"],
@@ -319,8 +318,8 @@ export function salary(lead) {
 
 /**
  * `pick` (city pages, client 7 Dec 2026, "Hybrid"): show these 6 briefs in full (indexes into FDE_PROJECTS, see
- * fde-city-syllabus.ts), list the rest by name and link to all of them on the main course page. Without `pick`
- * (the India page) every brief shows, 6 before "View more", as before.
+ * fde-city-syllabus.ts), list the other 14 by name and link to all 20 on the main course page. Without `pick`
+ * (the India page) all 20 show, 6 before "View more", as before.
  */
 export function projects(h2, intro, pick) {
     if (!pick)
@@ -345,9 +344,9 @@ export function projects(h2, intro, pick) {
             { k: "p", r: [intro, " Add ", link("AI Co-Lab", CO_LAB), " work with AI startups, or bring your own project."] },
             { k: "p", r: pick.note },
             { k: "projects" },
-            { k: "h3", t: "More FDE Project Briefs in the Program" },
+            { k: "h3", t: `${rest.length} More FDE Project Briefs in the Program` },
             { k: "ul", cols: 2, items: rest.map((p) => [k(p.title ?? ""), ` (${p.tag})`]) },
-            { k: "p", r: ["Read the challenge, the build and the result to hit for every brief in the ", link("full list of FDE project briefs", `${FDE_PROGRAM}#projects`), "."] },
+            { k: "p", r: ["Read the challenge, the build and the result to hit for every brief in the ", link(`full list of ${FDE_PROJECTS.length} FDE projects`, `${FDE_PROGRAM}#projects`), "."] },
         ],
         projects: shown,
         projectsVisible: shown.length,
@@ -360,7 +359,7 @@ export const cityModules = (bodies) => bodies ? PROGRAM_MODULES.map((m, i) => ({
 /** compact syllabus link: every topic of the module, on the main course page */
 export const MODULES_LINK = { href: `${FDE_PROGRAM}#curriculum`, label: "See all {n} topics in the full FDE syllabus" };
 
-/** the centre section: optional classroom labs and counselling visits (client, 8 Dec 2026), with the visit form and a map */
+/** the centre section: counselling visits only (client, 4 Dec 2026), with the visit form and a map */
 export function centre(c, h2, body) {
     return {
         id: "Centre",
@@ -368,9 +367,8 @@ export function centre(c, h2, body) {
         blocks: [
             { k: "h2", t: h2 },
             { k: "p", r: body },
-            { k: "p", r: [k(c.lab.sameAsCentre ? "Address: " : "Centre address: "), c.centre.address] },
+            { k: "p", r: [k("Address: "), c.centre.address] },
             { k: "p", r: [k("Getting there: "), c.centre.reach] },
-            ...(c.lab.sameAsCentre ? [] : [{ k: "p", r: [k(`Classroom lab (${c.lab.area}): `), c.lab.address] }]),
             { k: "slot", name: "visitForm" },
         ],
     };
@@ -460,7 +458,7 @@ export function coreFaq(c) {
     return {
         course: [
             { q: "What does FDE stand for?", a: "FDE stands for Forward Deployed Engineer: an engineer who works inside a client's environment to build, deploy and hand over a working AI system." },
-            { q: `Are the FDE classes in ${city} live or recorded?`, a: `Live. Every class is mentor-led and live online, so you learn from anywhere in the city, and optional classroom labs at our ${c.lab.area} lab add face-to-face project sessions. If you miss a class, your 3-year Flexi Pass lets you rejoin the topic with a later live batch.` }, ,
+            { q: `Are the FDE classes in ${city} live or recorded?`, a: "Live. Every class is mentor-led and live online, so you learn from anywhere in the city. If you miss a class, your 3-year Flexi Pass lets you rejoin the topic with a later live batch." },
             { q: "How many hours a week does the FDE course take?", a: "About 10 hours of live class a week on a weekday batch (Monday to Thursday, 2.5 hours an evening) or 8 hours on a weekend batch (Saturday and Sunday, 4 hours a morning), plus time for your projects." },
             { q: `How do I join the FDE course in ${city}?`, a: `Book a demo session, take a short eligibility test, then a profile screening. Once you are admitted, pick a weekday or weekend batch and pay ${FEE}, or from ${MONTHLY}/month on no-cost EMI.` },
             { q: "What does the forward deployed engineer course cover?", a: "Software engineering, full-stack engineering and testing, generative AI and LLMs, enterprise RAG, agentic AI, cloud deployment with LLMOps and AIOps, security and disaster recovery, AI system design and client solution engineering, plus one specialisation: Software & SaaS, Data & Analytics, or Cloud & Enterprise. An optional Python bridge and an optional DSA track are included." },
@@ -468,13 +466,13 @@ export function coreFaq(c) {
             { q: `Who can join the FDE course in ${city}?`, a: "IT professionals with at least 1 year of experience and hands-on coding: software engineers, backend and full-stack developers, cloud and DevOps engineers, data and ML engineers, and solutions and platform engineers. Admission is a short eligibility test, then a profile screening." },
             { q: "Can freshers become forward deployed engineers?", a: "This course needs at least 1 year of IT experience, because the FDE role assumes you can already work on real systems. Freshers usually start with a programming or AI foundation course and an IT job first." },
             { q: "Do I need coding experience for the FDE course?", a: "Yes: hands-on coding in Python, Java or Node.js, and experience building software such as APIs, databases or cloud systems. No prior AI or ML experience is needed. If you come from Java, JavaScript, C# or Go, an optional 4-week Python bridge gets you production-ready in Python." },
-            { q: `Is the FDE course in ${city} online or offline?`, a: `Live online, with optional classroom labs. Every class runs live online, so you can join from anywhere in ${city}, and you can choose to work on projects face to face at our ${c.lab.area} lab. ${c.lab.sameAsCentre ? "The same centre takes counselling visits" : `Our ${c.centre.area} centre takes counselling visits`}: meet a counsellor, see the syllabus and plan your fees before you enroll.` },
+            { q: `Is the FDE course in ${city} online or offline?`, a: `Live online. Every class, project review and mentor session runs online, so you can join from anywhere in ${city}. Our ${c.centre.area} centre is there for counselling visits: meet a counsellor, see the syllabus and plan your fees before you enroll.` },
             { q: `Are there weekend FDE classes in ${city}?`, a: "Yes. Live online weekend batches run Saturday and Sunday, 8:00 AM to 12:00 PM IST, so you can keep your full-time job." },
             { q: "How many seats are there in each batch?", a: "25 seats per batch, so every learner gets time with mentors." },
             { q: "What is the difference between a forward deployed engineer and a solutions engineer?", a: "A solutions engineer shows a buyer that a product fits their need, mostly through demos. A forward deployed engineer builds and deploys the working system inside the client's environment and hands it over." },
             { q: "Which certifications will I get after the FDE course?", a: "An IIT Patna certification in collaboration with Vishlesan I-Hub Foundation, an IBM Generative AI Certification on course completion, the Microsoft Azure AI Fundamentals certificate, and an AI Co-Lab project certificate for industry projects with partner AI startups." },
             { q: "What if I miss a few classes?", a: "Your 3-year Flexi Pass gives you unlimited access to classes and material, so you can catch up with a later batch." },
-            { q: `Where is Learnbay's centre in ${city}?`, a: `${c.centre.address}. ${c.centre.reach} Classes run live online; the centre takes counselling visits${c.lab.sameAsCentre ? " and hosts the optional classroom labs" : `, and the optional classroom labs run at our ${c.lab.area} lab (${c.lab.address})`}, so book a slot before you come.` },
+            { q: `Where is Learnbay's centre in ${city}?`, a: `${c.centre.address}. ${c.centre.reach} Classes run live online; the centre is for counselling visits, so book a slot before you come.` },
         ],
         fees: [
             { q: `What is the FDE course fee in ${city}?`, a: `${FEE} for Learnbay's Forward Deployed AI Engineer Program, with EMIs from ${MONTHLY} a month. Up to 25% scholarship on profile review.` },
@@ -492,7 +490,7 @@ export function coreFaq(c) {
         ],
         projects: [
             { q: `How are FDE projects done in ${city}?`, a: "Live online, with a dedicated project mentor reviewing each milestone. Every project starts from a client need and ends in a deliverable you can show." },
-            { q: "What will I build in the FDE course?", a: "80+ guided projects across four terms, including 8 capstone and client-scenario projects such as a permission-aware knowledge copilot for a bank and a real-time voice AI agent for customer support. The capstone is defended at Demo Day. That is 350+ project hours, with hands-on labs in every module." },
+            { q: "What will I build in the FDE course?", a: "15 FDE projects across four terms, such as a permission-aware knowledge copilot for a bank and a real-time voice AI agent for customer support, plus one capstone defended at Demo Day. That is 350+ project hours, with hands-on labs in every module." },
             { q: "Can I choose my capstone project?", a: "Yes. You pick 1 of 5 industry briefs: insurance, healthcare, manufacturing, public sector, or energy and utilities. You can also work on AI startup projects through AI Co-Lab, or bring your own project (BYOP)." },
             { q: "What is AI Co-Lab?", a: "Learnbay's open learning platform where learners work on FDE and agentic AI projects in real time, collaborating with AI startups on real business problems." },
         ],
@@ -551,7 +549,6 @@ export function schema(c, faq, courseDescription, modules = PROGRAM_MODULES) {
                         hasCourseInstance: [
                             { "@type": "CourseInstance", name: "Live online, weekday batch", courseMode: "Online", courseWorkload: "PT400H", ...(next.online ? { startDate: next.online } : {}) },
                             { "@type": "CourseInstance", name: "Live online, weekend batch", courseMode: "Online", courseWorkload: "PT400H" },
-                            { "@type": "CourseInstance", name: `Live online with optional classroom labs at ${c.lab.area}`, courseMode: "Blended", courseWorkload: "PT400H", location: { "@type": "Place", name: `Learnbay ${c.city} classroom lab`, address: c.lab.address } },
                         ],
                     },
                     {
@@ -628,8 +625,8 @@ export function buildFdeCity(d, c, p) {
         hero: {
             ...d.hero,
             eyebrow: p.hero.eyebrow,
-            h1: `Forward Deployed Engineer (FDE) Course in ${c.h1City ?? c.city}`,
-            h1Span: c.h1Span ?? "with Placement Assistance",
+            h1: `Forward Deployed Engineer (FDE) Course in ${c.city}`,
+            h1Span: "with Placement Assistance",
             lede: p.hero.lede,
             highlights: ["35,000+ learners since 2015", "129%* average salary hike", "400+ hours of live classes", "80+ guided projects"],
         },
@@ -700,7 +697,7 @@ export function buildFdeCity(d, c, p) {
                 submit: "Book Live Demo Session",
                 program: PROGRAM,
                 experience: [],
-                // classes are live online (labs are optional, booked with a counsellor), so no Online / Offline toggle
+                // live online only in this city (client, 4 Dec 2026): no Online / Offline toggle
                 noMode: 1,
                 formLocation: "city_hero",
                 intent: "demo",
@@ -730,7 +727,7 @@ export function buildFdeCity(d, c, p) {
             },
             visitForm: {
                 title: `Visit our ${c.city} centre`,
-                lead: `Meet a counsellor at ${c.centre.area}${c.lab.sameAsCentre ? " and see the classroom lab" : ""}: talk through the syllabus, fees and EMI before you enroll.`,
+                lead: `Meet a counsellor at ${c.centre.area}: talk through the syllabus, fees and EMI before you enroll.`,
                 submit: "Book My Visit",
                 program: PROGRAM,
                 experience: [],
@@ -740,12 +737,12 @@ export function buildFdeCity(d, c, p) {
                 done: { title: "Your visit request is in", body: "A counsellor will call {phone} on WhatsApp shortly to fix your visit." },
             },
             mapTitle: `Map: Learnbay centre in ${c.city}`,
-            // the contact card and maps link show this centre (counselling visits; also the classroom lab where they share an address)
-            centre: { label: c.lab.sameAsCentre ? "Learnbay centre: classroom lab and counselling visits" : "Learnbay centre, for counselling visits", city: `${c.city}, ${c.centre.area}`, address: c.centre.address, mapQuery: `Learnbay, ${c.centre.address}` },
+            // the contact card and maps link show this centre (counselling visits), not the lab entry in contact.ts
+            centre: { label: "Learnbay centre, for counselling visits", city: `${c.city}, ${c.centre.area}`, address: c.centre.address, mapQuery: `Learnbay, ${c.centre.address}` },
             feeMonthly: { amount: MONTHLY, note: "+ GST. 6, 9 and 12-month no-cost EMI plans also available." },
             feeNote: null,
             // the AI page's timings and seat cap, as on the Bangalore FDE page (client, 3 Dec 2026: "Use AI page's");
-            // the second tab is the optional classroom lab and the centre for counselling visits (client, 8 Dec 2026)
+            // the second tab is the centre for counselling visits (live online only here, client 4 Dec 2026)
             schedule: {
                 seats: 25,
                 seatsNote: "batches filling",
@@ -758,12 +755,10 @@ export function buildFdeCity(d, c, p) {
                     ],
                 },
                 classroom: {
-                    title: `${c.city} Lab & Centre`,
+                    title: `${c.city} Centre`,
                     rows: [
-                        { label: "Optional classroom labs", detail: `Project sessions face to face at ${c.lab.area}; coursework stays live online` },
-                        { label: "Counselling visits", detail: `Meet a counsellor in person at ${c.centre.area}` },
+                        { label: "Counselling visits", detail: "Meet a counsellor in person; all classes run live online" },
                         { label: `Learnbay ${c.city}`, detail: c.centre.address },
-                        ...(c.lab.sameAsCentre ? [] : [{ label: `Learnbay ${c.city} lab`, detail: c.lab.address }]),
                     ],
                     cta: `Book a Visit in ${c.centre.area}`,
                 },

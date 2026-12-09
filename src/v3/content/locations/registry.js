@@ -1,13 +1,10 @@
 /* learnbay_v3 port: the source registry (one entry per live city page) is trimmed to the pages the v3 design
    needs, so no other page's JSON ships: the Bangalore AI page (also the base of the Bangalore and India FDE
-   pages) the Hyderabad AI page (the base of the Hyderabad FDE page, 7 Dec 2026) and the Pune AI page (the base of the
-   Pune FDE page, 8 Dec 2026). */
+   pages) and the Hyderabad AI page (the base of the Hyderabad FDE page, 7 Dec 2026). */
 import bangaloreAi from "./data/datascience__bangalore__artificial-intelligence-ai-course-training-bangalore.json";
 import hyderabadAi from "./data/datascience__hyderabad__artificial-intelligence-ai-course-training-hyderabad.json";
-import puneAi from "./data/datascience__pune__artificial-intelligence-ai-course-training-pune.json";
 
 export const locationIndex = [
     { area: "datascience", place: "bangalore", slug: "artificial-intelligence-ai-course-training-bangalore", load: () => bangaloreAi },
     { area: "datascience", place: "hyderabad", slug: "artificial-intelligence-ai-course-training-hyderabad", load: () => hyderabadAi },
-    { area: "datascience", place: "pune", slug: "artificial-intelligence-ai-course-training-pune", load: () => puneAi },
 ];

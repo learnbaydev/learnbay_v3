@@ -213,9 +213,9 @@ export const PACK = {
             visitDetail: "Live online classes, with in-person project sessions at the BTM Layout lab",
         },
         moreProjects: {
-            h3: "The Other FDE Briefs in the Program",
+            h3: "The Other 14 FDE Briefs in the Program",
             lead: "Each brief's client problem, build plan and acceptance target is written out in the ",
-            linkText: "full set of FDE project briefs",
+            linkText: "complete set of 20 FDE projects",
         },
     },
 };

@@ -50,19 +50,19 @@ export const LEARNBAY = (local, diffLocal) => ({
     ...local,
     format: "Live online, weekday evenings or weekends",
     cert: "IIT Patna + IBM GenAI + Microsoft Azure AI + AI Co-Lab project",
-    placement: "Dedicated placement cell, assured interviews via 350+ partners",
-    placementCalled: "Dedicated placement cell",
-    placementWhat: "Dedicated placement cell with assured job interviews through Learnbay's hiring network. Unlimited referrals across 350+ hiring partners, 5+ mock interviews (technical, system design and client simulation rounds), an ATS-ready resume from the AI Resume Lab, and Career Desk support for 3 years",
+    placement: "Placement assistance, 350+ partners",
+    placementCalled: "Placement assistance",
+    placementWhat: "Unlimited referrals across 350+ hiring partners, 5+ mock interviews (technical, system design and client simulation rounds), an ATS-ready resume from the AI Resume Lab, and Career Desk support for 3 years",
     grid: ["Yes, full module with RAG evaluation", "Yes, with MCP, ACP and A2A", "Yes, LoRA and QLoRA", "Yes, Kubernetes, LLMOps, AIOps", "Yes, full module with red-teaming and DR", "Yes, full module", "Yes, full module with a handover package"],
     rating: "4.7 Google (2,599), 4.5 Course Report (165), 4.69 SwitchUp (101)",
-    what: "Twelve modules over 4 terms and 12 months, with 400+ hours of live instructor-led classes, a Python bridge, an optional DSA track and a capstone with Demo Day. It opens with the FDE role and no-code GenAI use-case scoping, then software engineering (Git, SQL and NoSQL, FastAPI, auth and integration patterns), full-stack engineering with TypeScript, React, Next.js and a testing pyramid, LLM engineering with LoRA and QLoRA fine-tuning and Azure OpenAI, enterprise RAG with permissions and RAG evaluation, and agents with AutoGen, CrewAI, LangGraph, MCP, ACP and A2A, AWS Bedrock and voice. Then cloud, Kubernetes, Terraform, GitOps, LLMOps and AIOps, a full module on security, reliability, testing and disaster recovery, AI system design and enterprise architecture, and a full module on FDE client delivery: discovery and scoping, prototypes in days, delivery inside client environments and handover. Last, one of three specialisations: Software and SaaS, Data and Analytics, or Cloud and Enterprise.",
-    diff: `Every project is a client engagement with a named need, a deliverable and a toolset: 80+ guided projects across four terms, 8 of them capstone and client-scenario projects, with the capstone picked from 5 industries and 350+ project hours per learner. The client half of the job is graded, not described: in the Client Pilot project you run discovery with stakeholders, write the SOW and demo a prototype in 48 hours, then hand over runbooks and SLAs, and the capstone is scored at Demo Day on business outcome, engineering quality, security and reliability, client handling and the demo itself. Add AI Co-Lab work with AI startups, Bring Your Own Project, and a 3-year Flexi Pass. ${diffLocal}`,
-    keep: "It is built for working IT professionals with hands-on coding experience, and no prior AI or ML is needed. Engineers coming from Java, JavaScript, C# or Go get a 4-week Python bridge, and the 12 months run on weekday evenings or weekends alongside a full-time job, with a 3-year Flexi Pass.",
+    what: "Twelve modules over 4 terms and 12 months, with 400+ hours of live instructor-led classes, an optional Python bridge, an optional DSA track and a capstone with Demo Day. It opens with the FDE role and no-code GenAI use-case scoping, then software engineering (Git, SQL and NoSQL, FastAPI, auth and integration patterns), full-stack engineering with TypeScript, React, Next.js and a testing pyramid, LLM engineering with LoRA and QLoRA fine-tuning and Azure OpenAI, enterprise RAG with permissions and RAG evaluation, and agents with AutoGen, CrewAI, LangGraph, MCP, ACP and A2A, AWS Bedrock and voice. Then cloud, Kubernetes, Terraform, GitOps, LLMOps and AIOps, a full module on security, reliability, testing and disaster recovery, AI system design and enterprise architecture, and a full module on FDE client delivery: discovery and scoping, prototypes in days, delivery inside client environments and handover. Last, one of three specialisations: Software and SaaS, Data and Analytics, or Cloud and Enterprise.",
+    diff: `Every project is a client engagement with a named need, a deliverable and a toolset: 15 FDE projects across four terms and a capstone picked from 5 industries, 350+ project hours per learner. The client half of the job is graded, not described: in the Client Pilot project you run discovery with stakeholders, write the SOW and demo a prototype in 48 hours, then hand over runbooks and SLAs, and the capstone is scored at Demo Day on business outcome, engineering quality, security and reliability, client handling and the demo itself. Add AI Co-Lab work with AI startups, Bring Your Own Project, and a 3-year Flexi Pass. ${diffLocal}`,
+    keep: "It is built for working IT professionals with hands-on coding experience, and no prior AI or ML is needed. Engineers coming from Java, JavaScript, C# or Go get an optional 4-week Python bridge, and the 12 months run on weekday evenings or weekends alongside a full-time job, with a 3-year Flexi Pass.",
     spec: {
         best: "IT professionals with hands-on coding: software, backend, full-stack, cloud, data and platform engineers",
         duration: "12 months, 400+ live hours",
         fee: "INR 1,59,000 + 18% GST, no-cost EMI over 6, 9 or 12 months",
-        placement: "Dedicated placement cell, assured job interviews, unlimited referrals across 350+ hiring partners, 5+ mock interviews, 3 years of career support",
+        placement: "Unlimited referrals across 350+ hiring partners, 5+ mock interviews, 3 years of career support",
     },
 });
 
@@ -330,33 +330,6 @@ export function presenceTable(programs, localHead) {
     return { type: "table", head: ["Provider", localHead, "Format"], rows: programs.map((pr) => [pr.short, pr.presence, pr.format]), highlight: [0] };
 }
 
-export const NATIONAL = [
-    { key: "upgrad", name: "upGrad + IIIT Bangalore, Executive PG Programme in Forward Deployed AI Engineering", duration: "6 months, 120+ hours", fee: "INR 1,45,000 (taxes included)", format: "Online, with 1 mandatory day on the IIIT Bangalore campus", anchor: "2-upgrad-iiit-bangalore-executive-pg-programme-in-forward-deployed-ai-engineering" },
-    { key: "scaler", name: "Scaler, AI Forward Deployed Engineer Program", duration: "12 months, 197 live sessions", fee: "INR 3,99,000 (taxes not stated)", format: "Live online sessions, recordings kept", anchor: "3-scaler-ai-forward-deployed-engineer-program" },
-    { key: "ik", name: "Interview Kickstart, Forward Deployed AI Engineering Program", duration: "23 weeks, 10 to 12 hours a week", fee: "Not published", format: "Live online classes, recorded", anchor: "4-interview-kickstart-forward-deployed-ai-engineering-program" },
-    { key: "guvi", name: "HCL GUVI, Forward Deployed AI Agent Engineering Programme", duration: "About 70 live hours (months not stated)", fee: "INR 1,24,999, or INR 99,999 scholarship fee (taxes not stated)", format: "Live online, with one-to-one mentoring", anchor: "5-hcl-guvi-forward-deployed-ai-agent-engineering-programme" },
-    { key: "varsity", name: "Varsity + IIT Delhi CEP, Advanced Certificate in AI Forward Deployed Engineering", duration: "6 months, 145 hours (76 live)", fee: "INR 1,80,000 + GST (INR 2,12,400)", format: "Live online on weekends, optional 2-day immersion at IIT Delhi", anchor: "6-varsity-iit-delhi-cep-advanced-certificate-in-ai-forward-deployed-engineering" },
-    { key: "futurense-iitr", name: "Futurense + IIT Roorkee CEC, PG Certificate in Forward Deployed AI Engineering", duration: "3 months, about 85 hours", fee: "INR 49,999 + GST (about INR 59,000)", format: "Online, optional 2-day immersion at IIT Roorkee (about INR 10,000 extra)", anchor: "7-futurense-iit-roorkee-cec-pg-certificate-in-forward-deployed-ai-engineering" },
-    { key: "iitm-pravartak", name: "Futurense + IITM Pravartak, Advanced Executive Program in Forward Deployed AI Engineering", duration: "3 to 4 months, about 85 live hours", fee: "INR 49,999 + GST (INR 58,999)", format: "Live online on weekends", anchor: "8-futurense-iitm-pravartak-advanced-executive-program-in-forward-deployed-ai-engineering" },
-    { key: "aiiq", name: "AIIQ Labs, Forward Deployed Engineering", duration: "50 live hours over 12 to 16 weeks", fee: "INR 40,500 incl. GST offer (list INR 64,888)", format: "Trainer-led online", anchor: "9-aiiq-labs-forward-deployed-engineering" },
-    { key: "adasci", name: "ADaSci, Certified Forward Deployed Engineer (CFDE and CFDE Pro)", duration: "28 self-paced hours, or a 4-week live Pro track", fee: "INR 15,999 (US$164.99); Pro INR 34,999", format: "Self-paced, or a live Pro incubator", anchor: "10-adasci-certified-forward-deployed-engineer-cfde-and-cfde-pro" },
-];
-
-/** One H2 + intro + short table of the online programs not reviewed in this city blog, each row linking to its full review in the India blog. */
-export function nationalTable(city, exclude = []) {
-    const rows = NATIONAL.filter((n) => !exclude.includes(n.key));
-    return [
-        h2(`Online FDE Programs You Can Join from ${city}`, "Online programs"),
-        p(`These ${rows.length} programs are taught online for learners anywhere in India, so they are not reviewed again here. Each name links to its full review (syllabus, placement wording, fee and who it suits) in our ${a(INDIA_BLOG, "India-wide comparison of forward deployed engineer courses")}.`),
-        {
-            type: "table",
-            head: ["Program", "Duration", "Listed fee", "Format"],
-            rows: rows.map((n) => [a(`${INDIA_BLOG}#${n.anchor}`, n.name), n.duration, n.fee, n.format]),
-            caption: "Facts as listed on each official program page, read 4 Dec 2026. Full reviews are in the India comparison.",
-        },
-    ];
-}
-
 export const SALARY_TABLE = {
     type: "table",
     head: ["Source", "What it measures", "Figure"],
@@ -390,7 +363,7 @@ export function criteriaTable(programs, head, rows, date) {
     const next = Math.max(...out.slice(1).map((r) => r.slice(1).filter((c) => c === "Yes").length));
     return [
         h3(`How the ${programs.length} Programs Score on the ${n} Criteria`),
-        p(`Learnbay is the only program here that fully meets all ${n} criteria. No other program fully meets more than ${next}. Every cell is taken from the side-by-side, syllabus, placement and delivery tables in this article:`),
+        p(`Learnbay is the only program here that fully meets all ${n} criteria. No other program fully meets more than ${next}. Every cell is taken from the syllabus, placement, delivery and fee tables in this article:`),
         { type: "table", head: ["Program", ...head.slice(1)], rows: out, highlight: [0], caption: `Yes: fully met. Partly: some of it. No: none. Not stated: the official page does not say. Read from each official program page on ${date}.` },
     ];
 }
@@ -611,7 +584,6 @@ export const AUTHOR = {
     name: "Sonalisha Mohanty",
     url: "/blogs/author/sonalisha-mohanty",
     initials: "SM",
-    jobTitle: "Senior Content Writer",
     bio: "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
     photo: `${ASSET}/images/authors/sonalisha-mohanty.webp`,
 };
@@ -622,8 +594,7 @@ export const REVIEWER = {
     bio: "Worked in investment banking at Credit Suisse and Barclays, automating workflows, before moving into analytics, machine learning, NLP and generative AI.",
     initials: "RP",
     photo: `${ASSET}/images/authors/ravi-pradhan.webp`,
-    sameAs: ["https://www.linkedin.com/in/ravipradhan01/"],
-    url: "https://www.linkedin.com/in/ravipradhan01/",
+    sameAs: ["https://www.linkedin.com/in/ravipradhan01"],
 };
 
 export function buildFdeBlog(b) {

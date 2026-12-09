@@ -120,8 +120,6 @@ function projectsSection(sec, pack, base, programHref, seed) {
     };
 }
 
-const INDIA_FAQ_HREF = "/artificial-intelligence/forward-deployed-engineer-course-in-india#FAQ";
-
 export function applyFdePack(page, o) {
     const t = o.pack?.text;
     const labels = t?.guides.labels ?? {};
@@ -150,49 +148,37 @@ export function applyFdePack(page, o) {
         return s;
     });
     const extra = page.extra;
-    let groups = localFaq ? [...page.faq.groups.slice(0, 1), localFaq, ...page.faq.groups.slice(1)] : page.faq.groups;
-    if (o.cityFaq) {
-        const keep = new Set(o.cityFaq.keep);
-        const kept = page.faq.groups.flatMap((g) => g.items).filter((it) => keep.has(it.q));
-        // a renamed question must not drop out silently
-        if (kept.length !== keep.size) {
-            const have = new Set(kept.map((it) => it.q));
-            throw new Error(`cityFaq: not found on ${page.slug}: ${o.cityFaq.keep.filter((q) => !have.has(q)).join(" | ")}`);
-        }
-        groups = [{ id: "course", label: o.cityFaq.label, items: kept }, ...(localFaq ? [localFaq] : [])];
-    }
-    // the FAQ markup lists exactly the questions shown on the page
-    const faqEntities = groups.flatMap((g) => g.items).map((it) => ({ "@type": "Question", name: it.q, acceptedAnswer: { "@type": "Answer", text: it.a } }));
     return {
         ...page,
         hero: t ? { ...page.hero, highlights: [...t.hero.highlights] } : page.hero,
         fee: page.fee && t ? { ...page.fee, h2: t.fee.h2, sub: t.fee.sub, scholarship: { ...page.fee.scholarship, body: t.fee.scholarship } } : page.fee,
         sections,
-        faq: { ...page.faq, groups, ...(o.cityFaq ? { sub: o.cityFaq.sub } : {}) },
+        faq: localFaq ? { ...page.faq, groups: [...page.faq.groups.slice(0, 1), localFaq, ...page.faq.groups.slice(1)] } : page.faq,
         extra: extra
             ? {
                 ...extra,
-                ...(o.cityFaq
-                    ? {
-                        faqMore: {
-                            lead: "Questions that are the same in every city (eligibility, class timings, EMI, scholarship, certificates, projects and placement) are answered once on the ",
-                            label: "FDE course in India page",
-                            href: INDIA_FAQ_HREF,
-                        },
-                    }
-                    : {}),
                 ...(t && extra.heroFacts ? { heroFacts: extra.heroFacts.map((f, i) => ({ ...f, sub: t.hero.facts[i] ?? f.sub })) } : {}),
                 ...(t && extra.schedule
                     ? {
                         schedule: {
                             ...extra.schedule,
                             flexi: t.schedule.flexi,
-                            classroom: { ...extra.schedule.classroom, rows: extra.schedule.classroom.rows.map((r, i) => (i === 0 && (r.label === "Counselling visits" || r.label === "Hybrid batch" || r.label === "Optional classroom labs") ? { ...r, detail: t.schedule.visitDetail } : r)) },
+                            classroom: { ...extra.schedule.classroom, rows: extra.schedule.classroom.rows.map((r, i) => (i === 0 && (r.label === "Counselling visits" || r.label === "Hybrid batch") ? { ...r, detail: t.schedule.visitDetail } : r)) },
                         },
                     }
                     : {}),
                 ...(o.reviews ? { reviews: o.reviews } : {}),
-                jsonLd: (next) => extra.jsonLd(next).map((node) => node["@type"] === "FAQPage" ? { ...node, mainEntity: faqEntities } : node),
+                jsonLd: localFaq
+                    ? (next) => extra.jsonLd(next).map((node) => node["@type"] === "FAQPage"
+                        ? {
+                            ...node,
+                            mainEntity: [
+                                ...(node.mainEntity ?? []),
+                                ...localFaq.items.map((it) => ({ "@type": "Question", name: it.q, acceptedAnswer: { "@type": "Answer", text: it.a } })),
+                            ],
+                        }
+                        : node)
+                    : extra.jsonLd,
             }
             : extra,
     };

@@ -621,7 +621,7 @@ export const footer = {
             { city: "Kolkata", address: "Ambuja Neotia EcoCentre 15th Floor, EM-4,EM-Block, Sector 5 Kolkata 700091" },
             { city: "Hyderabad", address: "C9WH+W92, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana 500081" },
             { city: "Bangalore", address: "Learnbay, 2nd Floor, 6, Outer Ring Rd, Dollar Scheme Colony, 1st Phase, BTM 1st Stage, Bengaluru, Karnataka 560068" },
-            { city: "Chennai", address: "Apeejay Business Centre, 1st Floor, Apeejay House, 39/12 Haddows Road, Nungambakkam, Chennai, Tamil Nadu 600006" },
+            { city: "Chennai", address: "Apeejay Business Centre, Phone Booth, 1st Floor, Apeejay House, 39/12 Haddows Road, Nungambakkam, Chennai 600 006" },
         ],
     },
     copyright: "Copyright © 2015 - 2026 Learnbay by Learnvista Pvt. Ltd. All Rights Reserved.",

@@ -4,7 +4,7 @@
  * page; the voice here is outcome-first (result, then how), with the process language of GCC and shared-services
  * teams: SLA, audit trail, compliance, handover. Project scenarios are set in Hyderabad's market (GCCs in HITEC City,
  * Gachibowli and the Financial District; Genome Valley life sciences; BFSI and capital markets back offices). No real
- * company is named as a client. Classes are live online, with optional classroom labs at HITEC City (8 Dec 2026); the KPHB centre takes counselling visits.
+ * company is named as a client. Classes are live online only; the KPHB centre is for counselling visits.
  */
 export const PACK = {
     city: "Hyderabad",
@@ -82,7 +82,7 @@ export const PACK = {
         syllabusNote: "you will need 1+ year in an IT role and regular hands-on work in Python, Java or Node.js. An AI or ML background is optional; the GenAI layer is built up from the basics. For Java, JavaScript, C# and Go engineers, an optional Python bridge of 4 weeks closes that gap.",
         mentorsCaption: "Mentor bench from Walmart, PayPal, Paytm and Kyndryl",
         modes: {
-            h3: "Two Live Online Batches, With Optional Classroom Labs",
+            h3: "Two Live Online Batches, One Course",
             weekday: {
                 title: "Weekday evening batch",
                 when: "Monday to Thursday nights, 8:00 PM till 10:30 PM IST, once the workday ends",
@@ -94,8 +94,8 @@ export const PACK = {
                 points: ["Same mentors, same live format", "AI Co-Lab builds with AI startups", "BYOP: your own idea, reviewed by a mentor"],
             },
             visit: {
-                when: "Classes run live online; optional lab sessions at HITEC City, counselling at KPHB",
-                points: ["Project sessions face to face with mentors, if you want them", "Counselling visits at KPHB: call ahead to fix your slot"],
+                when: "Counselling only at KPHB; every class runs live online",
+                points: ["Go over syllabus, fee and EMI face to face", "Call ahead to fix your slot"],
             },
             shared: ["One syllabus, one mentor pool", "Identical projects and certificates", "3-year Flexi Pass on both"],
             gap: {
@@ -208,12 +208,12 @@ export const PACK = {
         },
         schedule: {
             flexi: "Lost a class to a release night? The 3-year Flexi Pass moves you into a later live batch.",
-            visitDetail: "Optional project sessions in person at the HITEC City lab; the classes themselves run live online",
+            visitDetail: "Counsellors meet you in person here; the classes themselves run live online",
         },
         moreProjects: {
-            h3: "The Other Briefs in the Program",
+            h3: "The Other 14 Briefs in the Program",
             lead: "Every brief, with its challenge, build and acceptance target, sits in the ",
-            linkText: "complete set of FDE projects",
+            linkText: "complete set of 20 FDE projects",
         },
     },
 };

@@ -253,12 +253,12 @@ export const PACK = {
         },
         schedule: {
             flexi: "Lost a week to work? Pick up from a later live batch; the Flexi Pass runs 3 years.",
-            visitDetail: "Meet a counsellor in Bengaluru, Hyderabad, Pune, Delhi NCR or Chennai; every class is online, with optional classroom labs in each city",
+            visitDetail: "Meet a counsellor in Bengaluru, Hyderabad, Pune, Delhi NCR or Chennai; every class is online",
         },
         moreProjects: {
-            h3: "Also in the Program: Further Client Briefs",
+            h3: "Also in the Program: 14 Further Briefs",
             lead: "To see each brief's client situation, what you build and the bar you must clear, open the ",
-            linkText: "full catalogue of FDE project briefs",
+            linkText: "full catalogue of 20 FDE project briefs",
         },
     },
 };

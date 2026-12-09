@@ -8,14 +8,11 @@ import { applyBlogCopy, BLOG_COPY_SLUG, BLOG_SLUG } from "./pilot/bangalore-ai-b
 import { FDE_BLOG_SLUG, fdeBangaloreBlog } from "./pilot/bangalore-fde-blog";
 import { fdeIndiaBlog } from "./pilot/fde-india-blog";
 import { fdeHyderabadBlog } from "./pilot/fde-hyderabad-blog";
-import { fdePuneBlog } from "./pilot/fde-pune-blog";
 
-/** the FDE blogs after Bangalore: India (redesigned at its live URL) and Hyderabad (7 Dec 2026 release), Pune (8 Dec) */
+/** the FDE blogs after Bangalore (7 Dec 2026 release): India (redesigned at its live URL) and Hyderabad */
 export const FDE_MORE_BLOG_SLUGS = [
     "best-forward-deployed-engineer-courses-in-india",
     "best-forward-deployed-engineer-courses-in-hyderabad",
-    // 8 Dec 2026 release: Pune
-    "best-forward-deployed-engineer-courses-in-pune",
 ];
 
 export { BLOG_COPY_SLUG, BLOG_SLUG, FDE_BLOG_SLUG };
@@ -25,7 +22,6 @@ const sources = {
     [FDE_BLOG_SLUG]: fdeBangaloreBlog,
     "best-forward-deployed-engineer-courses-in-india": fdeIndiaBlog,
     "best-forward-deployed-engineer-courses-in-hyderabad": fdeHyderabadBlog,
-    "best-forward-deployed-engineer-courses-in-pune": fdePuneBlog,
 };
 
 export const articleSlugs = Object.keys(sources);

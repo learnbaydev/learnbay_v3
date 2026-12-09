@@ -32,12 +32,6 @@ export const CityFooterData = [
             url: '/datascience/pune/artificial-intelligence-ai-course-training-pune',
           },
           {
-            // FDE release, 8 Dec 2026: footer link to the Pune FDE city page
-            id: 8,
-            name: 'Forward Deployed Engineer course in Pune',
-            url: '/artificial-intelligence/forward-deployed-engineer-course-in-pune',
-          },
-          {
             id: 6,
             name: 'Full stack software developer course in Pune',
             url: '/fullstack/pune/full-stack-software-developer-course-in-pune',

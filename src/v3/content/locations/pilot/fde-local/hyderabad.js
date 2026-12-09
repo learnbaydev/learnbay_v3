@@ -186,7 +186,7 @@ export const LOCAL = {
             r: [
                 "Learnbay's ",
                 k("FDE course for Hyderabad professionals"),
-                " is shaped around that checklist: 12 months of live online classes, client-facing projects from discovery to handover, and placement assistance across 350+ hiring partners, though no course can promise a job. Sessions stream live wherever you are, with optional classroom labs at HITEC City and counselling visits at our KPHB office. Read ",
+                " is shaped around that checklist: 12 months of live online classes, client-facing projects from discovery to handover, and placement assistance across 350+ hiring partners, though no course can promise a job. Sessions stream live wherever you are; our KPHB office hosts counselling visits. Read ",
                 link("what a forward deployed engineer actually does", "/blogs/what-is-a-forward-deployed-engineer"),
                 ", check ",
                 link("FDE pay benchmarks across India", "/blogs/forward-deployed-engineer-salary-in-india"),
@@ -228,16 +228,12 @@ export const LOCAL = {
             a: "Across eight Hyderabad listings read between September and December 2026, the repeat items were production Python, RAG pipelines with vector databases, agent orchestration through LangChain or LangGraph, evaluation and guardrails, and enterprise integration using APIs, SSO and the major clouds. Two listings named MCP servers. Learnbay's FDE syllabus teaches RAG, agents with MCP, deployment and security in dedicated modules.",
         },
         {
-            q: "Do Hyderabad employers post FDE roles under other job titles?",
-            a: "Some do. EY advertised a senior Forward Deployed Software Engineer role open in Hyderabad, Pune and Bengaluru (Vibehackers, posted around September 2026), the title Palantir has long used for the job. When you search, add forward deployed software engineer to forward deployed engineer and FDE, then judge each listing by its duties: client discovery, building on the client's own data and systems, deployment and handover.",
-        },
-        {
             q: "Will Hyderabad add more GCCs in 2027?",
             a: "Forecasts point that way. A FICCI-Anarock report expects 50-70 more GCCs in Hyderabad within a year, across technology, engineering, BFSI, life sciences and analytics (People Matters, September 2026). In August 2026, Telangana's IT minister said the state had welcomed nearly 150 GCCs in 20 months. More centres tend to mean more teams that need AI moved from pilot into daily use.",
         },
         {
             q: "Can I join FDE training from Warangal or elsewhere in Telangana?",
-            a: "Yes. Learnbay's FDE course is taught live online, so learners in Warangal, Karimnagar or Nizamabad sit in the same classes as those in Gachibowli, and the HITEC City lab and KPHB centre matter only if you want optional face-to-face lab sessions or a counselling visit. Telangana's GCC policy aims to extend growth toward these cities (Deccan Chronicle, July 2026), though every FDE listing we read was based in Hyderabad.",
+            a: "Yes. Learnbay's FDE course is taught live online, so learners in Warangal, Karimnagar or Nizamabad sit in the same classes as those in Gachibowli, and the KPHB centre matters only if you want a counselling visit. Telangana's GCC policy aims to extend growth toward these cities (Deccan Chronicle, July 2026), though every FDE listing we read was based in Hyderabad.",
         },
     ],
     sources: [

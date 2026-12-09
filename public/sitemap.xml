@@ -797,11 +797,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.80</priority>
 	</url>
-	<url>
-		<loc>https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-pune</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 
 	<url>
 		<loc>https://www.learnbay.co/cloud-and-devops/bangalore/online-cloud-computing-course-bangalore</loc>
@@ -845,11 +840,6 @@
 	</url>
 	<url>
 		<loc>https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-hyderabad</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.90</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-pune</loc>
 		<changefreq>daily</changefreq>
 		<priority>0.90</priority>
 	</url>

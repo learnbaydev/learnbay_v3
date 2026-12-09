@@ -3,7 +3,6 @@ import { ArrowRight, ArrowUpRight, CalendarCheck, Check, CircleCheck, CircleX, D
 import { CounsellingButton } from "@/v3/components/site/counselling-provider";
 import { CtaCounsel, Dot } from "@/v3/components/v9/cta";
 import { LiteYouTube } from "./lite-youtube";
-import { ScatterChart } from "@/v3/components/article/scatter-chart";
 import { DemoDialogButton } from "./lead/skill-gap-cta";
 import { SkillGapMeter } from "@/v3/components/location/skill-gap-meter";
 import { AI_ROI_FORM, COMPARE_FORM, DEMO_FORM, EMI_FORM, SKILL_GAP_FORM } from "@/v3/content/articles/pilot/blog-forms";
@@ -156,8 +155,8 @@ function BlockView({ b, ctx, first }) {
             </div>))}
         </div>);
         case "bars":
-            return (<div className="ar-bars" data-mixed={b.items.some((r) => r.hl) || undefined}>
-          {b.items.map((r, i) => (<div key={i} data-hl={r.hl || undefined}>
+            return (<div className="ar-bars">
+          {b.items.map((r, i) => (<div key={i}>
               <p>
                 <span>{r.label}</span>
                 <b>{r.value}</b>
@@ -167,8 +166,6 @@ function BlockView({ b, ctx, first }) {
               </div>
             </div>))}
         </div>);
-        case "scatter":
-            return <ScatterChart b={b}/>;
         case "glossary":
             return (<dl className="ar-gloss">
           {b.items.map((g, i) => (<div key={i}>
