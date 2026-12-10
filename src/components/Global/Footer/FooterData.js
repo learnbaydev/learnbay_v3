@@ -317,6 +317,12 @@ export const CityFooterData = [
             url: '/datascience/delhi/artificial-intelligence-ai-course-training-delhi',
           },
           {
+            // FDE release, 10 Dec 2026: footer link to the Delhi FDE city page
+            id: 8,
+            name: 'Forward Deployed Engineer course in Delhi',
+            url: '/artificial-intelligence/forward-deployed-engineer-course-in-delhi',
+          },
+          {
             id: 6,
             name: 'Full stack software developer course in Delhi',
             url: '/fullstack/delhi/full-stack-software-developer-course-in-delhi',
