@@ -44,6 +44,9 @@ const V3_PAGES = new Set([
   // FDE release, 10 Dec 2026 (scheduled 9 Dec): Delhi FDE city page and blog
   "/artificial-intelligence/forward-deployed-engineer-course-in-delhi",
   "/blogs/best-forward-deployed-engineer-courses-in-delhi",
+  // FDE release, 11 Dec 2026 (scheduled 10 Dec): Chennai FDE city page and blog
+  "/artificial-intelligence/forward-deployed-engineer-course-in-chennai",
+  "/blogs/best-forward-deployed-engineer-courses-in-chennai",
 ]);
 const isV3Page = (asPath = "") => V3_PAGES.has(asPath.split(/[?#]/)[0]);
 

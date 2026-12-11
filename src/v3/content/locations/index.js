@@ -7,6 +7,7 @@ import { applyFdeIndia } from "./pilot/fde-india";
 import { applyFdeHyderabad } from "./pilot/fde-hyderabad";
 import { applyFdePune } from "./pilot/fde-pune";
 import { applyFdeDelhi } from "./pilot/fde-delhi";
+import { applyFdeChennai } from "./pilot/fde-chennai";
 
 /**
  * The Bangalore AI city page is final (client, 3 Dec 2026): one version, pilot/bangalore-ai.ts. The V2
@@ -34,6 +35,7 @@ const FDE_CITIES = {
     // ---- release 2026-12-09: Delhi ----
     delhi: { base: "artificial-intelligence-ai-course-training-delhi", apply: applyFdeDelhi },
     // ---- release 2026-12-10: Chennai ----
+    chennai: { base: "artificial-intelligence-ai-course-training-chennai", apply: applyFdeChennai },
     // ---- end of release slots ----
 };
 

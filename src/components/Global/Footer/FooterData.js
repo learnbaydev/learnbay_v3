@@ -115,6 +115,12 @@ export const CityFooterData = [
             url: '/datascience/chennai/artificial-intelligence-ai-course-training-chennai',
           },
           {
+            // FDE release, 11 Dec 2026: footer link to the Chennai FDE city page
+            id: 8,
+            name: 'Forward Deployed Engineer course in Chennai',
+            url: '/artificial-intelligence/forward-deployed-engineer-course-in-chennai',
+          },
+          {
             id: 6,
             name: 'Full stack software developer course in Chennai',
             url: '/fullstack/chennai/full-stack-software-developer-course-in-chennai',
