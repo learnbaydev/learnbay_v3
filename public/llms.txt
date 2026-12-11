@@ -2,7 +2,7 @@
 Learnbay is an ed-tech platform for working professionals eager to upskill and grow in the era ruled by data science, analytics, AI, GenAI, Agentic AI, and cloud & DevOps. A project-based learning platform to advance careers through IBM, Microsoft, and IIT-backed certifications and placement assistance.
  
 ## Detailed Information
-Topics Covered: Data Science, Artificial Intelligence, Generative AI, Agentic AI, Cloud Computing & DevOps, Data Analytics & Business Analytics
+Topics Covered: Data Science, Artificial Intelligence, Generative AI, Agentic AI, Forward Deployed Engineering, Cloud Computing & DevOps, Data Analytics & Business Analytics
 Target Audience: Tech and non-technical working professionals, business managers, leaders, freshers, career switchers, and learners eager to take their first career leap.
 Learning Mode: 100% live instructor-led session, hybrid classes, live projects
 Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
@@ -34,6 +34,10 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 ### For Non-tech Professionals
 [Applied AI Practitioner Program](https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program): Designed for non-programmers to gain hands-on applied AI skills without deep coding | IIT Patna certification.
  
+## Forward Deployed Engineer (FDE) Programs
+[Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): FDE program for working professionals to learn GenAI, RAG, agentic AI, LLMOps, and client solution engineering, with 80+ live projects and electives in Software & SaaS, Data & Analytics, and Cloud & Enterprise
+[Forward Deployed Engineer Course in India](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india): 12-month live online FDE course for IT professionals across India, with 400+ live hours, IIT Patna, IBM, and Microsoft certifications, and placement assistance
+ 
 ## Data Science and Generative AI Programs
 [Master's in Data Science and AI](https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs): Woolf University degree & IBM-certified program to step into high-value careers globally as data scientists
 [Advanced Data Science and GenAI Master Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program): A 13-month program for professionals to learn advanced data science, GenAI, Agentic AI, DSA, and big data with projects | IBM certified
@@ -64,8 +68,13 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 [AI Course in Delhi](https://www.learnbay.co/datascience/delhi/artificial-intelligence-ai-course-training-delhi)
 [AI Course in Mumbai](https://www.learnbay.co/datascience/mumbai/artificial-intelligence-ai-course-training-mumbai)
 [AI Course in Chennai](https://www.learnbay.co/datascience/chennai/artificial-intelligence-ai-course-training-chennai)
-[Cloud Computing Course in Pune](https://www.learnbay.co/cloud&devops/pune/online-cloud-computing-course-pune)
-[Cloud Computing Course in Bangalore](https://www.learnbay.co/cloud&devops/bangalore/online-cloud-computing-course-bangalore)
+[Cloud Computing Course in Pune](https://www.learnbay.co/cloud-and-devops/pune/online-cloud-computing-course-pune)
+[Cloud Computing Course in Bangalore](https://www.learnbay.co/cloud-and-devops/bangalore/online-cloud-computing-course-bangalore)
+[Forward Deployed Engineer Course in Bangalore](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-bangalore)
+[Forward Deployed Engineer Course in Pune](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-pune)
+[Forward Deployed Engineer Course in Hyderabad](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad)
+[Forward Deployed Engineer Course in Delhi NCR](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-delhi)
+[Forward Deployed Engineer Course in Chennai](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-chennai)
  
 ## Domain Specializations
 Learnbay’s programs cover trending domains, including BFSI, healthcare, manufacturing, retail & e-commerce, technology & consulting, and marketing.
@@ -95,6 +104,10 @@ For learners in full-time employment, just getting started, or seeking to change
 - GenAI & Agentic AI for Cloud & DevOps — Duration: 5 Months
 - GenAI & Agentic AI Program for Managers & Leaders — Duration: 5 Months
 - Applied AI Practitioner Program — Duration: 4 Months
+
+
+### Forward Deployed Engineer Programs
+- Forward Deployed Engineer (FDE) Course (India, Bangalore, Pune, Hyderabad, Delhi NCR, Chennai) — Duration: 12 Months (400+ hours of live classes)
 
 
 ### Data Science & Analytics Programs
@@ -152,6 +165,7 @@ Learners could look for positions in the following areas:
 - Artificial Intelligence (AI) Engineer
 - Generative AI Engineer (Engineer specializing in the use of Machine Learning and Generative Artificial Intelligence)
 - (LLM) Engineer
+- Forward Deployed Engineer (FDE)
 - Attending to the (AI) Main-Stream engineers
 - Algorithms Development/Used In Research (Algorithms) developers
 - Specialized Consultants
@@ -208,6 +222,59 @@ Research each program individually to understand its curriculum, mentorship opti
  
 ## Blogs
 [Learnbay Blog](https://blog.learnbay.co/): Articles on AI, GenAI, Agentic AI, Data Science, and Cloud technologies 
+[Learnbay Blogs Hub](https://www.learnbay.co/blogs): AI career guides, course comparisons, reports, and roadmaps for working professionals
+
+### Course Guides & Comparisons: AI, GenAI & Agentic AI
+[Best AI Courses in India Compared](https://www.learnbay.co/blogs/best-ai-courses-in-india-compared): Compares 9 AI courses in India by fees, curriculum, certification, projects, placement support, and career fit
+[Best AI Courses in Bangalore with Placement](https://www.learnbay.co/blogs/best-ai-courses-in-bangalore-with-placement-assistance): Compares 10 AI courses in Bangalore on GenAI and agentic AI depth, fees, placement support, and classrooms
+[Best AI Courses in Pune](https://www.learnbay.co/blogs/best-ai-courses-in-pune): Compares 10 AI courses in Pune on syllabus depth, fees, placement support, classroom access, and learner reviews
+[Best AI Courses in Delhi NCR](https://www.learnbay.co/blogs/best-ai-courses-in-delhi): Compares 10 AI courses in Delhi NCR on syllabus depth, fees, placement support, classroom access, and learner reviews
+[How to Choose an AI Course in India](https://www.learnbay.co/blogs/how-to-choose-best-ai-course-in-india-with-placement): A 5-learning-model framework for picking an AI course based on live training, projects, mentorship, and career goals
+[Best Generative AI & Agentic AI Courses](https://www.learnbay.co/blogs/best-generative-ai-agentic-ai-courses): Reviews of GenAI and Agentic AI courses covering curriculum and fee structure for working professionals
+[Top Courses in AI, Cybersecurity, Data Science & ML](https://www.learnbay.co/blogs/top-courses-in-ai-cybersecurity-data-science-ml): An overview of top AI, ML, data science, and cybersecurity courses to build practical, job-ready skills
+
+### Course Guides & Comparisons: Forward Deployed Engineer
+[Best Forward Deployed Engineer Courses in India](https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-india): Compares 10 FDE courses in India on fees, placement support, client projects, and syllabus
+[Best Forward Deployed Engineer Courses in Bangalore](https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-bangalore): Compares 8 FDE courses in Bangalore on syllabus, client projects, fees, placement, and classroom access
+[Best Forward Deployed Engineer Courses in Hyderabad](https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-hyderabad): Ranks 12 FDE courses in Hyderabad by syllabus, client projects, fees, placement, and local campus access
+[Best Forward Deployed Engineer Courses in Pune](https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-pune): Ranks 5 FDE courses in Pune on client projects, syllabus, placement, fees, and Pune access
+[Best Forward Deployed Engineer Courses in Delhi](https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-delhi): Ranks 8 FDE courses in Delhi NCR on client projects, syllabus depth, fees, placement support, and campus access
+[Best Forward Deployed Engineer Courses in Chennai](https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-chennai): Ranks 5 FDE courses in Chennai on client projects, syllabus depth, fees, placement support, and campus access
+
+### Course Guides & Comparisons: Data Science & Data Analytics
+[Best Data Science Course in India](https://www.learnbay.co/blogs/best-data-science-course-in-india): Ranks 10 data science programs in India on syllabus, live projects, credentials, and job support
+[Best Data Science Course in Pune](https://www.learnbay.co/blogs/best-data-science-course-in-pune): Compares 10 data science programs in Pune on syllabus, projects, Pune classrooms, and job support
+[Best Data Science Course in Hyderabad](https://www.learnbay.co/blogs/best-data-science-course-in-hyderabad): Compares 10 data science programs in Hyderabad on syllabus, projects, HITEC City classrooms, and GCC hiring support
+[Best Data Analytics Course in India](https://www.learnbay.co/blogs/best-data-analytics-course-in-india): Ranks 10 data and business analytics programs in India on SQL, Power BI, GenAI, and job support
+[Best Data Analytics Course in Bangalore](https://www.learnbay.co/blogs/best-data-analytics-course-in-bangalore): Compares 10 data analytics programs in Bangalore on SQL, Power BI, AI skills, A/B testing, and GCC and startup hiring
+[Best Data Analyst Course in Pune](https://www.learnbay.co/blogs/best-data-analyst-course-in-pune): Compares 10 data analyst programs in Pune on Excel, SQL, Power BI, AI automation, and BFSI and supply chain projects
+[Data Analyst Course Fee Guide](https://www.learnbay.co/blogs/data-analyst-course-fee-guide): Explains data analyst course fees, certifications, EMI options, and factors that affect program pricing
+[How to Choose the Right Data Science Program](https://www.learnbay.co/blogs/how-to-choose-the-right-data-science-program-for-your-career-goals): How to evaluate goals, skills, and learning modes when choosing a data science program
+
+### Careers, Hiring & Job Market
+[AI Hiring Trends: 6 High-Value AI Jobs in India](https://www.learnbay.co/blogs/ai-jobs-in-india): AI hiring trends in India covering 6 high-value AI roles, career paths, skills, and salaries
+[Impact of AI on India's Job Market](https://www.learnbay.co/blogs/impact-of-ai-on-indias-job-market): AI's impact on hiring, layoffs, in-demand skills, and career opportunities across Indian industries
+[Will AI Replace Data Scientists?](https://www.learnbay.co/blogs/will-ai-replace-data-scientists): Facts and myths about AI agents and the future of data science jobs
+[Accelerate Data Science Careers in the Agentic AI Age](https://www.learnbay.co/blogs/accelerate-data-science-careers-in-agentic-ai): How agentic AI is changing data science careers and the skills needed to stay relevant
+[Tech Layoffs Survival Skills](https://www.learnbay.co/blogs/master-tech-layoffs-survival-skills): 4 future-proof skills that help professionals stay resilient through tech layoffs and automation
+[Tech & Non-Tech Careers in Bangalore](https://www.learnbay.co/blogs/tech-non-tech-careers-bangalore-guide): Trending tech and non-tech careers in Bangalore, with job demand, skill gaps, and opportunities
+[Best Domains for Data Science and AI](https://www.learnbay.co/blogs/best-domains-for-data-science-and-ai): 8 high-demand industries for data science and AI careers, with salary ranges, use cases, and top recruiters
+[Top Indian Women in AI](https://www.learnbay.co/blogs/top-indian-women-in-ai-global-impact): Profiles of 9 Indian women leading AI research, governance, healthcare, and enterprise AI
+
+### GenAI & Agentic AI
+[Agentic AI: Frameworks, Use Cases & Ethics](https://www.learnbay.co/blogs/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics): A guide to agentic AI frameworks, real-world use cases, and ethical challenges
+[What Is Generative AI? Complete Guide](https://www.learnbay.co/blogs/generative-ai-complete-guide): Explains generative AI, deepfakes, and synthetic data, with their benefits, risks, and business impact
+[Agentic AI Projects That Get You Hired](https://www.learnbay.co/blogs/agentic-ai-projects-that-get-you-hired): How to build an agentic AI portfolio with real-world projects and case studies that stand out to recruiters
+[Top AI Trends](https://www.learnbay.co/blogs/top-ai-trends): The latest AI trends, from generative and agentic AI to NLP, and how they are changing industries
+
+### Skills & Roadmaps
+[Generative AI Learning Path](https://www.learnbay.co/blogs/step-by-step-generative-ai-learning-path): A step-by-step GenAI learning path with skills, tools, and projects for freshers and professionals
+[Top Generative AI Skills to Get Hired](https://www.learnbay.co/blogs/top-generative-ai-skills-to-get-hired): Job-ready GenAI skills including LLMs, prompt engineering, RAG, and AI agents
+[Top Generative AI Skills for GenAI Practitioners](https://www.learnbay.co/blogs/top-generative-ai-skills-for-genai-practitioners): A technical guide to prompt engineering, LLMs, fine-tuning, and RAG for tech professionals
+[Data Science Roadmap: Beginner to Specialist](https://www.learnbay.co/blogs/data-science-roadmap-beginner-to-specialist): A step-by-step roadmap covering Python, SQL, ML, GenAI, MLOps, and cloud with real projects
+[8 Most Demanded Data Science Tools](https://www.learnbay.co/blogs/8-most-demanded-data-science-tools): The top 8 data science tools, including Spark, TensorFlow, and Tableau, and how they help careers
+[Latest Data Science Trends](https://www.learnbay.co/blogs/latest-data-science-trends): Data science trends including GenAI, explainable AI, and quantum computing
+
 ## Legal & Policies
 [Terms and Conditions](https://www.learnbay.co/terms-conditions): Regulations for visitors to adhere to before connecting with Learnbay or enrolling in a course
 [Refund/Cancellation Policy](https://www.learnbay.co/refund-cancellation-policy): A refund or course cancellation rule for learners
@@ -233,4 +300,3 @@ WhatsApp: https://wa.me/916366841343
 [Instagram](https://instagram.com/learnbayofficial)
 [Pinterest](https://www.pinterest.com/learnbayofficial/) 
 [Android App](https://play.google.com/store/apps/details?id=co.groot.uavnc)
-

@@ -25,6 +25,31 @@ const NO_BOTTOM_BAR = ["/submit-info"];
 const hasBottomBar = (pathname) =>
   !NO_BOTTOM_BAR.includes(pathname) && !/thank-you/i.test(pathname);
 
+// Pages built with the v3 design (src/v3) bring their own floating WhatsApp
+// button, mobile sticky bar and counselling popup, so the site-wide ones
+// are skipped there (matched on the real URL: the blog is /blogs/[slug]).
+const V3_PAGES = new Set([
+  "/datascience/bangalore/artificial-intelligence-ai-course-training-bangalore",
+  "/blogs/best-ai-courses-in-bangalore-with-placement-assistance",
+  "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore",
+  "/blogs/best-forward-deployed-engineer-courses-in-bangalore",
+  // FDE release, 7 Dec 2026: India and Hyderabad FDE city pages and blogs
+  "/artificial-intelligence/forward-deployed-engineer-course-in-india",
+  "/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad",
+  "/blogs/best-forward-deployed-engineer-courses-in-india",
+  "/blogs/best-forward-deployed-engineer-courses-in-hyderabad",
+  // FDE release, 8 Dec 2026: Pune FDE city page and blog
+  "/artificial-intelligence/forward-deployed-engineer-course-in-pune",
+  "/blogs/best-forward-deployed-engineer-courses-in-pune",
+  // FDE release, 10 Dec 2026 (scheduled 9 Dec): Delhi FDE city page and blog
+  "/artificial-intelligence/forward-deployed-engineer-course-in-delhi",
+  "/blogs/best-forward-deployed-engineer-courses-in-delhi",
+  // FDE release, 11 Dec 2026 (scheduled 10 Dec): Chennai FDE city page and blog
+  "/artificial-intelligence/forward-deployed-engineer-course-in-chennai",
+  "/blogs/best-forward-deployed-engineer-courses-in-chennai",
+]);
+const isV3Page = (asPath = "") => V3_PAGES.has(asPath.split(/[?#]/)[0]);
+
 const georama = Poppins({
   weight: ["300", "400", "500", "600", "700", "800"],
   style: ["normal", "italic"],
@@ -82,6 +107,7 @@ const ComponentWithPopup = ({ Component, pageProps }) => {
     // Blog posts run their own scroll-triggered popup (BlogAutoPopup), which
     // shares the same `hasSeenPopup` session flag. Excluded here so a reader
     // never gets both.
+    if (isV3Page(router.asPath)) return;
     if (router.pathname !== "/organic/generic" && router.pathname !== "/submit-info" && router.pathname !== "/fullstack/dsa-system-design" && router.pathname !== "/blogs/[slug]") {
       const timer = setTimeout(() => {
         triggerPopup("");
@@ -102,10 +128,10 @@ const ComponentWithPopup = ({ Component, pageProps }) => {
     {dsaPopup.show && <DSAPopupWrapper message={dsaPopup.message} onClose={closeDsaPopup} />}
       {popup.show && <Popup message={popup.message} onClose={closePopup} />}
       <Component {...pageProps} />
-      {hasBottomBar(router.pathname) && (
+      {hasBottomBar(router.pathname) && !isV3Page(router.asPath) && (
         <GlobalBottomBar dataScienceCounselling className="globalBottomBar" />
       )}
-      <WhatsappFloat />
+      {!isV3Page(router.asPath) && <WhatsappFloat />}
     </>
   );
 };

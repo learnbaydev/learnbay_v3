@@ -11,6 +11,7 @@ import BlogAutoPopup from '@/components/Blog/BlogAutoPopup';
 // block library, and vice versa.
 const BlogV1 = dynamic(() => import('@/components/Blog/v1/BlogV1'));
 const BlogV2 = dynamic(() => import('@/components/Blog/v2/BlogV2'));
+const BlogV3 = dynamic(() => import('@/components/Blog/v3/BlogV3'));
 
 const normalizeDate = (dateStr) => {
   if (!dateStr) return null;
@@ -26,6 +27,10 @@ const Blog = ({ postData, nextPost }) => {
 
   if (router.isFallback) return <div>Loading...</div>;
   if (!postData) return <div>404 - Blog Post Not Found</div>;
+
+  // v3 owns its whole page: head, JSON-LD, reading progress and lead popups
+  // come from the ported design (src/v3), so none of the shared v1/v2 chrome.
+  if (postData.layout === 'v3') return <BlogV3 post={postData} />;
 
   const canonicalURL = `https://www.learnbay.co${router.asPath}`;
 
