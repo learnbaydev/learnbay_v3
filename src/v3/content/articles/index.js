@@ -1,30 +1,82 @@
 /**
- * learnbay_v3 port of the source's article loader: only the Bangalore AI, Bangalore FDE, India FDE and Hyderabad FDE blogs are served
- * from the v3 design (layout: v3 in src/blog/<slug>.md), so only their data is bundled. Synchronous: the page reads it
- * during render.
+ * learnbay_v3 port of the source's article loader. Server-side only: pages/blogs/[slug].js composes the article in
+ * getStaticProps and passes it as a prop, so this module (every v3 blog's data) never ships to the browser. Code that
+ * runs in the browser imports the slug list from ./slugs.js instead.
  */
 import bangaloreAi from "./data/best-ai-courses-in-bangalore-with-placement-assistance.json";
-import { applyBlogCopy, BLOG_COPY_SLUG, BLOG_SLUG } from "./pilot/bangalore-ai-blog-copy";
-import { FDE_BLOG_SLUG, fdeBangaloreBlog } from "./pilot/bangalore-fde-blog";
+import { unshipped } from "@/v3/content/locations/course-city/unshipped";
+import { applyBlogCopy } from "./pilot/bangalore-ai-blog-copy";
+import { fdeBangaloreBlog } from "./pilot/bangalore-fde-blog";
 import { fdeIndiaBlog } from "./pilot/fde-india-blog";
 import { fdeHyderabadBlog } from "./pilot/fde-hyderabad-blog";
 import { fdePuneBlog } from "./pilot/fde-pune-blog";
 import { fdeDelhiBlog } from "./pilot/fde-delhi-blog";
 import { fdeChennaiBlog } from "./pilot/fde-chennai-blog";
+import { upgradeComparisonBlog } from "./pilot/comparison-blog-kit";
+import { BLOG_SLUG, FDE_BLOG_SLUG, isArticleSlug } from "./slugs";
+// release 2026-12-11 (sets blogs-ai, blogs-ds, blogs-da, blogs-genai): the live blogs' data, comparison configs, retargets
+import j_eight_most_demanded_data_science_tools from "./data/8-most-demanded-data-science-tools.json";
+import j_accelerate_data_science_careers_in_agentic_ai from "./data/accelerate-data-science-careers-in-agentic-ai.json";
+import j_agentic_ai_projects_that_get_you_hired from "./data/agentic-ai-projects-that-get-you-hired.json";
+import j_agentic_ai_ultimate_guide_to_frameworks_use_cases_and_ethics from "./data/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics.json";
+import j_ai_jobs_in_india from "./data/ai-jobs-in-india.json";
+import j_best_ai_courses_in_delhi from "./data/best-ai-courses-in-delhi.json";
+import j_best_ai_courses_in_india_compared from "./data/best-ai-courses-in-india-compared.json";
+import j_best_ai_courses_in_pune from "./data/best-ai-courses-in-pune.json";
+import j_best_data_analyst_course_in_pune from "./data/best-data-analyst-course-in-pune.json";
+import j_best_data_analytics_course_in_bangalore from "./data/best-data-analytics-course-in-bangalore.json";
+import j_best_data_analytics_course_in_india from "./data/best-data-analytics-course-in-india.json";
+import j_best_data_science_course_in_hyderabad from "./data/best-data-science-course-in-hyderabad.json";
+import j_best_data_science_course_in_india from "./data/best-data-science-course-in-india.json";
+import j_best_data_science_course_in_pune from "./data/best-data-science-course-in-pune.json";
+import j_best_domains_for_data_science_and_ai from "./data/best-domains-for-data-science-and-ai.json";
+import j_best_generative_ai_agentic_ai_courses from "./data/best-generative-ai-agentic-ai-courses.json";
+import j_data_science_roadmap_beginner_to_specialist from "./data/data-science-roadmap-beginner-to-specialist.json";
+import j_generative_ai_complete_guide from "./data/generative-ai-complete-guide.json";
+import j_how_to_choose_best_ai_course_in_india_with_placement from "./data/how-to-choose-best-ai-course-in-india-with-placement.json";
+import j_how_to_choose_the_right_data_science_program_for_your_career_goals from "./data/how-to-choose-the-right-data-science-program-for-your-career-goals.json";
+import j_impact_of_ai_on_indias_job_market from "./data/impact-of-ai-on-indias-job-market.json";
+import j_latest_data_science_trends from "./data/latest-data-science-trends.json";
+import j_step_by_step_generative_ai_learning_path from "./data/step-by-step-generative-ai-learning-path.json";
+import j_top_ai_trends from "./data/top-ai-trends.json";
+import j_top_courses_in_ai_cybersecurity_data_science_ml from "./data/top-courses-in-ai-cybersecurity-data-science-ml.json";
+import j_top_generative_ai_skills_to_get_hired from "./data/top-generative-ai-skills-to-get-hired.json";
+import j_top_indian_women_in_ai_global_impact from "./data/top-indian-women-in-ai-global-impact.json";
+import j_will_ai_replace_data_scientists from "./data/will-ai-replace-data-scientists.json";
+import { COMPARE_AI_DELHI } from "./pilot/compare-ai-delhi";
+import { COMPARE_AI_PUNE } from "./pilot/compare-ai-pune";
+import { COMPARE_AI_INDIA } from "./pilot/compare-ai-india";
+import { COMPARE_DS_PUNE } from "./pilot/compare-ds-pune";
+import { COMPARE_DS_HYDERABAD } from "./pilot/compare-ds-hyderabad";
+import { COMPARE_DS_INDIA } from "./pilot/compare-ds-india";
+import { COMPARE_DA_PUNE } from "./pilot/compare-da-pune";
+import { COMPARE_DA_BANGALORE } from "./pilot/compare-da-bangalore";
+import { COMPARE_DA_INDIA } from "./pilot/compare-da-india";
+import { COMPARE_AI_GENAI } from "./pilot/compare-ai-genai";
+import { retarget as retarget_0 } from "./pilot/retargets/how-to-choose-best-ai-course-in-india-with-placement";
+import { retarget as retarget_1 } from "./pilot/retargets/top-courses-in-ai-cybersecurity-data-science-ml";
+import { retarget as retarget_2 } from "./pilot/retargets/best-ai-courses-in-delhi";
+import { retarget as retarget_3 } from "./pilot/retargets/ai-jobs-in-india";
+import { retarget as retarget_4 } from "./pilot/retargets/top-ai-trends";
+import { retarget as retarget_5 } from "./pilot/retargets/impact-of-ai-on-indias-job-market";
+import { retarget as retarget_6 } from "./pilot/retargets/top-indian-women-in-ai-global-impact";
+import { retarget as retarget_7 } from "./pilot/retargets/how-to-choose-the-right-data-science-program-for-your-career-goals";
+import { retarget as retarget_8 } from "./pilot/retargets/accelerate-data-science-careers-in-agentic-ai";
+import { retarget as retarget_9 } from "./pilot/retargets/best-data-science-course-in-pune";
+import { retarget as retarget_10 } from "./pilot/retargets/best-data-science-course-in-hyderabad";
+import { retarget as retarget_11 } from "./pilot/retargets/data-science-roadmap-beginner-to-specialist";
+import { retarget as retarget_12 } from "./pilot/retargets/8-most-demanded-data-science-tools";
+import { retarget as retarget_13 } from "./pilot/retargets/latest-data-science-trends";
+import { retarget as retarget_14 } from "./pilot/retargets/best-domains-for-data-science-and-ai";
+import { retarget as retarget_15 } from "./pilot/retargets/will-ai-replace-data-scientists";
+import { retarget as retarget_16 } from "./pilot/retargets/generative-ai-complete-guide";
+import { retarget as retarget_17 } from "./pilot/retargets/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics";
+import { retarget as retarget_18 } from "./pilot/retargets/top-generative-ai-skills-to-get-hired";
+import { retarget as retarget_19 } from "./pilot/retargets/best-generative-ai-agentic-ai-courses";
+import { retarget as retarget_20 } from "./pilot/retargets/step-by-step-generative-ai-learning-path";
+import { retarget as retarget_21 } from "./pilot/retargets/agentic-ai-projects-that-get-you-hired";
 
-/** the FDE blogs after Bangalore: India (redesigned at its live URL) and Hyderabad (7 Dec 2026 release), Pune (8 Dec), Delhi (10 Dec), Chennai (11 Dec) */
-export const FDE_MORE_BLOG_SLUGS = [
-    "best-forward-deployed-engineer-courses-in-india",
-    "best-forward-deployed-engineer-courses-in-hyderabad",
-    // 8 Dec 2026 release: Pune
-    "best-forward-deployed-engineer-courses-in-pune",
-    // 10 Dec 2026 release: Delhi (scheduled 9 Dec)
-    "best-forward-deployed-engineer-courses-in-delhi",
-    // 11 Dec 2026 release: Chennai (scheduled 10 Dec)
-    "best-forward-deployed-engineer-courses-in-chennai",
-];
-
-export { BLOG_COPY_SLUG, BLOG_SLUG, FDE_BLOG_SLUG };
+export * from "./slugs";
 
 const sources = {
     [BLOG_SLUG]: bangaloreAi,
@@ -34,17 +86,86 @@ const sources = {
     "best-forward-deployed-engineer-courses-in-pune": fdePuneBlog,
     "best-forward-deployed-engineer-courses-in-delhi": fdeDelhiBlog,
     "best-forward-deployed-engineer-courses-in-chennai": fdeChennaiBlog,
+    // ---- release 2026-12-11 ----
+    "8-most-demanded-data-science-tools": j_eight_most_demanded_data_science_tools,
+    "accelerate-data-science-careers-in-agentic-ai": j_accelerate_data_science_careers_in_agentic_ai,
+    "agentic-ai-projects-that-get-you-hired": j_agentic_ai_projects_that_get_you_hired,
+    "agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics": j_agentic_ai_ultimate_guide_to_frameworks_use_cases_and_ethics,
+    "ai-jobs-in-india": j_ai_jobs_in_india,
+    "best-ai-courses-in-delhi": j_best_ai_courses_in_delhi,
+    "best-ai-courses-in-india-compared": j_best_ai_courses_in_india_compared,
+    "best-ai-courses-in-pune": j_best_ai_courses_in_pune,
+    "best-data-analyst-course-in-pune": j_best_data_analyst_course_in_pune,
+    "best-data-analytics-course-in-bangalore": j_best_data_analytics_course_in_bangalore,
+    "best-data-analytics-course-in-india": j_best_data_analytics_course_in_india,
+    "best-data-science-course-in-hyderabad": j_best_data_science_course_in_hyderabad,
+    "best-data-science-course-in-india": j_best_data_science_course_in_india,
+    "best-data-science-course-in-pune": j_best_data_science_course_in_pune,
+    "best-domains-for-data-science-and-ai": j_best_domains_for_data_science_and_ai,
+    "best-generative-ai-agentic-ai-courses": j_best_generative_ai_agentic_ai_courses,
+    "data-science-roadmap-beginner-to-specialist": j_data_science_roadmap_beginner_to_specialist,
+    "generative-ai-complete-guide": j_generative_ai_complete_guide,
+    "how-to-choose-best-ai-course-in-india-with-placement": j_how_to_choose_best_ai_course_in_india_with_placement,
+    "how-to-choose-the-right-data-science-program-for-your-career-goals": j_how_to_choose_the_right_data_science_program_for_your_career_goals,
+    "impact-of-ai-on-indias-job-market": j_impact_of_ai_on_indias_job_market,
+    "latest-data-science-trends": j_latest_data_science_trends,
+    "step-by-step-generative-ai-learning-path": j_step_by_step_generative_ai_learning_path,
+    "top-ai-trends": j_top_ai_trends,
+    "top-courses-in-ai-cybersecurity-data-science-ml": j_top_courses_in_ai_cybersecurity_data_science_ml,
+    "top-generative-ai-skills-to-get-hired": j_top_generative_ai_skills_to_get_hired,
+    "top-indian-women-in-ai-global-impact": j_top_indian_women_in_ai_global_impact,
+    "will-ai-replace-data-scientists": j_will_ai_replace_data_scientists,
 };
 
-export const articleSlugs = Object.keys(sources);
+/** release 2026-12-11: the comparison blogs' configs (pilot/comparison-blog-kit.js upgrades the live article) */
+const COMPARE_CONFIGS = {
+    "best-ai-courses-in-delhi": COMPARE_AI_DELHI,
+    "best-ai-courses-in-pune": COMPARE_AI_PUNE,
+    "best-ai-courses-in-india-compared": COMPARE_AI_INDIA,
+    "best-data-science-course-in-pune": COMPARE_DS_PUNE,
+    "best-data-science-course-in-hyderabad": COMPARE_DS_HYDERABAD,
+    "best-data-science-course-in-india": COMPARE_DS_INDIA,
+    "best-data-analyst-course-in-pune": COMPARE_DA_PUNE,
+    "best-data-analytics-course-in-bangalore": COMPARE_DA_BANGALORE,
+    "best-data-analytics-course-in-india": COMPARE_DA_INDIA,
+    "best-generative-ai-agentic-ai-courses": COMPARE_AI_GENAI,
+};
 
-export function isArticleSlug(slug) {
-    return Object.prototype.hasOwnProperty.call(sources, slug);
-}
+/** release 2026-12-11: retargets of live blogs, applied after the comparison upgrade (as in the source's getArticle) */
+const RETARGETS = {
+    "how-to-choose-best-ai-course-in-india-with-placement": retarget_0,
+    "top-courses-in-ai-cybersecurity-data-science-ml": retarget_1,
+    "best-ai-courses-in-delhi": retarget_2,
+    "ai-jobs-in-india": retarget_3,
+    "top-ai-trends": retarget_4,
+    "impact-of-ai-on-indias-job-market": retarget_5,
+    "top-indian-women-in-ai-global-impact": retarget_6,
+    "how-to-choose-the-right-data-science-program-for-your-career-goals": retarget_7,
+    "accelerate-data-science-careers-in-agentic-ai": retarget_8,
+    "best-data-science-course-in-pune": retarget_9,
+    "best-data-science-course-in-hyderabad": retarget_10,
+    "data-science-roadmap-beginner-to-specialist": retarget_11,
+    "8-most-demanded-data-science-tools": retarget_12,
+    "latest-data-science-trends": retarget_13,
+    "best-domains-for-data-science-and-ai": retarget_14,
+    "will-ai-replace-data-scientists": retarget_15,
+    "generative-ai-complete-guide": retarget_16,
+    "agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics": retarget_17,
+    "top-generative-ai-skills-to-get-hired": retarget_18,
+    "best-generative-ai-agentic-ai-courses": retarget_19,
+    "step-by-step-generative-ai-learning-path": retarget_20,
+    "agentic-ai-projects-that-get-you-hired": retarget_21,
+};
 
 export function getArticle(slug) {
     if (!isArticleSlug(slug))
         return null;
     const a = structuredClone(sources[slug]);
-    return slug === BLOG_SLUG ? applyBlogCopy(a) : a;
+    if (slug === BLOG_SLUG)
+        return applyBlogCopy(a);
+    const config = COMPARE_CONFIGS[slug];
+    const base = config ? upgradeComparisonBlog(a, config) : a;
+    const retarget = RETARGETS[slug];
+    // learnbay_v3: links to sets not shipped yet are taken out (course-city/unshipped.js)
+    return unshipped(retarget ? retarget(base) : base);
 }

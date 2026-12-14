@@ -48,8 +48,11 @@ export function DemoLink({ children, className, target = DEMO_ID }) {
  * experience and an Online / Offline training-mode toggle. Fires GA4 `generate_lead` with the
  * form's location once a lead is accepted, then sends the visitor on (`redirectTo`, else the form's
  * own `redirect`). Until the lead endpoint is configured it says plainly that nothing was sent.
+ * `row` (FDE V4 skill check, client 9 Dec 2026: "remove the button and put an inline form there"): from 1024px the four
+ * fields sit in one row with the button and the terms line under them, left aligned; no skill-gap meter. Off: unchanged.
+ * `noMeter`: a skill-gap form without its gauge (FDE V4 skill check, the form beside its own copy, 9 Dec 2026).
  */
-export function DemoForm({ f, note, source, className, redirectTo, headingLevel: H = "h3" }) {
+export function DemoForm({ f, note, source, className, redirectTo, headingLevel: H = "h3", row, noMeter }) {
     const hasExp = f.experience.length > 0;
     const hasMode = !f.noMode;
     const next = redirectTo ?? f.redirect;
@@ -149,10 +152,10 @@ export function DemoForm({ f, note, source, className, redirectTo, headingLevel:
               {p}
             </li>))}
         </ul>) : f.lead ? (<p className="-mt-3 text-center text-[0.9375rem] leading-relaxed text-smoke">{f.lead}</p>) : null}
-      {/^skill-gap/.test(f.intent) ? <SkillGapMeter className="-mt-1"/> : null}
+      {/^skill-gap/.test(f.intent) && !row && !noMeter ? <SkillGapMeter className="-mt-1"/> : null}
 
-      <div className="grid gap-x-3 gap-y-4 sm:grid-cols-2">
-        <div className="sm:col-span-2">
+      <div className={cn("grid gap-x-3 gap-y-4 sm:grid-cols-2", row && "lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)_minmax(0,1.3fr)_minmax(0,1fr)] lg:items-start")}>
+        <div className={cn("sm:col-span-2", row && "lg:col-span-1")}>
           <label htmlFor={id("name")} className="lf-label">
             Your name
           </label>
@@ -182,7 +185,7 @@ export function DemoForm({ f, note, source, className, redirectTo, headingLevel:
           {err("phone")}
         </div>
 
-        {hasExp ? (<div className="sm:col-span-2">
+        {hasExp ? (<div className={cn("sm:col-span-2", row && "lg:col-span-1")}>
             <label htmlFor={id("experience")} className="lf-label">
               Years of experience
             </label>
@@ -212,8 +215,8 @@ export function DemoForm({ f, note, source, className, redirectTo, headingLevel:
         </fieldset>) : null}
       </div>
 
-      <div className="flex flex-col gap-3">
-        <button type="submit" className="lf-submit" disabled={busy} aria-busy={busy}>
+      <div className={cn("flex flex-col gap-3", row && "lg:flex-row lg:items-center lg:gap-5")}>
+        <button type="submit" className={cn("lf-submit", row && "lg:w-auto lg:shrink-0 lg:px-8")} disabled={busy} aria-busy={busy}>
           {busy ? <LoaderCircle aria-hidden strokeWidth={1.75} className="size-5 animate-spin"/> : brochure ? <Download aria-hidden strokeWidth={2} className="size-5"/> : null}
           {busy ? "Sending" : f.submit}
         </button>
@@ -223,7 +226,7 @@ export function DemoForm({ f, note, source, className, redirectTo, headingLevel:
                 {n}
               </span>))}
           </p>) : null}
-        <p className="text-center text-[0.8125rem] leading-relaxed text-smoke">
+        <p className={cn("text-[0.8125rem] leading-relaxed text-smoke", row ? "text-left" : "text-center")}>
           By submitting, you agree to our{" "}
           <a href="/terms-conditions" target="_blank" rel="noopener" className="font-medium text-char underline underline-offset-2 hover:text-sapphire">
             Terms

@@ -1,11 +1,15 @@
 ---
-title: 'Generative AI Learning Path: A Step-by-Step Guide'
-Stitle: 'Step-by-Step Generative AI Learning Path | Learnbay'
-description: 'A stepwise Generative AI learning path for freshers and professionals. A learning stack with AI skills, tools, and projects to land promising GenAI roles.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Generative AI Learning Path 2027 + Agentic AI Roadmap'
+Stitle: 'Generative AI Learning Path 2027 + Agentic AI Roadmap'
+description: 'Generative AI learning path for 2027: Python, ML, LLMs and RAG, then an agentic AI roadmap with tools, MCP, planning, memory, evals and guardrails.'
 keywords: 'generative ai learning path, generative ai roadmap for beginners, how to learn generative ai step by step, generative ai course roadmap, gen ai learning guide'
 date: '11/05/2026'
 author: 'Sonalisha Mohanty'
-readTime: '8 mins'
+readTime: '10 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Generative+AI+Learning+Path+A+Step-by-Step+Guide.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Generative+AI+Learning+Path+A+Step-by-Step+Guide.webp'
 alt: 'Generative AI roadmap with a glowing step-by-step path (Beginner → ML → Deep Learning → GenAI → AI Agents), futuristic UI elements, and a human-AI collaboration visual.'

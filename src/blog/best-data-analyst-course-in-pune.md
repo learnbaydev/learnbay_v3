@@ -1,11 +1,12 @@
 ---
-layout: v2
-title: 'Best Data Analyst Course in Pune in 2027: 10 Programs for Ops, Supply Chain and BFSI'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best Data Analyst Course in Pune (2027): 10 Compared'
 titleHighlight: 10 Programs for Ops, Supply Chain and BFSI
 Stitle: 'Best Data Analyst Course in Pune (2027): 10 Compared'
-description:
-  Choose the best data analyst course in Pune for 2027. Ten programs compared on Excel, SQL, Power
-  BI, AI automation, BFSI and supply chain projects.
+description: 'Choose the best data analyst course in Pune for 2027. Ten programs compared on Excel, SQL, Power BI, AI automation, BFSI and supply chain projects.'
 keywords:
   best data analyst course in pune, best data analytics course in pune, top data analyst course in
   pune, data analyst course in pune offline, best data analytics classes in pune, data analyst
@@ -24,7 +25,7 @@ author: Sonalisha Mohanty
 authorInitials: SM
 authorBio: Senior Content Strategist, Learnbay.
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
-readTime: 23 minutes
+readTime: '20 min'
 canonicalUrl: https://www.learnbay.co/blogs/best-data-analyst-course-in-pune
 image: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DaPuneHero171126.webp
 imagephone: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DaPuneHero171126.webp

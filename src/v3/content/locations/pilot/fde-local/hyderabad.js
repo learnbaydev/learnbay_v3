@@ -31,13 +31,13 @@ const AIM_UBS = "https://analyticsindiamag.com/ai-news/ubs-opens-new-gcc-in-hyde
 const YS_SPLASHBI = "https://yourstory.com/2026/11/splashbi-opens-gcc-in-hyderabad-to-invest-over-100-million";
 
 // Hyderabad FDE listings read on 7 Dec 2026 (summarised as a group; no listing text copied)
-const L_ACCENTURE = "https://www.dreamworkhq.com/job/9c375b9e-50b2-485b-aa28-dc464cb045b7";
+const L_ACCENTURE = "/images/job-posts/dreamworkhq-job.webp";
 const L_GENZEON = "https://freehire.me/jobs/ai-forward-deployed-engineer-ai-ml-agent-engineering-hyderabad-genzeon-india-private-zozm2g3t";
 const L_ARTECH = "https://freehire.me/jobs/forward-deployed-engineer-python-ai-artech-sq6c2ebv";
 const L_AUTOMUS = "https://freehire.me/jobs/forward-deployed-engineer-ai-ml-automus-consulting-quohyje3";
-const L_DARWINBOX = "https://jobfound.org/job/darwinbox-is-hiring-for-forward-deployed-engineer-hyderabad-telangana-hybrid-india-12-september-2026";
+const L_DARWINBOX = "/images/job-posts/jobfound-job-darwinbox-is-hiring-for-forward-deployed-engineer-hyderabad-telang.webp";
 const L_EY = "https://vibehackers.io/jobs/forward-deployed-software-engineer-ey";
-const L_WORKATO = "https://builtin.com/job/forward-deployed-engineer/9443223";
+const L_WORKATO = "/images/job-posts/builtin-job-forward-deployed-engineer.webp";
 const L_NUSTUDIO = "https://nustudio.ai/careers/";
 
 const AI_HYD = "/datascience/hyderabad/artificial-intelligence-ai-course-training-hyderabad";

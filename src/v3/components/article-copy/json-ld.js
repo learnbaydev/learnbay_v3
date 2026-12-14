@@ -1,9 +1,14 @@
-
+import { organizationLd } from "@/v3/content/company/org";
 const SITE = "https://www.learnbay.co";
 export const LOGO = "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp";
 /** the one Learnbay Organization node, shared across the blog and city page schema */
 export const ORG_ID = "https://www.learnbay.co/#organization";
-
+/**
+ * The full Learnbay Organization node for blog and city page schema: the live node's name, description, address,
+ * contact and official profiles (sameAs), so search and AI engines can tie the pages to one known entity
+ * (10 Dec 2026 E-E-A-T / GEO pass; before this the node carried only name, url and logo).
+ */
+export const ORG_NODE = { ...organizationLd, logo: { "@type": "ImageObject", url: LOGO } };
 export const abs = (href) => (href.startsWith("/") ? `${SITE}${href}` : href);
 
 /** The visible FAQ answer as one string (answer text, then any list items), used for FAQPage. */
@@ -89,7 +94,7 @@ export function articleJsonLd(a) {
                 worksFor: { "@id": ORG_ID },
             },
             // one Learnbay Organization node with one @id, shared by publisher and author (client, 3 Dec 2026)
-            publisher: { "@type": "Organization", "@id": ORG_ID, name: "Learnbay", url: `${SITE}/`, logo: { "@type": "ImageObject", url: LOGO } },
+            publisher: ORG_NODE,
             datePublished: a.published,
             dateModified: a.modified,
             inLanguage: "en-IN",

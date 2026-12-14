@@ -1,11 +1,15 @@
 ---
-title: 'Top 9 Indian Women in AI Breaking Barriers With a Global Impact'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Top Indian Women in AI: 9 Leaders Shaping the Future of AI'
 Stitle: 'Top Indian Women in AI: 9 Leaders Shaping the Future of AI'
-description: 'Meet the top Indian women in AI leading breakthroughs in research, governance, healthcare, and enterprise AI while inspiring the next generation. '
+description: 'Meet the top Indian women in AI leading breakthroughs in research, governance, healthcare, and enterprise AI while inspiring the next generation.'
 keywords: 'Women in AI, women in artificial intelligence, women in AI leadership'
 date: '29/06/2026'
 author: 'Sonalisha Mohanty'
-readTime: '6 mins'
+readTime: '7 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Top_9_Indian_Women_in_AI_Breaking_Barriers_With_a_Global_Impact.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Top_9_Indian_Women_in_AI_Breaking_Barriers_With_a_Global_Impact.webp'
 alt: 'An image showing the top 9 indian women in AI bringing global impact.'

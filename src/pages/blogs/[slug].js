@@ -3,6 +3,7 @@ import dynamic from 'next/dynamic';
 import { useRouter } from 'next/router';
 
 import { getPostSlugs, loadPost, getNextPost } from '@/lib/blog/posts';
+import { getArticle } from '@/v3/content/articles';
 import ReadingProgress from '@/components/Blog/ReadingProgress';
 import BlogAutoPopup from '@/components/Blog/BlogAutoPopup';
 
@@ -22,7 +23,7 @@ const normalizeDate = (dateStr) => {
   return `${year}-${month}-${day}T00:00:00+05:30`;
 };
 
-const Blog = ({ postData, nextPost }) => {
+const Blog = ({ postData, nextPost, article }) => {
   const router = useRouter();
 
   if (router.isFallback) return <div>Loading...</div>;
@@ -30,7 +31,7 @@ const Blog = ({ postData, nextPost }) => {
 
   // v3 owns its whole page: head, JSON-LD, reading progress and lead popups
   // come from the ported design (src/v3), so none of the shared v1/v2 chrome.
-  if (postData.layout === 'v3') return <BlogV3 post={postData} />;
+  if (postData.layout === 'v3') return <BlogV3 article={article} />;
 
   const canonicalURL = `https://www.learnbay.co${router.asPath}`;
 
@@ -179,7 +180,13 @@ export async function getStaticProps({ params }) {
     const nextPost =
       postData.layout === 'v1' ? getNextPost(params.slug) : null;
 
-    return { props: { postData, nextPost } };
+    // v3 posts: the article is composed here, on the server, and travels as a prop (plain data), so the browser
+    // never downloads the other v3 blogs' data (src/v3/content/articles/index.js)
+    const article =
+      postData.layout === 'v3' ? JSON.parse(JSON.stringify(getArticle(params.slug) ?? null)) : null;
+    if (postData.layout === 'v3' && !article) return { notFound: true };
+
+    return { props: { postData, nextPost, article } };
   } catch (error) {
     console.error('Error in getStaticProps:', error);
     return { notFound: true };

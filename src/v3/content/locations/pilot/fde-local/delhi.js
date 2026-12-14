@@ -20,15 +20,15 @@ const AIR_SUMMIT = "https://www.newsonair.gov.in/india-ai-impact-summit-2026-to-
 // Indeed India, AI jobs in Gurugram: "400" vacancies on 7 Dec 2026 (a live count that changes daily)
 const INDEED_GGN = "https://in.indeed.com/Artificial-Intelligence-jobs-in-Gurgaon,-Haryana";
 // NCR FDE and applied AI deployment listings read on 7 Dec 2026 (requirements summarised, never copied)
-const L_SPYNE = "https://jobs.accel.com/companies/spyne-2/jobs/83263560-manager-forward-deployed-engineer";
-const L_CREDGENICS = "https://jobs.accel.com/companies/credgenics-2/jobs/87044470-forward-deployed-engineer";
-const L_LEENA = "https://jobs.b.capital/companies/leena-ai/jobs/86436750-forward-deployed-engineer";
-const L_GOOGLE = "https://jobs.anitab.org/companies/google-2-6e248a84-5b9b-4601-aff7-7c2e9e285b9c/jobs/97694921-staff-forward-deployed-engineer-developer-ai-google-cloud";
-const L_GLOBALLOGIC = "https://www.globallogic.com/careers/forward-deployed-engineer-irc300053/";
-const L_SQUADSTACK = "https://squadrun.keka.com/careers/jobdetails/33348";
-const L_DEVREV = "https://www.workingnomads.com/jobs/member-of-applied-ai-architect-noida-devrev";
-const L_CODEVYASA = "https://getmereferred.com/job-listing/forward-deployed-engineer-codevyasa-noida-2-to-4-years-experience-d5a7f84a-4842-4b64-861b-15f4cad3f1f4";
-const L_SPYNE_FDE = "https://jobs.accel.com/companies/spyne-2/jobs/81578082-forward-deployed-engineer";
+const L_SPYNE = "/images/job-posts/jobs-companies-spyne-2-jobs-manager-forward-deployed-engineer.webp";
+const L_CREDGENICS = "/images/job-posts/jobs-companies-credgenics-2-jobs-forward-deployed-engineer.webp";
+const L_LEENA = "/images/job-posts/jobs-companies-leena-ai-jobs-forward-deployed-engineer.webp";
+const L_GOOGLE = "/images/job-posts/jobs-companies-google-2-jobs-staff-forward-deployed-engineer-developer-ai-g.webp";
+const L_GLOBALLOGIC = "/images/job-posts/globallogic-careers-forward-deployed-engineer-irc300053.webp";
+const L_SQUADSTACK = "/images/job-posts/squadrun-careers-jobdetails-33348.webp";
+const L_DEVREV = "/images/job-posts/workingnomads-jobs-member-of-applied-ai-architect-noida-devrev.webp";
+const L_CODEVYASA = "/images/job-posts/getmereferred-job-listing-forward-deployed-engineer-codevyasa-noida-2-to-4-years-exp.webp";
+const L_SPYNE_FDE = "/images/job-posts/jobs-companies-spyne-2-jobs-forward-deployed-engineer.webp";
 export const LOCAL = {
     city: "Delhi",
     market: [
@@ -181,14 +181,14 @@ export const LOCAL = {
         "https://www.businesstoday.in/amp/jobs/story/at-5-1-lakh-jobs-indias-global-capability-centre-hiring-boom-scales-new-peak-540328-2026-07-01 | Business Today, 1 Jul 2026, foundit Insights Tracker: 64% of new GCC roles in 2026 need AI, data science or intelligent automation skills | 7 Dec 2026",
         "https://www.newsonair.gov.in/india-ai-impact-summit-2026-to-be-held-at-bharat-mandapam | All India Radio News, 30 Jan 2026: India AI Impact Summit at Bharat Mandapam, New Delhi, 16-20 Feb 2026 | 7 Dec 2026",
         "https://in.indeed.com/Artificial-Intelligence-jobs-in-Gurgaon,-Haryana | Indeed India: about 400 AI job vacancies in Gurugram (live count) | 7 Dec 2026",
-        "https://jobs.accel.com/companies/spyne-2/jobs/83263560-manager-forward-deployed-engineer | Spyne, Manager FDE, Gurugram, posted 18 Jun 2026: 6+ years, voice AI, US-overlap shift, US travel | 7 Dec 2026",
-        "https://jobs.accel.com/companies/spyne-2/jobs/81578082-forward-deployed-engineer | Spyne, FDE (voice and conversational AI), Gurugram: 4+ years, CRM/DMS/telephony onboarding, US-hours overlap, US travel (closed) | 7 Dec 2026",
-        "https://jobs.accel.com/companies/credgenics-2/jobs/87044470-forward-deployed-engineer | Credgenics, FDE, Noida, posted 21 Jul 2026: 0-3 years, voice agents, client discovery and demos (closed) | 7 Dec 2026",
-        "https://jobs.b.capital/companies/leena-ai/jobs/86436750-forward-deployed-engineer | Leena AI, FDE, Gurugram preferred, posted 15 Jul 2026: 5+ years, Python/TypeScript, RAG and agents, OAuth/SAML/SCIM, Workday/ServiceNow integrations, customer-site travel (closed) | 7 Dec 2026",
-        "https://www.globallogic.com/careers/forward-deployed-engineer-irc300053/ | GlobalLogic, FDE, Gurgaon/Noida among 7 cities, hybrid, published 10 Aug 2026: 10-15 years, agentic frameworks, MCP, legacy core banking integration, CXO presentations | 7 Dec 2026",
-        "https://jobs.anitab.org/companies/google-2-6e248a84-5b9b-4601-aff7-7c2e9e285b9c/jobs/97694921-staff-forward-deployed-engineer-developer-ai-google-cloud | Google Cloud, Staff FDE Developer AI, Gurugram among 4 locations, posted 21 Oct 2026: 8+ years, ADK, MCP, A2A, LangGraph, evaluation and tracing (closed) | 7 Dec 2026",
-        "https://squadrun.keka.com/careers/jobdetails/33348 | SquadStack, FDE, Noida (undated): 1-4 years, Python or JavaScript, LLMs, RAG, prompt engineering | 7 Dec 2026",
-        "https://www.workingnomads.com/jobs/member-of-applied-ai-architect-noida-devrev | DevRev, Applied AI architect, Noida: 7+ years, TypeScript/Python, RAG, function calling, evals, mostly customer-facing (expired) | 7 Dec 2026",
-        "https://getmereferred.com/job-listing/forward-deployed-engineer-codevyasa-noida-2-to-4-years-experience-d5a7f84a-4842-4b64-861b-15f4cad3f1f4 | CodeVyasa, FDE, Noida, dated 08/01/2026: 2-4 years, voice AI agents, CRM/ERP integrations, work from customer offices | 7 Dec 2026",
+        "/images/job-posts/jobs-companies-spyne-2-jobs-manager-forward-deployed-engineer.webp | Spyne, Manager FDE, Gurugram, posted 18 Jun 2026: 6+ years, voice AI, US-overlap shift, US travel | 7 Dec 2026",
+        "/images/job-posts/jobs-companies-spyne-2-jobs-forward-deployed-engineer.webp | Spyne, FDE (voice and conversational AI), Gurugram: 4+ years, CRM/DMS/telephony onboarding, US-hours overlap, US travel (closed) | 7 Dec 2026",
+        "/images/job-posts/jobs-companies-credgenics-2-jobs-forward-deployed-engineer.webp | Credgenics, FDE, Noida, posted 21 Jul 2026: 0-3 years, voice agents, client discovery and demos (closed) | 7 Dec 2026",
+        "/images/job-posts/jobs-companies-leena-ai-jobs-forward-deployed-engineer.webp | Leena AI, FDE, Gurugram preferred, posted 15 Jul 2026: 5+ years, Python/TypeScript, RAG and agents, OAuth/SAML/SCIM, Workday/ServiceNow integrations, customer-site travel (closed) | 7 Dec 2026",
+        "/images/job-posts/globallogic-careers-forward-deployed-engineer-irc300053.webp | GlobalLogic, FDE, Gurgaon/Noida among 7 cities, hybrid, published 10 Aug 2026: 10-15 years, agentic frameworks, MCP, legacy core banking integration, CXO presentations | 7 Dec 2026",
+        "/images/job-posts/jobs-companies-google-2-jobs-staff-forward-deployed-engineer-developer-ai-g.webp | Google Cloud, Staff FDE Developer AI, Gurugram among 4 locations, posted 21 Oct 2026: 8+ years, ADK, MCP, A2A, LangGraph, evaluation and tracing (closed) | 7 Dec 2026",
+        "/images/job-posts/squadrun-careers-jobdetails-33348.webp | SquadStack, FDE, Noida (undated): 1-4 years, Python or JavaScript, LLMs, RAG, prompt engineering | 7 Dec 2026",
+        "/images/job-posts/workingnomads-jobs-member-of-applied-ai-architect-noida-devrev.webp | DevRev, Applied AI architect, Noida: 7+ years, TypeScript/Python, RAG, function calling, evals, mostly customer-facing (expired) | 7 Dec 2026",
+        "/images/job-posts/getmereferred-job-listing-forward-deployed-engineer-codevyasa-noida-2-to-4-years-exp.webp | CodeVyasa, FDE, Noida, dated 08/01/2026: 2-4 years, voice AI agents, CRM/ERP integrations, work from customer offices | 7 Dec 2026",
     ],
 };

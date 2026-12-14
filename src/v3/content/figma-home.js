@@ -632,7 +632,7 @@ export const insights = {
     posts: [
         {
             tag: "AI Careers",
-            title: "Impact of AI on India’s Job Market: 2026 Update on Jobs, Skills, and Your Career",
+            title: "Impact of AI on India’s Job Market: 2027 Update on Jobs, Skills, and Your Career",
             href: "/blogs/impact-of-ai-on-indias-job-market",
             img: { src: fig("blog-agentic-ai.webp"), width: 800, height: 400 },
         },
@@ -644,7 +644,7 @@ export const insights = {
         },
         {
             tag: "Hiring",
-            title: "AI Hiring Trends 2026: 6 High-Value Tech Roles Driving Corporate India’s Growth",
+            title: "AI Hiring Trends 2027: 6 High-Value Tech Roles Driving Corporate India’s Growth",
             href: "/blogs/ai-jobs-in-india",
             img: { src: fig("blog-ai-salary-benchmarks.webp"), width: 200, height: 160 },
         },

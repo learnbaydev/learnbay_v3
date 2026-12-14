@@ -1,11 +1,15 @@
 ---
-title: '8 Best Domains for Data Science and AI in 2026 India'
-Stitle: 'Best Domains for Data Science and AI (8 High-Demand Industries)'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best Domains for Data Science and AI: 8 Top Industries'
+Stitle: 'Best Domains for Data Science and AI: 8 Top Industries'
 description: 'Discover the 8 best domains for data science and AI careers - with salary ranges, GenAI & agentic AI use cases, top recruiters, and the skills to learn.'
 keywords: 'best domains for data science and AI, jobs in data science in india, data science jobs, ai and data science job opportunities, ai data science jobs'
 date: '29/06/2026'
 author: 'Sonalisha Mohanty'
-readTime: '13 mins'
+readTime: '10 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/8_Best_Domains_for_Data_Science_and_AI_in_2026_India.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/8_Best_Domains_for_Data_Science_and_AI_in_2026_India.webp'
 alt: 'Two professionals look at the 8 Best Domains for Data Science and AI in 2026 India.'

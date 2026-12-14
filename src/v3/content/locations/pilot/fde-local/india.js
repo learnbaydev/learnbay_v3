@@ -23,13 +23,13 @@ const EY_CBE = "https://www.ey.com/en_in/newsroom/2026/09/coimbatore-could-host-
 const JLL = "https://www.jll.com/en-in/insights/beyond-metros-the-tier-two-emergence";
 
 // job listings (read 7 Dec 2026)
-const L_GLOBALLOGIC = "https://www.globallogic.com/careers/forward-deployed-engineer-irc300053/";
-const L_GOOGLE_GECX = "https://jobs.anitab.org/companies/google-24698/jobs/83694174-forward-deployed-engineer-generative-ai-gecx-google-cloud";
-const L_GOOGLE_GENAI = "https://jobs.anitab.org/companies/google-24698/jobs/70593973-forward-deployed-engineer-generative-ai-google-cloud";
-const L_DATABRICKS = "https://jobs.thrivecap.com/companies/databricks/jobs/90689131-senior-forward-deployed-engineer";
-const L_SARVAM = "https://jobs.khoslaventures.com/companies/sarvam-ai-2/jobs/75920680-strategic-deployment-engineer-chanakya";
-const L_HACKERRANK = "https://jobs.khoslaventures.com/companies/hackerrank/jobs/69365799-forward-deployed-engineer";
-const L_QDRANT = "https://builtin.com/job/forward-deployed-engineer-india/9569114";
+const L_GLOBALLOGIC = "/images/job-posts/globallogic-careers-forward-deployed-engineer-irc300053.webp";
+const L_GOOGLE_GECX = "/images/job-posts/jobs-companies-google-24698-jobs-forward-deployed-engineer-generative-ai-ge.webp";
+const L_GOOGLE_GENAI = "/images/job-posts/jobs-companies-google-24698-jobs-forward-deployed-engineer-generative-ai-go.webp";
+const L_DATABRICKS = "/images/job-posts/jobs-companies-databricks-jobs-senior-forward-deployed-engineer.webp";
+const L_SARVAM = "/images/job-posts/jobs-companies-sarvam-ai-2-jobs-strategic-deployment-engineer-chanakya.webp";
+const L_HACKERRANK = "/images/job-posts/jobs-companies-hackerrank-jobs-forward-deployed-engineer.webp";
+const L_QDRANT = "/images/job-posts/builtin-job-forward-deployed-engineer-india.webp";
 const L_OPENAI = "https://openai.com/careers/ai-deployment-engineer-delhi-india/";
 
 export const LOCAL = {

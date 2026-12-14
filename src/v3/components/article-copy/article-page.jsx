@@ -12,6 +12,7 @@ import { CtaCounsel, Dot } from "@/v3/components/v9/cta";
 import { formatDate } from "@/v3/components/resources/bits";
 import { blogPosts } from "@/v3/content/blogs";
 import { resourcesMeta } from "@/v3/content/resources";
+import { ratings } from "@/v3/content/company/reviews";
 import { ArticleBody } from "./blocks";
 import { articleJsonLd, breadcrumbJsonLd, crumbName, ld } from "./json-ld";
 import { programFor, relatedCoursePrograms } from "./programs";
@@ -193,7 +194,7 @@ function Hero({ a, post }) {
             {a.caption ? <figcaption>{a.caption}</figcaption> : null}
           </figure>
           <div className="arc-hero-card">
-            <p className="arc-hero-card-title">Not sure which of these {a.leads?.compared ?? 10} fits you?</p>
+            <p className="arc-hero-card-title">{a.leads?.heroTitle ?? `Not sure which of these ${a.leads?.compared ?? 10} fits you?`}</p>
             <p className="arc-hero-card-text">Get the fees, EMI and batch dates for Learnbay’s program on one short call.</p>
             <DemoDialogButton label="Book Live Demo Session" form={{ ...DEMO_FORM, ...(a.leads ? { program: a.leads.program, ...(a.leads.noMode ? { noMode: 1 } : {}) } : {}), title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_hero" }} className="arc-btn"/>
           </div>
@@ -208,7 +209,10 @@ function Hero({ a, post }) {
       </div>
     </header>);
 }
-
+const RATED = (() => {
+    const r = ratings.platforms.filter((p) => p.rating).map((p) => `${p.rating} on ${p.name}`);
+    return r.length > 1 ? `${r.slice(0, -1).join(", ")} and ${r[r.length - 1]}` : r.join("");
+})();
 function FaqSection({ a }) {
     const faq = a.faq;
     return (<section className="v9-panel ar-faq" aria-labelledby={faq.id}>
@@ -220,6 +224,8 @@ function FaqSection({ a }) {
           </h2>
           <div className="ar-faq-card">
             <p>Still deciding? A counsellor can answer the question this article didn’t.</p>
+            {/* third-party ratings (E-E-A-T, 10 Dec 2026 final audit), the same platform scores the city pages show */}
+            <p className="ar-faq-rated">Learners rate Learnbay {RATED}.</p>
             <CtaCounsel size="sm">Ask a counsellor</CtaCounsel>
           </div>
         </div>

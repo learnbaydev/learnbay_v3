@@ -1,0 +1,705 @@
+{
+ "path": "/datascience/chennai/machine-learning-course-training-in-chennai",
+ "area": "datascience",
+ "place": "chennai",
+ "slug": "machine-learning-course-training-in-chennai",
+ "meta": {
+  "title": "Machine Learning Course in Chennai | IBM Certified | Learnbay",
+  "description": "Best Machine Learning course in Chennai with IBM & Microsoft certification. Master GenAI, MLOps & Agentic ML. Get 100% job assist & 15+ MNC projects. Enroll now",
+  "canonical": "https://www.learnbay.co/datascience/chennai/machine-learning-course-training-in-chennai",
+  "keywords": "Machine learning course in Chennai, Machine learning training in Chennai, Machine learning institute in Chennai, best Machine learning institute in Chennai, Machine learning course in Chennai, Machine learning certification in Chennai, Machine learning training institute in Chennai, advanced Machine learning course in Chennai, Machine learning course with Placement Assistance, Machine learning course",
+  "ogTitle": "Machine Learning Course in Chennai | IBM Certified | Learnbay",
+  "ogDescription": "Best Machine Learning course in Chennai with IBM & Microsoft certification. Master GenAI, MLOps & Agentic ML. Get 100% job assist & 15+ MNC projects. Enroll now ",
+  "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
+  "robots": "ALL"
+ },
+ "hero": {
+  "eyebrow": "Machine Learning Course For Experienced Tech Professionals",
+  "h1": "Machine Learning Course",
+  "h1Span": "Training In Chennai",
+  "lede": [
+   "Be eligible to work as an AI/ML expert in MNC/PRODUCT Based Companies. Earn the most advanced industrial machine learning skill via fast-paced industry capstones. Be pros of NLP and computer vision."
+  ],
+  "collabLabel": "In Collaboration With",
+  "collabLogos": [
+   {
+    "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/ibm%26microsoft.webp",
+    "alt": "IBM & Microsoft Collaboration",
+    "width": 230,
+    "height": 50
+   }
+  ],
+  "rotating": [
+   "Job-ready with interview support",
+   "Job-ready with interview support"
+  ],
+  "highlights": [
+   "1:1 Doubt Session",
+   "Job-ready with interview support",
+   "IBM Project Certificate",
+   "Designed For Professionals"
+  ]
+ },
+ "stories": {
+  "kind": "quotes",
+  "title": "Our Alumni Speak",
+  "sub": "Discover the impact of our programs on career growth",
+  "items": [
+   {
+    "name": "Preksha Mishra",
+    "org": "HCL",
+    "hike": "140% Hike",
+    "quote": "I had a great learning experience at Learnbay. The faculties here are top notch. Right from enrollment to getting a good job ...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/preksha-testimonial.webp"
+   },
+   {
+    "name": "Shubham Kumar",
+    "org": "Cendrol Technology",
+    "hike": "210% Hike",
+    "quote": "I moved from teaching to data science with Learnbay's help. Their course was easy to follow, even for someone like me without a tech...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Shubham-kumar-thumb+.webp"
+   },
+   {
+    "name": "Arvind Kumar",
+    "org": "The Math Company",
+    "hike": "150% Hike",
+    "quote": "Choosing Learnbay was my best decision ever. The instructors were encouraging and glad to answer questions. The best feature is that...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/aravind-k-thumb.webp"
+   },
+   {
+    "name": "Jaya sinha",
+    "org": "Amazon",
+    "hike": "150% Hike",
+    "quote": "Transitioning from a non-tech role, LearnBay's IBM data science certification equipped me with the skills needed in today's...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/jaya-sinha-thumb.webp"
+   }
+  ]
+ },
+ "fee": {
+  "h2": "Fee & Batch Details",
+  "sub": "Invest in your future with affordable program fees and flexible batch options",
+  "scholarship": {
+   "title": "Scholarship Details",
+   "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+   "cta": "Check Scholarship Eligibility"
+  },
+  "label": "Program Fee",
+  "cut": null,
+  "amount": "₹ 1,59,000",
+  "gst": "+ 18% GST",
+  "emiLabel": "EMI Options",
+  "paymentHead": null,
+  "paymentOptions": []
+ },
+ "nav": [
+  {
+   "id": "Program",
+   "label": "About the Program"
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization"
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details"
+  },
+  {
+   "id": "Module",
+   "label": "Module Details"
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program"
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects"
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni"
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Program",
+   "label": "About The Program",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay offers industry accredited machine learning courses (ML) in Chennai with a diverse selection of domain electives. The IBM Machine learning course is primarily concerned with providing learners with practical training with a focus on capstone projects involving trending industrial machine learning applications. The ultimate goal of this training program is to build such folks of professionals who can compensate for the extensive lack of domain expertized ML experts in Chennai."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This 300-hour duration course in artificial intelligence and machine learning includes 2 capstone and 15 real-world projects. The exciting part of this IBM machine learning course is offering customized modules with various domains electives, including marketing, sales, healthcare, transportation, etc. The modules are accessible to both recent graduates and working professionals from any field as it covers in-depth training from basic to advanced machine learning techniques."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our IBM certified instructors ensure that our learners receive a high-quality education even through online mode. They are also available to clear the queries anytime via interactive sessions."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Why should you consider this the best machine learning course in Chennai?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay provides you with the optimal opportunity to develop a career in machine learning as it offers comprehensive modules for the machine learning training program in Chennai. The following are the major reasons why Learnbay can be the best-suited machine learning training institute in Chennai for you:"
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "1.Course customization with domain specialization"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay Machine learning course modules are designed in a unique way. An expert considers and drafts the parameters of the learners' background. These courses equip you to apply your domain knowledge to the demanding field of machine learning and AI. This domain-specific ML course will undoubtedly enhance one's personal and professional capabilities and make them future-ready."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "2.Affordability and Flexibility"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s machine learning courses with placement are affordable for everyone. We ensure to make your investment worth it. Besides this, the machine learning course is flexible for every learner. With a Flexi subscription, you’ll be provided with 3 years of access to Learnbay LMS for a smooth learning process. In addition, you have the right to choose the preferred mentor. They also have the option of switching classes and attending live lectures delivered by other mentors."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Skills covered in Machine Learning course training in Chennai."
+    },
+    {
+     "k": "p",
+     "r": [
+      "The machine learning course with placement delivers advanced training in machine learning and artificial intelligence. Our IBM machine learning course has helped several enthusiasts to develop the following top machine learning skills to work in various industries."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Machine learning techniques, Deep Learning, Natural Language processing, Deployment GCP, Advanced-Data structure and algorithms, Time series modeling,Programming and other, sKnow more about Artificial Intelligence and Machine Learning Training Program by Learnbay."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Why Domain Specialization?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s main objective is to provide domain-specialized machine learning courses in Chennai. In today's competitive world, individuals often lack domain expertise, causing them to struggle during the ML job search process. However, the reality is that recruiters are constantly on the lookout for applicants with domain-specific AI and ML skills."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This IBM machine learning course is customized as per the candidates’ chosen domain by our experts."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The following are the domain electives available in our machine learning course in Chennai:"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "BFSI",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Banking%2C+Finance+and+Insurance+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Manufacturing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Manufacturing%2C+Mechanical+and+Telecom+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Energy, Oil and Gas",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Energy%2C+Oil+and+Gas+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Healthcare",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Healthcare%2C+Pharma+and+Clinical+Research+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Supply Chain, E-Commerce & Retail",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "How many Certificates does the machine learning course in Chennai provide?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Post successful completion of Learnbay's professional machine learning course, we give a course completion certificate in partnership with IBM. Not only this. Interestingly, you’ll be provided with 6 IBM additional certificates for completing different modules of artificial intelligence and machine learning courses. The most important certificate among these 6 is the IBM Machine Learning Project Experience Certificate. These are unquestionably added bonuses to your resume."
+     ]
+    },
+    {
+     "k": "certs"
+    }
+   ],
+   "certs": [
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/dsai.webp",
+     "alt": "Learnbay - Sample IBM Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
+     "alt": "Learnbay - Sample Learnbay Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Azure%2BAI%2BFundamentals.png",
+     "alt": "Learnbay - Sample Certificate Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/GenerativeAICertificateProgramCertificate.webp",
+     "alt": "Learnbay - Sample GenAI IBM Certificate Course"
+    }
+   ]
+  },
+  {
+   "id": "Module",
+   "label": "Module-Details",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "What are the modules associated with this IBM machine learning course in Chennai?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our Machine learning course in Chennai mainly focuses on programming and machine learning tools along with advanced statistical applications. Each of these modules includes a variety of domain-based case studies and assignments pertaining to machine learning applications."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In addition, we also provide basic programming classes so that you can cover up easily in case you are weak in coding. All of our modules are entirely dedicated to the chosen area of expertise. Our modules cover the tools and techniques like all of the trending ML algorithms, advanced-level probability, Numpy, Pandas, Matploitlip, big data analytics, etc."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module Details:"
+     ]
+    },
+    {
+     "k": "modules"
+    },
+    {
+     "k": "button",
+     "label": "View Detailed Syllabus",
+     "href": null
+    }
+   ],
+   "modules": [
+    {
+     "title": "INDUCTION + ORIENTATION",
+     "duration": "3 Days",
+     "body": "Understand the GenAI & Agentic AI landscape, tools, expectations, and how this program aligns with your career goals."
+    },
+    {
+     "title": "PYTHON FOR GENAI",
+     "duration": "1 Months",
+     "body": "Build a strong Python foundation tailored for developing, integrating, and controlling GenAI workflows."
+    },
+    {
+     "title": "FOUNDATION FOR GENAI",
+     "duration": "1 Months",
+     "body": "Learn core ML, deep learning, and NLP concepts that power modern large language models."
+    },
+    {
+     "title": "ADVANCED GENERATIVE AI",
+     "duration": "1.5 Months",
+     "body": "Design, build, and optimize LLM-based applications using prompts, embeddings, RAG, and fine-tuning."
+    }
+   ]
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "How does the Job assistance program work at Learnbay in Chennai?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s machine learning Job Assistance program is an assistance provided by various sources to job seekers from all walks of life. Job assistance in machine learning certification includes career counseling, talent assessment, and communication assessment. Moreover, it involves assistance with resume writing, portfolio building, and 1:1 mock interviews as per the candidate screening standard of top MNCs in Chennai."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This prime feature of Learnbay has helped countless machine learning enthusiasts crack the interviews and get placed in several startups and multinational organizations such as Oracle, SAP, Salesforce, etc. Following that, our Job Assistance officials assist job seekers in finding relevant job roles and preparing for interviews. After the completion of the IBM machine learning course, your IBM and other certificates get unlocked, and you'll be prepared to ace the machine learning interviews. We have a channel of Learners working at 350+ companies"
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Machine learning and its demand in Chennai"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Machine learning is a subset of artificial intelligence that enables software programs to increase their predicted accuracy. It is the study of computer algorithms that can improve themselves spontaneously as a result of experience and data usage."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Today, Machine learning algorithms are utilized in a variety of applications, including medicine, email filtering, and speech recognition. Since Machine learning is evolving at a fast pace, the boundaries of machine learning techniques are constantly being pushed in today’s tech world. As a result, the demand for machine-learning engineers is rising and is projected to continually grow as Artificial Intelligence and ML become more complex."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The general role of a machine learning engineer is to design and develop AI algorithms capable of learning and making predictions. Interestingly, A typical machine learning engineer earns around 10 LPA per year."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay offers industry accredited machine learning courses (ML) in Chennai with a diverse selection of domain electives. The IBM Machine learning course is primarily concerned with providing learners with practical training with a focus on capstone projects involving trending industrial machine learning applications. The ultimate goal of this training program is to build such folks of professionals who can compensate for the extensive lack of domain expertized ML experts in Chennai."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This 300-hour duration course in artificial intelligence and machine learning includes 2 capstone and 15 real-world projects. The exciting part of this IBM machine learning course is offering customized modules with various domains electives, including marketing, sales, healthcare, transportation, etc. The modules are accessible to both recent graduates and working professionals from any field as it covers in-depth training from basic to advanced machine learning techniques."
+     ]
+    },
+    {
+     "k": "projects"
+    },
+    {
+     "k": "button",
+     "label": "View All Projects",
+     "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/learnbay/Data+Science+and+AI+Projects.pdf"
+    }
+   ],
+   "projects": [
+    {
+     "title": "Samsung Health Monitor App",
+     "body": "Samsung will launch a new healthcare app soon. The key goal of this app is accurate human activity tracking and providing relevant health-related recommendations. Continuous analysis of a massive amount of mobile data is required for such an app.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/SAMSUNG.png"
+    },
+    {
+     "title": "IBM HR Analytics",
+     "body": "IBM intends to boost its HR department by identifying employees' masked inconsistency. They need models to identify the graphical variations in their 14000+ employees' performances. Help them build models with your regressions and other ML abilities.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/IBM.png"
+    },
+    {
+     "title": "Amazon Customer Review Analysis",
+     "body": "Amazon has made a goal to identify the most successful consumer electronic products. For these, they require live customer review analysis. You can take part in the assisting project of customer insight regeneration from the ongoing and existing reviews via a suitable data visualization approach.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/amazon1.png"
+    },
+    {
+     "title": "BMW Used Car Price Optimization",
+     "body": "BMW allows existing customers to sell used cars but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, and so on. Develop your analytical skills through such projects.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/BMW.png"
+    }
+   ]
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay has assisted several machine learning aspirants to land their dream job within 3 months of completing our machine learning course. More than 200 students have obtained high-paying positions in artificial intelligence and machine learning across Chennai as well as other cities."
+     ]
+    },
+    {
+     "k": "reviews"
+    },
+    {
+     "k": "button",
+     "label": "View All Reviews",
+     "href": "https://www.google.com/search?q=learnbay+chennai&cs=0&sca_esv=7629c63154606f1e&tbm=lcl&ei=wZOlaJTRH-6K4-EP5pSmmAE&ved=0ahUKEwjUtc6OiJmPAxVuxTgGHWaKCRMQ4dUDCAo&uact=5&oq=learnbay+chennai&gs_lp=Eg1nd3Mtd2l6LWxvY2FsIhBsZWFybmJheSBjaGVubmFpMgsQABiABBiRAhiKBTIFEAAYgAQyBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yCxAAGIAEGIYDGIoFMgsQABiABBiGAxiKBTILEAAYgAQYhgMYigUyBRAAGO8FMggQABiABBiiBEiIFVDuCVjFEHAAeACQAQCYAc0BoAGEC6oBBTAuNy4xuAEDyAEA-AEBmAIIoALwC8ICChAAGIAEGEMYigWYAwCIBgGSBwUwLjcuMaAH4CyyBwUwLjcuMbgH8AvCBwcyLTcuNS0xyAdk&sclient=gws-wiz-local#lkt=LocalPoiReviews&rlfi=hd:;si:4735635441646923534,l,ChBsZWFybmJheSBjaGVubmFpSPzX3cmkuICACFoeEAAYABgBIhBsZWFybmJheSBjaGVubmFpKgQIAhAAkgEbc29mdHdhcmVfdHJhaW5pbmdfaW5zdGl0dXRlqgFICg0vZy8xMXM5NG1ndl94EAEyHxABIhu4Ej4DiWts3GrO-fJkXUXTvQLbhh2z9ONB1nQyFBACIhBsZWFybmJheSBjaGVubmFp;mv:[[13.06326517731903,80.2481296585387],[13.06290522268097,80.24776014146127]]"
+    }
+   ],
+   "reviews": [
+    {
+     "name": "Deveraj",
+     "quote": "The quality of the content is very nice. What I liked the most was mainly the instructor concentrating on the practical part, live project sessions make you feel confident to attend interviews. Multiple batch options, access for any instructor class videos or materials. The totally positive environment around.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg"
+    },
+    {
+     "name": "Shezan Baig",
+     "quote": "Learnbay is one of the most remarkable Machine Learning institutes I've come across. Compared to other institutes in India, it offers a Machine Learning course at a low cost. Excellent value for money. Finally, I achieved job satisfaction. I would strongly advise everyone to attend this institute.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shezan.png"
+    },
+    {
+     "name": "Viraj Ghodke",
+     "quote": "For me, learning using the Learnbay platform has been a great experience. The teaching and management team are very helpful. They are constantly willing to clarify each individual's doubts and meet the needs of working professionals. The practice interview sessions were simply like a clone of MNC interviews.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/viraj.png"
+    },
+    {
+     "name": "Shubhangi J. Waghmare",
+     "quote": "The best in Industry offerings from both cost and curriculum wise. One advantage of joining here is you can access their resources for a lifetime, unlike others where you have accessibility only for a year or so. Most importantly, there is continuous assistance for recruitment.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shubhangi.png"
+    }
+   ]
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions",
+   "blocks": []
+  }
+ ],
+ "faq": {
+  "h4": "FAQs",
+  "sub": "Curriculum is specifically engineered to meet the expectations of leading tech companies.",
+  "groups": [
+   {
+    "id": "course-related",
+    "label": "Course Related",
+    "items": [
+     {
+      "q": "What are the prerequisites for the Machine Learning course with Domain Specialization in Chennai?",
+      "a": "Basic programming & mathematics knowledge is enough. However, for strengthening your programming skills we offer additional sessions to the interested candidates."
+     },
+     {
+      "q": "What if I miss a few classes due to an emergency?",
+      "a": "In case you miss a few classes, you will be provided with backup classes in other batches. But if you could not attend more classes, you can opt for batch change and join the next batch."
+     },
+     {
+      "q": "What is a Flexi Subscription in the Machine learning certification course of Learnbay in Chennai?",
+      "a": "The Machine learning training course in Chennai with GenAI comes with 3 years of flexi subscriptions. So that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends"
+     },
+     {
+      "q": "What’s the duration of this GenAI infused machine learning training course in Chennai?",
+      "a": "The duration of this machine learning course in Mumbai is 13 months."
+     },
+     {
+      "q": "What is the mode of machine learning course In Chennai at Learnbay?",
+      "a": "We provide both classroom and online mode machine learning training modes. Based on your requirement, you can choose your preferred mode."
+     },
+     {
+      "q": "How can I opt for a hybrid mode of learning in IBM machine learning training courses in Chennai, at Learnbay?",
+      "a": "Simply, you can choose an online mode of study for the theoretical classes and a classroom mode for all the capstone projects and interview preparation sessions."
+     }
+    ]
+   },
+   {
+    "id": "domain-electives",
+    "label": "Domain Electives",
+    "items": [
+     {
+      "q": "What is domain specialization in the professional machine learning certification courses provided by Learnbay in Chennai?",
+      "a": "We offer industry-specific machine learning modules with generative AI, via which you learn the respective industry’s best practices."
+     },
+     {
+      "q": "What are the available elective domain options within the machine learning courses of Learnbay in Chennai?",
+      "a": "We offer machine learning with GenAI specializations in domain like BFSI, Retail, manufacturing, Healthcare, SDE, Managers, and Supply Chain."
+     },
+     {
+      "q": "Which machine learning specialization domain elective is best suited for me?",
+      "a": "You can select your domain based on your prior work experience, academics, and career goals. Book a slot with our industry expert for free profile review and career guidance."
+     },
+     {
+      "q": "Why is domain specialization important in professional machine learning certification?",
+      "a": "After enrolling in the machine learning courses, one must opt for domain electives. It is essential to have business/industry knowledge that is useful in feature engineering and modeling. Prior knowledge of the industry and domain aids in the development of more precise and accurate predictive models based on the dataset's attributes. Furthermore, the model will be more observable in a real-world situation."
+     },
+     {
+      "q": "Can I select multiple domain electives and do I need to pay extra charges",
+      "a": "You can select multiple domains but there might be a certain limit based on your chosen course and existing experience."
+     },
+     {
+      "q": "What if I don't have any prior experience in any domain?",
+      "a": "If you don't have any prior work experience, you can opt for any electives to gain domain expertise and work on real-time industrial projects."
+     },
+     {
+      "q": "Can I change my domain electives later?",
+      "a": "Yes, you can change your electives or repeat the training anytime but within the course accessibility duration."
+     }
+    ]
+   },
+   {
+    "id": "payments-and-scholarships",
+    "label": "Payments and Scholarships",
+    "items": [
+     {
+      "q": "What is the total Fee for this machine learning course in Chennai?",
+      "a": "The course fee for the Gen AI and machine learning course in Chennai is 1,59,000 INR, exclusive of GST."
+     },
+     {
+      "q": "Can I pay in instalments of INR 1,59,000/-?",
+      "a": "Yes, you can pay in instalments using a credit card with a no-cost EMI option for up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip."
+     },
+     {
+      "q": "Is there any scholarship available for the Machine Learning certification? What is Group Discount?",
+      "a": "Learnbay offers a 15 - 20% scholarship for early birds occasionally. Please check our websites or contact our sales team to know more about the applicable discounts. Group Discount : Group Discount is applicable only if you’re joining with your friends. 5% extra discount: Group of 2 8% extra discount: Group of 3 Max 10% discount: Groupe of 4+"
+     },
+     {
+      "q": "What is the refund policy for this Machine Learning training course at Learnbay in Chennai?",
+      "a": "Candidates are advised to read"
+     }
+    ]
+   },
+   {
+    "id": "capstone-and-real-time-projects",
+    "label": "Capstone and Real-Time Projects",
+    "items": [
+     {
+      "q": "How many capstone machine learning projects will be there?",
+      "a": "In this course, you’ll be required to work on 2 fresh capstone projects. This will help you get exposure to hands-on projects by implementing your theoretical knowledge gained throughout the training."
+     },
+     {
+      "q": "How many real-time projects will be there?",
+      "a": "There will be a total of 60+ real-time projects in machine learning from different domains. Click here to download the list of the projects."
+     },
+     {
+      "q": "How will the project be executed?",
+      "a": "At Learnbay, you will be required to work in a group where your project group will be assigned a specific project mentor with complete assistance and guidance."
+     }
+    ]
+   },
+   {
+    "id": "certification",
+    "label": "Certification",
+    "items": [
+     {
+      "q": "Is there any accredited certification after this machine learning course completion in Chennai?",
+      "a": "It offers 4 Certifications: 3 IBM certifications and 1 Microsoft Certification."
+     }
+    ]
+   },
+   {
+    "id": "job-assistance",
+    "label": "Job Assistance",
+    "items": [
+     {
+      "q": "What's the eligibility for a job assistance program at Learnbay?",
+      "a": "You should have completed the course with : A minimum score of 70% in assessments Should have completed the assignments and case studies Worked and successfully completed the minimum recommended number of real-time projects."
+     },
+     {
+      "q": "How long will I get support for job assistance?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     },
+     {
+      "q": "What is a job-readiness program?",
+      "a": "Job readiness programs help you prepare for interviews which include: Resume Preparation sessions Preparing projects for a strong portfolio Interview guidance and prep sessions 1:1 Mock interviews based on targeted companies and roles"
+     },
+     {
+      "q": "Will I get job referrals at Learnbay?",
+      "a": "Yes, we provide placement assistance by referring your profile to our partnered consultancies and companies."
+     }
+    ]
+   },
+   {
+    "id": "mentorship",
+    "label": "Mentorship",
+    "items": [
+     {
+      "q": "Until when will the Learnbay students in Chennai get the facility of mentorship?",
+      "a": "Our Mentors will provide ML training to the students until the completion of the course depending on the specialization. Post completion, students can reach out to special mentors for project and placement purposes."
+     },
+     {
+      "q": "Can a Learnbay student in Chennai choose to study from their desired mentor?",
+      "a": "Every batch has its respective mentor, but if a student is not satisfied with its mentor’s teaching method, they can raise the issue to management and resolve the issues by replacing them with other mentors."
+     }
+    ]
+   },
+   {
+    "id": "support",
+    "label": "Support",
+    "items": [
+     {
+      "q": "When is the job assistance provided and for how long I will get the service?",
+      "a": "Placement assistance is provided after the completion of the course. It includes build-up sessions, mock interviews, and referrals from top MNCs/startups. This assistance is provided until one gets placed in a company."
+     },
+     {
+      "q": "How long will I get Job referrals?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     }
+    ]
+   }
+  ]
+ },
+ "support": {
+  "tag": "24X7 Learner’s Support",
+  "top": "Got more questions?",
+  "title": "Talk to our team directly",
+  "body": "Contact us and our academic counsellor will get in touch with you shortly",
+  "links": [
+   {
+    "label": "Enquire Now",
+    "href": "https://api.whatsapp.com/send?phone=916366841343"
+   },
+   {
+    "label": "+917795687988",
+    "href": "tel:+917795687988"
+   }
+  ]
+ },
+ "cityText": [],
+ "map": null,
+ "duration": {
+  "text": "13 months",
+  "q": "What’s the duration of this GenAI infused machine learning training course in Chennai?"
+ },
+ "placeName": "Chennai",
+ "kind": "city",
+ "labId": "chennai",
+ "ld": {
+  "types": [
+   "Product",
+   "Course",
+   "FAQPage",
+   "Organization"
+  ],
+  "workload": "P13M",
+  "mode": "Online",
+  "localBusiness": null,
+  "localAddress": null,
+  "localGeo": null
+ }
+}

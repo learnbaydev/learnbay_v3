@@ -32,6 +32,20 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // release 2026-12-11 (base): duplicate India AI blog, one URL owns "best AI courses in India" (client approved the
+      // course-city plan, 9 Dec 2026)
+      {
+        source: '/blogs/best-ai-courses-in-india',
+        destination: '/blogs/best-ai-courses-in-india-compared',
+        permanent: true,
+      },
+      // the two GenAI skills blogs covered one topic: the practitioners blog's content now lives in the to-get-hired
+      // blog (course-city plan 3.1 #12, client approval 9 Dec 2026)
+      {
+        source: '/blogs/top-generative-ai-skills-for-genai-practitioners',
+        destination: '/blogs/top-generative-ai-skills-to-get-hired',
+        permanent: true,
+      },
       {
         source: '/reviews-old',
         destination: '/reviews',

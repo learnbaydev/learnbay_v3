@@ -1,11 +1,15 @@
 ---
-title: 'Accelerate Data Science Careers in the Agentic AI Age'
-Stitle: 'Accelerate Data Science Careers with Learnbay in Agentic AI'
-description: 'Learn how Agentic AI is transforming data science careers and discover key skills to thrive in a rapidly evolving AI landscape with Learnbay.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Agentic AI for Data Scientists: Skills, Uses, Career Path'
+Stitle: 'Agentic AI for Data Scientists: Skills, Uses, Career Path'
+description: 'Agentic AI for data scientists: how AI agents change analysis work, the skills to add (LLMs, tools, MLOps, evaluation, governance) and a 5-step path.'
 keywords: 'data science careers, what is agentic AI, data science career prospects, data science job market, agentic ai jobs, agentic ai frameworks, agentic ai projects, agentic ai examples, agentic ai solutions, agentic ai vs gen ai'
 date: '22/04/2026'
 author: 'Sonalisha Mohanty'
-readTime: '12 mins'
+readTime: '12 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Accelerate+Data+Science+Careers+in+the+Agentic+AI+Age.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Accelerate+Data+Science+Careers+in+the+Agentic+AI+Age.webp'
 alt: 'Learnbay blog banner of Accelerate data science careers in the agentic age blog.'

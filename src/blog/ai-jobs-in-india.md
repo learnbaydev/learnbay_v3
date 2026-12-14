@@ -1,11 +1,15 @@
 ---
-title: 'AI Hiring Trends 2026: 6 High-Value Tech Roles Driving Corporate India`s Growth'
-Stitle: 'AI Hiring Trends: 6 High-Value AI Jobs in India'
-description: 'Explore AI hiring trends in India, including 6 high-value AI jobs, career paths, skills, salaries, and opportunities driving corporate growth.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'AI Jobs in India 2027: 6 High-Value Roles and Salaries'
+Stitle: 'AI Jobs in India 2027: 6 High-Value Roles and Salaries'
+description: 'AI jobs in India for 2027: 6 high-value roles with median and senior pay, where hiring grows, the skills employers test and how to move in from IT.'
 keywords: 'ai careers, ai career path, ai hiring, AI hiring trends, AI jobs, artificial intelligence jobs in India, AI career opportunities, AI roles in India, AI professionals in India, AI skills in demand, high-paying ai jobs in india AI jobs, AI job opportunities, future of AI jobs, AI recruitment trends, AI careers in India'
 date: '05/09/2026'
 author: 'Sonalisha Mohanty'
-readTime: '10 mins'
+readTime: '10 min'
 canonicalUrl: 'https://www.learnbay.co/blogs/ai-jobs-in-india'
 image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/AIHiringTrends2026_+6High-ValueTechRolesDrivingCorporateIndia_s+Growth.webp'
 imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/AIHiringTrends2026_+6High-ValueTechRolesDrivingCorporateIndia_s+Growth.webp'

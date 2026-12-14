@@ -2,7 +2,6 @@ import Navbar from '@/components/Global/Navbar/Navbar';
 import Footer from '@/components/Global/Footer/Footer';
 import { V3Root } from '@/v3/V3Root';
 import { MetaHead } from '@/v3/lib/meta-head';
-import { getArticle } from '@/v3/content/articles';
 import { gateFdeLinks } from '@/v3/content/fde-release';
 import { articleMetadata } from '@/v3/components/article-copy/route';
 import { ArticleCopyPage } from '@/v3/components/article-copy/article-page';
@@ -14,8 +13,8 @@ import styles from '@/v3/styles/blog.module.css';
  * the 2027 site (src/v3/components/article-copy), between the site's own Navbar and Footer. It owns the
  * whole <head> (title, meta, canonical, Open Graph) and JSON-LD, built from the article data.
  */
-export default function BlogV3({ post }) {
-  const found = getArticle(post.slug);
+export default function BlogV3({ article: found }) {
+  // composed server-side in pages/blogs/[slug].js getStaticProps (plain data)
   if (!found) return null;
   // no links to FDE pages that are not live yet (see src/v3/content/fde-release.js)
   const a = gateFdeLinks(found);

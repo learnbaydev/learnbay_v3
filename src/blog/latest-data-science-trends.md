@@ -1,11 +1,15 @@
 ---
-title: "Latest Trends in Data Science You Can't Miss in 2026"
-Stitle: "2026 Latest Data Science Trends You Can't Miss - Learnbay"
-description: 'Explore The Latest Data Science Trends For 2026 With Learnbay: Master Genai, Explainable AI, Quantum Computing & More To Boost Your Career Success.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Data Science Trends 2027: 9 Shifts Data Scientists Need'
+Stitle: 'Data Science Trends 2027: 9 Shifts Data Scientists Need'
+description: 'Data science trends 2027: GenAI, agentic AI, AutoML, NLP, cloud, edge, quantum, explainable AI and data security, with dated facts and the skills to learn.'
 keywords: 'latest trends in data science, data scientist trends, current trends in data science, future trends in data science, data science latest trends, future of data science, explainable ai'
 date: '10/12/2025'
 author: 'Sonalisha Mohanty'
-readTime: '8 min'
+readTime: '11 min'
 image: "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Latest-Trends-in-Data-Science-You-Can't-Miss.webp"
 imagephone: "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Latest-Trends-in-Data-Science-You-Can't-Miss.webp"
 alt: "A blog banner showing 3D data charts with the title 'Latest Trends in Data Science You Can't Miss.'"

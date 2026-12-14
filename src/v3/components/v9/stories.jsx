@@ -74,7 +74,10 @@ export function PolaroidStrip({ className, exclude, cta, photosOnly }) {
  * (Magic UI marquee), each swaying on its clip; hover pauses the strip and straightens the card.
  * Below: written reviews, platform ratings, salary-hike cards and the footnotes.
  */
-export function Stories({ plain } = {}) {
+/** `ratingAs`: the "Courses Top Rated in:" line's tag (default h3, as live); "p" keeps it out of the heading outline
+ *  (FDE V4 on-page SEO, client 8 Dec 2026) */
+/** `sub`: a page's own line under the heading (FDE V7, 9 Dec 2026); default the shared line */
+export function Stories({ plain, ratingAs, sub } = {}) {
     return (<section aria-labelledby="stories-title" className={`v9-panel overflow-hidden ${plain ? "v9-panel--plain" : ""}`}>
       <div className="v9-pad">
         <BlurFade inView className="v9-wrap flex flex-col items-center text-center">
@@ -82,7 +85,7 @@ export function Stories({ plain } = {}) {
           <h2 id="stories-title" className="v9-h2 mt-4">
             {stories.h2}
           </h2>
-          <p className="v9-lede mt-4">{stories.sub}</p>
+          <p className="v9-lede mt-4">{sub ?? stories.sub}</p>
         </BlurFade>
 
         {/* polaroids on a string */}
@@ -107,7 +110,7 @@ export function Stories({ plain } = {}) {
         <div className="v9-wrap mt-8">
           {/* ratings scoreboard beside four hike stories; one card language, equal heights */}
           <div className="grid gap-4 lg:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)]">
-            <RatingBoard items={ratingLine.map((r) => ({ platform: r.platform, value: r.value }))} sub="Discover what our learners say about us" className="h-full"/>
+            <RatingBoard items={ratingLine.map((r) => ({ platform: r.platform, value: r.value }))} sub="Discover what our learners say about us" className="h-full" titleAs={ratingAs}/>
             <ul className="grid auto-rows-fr gap-4 sm:grid-cols-2" aria-label="Salary hikes after career transitions">
               {hikeReviews.map((h) => (<li key={h.name + h.hike}>
                   <HikeCard hike={h.hike} from={h.from} to={h.to} name={h.name} company={h.role} initials={h.initials}/>

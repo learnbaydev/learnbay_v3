@@ -1,11 +1,15 @@
 ---
-title: 'Best Generative AI & Agentic AI Courses in 2026: Honest Reviews for Working Professionals'
-Stitle: 'Generative AI & Agentic AI Courses in 2026: Comparison Guide'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best Generative AI & Agentic AI Courses in 2027: Compared'
+Stitle: 'Best Generative AI & Agentic AI Courses in 2027: Compared'
 description: 'Explore the best Generative AI and Agentic AI courses. Honest reviews, curriculum, and fee structure for working professionals looking to upskill.'
 keywords: 'Best Generative AI courses 2026, Agentic AI courses for professionals, Generative AI certification 2026, Best AI courses for working professionals, Agentic AI training online'
 date: '10/06/2026'
 author: 'Sonalisha Mohanty'
-readTime: '12 mins'
+readTime: '11 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Best+Generative+AI+%26+Agentic+AI+Courses+in+2026.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Best+Generative+AI+%26+Agentic+AI+Courses+in+2026.webp'
 alt: 'An image a professional revieweing Best Generative AI & Agentic AI Courses in 2026'

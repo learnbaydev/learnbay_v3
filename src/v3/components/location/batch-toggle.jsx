@@ -98,7 +98,7 @@ export function BatchToggle({ s, dates, classroomDemo, }) {
                 <DemoLink target={DEMO_ID} className="v9-cta v9-cta--sm">
                   Check Your AI Skill Gap
                   <Dot />
-                </DemoLink>) : classroomDemo ? (<button type="button" aria-haspopup="dialog" onClick={() => window.dispatchEvent(new CustomEvent(DEMO_EVENT))} className="v9-cta v9-cta--sm">
+                </DemoLink>) : classroomDemo || s.classroom.demo ? (<button type="button" aria-haspopup="dialog" onClick={() => window.dispatchEvent(new CustomEvent(DEMO_EVENT))} className="v9-cta v9-cta--sm">
                   {s.classroom.cta ?? "Book a Hybrid Demo"}
                   <Dot />
                 </button>) : (<DemoLink target={VISIT_ID} className="v9-cta v9-cta--sm">

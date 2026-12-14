@@ -18,10 +18,10 @@ const CAM_SCHEME = "https://corporate.cyrilamarchandblogs.com/2025/11/tamil-nadu
 const JOB_ROCKETLANE = "https://careers.kula.ai/rocketlane/33698-forward-deployed-engineer";
 const JOB_HCLTECH = "https://freehire.me/jobs/forward-deployed-engineer-hcltech-eb63f7mt";
 const JOB_TCS = "https://freehire.me/jobs/forward-deployed-engineer-tata-consultancy-services-s6xmso7h";
-const JOB_SENIOR = "https://www.dreamworkhq.com/job/1cb8a086-a67e-4819-be35-5649269cc81f";
-const JOB_SENIOR_2 = "https://www.dreamworkhq.com/job/4a7c5ca7-88f3-4b7e-bf5d-7e228c5eb296";
+const JOB_SENIOR = "/images/job-posts/dreamworkhq-job.webp";
+const JOB_SENIOR_2 = "/images/job-posts/dreamworkhq-job.webp";
 const JOB_BLACKSTRAW = "https://vibehackers.io/jobs/forward-deployed-engineers-blackstrawai-blackstraw-technologies";
-const JOB_APPLIED = "https://niyukjobs.ai/jobs/detail/432897";
+const JOB_APPLIED = "/images/job-posts/niyukjobs-jobs-detail.webp";
 const FDE_PROGRAM = "/artificial-intelligence/forward-deployed-engineer-course";
 export const LOCAL = {
     city: "Chennai",

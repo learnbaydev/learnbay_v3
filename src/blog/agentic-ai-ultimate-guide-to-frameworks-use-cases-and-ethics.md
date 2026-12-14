@@ -1,11 +1,15 @@
 ---
-title: 'A Guide to Agentic AI Frameworks, Use Cases, and Ethical Issues'
-Stitle: 'Agentic AI: Ultimate Guide To Frameworks, Use Cases & Ethics'
-description: 'Discover Agentic AI: Explore top frameworks, real-world use cases, and ethical challenges. A guide for upskilling and mastering the future of AI.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'What Is Agentic AI? Meaning, How It Works, Examples'
+Stitle: 'What Is Agentic AI? Meaning, How It Works, Examples'
+description: 'What is agentic AI? A plain definition, how AI agents plan, use tools and memory in a loop, real examples, the main frameworks, uses and risks to manage.'
 keywords: 'Agentic AI, Agentic AI framework, agentic ai course, What is agentic AI, Agentic AI vs Generative AI, agentic AI architecture, Agentic AI use cases, agentic ai roadmap, Top agentic AI frameworks'
 date: '14/04/2025'
 author: 'Sonalisha Mohanty'
-readTime: '4.5 min'
+readTime: '11 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/agentic-ai-technology-illustration_updated.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/agentic-ai-technology-illustration+_phone.webp'
 alt: 'An illustration of agentic AI concept with robotic hands holding digital brain on tech background.'
