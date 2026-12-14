@@ -30,6 +30,18 @@ const NavbarContent = ({ adPage, setPopups, DMD, careerportalbtn }) => {
   // Helper to mark AI Co-lab
   const isAICoLab = (name) => name?.trim().toLowerCase() === "ai co-lab";
 
+  // a menu link; newTab items open in a new tab, badge items carry a small red label (e.g. "New")
+  const MenuLink = ({ item: { name, url, newTab, badge } }) => (
+    <Link
+      href={url}
+      className={`${isAICoLab(name) ? styles.highlightSquare : ""} ${badge ? styles.withBadge : ""}`.trim()}
+      {...(newTab ? { target: "_blank", rel: "noopener" } : {})}
+    >
+      {name}
+      {badge ? <sup className={styles.newBadge}>{badge}</sup> : null}
+    </Link>
+  );
+
   return (
     <nav
       className={`${styles.nav} flexBox flexJustSpaceBetween flexAlignCenter`}
@@ -48,14 +60,9 @@ const NavbarContent = ({ adPage, setPopups, DMD, careerportalbtn }) => {
             />
             <div className={show ? styles.mobileWrapper : styles.hide}>
               <div className={styles.mobileMenu}>
-                {menuItem.map(({ id, name, url }) => (
-                  <span onClick={showMenu} key={id}>
-                    <Link
-                      href={url}
-                      className={isAICoLab(name) ? styles.highlightSquare : ""}
-                    >
-                      {name}
-                    </Link>
+                {menuItem.map((item) => (
+                  <span onClick={showMenu} key={item.id}>
+                    <MenuLink item={item} />
                   </span>
                 ))}
               </div>
@@ -145,14 +152,9 @@ const NavbarContent = ({ adPage, setPopups, DMD, careerportalbtn }) => {
         <div
           className={`${styles.right} flexBox flexAlignCenter flexJustSpaceBetween`}
         >
-          {menuItem.map(({ id, name, url }) => (
-            <span key={id}>
-              <Link
-                href={url}
-                className={isAICoLab(name) ? styles.highlightSquare : ""}
-              >
-                {name}
-              </Link>
+          {menuItem.map((item) => (
+            <span key={item.id}>
+              <MenuLink item={item} />
             </span>
           ))}
 

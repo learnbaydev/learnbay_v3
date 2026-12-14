@@ -190,6 +190,27 @@
   }
 }
 
+/* room for "Hire from us" between 802px and 960px */
+@media (min-width: 802px) and (max-width: 960px) {
+  .logo {
+    width: 170px;
+  }
+  .logo img {
+    width: 170px;
+    height: auto;
+  }
+  .right span {
+    margin-right: 12px;
+  }
+  .right a {
+    font-size: 13px;
+  }
+  .right button {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}
+
 @media (max-width: 801px) {
   .nav {
     width: 100%;
@@ -373,4 +394,26 @@
   .highlightSquare::before {
     animation: none !important;
   }
+}
+
+/* "Hire from us" and other badged links: a small red pill with white text after the label */
+.withBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.newBadge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background-color: #e11d2e;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  vertical-align: super;
+  transform: translateY(-6px);
 }
