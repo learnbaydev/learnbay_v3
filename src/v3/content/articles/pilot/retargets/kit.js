@@ -41,6 +41,7 @@ export const checklist = (items, twoCol = false) => ({
     twoCol,
     items: items.map(([title, html, cross]) => ({ title, html, cross: !!cross })),
 });
+const URL_KEYS = new Set(["href", "src", "url", "@id", "item", "image", "ogImage", "canonical"]);
 const DASHES = [
     [/\s[–—]\s/g, " - "],
     [/[–—]/g, "-"],
@@ -49,12 +50,14 @@ const DASHES = [
 export function scrub(v, fix = []) {
     const rules = [...DASHES, ...fix];
     const one = (s) => rules.reduce((o, [f, t]) => (typeof f === "string" ? o.split(f).join(t) : o.replace(f, t)), s);
-    const walk = (x) => typeof x === "string"
-        ? one(x)
+    // learnbay_v3: URL fields keep their characters (a CDN file name with an en dash 404s as a hyphen), as in
+    // comparison-blog-kit.js
+    const walk = (x, key = "") => typeof x === "string"
+        ? (URL_KEYS.has(key) ? x : one(x))
         : Array.isArray(x)
-            ? x.map(walk)
+            ? x.map((y) => walk(y, key))
             : x && typeof x === "object"
-                ? Object.fromEntries(Object.entries(x).map(([k, y]) => [k, walk(y)]))
+                ? Object.fromEntries(Object.entries(x).map(([k, y]) => [k, walk(y, k)]))
                 : x;
     return walk(v);
 }
