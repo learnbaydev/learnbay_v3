@@ -36,8 +36,9 @@ export const skillJumps = {
         to: "AI-ready SDE",
         skills: [s("DSA", "code"), s("System Design", "network"), s("Generative AI", "sparkles"), s("Agentic AI", "brain")],
     },
+    // FDE needs 1+ year of IT experience (live FAQ), so the story starts from an IT role, as on the city page
     "forward-deployed-engineer-course": {
-        from: "Working professional",
+        from: "IT professional",
         to: "Forward Deployed Engineer",
         skills: [s("Python for AI", "code"), s("LLM Engineering", "sparkles"), s("Enterprise RAG", "database"), s("Agentic AI", "brain")],
     },
@@ -152,6 +153,12 @@ export const skillJumps = {
     // the Bangalore FDE city page: FDE needs 1+ year of IT experience, so it starts from an IT role
     "loc-bangalore-fde": {
         from: "IT professional",
+        to: "Forward Deployed Engineer",
+        skills: [s("Python for AI", "code"), s("Enterprise RAG", "database"), s("Agentic AI", "brain"), s("Client Deployment", "zap")],
+    },
+    // FDE course V4 (client, 7 Dec 2026): the city page's skills, starting from a software developer instead of an IT role
+    "fde-v4": {
+        from: "Software Developer",
         to: "Forward Deployed Engineer",
         skills: [s("Python for AI", "code"), s("Enterprise RAG", "database"), s("Agentic AI", "brain"), s("Client Deployment", "zap")],
     },

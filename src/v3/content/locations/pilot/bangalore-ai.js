@@ -3,8 +3,7 @@ import { HIKE_NOTE } from "@/v3/content/figma-home";
 import { ASCI_LINE } from "@/v3/content/home";
 import { genaiMasterProgram } from "@/v3/content/programs/genai-and-agentic-ai-master-program";
 import { mentorsLive } from "@/v3/content/people";
-import { LOGO, ORG_ID } from "@/v3/components/article-copy/json-ld";
-
+import { LOGO, ORG_ID, ORG_NODE } from "@/v3/components/article-copy/json-ld";
 /**
  * The final Bangalore AI city page (client, 3 Dec 2026: "just final is V1"; the earlier drafts and the
  * V2 working copies were removed). Written for mobile reading, answer engines and lead capture.
@@ -98,21 +97,21 @@ const about = [
     { k: "h2", t: "About the AI Course in Bangalore" },
     {
         k: "p",
-        r: ["Learnbay's ", k("AI course in Bangalore"), " is a 9-month live AI and ML (artificial intelligence and machine learning) program for working professionals, taught as Learnbay's ", link("GenAI and Agentic AI Master Program", MASTER), ". You finish with three things you have built and shipped:"],
+        r: ["Learnbay's ", k("AI course in Bangalore"), " is a 9-month live AI and ML (artificial intelligence and machine learning) program for working professionals. We teach it as Learnbay's ", link("GenAI and Agentic AI Master Program", MASTER), ". So by the end, you have three things you built and shipped yourself:"],
     },
     {
         k: "cards",
         items: [
-            { icon: "rocket", title: "Create Live GenAI App", body: "Built, deployed and shareable with a link." },
-            { icon: "brain", title: "A RAG assistant", body: "Answers questions from real company documents." },
-            { icon: "zap", title: "AI agents at work", body: "Automating a business workflow end to end." },
+            { icon: "rocket", title: "Create Live GenAI App", body: "You build it, deploy it and then share it with a link." },
+            { icon: "brain", title: "A RAG assistant", body: "It answers questions from real company documents." },
+            { icon: "zap", title: "AI agents at work", body: "They run a business workflow end to end." },
         ],
     },
     {
         k: "note",
         r: [
             k("Why Bangalore, why now:"),
-            " the city has 25.4% of India's AI job openings, the most of any city (",
+            " the city holds 25.4% of India's AI job openings. That is the most of any city (",
             { t: "CBRE Research, Feb 2026", href: CBRE_SOURCE, nofollow: 1 },
             ").",
         ],
@@ -123,14 +122,18 @@ const about = [
         // Bain & Company press release, 4 Mar 2025 (checked 3 Dec 2026): India 2.3M+ AI job openings by 2027 vs a
         // ~1.2M talent pool; AI job postings +21% a year since 2019 and AI pay +11% a year (global)
         r: [
-            "Yes, and demand is running ahead of supply. India's AI sector could see more than 2.3 million job openings by 2027, with only about 1.2 million trained AI professionals to fill them (",
+            "Yes, and demand is running ahead of supply. By 2027, India's AI sector could have more than 2.3 million job openings. Yet only about 1.2 million trained AI professionals are around to fill them (",
             { t: "Bain & Company", href: BAIN_SOURCE, nofollow: 1 },
-            "). Worldwide, AI job postings have grown 21% a year since 2019, and AI pay 11% a year.",
+            ").",
         ],
+    },
+    {
+        k: "p",
+        r: ["Worldwide, AI job postings have also grown 21% a year since 2019. AI pay, in turn, has grown 11% a year."],
     },
     // interlinking (client, 3 Dec 2026): in-content links to related blogs and programs; anchors name the target
     // page and never reuse this page's own keywords ("AI course / training in Bangalore")
-    { k: "p", r: ["To see where the field is heading, read about the ", link("next big trends in AI", "/blogs/top-ai-trends"), ", or start with ", link("what generative AI is", "/blogs/generative-ai-complete-guide"), "."] },
+    { k: "p", r: ["Curious where the field is heading? Then read about the ", link("next big trends in AI", "/blogs/top-ai-trends"), ". Or start with ", link("what generative AI is", "/blogs/generative-ai-complete-guide"), "."] },
     {
         k: "stats",
         items: [
@@ -142,7 +145,7 @@ const about = [
     },
     // how you can learn (from the V2 working copy), with every card built the same way so they line up
     { k: "h3", t: "How You Can Learn: Online, Classroom or Hybrid" },
-    { k: "p", r: ["Pick the format of our artificial intelligence training in Bangalore that fits your week. All three teach the same course."] },
+    { k: "p", r: ["Choose the format of our artificial intelligence training in Bangalore that suits your week. All three teach the same course, so only the timing changes."] },
     {
         k: "modes",
         items: [
@@ -150,13 +153,13 @@ const about = [
                 icon: "online",
                 title: "Live online",
                 when: "Weekday evenings (Mon-Thu, 8:00 - 10:30 PM) or weekends (Sat-Sun, 8:00 AM - 12:00 PM)",
-                points: ["Weekend AI classes that fit a full-time job", "Live mentor sessions from anywhere in Bangalore", "3-year Flexi Pass: miss a week, rejoin any live batch"],
+                points: ["Weekend AI classes that sit around a full-time job", "Join live mentor sessions from anywhere in Bangalore", "3-year Flexi Pass: miss a week, then rejoin any live batch"],
             },
             {
                 icon: "classroom",
                 title: "Classroom at BTM",
                 when: `Mon-Thu mornings, ${CLASSROOM_TIME}, before work`,
-                points: ["2nd Floor, 6, Outer Ring Rd, BTM 1st Stage, Bengaluru 560068", "Learn face to face with mentors at our lab", "Visit the lab and meet the mentors before you enroll"],
+                points: ["2nd Floor, 6, Outer Ring Rd, BTM 1st Stage, Bengaluru 560068", "Learn face to face with mentors at our lab", "Come see the lab and meet the mentors first, then enroll"],
             },
             {
                 icon: "hybrid",
@@ -168,7 +171,7 @@ const about = [
         shared: ["Same mentors and syllabus", "Same projects and certificates", `${SEATS} seats per batch`],
         gap: {
             title: "Not sure you're ready for an AI role?",
-            note: "Check your AI skill gap in 10 minutes now, with a short online test.",
+            note: "Then take a short online test and see your AI skill gap in 10 minutes.",
             label: "Check Your AI Skill Gap",
         },
     },
@@ -180,15 +183,15 @@ const YT_TITLE = "Best AI Course in Bangalore (2026) | Honestly Ranked: IISc vs 
 
 const why = [
     { k: "h2", t: "Why Choose Learnbay's AI (Artificial Intelligence) Training in Bangalore?" },
-    { k: "p", r: ["Because recruiters hire what you can show. Learnbay's ", k("AI training in Bangalore"), " is built around shipping, not slides. Every module of this artificial intelligence course ends in something you can show."] },
+    { k: "p", r: ["Because recruiters hire what you can show. So Learnbay's ", k("AI training in Bangalore"), " puts shipping first, not slides. In fact, each module of this artificial intelligence course ends with work you can show."] },
     {
         k: "cards",
         items: [
             { icon: "rocket", title: "Ship real projects", body: "Build with 30+ AI startups through AI Co-Lab." },
             { icon: "layers", title: "The stack companies hire for", body: "GenAI, Agentic AI, RAG and AI automation." },
             { icon: "users", title: "Mentors in the room", body: "At our BTM Project Innovation Lab, or live online." },
-            { icon: "infinity", title: "3-year Flexi Pass", body: "Miss a week? Rejoin any live batch." },
-            { icon: "briefcase", title: "Assured AI job interviews", body: "Plus portfolio reviews and mock interviews." },
+            { icon: "infinity", title: "3-year Flexi Pass", body: "Miss a week? Then rejoin any live batch." },
+            { icon: "briefcase", title: "Assured AI job interviews", body: "You also get portfolio reviews and mock interviews." },
             { icon: "award", title: "IBM, Microsoft, IIT Patna", body: "Three certificates recruiters recognise." },
         ],
     },
@@ -196,21 +199,21 @@ const why = [
     {
         k: "cards",
         items: [
-            { icon: "cpu", title: "IT professionals", body: "Developers, testers and support engineers moving into AI engineering roles." },
-            { icon: "briefcase", title: "Non-IT professionals", body: "Python starts from the basics, and your domain becomes your edge in AI." },
-            { icon: "brain", title: "Freshers", body: "No prerequisites. Start with Python basics, with extra mentor support." },
+            { icon: "cpu", title: "IT professionals", body: "For developers, testers and support engineers who want to move into AI engineering roles." },
+            { icon: "briefcase", title: "Non-IT professionals", body: "Python starts from the basics. Then your domain becomes your edge in AI." },
+            { icon: "brain", title: "Freshers", body: "No prerequisites. You start with Python basics and also get extra mentor support." },
         ],
     },
     {
         k: "p",
         r: [
-            "Already a software developer? See ",
+            "Already a software developer? Then see ",
             link("Generative AI and Agentic AI for Software Developers", "/artificial-intelligence/genai-software-developers"),
             " or the ",
             link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"),
-            ". Leading a team? Try the ",
+            ". Leading a team? Instead, try the ",
             link("GenAI and Agentic AI Program for Managers and Leaders", "/genai-agentic-ai-managers-leaders"),
-            ". Working in cloud or DevOps? See ",
+            ". Working in cloud or DevOps? Then see ",
             link("GenAI and Agentic AI for Cloud and DevOps", "/genai-agentic-ai-for-cloud-devops"),
             ".",
         ],
@@ -219,17 +222,17 @@ const why = [
     {
         k: "fit",
         yes: [
-            "You work in IT or any domain and want an AI role",
+            "You work in IT or another field and want an AI role",
             "You can give 8-10 hours a week",
             "You learn best by building, not watching",
-            "You want a portfolio, not just a certificate",
+            "You want a portfolio, not only a certificate",
         ],
         no: ["You want a job promise in 3 months", "You only want recorded videos", "You can't build a project every few weeks"],
     },
     { k: "h3", t: "Learnbay vs Recorded-Video Courses vs Campus Programs" },
     {
         k: "table",
-        caption: "Learnbay vs self-paced videos vs a full-time degree",
+        caption: "How Learnbay compares with self-paced videos and a full-time degree",
         highlight: 1,
         head: ["", "Learnbay", "Self-paced videos", "Full-time degree"],
         rows: [
@@ -260,7 +263,7 @@ const domain = (live) => {
         {
             k: "p",
             r: [
-                "Artificial intelligence plus industry knowledge is what gets you shortlisted, and it makes the switch easier if you have 4+ years in a domain. Mentors help you pick the right elective in Learnbay's ",
+                "Recruiters shortlist people who pair artificial intelligence with industry knowledge. So if you have 4+ years in a domain, that mix also makes your switch easier. Your mentors then help you pick the right elective in Learnbay's ",
                 k("AI course in Bangalore"),
                 ".",
             ],
@@ -278,7 +281,7 @@ const domain = (live) => {
         {
             k: "p",
             r: [
-                "Prefer a program built around one domain? Learnbay also runs programs for ",
+                "Want a program built around one domain instead? Learnbay also runs programs for ",
                 link("BFSI professionals", "/datascience/data-science-for-bfsi-professional"),
                 ", ",
                 link("HR analytics", "/datascience/hr-analytics"),
@@ -292,7 +295,7 @@ const domain = (live) => {
 
 const certification = [
     { k: "h2", t: "AI (Artificial Intelligence) Certification: IBM, Microsoft and IIT Patna" },
-    { k: "p", r: ["Three names recruiters recognise, on one artificial intelligence program:"] },
+    { k: "p", r: ["In short, one artificial intelligence program gives you three names recruiters recognise:"] },
     {
         k: "ul",
         items: [[k("IBM"), " certificate"], [k("Microsoft"), " certificate"], [k("IIT Patna"), " certificate"], [k("Capstone:"), " real-time project certificate"]],
@@ -312,13 +315,13 @@ const SKILLSNXT = "https://skillsnxt.learnbay.academy/";
  */
 /** a tool chip: `file` in public/images/tools (or an absolute path); `o.mono`: letters instead of a wordmark logo that is
  *  unreadable at chip size; `o.fill`: an app-icon logo with its own background, drawn edge to edge in its tile */
-const T = (name, file, o = {}) => ({
+export const T = (name, file, o = {}) => ({
     name,
     logo: o.mono ? null : /^(\/|https?:)/.test(file) ? file : `${ASSET}/images/tools/${file}${/\.(png|webp)$/.test(file) ? "" : ".svg"}`,
     ...(o.mono ? { mono: o.mono } : {}),
     ...(o.fill ? { fill: o.fill } : {}),
 });
-const TOOL_GROUPS = [
+export const TOOL_GROUPS = [
     { label: "Python & ML", items: [T("Python", "python"), T("Google Colab", "colab"), T("NumPy", "numpy"), T("Pandas", "pandas"), T("Matplotlib", "matplotlib.webp"), T("Seaborn", "seaborn.webp"), T("scikit-learn", "", { mono: "sk" }), T("XGBoost", "", { mono: "XG" })] },
     { label: "Deep learning & NLP", items: [T("TensorFlow", "tensorflow"), T("PyTorch", "pytorch"), T("Hugging Face", "huggingface"), T("spaCy", "", { mono: "sp" }), T("OpenCV", "opencv")] },
     { label: "LLMs & GenAI", items: [T("OpenAI GPT", "openai"), T("Gemini", "gemini"), T("Claude", "claude"), T("Llama", "meta"), T("Mistral", "mistral"), T("Stable Diffusion", "stability"), T("Flux", "flux")] },
@@ -330,7 +333,7 @@ const TOOL_GROUPS = [
 
 const tools = [
     { k: "h2", t: "Artificial Intelligence Tools and Tech Stack You'll Learn" },
-    { k: "p", r: [`${TOOL_GROUPS.reduce((n, g) => n + g.items.length, 0)}+ tools and frameworks from the artificial intelligence syllabus, from your first Python notebook to AI agents running on Azure and AWS.`] },
+    { k: "p", r: [`${TOOL_GROUPS.reduce((n, g) => n + g.items.length, 0)}+ tools and frameworks from the artificial intelligence syllabus. You start in your first Python notebook. Finally, you run AI agents on Azure and AWS.`] },
     { k: "tools", groups: TOOL_GROUPS },
 ];
 
@@ -342,8 +345,8 @@ const syllabus = [
     {
         k: "p",
         r: [
-            "This artificial intelligence course in Bangalore runs 7 modules and 400+ live hours, from your first line of Python to AI agents running in production. Open a module to see every chapter and topic it covers.",
-            " The complete brochure is on the ",
+            "This artificial intelligence course in Bangalore has 7 modules and 400+ live hours. It starts with your first line of Python. In the end, you have AI agents running in production. Open any module to see each chapter and topic inside it.",
+            " Also, the full brochure sits on the ",
             link("GenAI and Agentic AI Master Program page", MASTER),
             ".",
         ],
@@ -413,8 +416,7 @@ const tidy = (t) => t
     .replace(/Langchain \/ Llama Index/g, "LangChain / LlamaIndex")
     .replace(/\.$/, "")
     .trim();
-
-const PROGRAM_MODULES = genaiMasterProgram.syllabus.modules.map((m, i) => ({
+export const PROGRAM_MODULES = genaiMasterProgram.syllabus.modules.map((m, i) => ({
     title: m.title.replace(/^Module \d+\s*[–—-]\s*/, "").replace(/LLMOP['’]s/i, "LLMOps"),
     duration: m.duration.replace(/^1 Months$/, "1 Month"),
     body: MODULE_COPY[i]?.body ?? null,
@@ -422,6 +424,20 @@ const PROGRAM_MODULES = genaiMasterProgram.syllabus.modules.map((m, i) => ({
     chapters: m.chapters.map((c) => ({ title: tidy(c.title), topics: c.topics.map(tidy) })),
 }));
 
+/**
+ * This page's own module summaries (readability pass, 10 Dec 2026): same meaning as MODULE_COPY, which the other
+ * AI city pages share through PROGRAM_MODULES, written in shorter sentences so the Bangalore page reads as its own.
+ */
+const BLR_MODULE_BODY = [
+    "First, map the AI role you want. Then set up your tools on day one.",
+    "Next, write the Python every GenAI app needs. You then move from handling data to clean code you can reuse.",
+    "Then see how models learn, from regression to transformers. So GenAI never feels like a black box.",
+    "Now get hands-on with LLMs. First prompt them, then ground them in your data with RAG. After that, fine-tune them and generate images.",
+    "Next, build agents that plan and call tools. They also work as a team to automate real business workflows.",
+    "Put your apps and agents live with APIs and containers. Then keep them fast, reliable and cheap to run.",
+    "Finally, add guardrails, human checks and audit trails. So what you ship is safe to use at work.",
+];
+const BLR_MODULES = PROGRAM_MODULES.map((m, i) => ({ ...m, body: BLR_MODULE_BODY[i] ?? m.body }));
 /**
  * SEO audit (client approved, 3 Dec 2026): "generative ai course in bangalore" and "agentic ai course in bangalore"
  * had no heading of their own. Built only from this course's Modules 3 and 4 (names and durations read from the
@@ -434,22 +450,27 @@ const genaiAgentic = [
     {
         k: "p",
         r: [
-            `Two modules carry the course's GenAI and agentic depth. In ${GENAI_M.title} (${GENAI_M.duration.toLowerCase()}) you prompt LLMs such as GPT, LLaMA and Claude, ground them in your own data with RAG and vector databases, fine-tune them with LoRA and QLoRA, and build with LangChain, LlamaIndex, Hugging Face and Azure OpenAI.`,
-            ` In ${AGENTIC_M.title} (${AGENTIC_M.duration.toLowerCase()}) you design agents that plan and call tools, build multi-agent systems with LangGraph, CrewAI and AutoGen, connect them through MCP and run them on AWS Bedrock.`,
+            `Two modules give the course its GenAI and agentic depth. In ${GENAI_M.title} (${GENAI_M.duration.toLowerCase()}), you prompt LLMs such as GPT, LLaMA and Claude. Then you ground them in your own data with RAG and vector databases. You also fine-tune them with LoRA and QLoRA. After that, you build with LangChain, LlamaIndex, Hugging Face and Azure OpenAI.`,
         ],
     },
     {
         k: "p",
         r: [
-            "Learn it live online, or build your agent projects with mentors at our BTM Layout lab. Every topic is listed in the ",
+            `Next comes ${AGENTIC_M.title} (${AGENTIC_M.duration.toLowerCase()}). Here you design agents that plan and call tools. You also build multi-agent systems with LangGraph, CrewAI and AutoGen. Then you connect them through MCP and run them on AWS Bedrock.`,
+        ],
+    },
+    {
+        k: "p",
+        r: [
+            "You can learn it live online. Or build your agent projects with mentors at our BTM Layout lab instead. The ",
             link("GenAI and Agentic AI Master Program", MASTER),
-            " syllabus.",
+            " syllabus lists every topic.",
         ],
     },
 ];
 
 /** the live GenAI Master Program page's "Alumni in 350+ Companies" logos */
-const ALUMNI_COMPANIES = [
+export const ALUMNI_COMPANIES = [
     ["micro_ss1", "Microsoft"], ["amaz-a", "Amazon"], ["meta-1", "Meta"], ["razorpa", "Razorpay"], ["frac-1", "Fractal"], ["mu-2", "Mu Sigma"],
     ["brillo-1", "Brillio"], ["genp-1", "Genpact"], ["ey-1", "EY"], ["well-1", "Wells Fargo"], ["brid-2", "Bridgei2i"], ["ola-2", "Ola"],
 ].map(([f, alt]) => ({ src: `${CDN}/web/s3_main/new-UI/${f}.webp`, alt }));
@@ -458,11 +479,11 @@ const placement = [
     { k: "h2", t: "AI Course in Bangalore with Placement Assistance" },
     {
         k: "p",
-        r: ["Placement support starts on day one of your artificial intelligence training, not after the last class. Learnbay's ", k("AI course in Bangalore with placement"), " assistance includes ", k("assured AI job interviews"), "."],
+        r: ["Placement support begins on day one of your artificial intelligence training. It does not wait for the last class. Also, Learnbay's ", k("AI course in Bangalore with placement"), " assistance includes ", k("assured AI job interviews"), "."],
     },
     {
         k: "ul",
-        items: [["A portfolio of shipped projects, reviewed by mentors"], ["Resume rebuild and mock interviews modelled on MNC rounds"], ["Referrals to 350+ hiring partners"]],
+        items: [["A portfolio of shipped projects that mentors review"], ["A resume rebuild, plus mock interviews based on MNC rounds"], ["Referrals to 350+ hiring partners"]],
     },
     {
         k: "stats",
@@ -476,19 +497,19 @@ const placement = [
     },
     { k: "logos", caption: "Learnbay alumni work in 350+ companies, including", items: ALUMNI_COMPANIES },
     { k: "h2", t: "Which Artificial Intelligence Job Roles Can You Get in Bangalore in 2027?" },
-    { k: "p", r: ["After this artificial intelligence course, you can apply for:"] },
+    { k: "p", r: ["Once you finish this artificial intelligence course, you can apply for:"] },
     {
         k: "ul",
         cols: 2,
         items: ["AI Engineer", "Generative AI Engineer", "Agentic AI Engineer", "AI Automation Engineer", "Machine Learning Engineer", "MLOps / LLMOps Engineer"].map((t) => [t]),
     },
-    { k: "p", r: ["See which of these roles employers are hiring for most in ", link("high-value AI jobs in India", "/blogs/ai-jobs-in-india"), ", and how AI is reshaping work in ", link("India's job market", "/blogs/impact-of-ai-on-indias-job-market"), "."] },
+    { k: "p", r: ["Want to know which of these roles employers hire for most? See ", link("high-value AI jobs in India", "/blogs/ai-jobs-in-india"), ". Also read how AI is reshaping work in ", link("India's job market", "/blogs/impact-of-ai-on-indias-job-market"), "."] },
     {
         k: "p",
         r: [
-            "Before you apply, check the ",
+            "Before you apply, first check the ",
             link("generative AI skills practitioners need", "/blogs/top-generative-ai-skills-for-genai-practitioners"),
-            ". Coming from data science? Read whether ",
+            ". Coming from data science? Then read whether ",
             link("AI agents are replacing data scientist jobs", "/blogs/will-ai-replace-data-scientists"),
             ".",
         ],
@@ -497,7 +518,7 @@ const placement = [
     {
         k: "p",
         r: [
-            "Bengaluru pays the most in India for artificial intelligence talent: ₹15-40 LPA for mid-level AI engineers. Typical ranges by role (",
+            "No city in India pays more for artificial intelligence talent than Bengaluru. There, mid-level AI engineers earn ₹15-40 LPA. Here are typical ranges by role (",
             { t: "Taggd, 2026", href: TAGGD_SOURCE, nofollow: 1 },
             "):",
         ],
@@ -514,7 +535,7 @@ const placement = [
             ["AI / ML Engineer", "₹12-25 LPA", "₹25-40 LPA"],
         ],
     },
-    { k: "p", r: ["Freshers (0-2 years) usually start at ₹6-10 LPA. These are market figures, not Learnbay outcomes: pay depends on your experience, company and skills."] },
+    { k: "p", r: ["Freshers (0-2 years) usually start at ₹6-10 LPA. But these are market figures, not Learnbay outcomes. So your pay depends on your experience, company and skills."] },
 ];
 
 /**
@@ -531,7 +552,7 @@ const placement = [
  * Industry logos are decorative (multinationals in that industry, never clients or partners), Simple Icons SVGs.
  * The first 6 show; the other 9 sit behind "View more", still in the HTML for search engines.
  */
-const DOMAIN_PROJECTS = [
+export const DOMAIN_PROJECTS = [
     {
         tag: "BFSI",
         brands: ["hsbc", "barclays", "goldmansachs", "visa"],
@@ -668,7 +689,87 @@ const DOMAIN_PROJECTS = [
         uses: "ML · Anomaly detection · RAG · LLMOps",
     },
 ];
-
+/**
+ * This page's own wording of the 15 capstone briefs (readability pass, 10 Dec 2026), in DOMAIN_PROJECTS order. Same
+ * situation, build and result as DOMAIN_PROJECTS (which the other AI city pages share), in shorter sentences.
+ */
+const BLR_PROJECT_COPY = [
+    {
+        challenge: "Loan files keep piling up. Yet every approval has to pass an audit.",
+        body: "Train a credit-risk model on applicant data. Then add a RAG copilot that explains each score against the lending policy. It also drafts the underwriter's note.",
+        result: "An explainable score and a policy citation in every note. Also, a bias check across applicant groups before go-live.",
+    },
+    {
+        challenge: "Thousands of claims come in each week as photos, PDFs and forms. But a few of them are fraud.",
+        body: "Build a multi-agent pipeline that reads every document and checks the claim against the policy. It then flags fraud patterns and fast-tracks the clean claims.",
+        result: "Clean claims cleared end to end. Every flagged claim then goes to a person, with the reason attached.",
+    },
+    {
+        challenge: "Doctors lose hours to paperwork. Still, patient data must never leave the hospital's control.",
+        body: "Fine-tune an open model to turn clinical notes into discharge summaries. It also masks personal details. Then it waits for a doctor's sign-off before saving.",
+        result: "No personal details in any output on your test set. Also, a scored win over the base model.",
+    },
+    {
+        challenge: "During a festive sale, queries on orders, refunds and delivery all pour in at once.",
+        body: "Build a team of agents for orders, refunds and delivery. They share context and call store systems through MCP. But when a customer is upset, they hand over to a person.",
+        result: "Queries resolved with no handover on a replayed sale-day chat set. Also, no refund goes above its limit.",
+    },
+    {
+        challenge: "A key supplier misses a shipment. As a result, the production line stops in 48 hours.",
+        body: "First, forecast demand with ML. Then let planning agents weigh other suppliers, cost and lead time, and recommend a recovery plan.",
+        result: "A ranked recovery plan that shows the cost and delay of each option. Then a manager can approve it.",
+    },
+    {
+        challenge: "A payments app must stop fraud in milliseconds. But it can't block genuine customers.",
+        body: "Train a fraud classifier on transactions and serve it behind an API. Then add an LLM layer that writes a plain-English reason for every blocked payment.",
+        result: "Precision and recall reported on held-out data. Also, a reason for every block and latency on a live dashboard.",
+    },
+    {
+        challenge: "Your GenAI app works in the demo. But now 5,000 employees need it, on a fixed budget.",
+        body: "Containerise a RAG app and deploy it on the cloud with versioned prompts and models. Then monitor quality, latency and token cost.",
+        result: "A live dashboard that catches drift and cost spikes. Also, a rollback you can run in one step.",
+    },
+    {
+        challenge: "A city-wide outage sets off thousands of alarms. Yet engineers must find the one real cause.",
+        body: "Build an agent that groups the alarms and reads logs and past incident reports. Then it proposes the likely root cause, with the steps to fix it.",
+        result: "The root cause, named with its evidence trail. Then you test it on replayed past incidents.",
+    },
+    {
+        challenge: "An hour before peak dispatch, heavy rain floods three delivery zones.",
+        body: "Build an agent that spots at-risk orders, re-plans routes and rebooks slots. It also messages customers, while a dispatcher approves each change.",
+        result: "Every affected order re-planned or flagged in one workflow. Also, an update for each customer.",
+    },
+    {
+        challenge: "A deal team must review 300 vendor contracts before Friday.",
+        body: "Build an agent that pulls out the key clauses and compares them with the firm's playbook. Then it drafts a risk memo for each contract.",
+        result: "Risky clauses flagged with page references. You then check the flags against a hand-labelled sample.",
+    },
+    {
+        challenge: "One job post draws 2,000 resumes. Still, the shortlist must be fair and explainable.",
+        body: "Match resumes to the role with embeddings and a BERT model, then rank the shortlist. Next, audit it for bias before a recruiter sees it.",
+        result: "A ranked shortlist with the reason for each pick. Also, a bias report the recruiter signs off.",
+    },
+    {
+        challenge: "By next week, a streaming launch needs descriptions and thumbnails in six Indian languages.",
+        body: "Build a GenAI pipeline that writes localised descriptions and makes on-brand thumbnails. Then it checks every asset against brand and safety rules.",
+        result: "Every asset passes an automated brand and safety check. Only then does an editor approve it.",
+    },
+    {
+        challenge: "A technician at a remote site faces an unknown fault code. But no expert is on call.",
+        body: "Build a multimodal assistant that reads a photo of the equipment. Next, it finds the right step in thousands of manual pages and logs the fix.",
+        result: "Answers grounded in the manual, with the page shown. You also test them on a set of fault scenarios.",
+    },
+    {
+        challenge: "Fog cancels 40 morning flights. So hundreds of travellers need new plans, fast.",
+        body: "Build agents that find each traveller's options and rebook within fare rules. They also move hotel stays, send updates and escalate the hard cases.",
+        result: "Every traveller rebooked or escalated. Also, no booking breaks a fare rule.",
+    },
+    {
+        challenge: "Warning lights repeat across service centres, and each mechanic fixes them a different way.",
+        body: "Pair sensor-data anomaly detection with a RAG assistant built on the service manuals. Then every mechanic follows one diagnosis and one set of repair steps.",
+        result: "Faults caught from sensor data and matched to the right repair procedure. Each fault then goes into the log for the next visit.",
+    },
+];
 const projects = (live) => ({
     ...live,
     label: "Real-Time AI Projects",
@@ -677,14 +778,14 @@ const projects = (live) => ({
         {
             k: "p",
             r: [
-                "Don't just learn AI. Ship it. Each capstone drops you into a real business situation, uses skills from across the course and ends with a result you have to prove. Add ",
+                "Don't just learn AI. Ship it. Each capstone puts you in a real business situation. You then use skills from across the course. In the end, you have to prove a clear result. Also add ",
                 link("AI Co-Lab", CO_LAB),
-                " work with 30+ AI startups, and leave with proof recruiters can open.",
+                " work with 30+ AI startups, so you leave with proof recruiters can open.",
             ],
         },
         { k: "projects" },
     ],
-    projects: DOMAIN_PROJECTS.map((p) => ({ ...p, logo: null })),
+    projects: DOMAIN_PROJECTS.map((p, i) => ({ ...p, ...BLR_PROJECT_COPY[i], logo: null })),
     projectsVisible: 6,
 });
 
@@ -696,19 +797,19 @@ const classroom = {
         {
             k: "p",
             r: [
-                "Learn artificial intelligence face to face at our Project Innovation Lab in BTM Layout, ",
+                "Learn artificial intelligence face to face at our Project Innovation Lab in BTM Layout. Classes run ",
                 k(`Monday to Thursday, ${CLASSROOM_TIME}`),
-                ", done before work. Or go hybrid: theory online, builds at the lab. A short ride from Koramangala, HSR Layout, Jayanagar and JP Nagar.",
+                ", so you finish before work. Or go hybrid instead: theory online, then builds at the lab. The lab is a short ride from Koramangala, HSR Layout, Jayanagar and JP Nagar.",
             ],
         },
         // the centre's hours, as in Learnbay's Google listing and the LocalBusiness schema
-        { k: "p", r: ["The BTM Layout centre is open ", k("Monday to Saturday, 7:00 AM - 10:30 PM"), "."] },
+        { k: "p", r: ["Also, the BTM Layout centre opens its doors ", k("Monday to Saturday, 7:00 AM - 10:30 PM"), "."] },
         // real photos only (never stock or AI): the client's own BTM classroom shots (3 Dec 2026) and photos
         // posted by Learnbay's own account on its BTM Layout Google listing
         {
             k: "gallery",
             items: [
-                { src: `${ASSET}/images/btm/btm-classroom-live-class.webp`, small: `${ASSET}/images/btm/btm-classroom-live-class-w640.webp`, w: 1280, h: 854, alt: "A live AI class in progress at Learnbay's BTM Layout classroom in Bangalore, with a mentor at the screen and learners on laptops", caption: "Live class at the BTM Layout lab" },
+                { src: `${ASSET}/images/btm/btm-classroom-live-class.webp`, small: `${ASSET}/images/btm/btm-classroom-live-class-w640.webp`, w: 1280, h: 854, alt: "A live AI class at Learnbay's BTM Layout classroom in Bangalore, with a mentor at the screen and learners on laptops", caption: "Live class at the BTM Layout lab" },
                 { src: `${ASSET}/images/btm/btm-classroom-session.webp`, small: `${ASSET}/images/btm/btm-classroom-session-w640.webp`, w: 1280, h: 853, alt: "Learners on laptops during a session at Learnbay's AI classroom in BTM Layout, Bangalore", caption: "In session at BTM Layout" },
                 { src: `${ASSET}/images/btm/btm-classroom-focus.webp`, small: `${ASSET}/images/btm/btm-classroom-focus-w640.webp`, w: 1280, h: 853, alt: "A learner with headphones working on an AI project at Learnbay's Bangalore classroom", caption: "Hands-on project work" },
                 { src: `${ASSET}/images/btm/btm-batch-photo.webp`, small: `${ASSET}/images/btm/btm-batch-photo-w640.webp`, w: 1280, h: 853, alt: "A batch of Learnbay learners together at the BTM Layout classroom in Bangalore", caption: "A batch at the lab" },
@@ -732,7 +833,7 @@ const guides = {
     label: "AI Career Guides",
     blocks: [
         { k: "h2", t: "AI Career Guides and Course Comparisons" },
-        { k: "p", r: ["Still comparing options or planning your move into AI? These guides from Learnbay cover courses, careers and the skills employers test for."] },
+        { k: "p", r: ["Still comparing options or planning your move into AI? Then start with these Learnbay guides on courses, careers and the skills employers test for."] },
         {
             k: "links",
             groups: [
@@ -818,55 +919,55 @@ const FAQ = [
         id: "course",
         label: "Course",
         items: [
-            { q: "Why choose Learnbay for artificial intelligence in Bangalore?", a: "The best one for you has live mentors, real projects, placement support and timings that fit your day. Learnbay runs live online batches and a classroom at BTM Layout, in 25-seat batches, with IBM, Microsoft and IIT Patna certificates and assured AI job interviews." },
-            { q: "How does Learnbay's AI training in Bangalore compare with university and self-paced options?", a: "Bangalore has three kinds: university and executive programs (IISc, IIM Bangalore, IIIT Bangalore), live job-focused institutes with classrooms, such as Learnbay at BTM Layout, and self-paced online platforms. Compare them on live mentoring, projects, placement support, fees and batch timings." },
-            { q: "What is the best course in AI?", a: "For most working professionals in 2027, one that covers machine learning, generative AI and agentic AI through real projects. Learnbay's GenAI and Agentic AI Master Program covers Python, ML, LLMs, RAG, AI agents and LLMOps in 9 months." },
-            { q: "Is this AI course good for freshers?", a: "Yes. There are no prerequisites: Module 1 starts with Python basics, and freshers get extra mentor support. Plan for 8-10 hours a week." },
-            { q: "What is the AI course fee in Bangalore at Learnbay?", a: "₹1,59,000 + 18% GST for the GenAI and Agentic AI Master Program, with EMIs from ₹7,999 a month. Up to 25% scholarship on profile review." },
-            { q: "How long is the AI course in Bangalore?", a: "9 months, with 400+ hours of live artificial intelligence classes. Online weekday batches run Monday to Thursday, 8:00 to 10:30 PM IST; weekend batches run Saturday and Sunday, 8:00 AM to 12:00 PM IST." },
-            { q: "Can I attend AI classes offline in Bangalore?", a: "Yes. The BTM Layout classroom runs Monday to Thursday, 8:00 to 10:00 AM IST. You can also learn live online or go hybrid: theory online, builds and interview prep at the lab." },
-            { q: "Are there weekend AI classes in Bangalore?", a: "Yes. Live online weekend batches run Saturday and Sunday, 8:00 AM to 12:00 PM IST. The BTM classroom runs Monday to Thursday mornings." },
-            { q: "How many seats are there in each batch?", a: "25 seats per batch, so every learner gets time with mentors." },
-            { q: "Can I visit the BTM classroom before I enroll?", a: "Yes. Book a visit to meet the mentors, see the lab and hold your seat in the next batch." },
-            { q: "What will I build in the AI course?", a: "A deployed GenAI app, a RAG assistant and AI agents that automate a workflow, plus 2 industry electives and AI Co-Lab projects with startups." },
-            { q: "What is AI Co-Lab?", a: "Learnbay's program for building real GenAI, Agentic AI and AI automation projects with 30+ AI startups, so your portfolio shows work that shipped." },
-            { q: "Are there prerequisites for this AI course in Bangalore?", a: "No. Beginners are welcome: Module 1 starts with Python basics, and freshers and non-IT learners get extra support along the way." },
-            { q: "Which certifications will I get after the AI course?", a: "Certificates from IBM, Microsoft and IIT Patna, plus a capstone certificate for your real-time project." },
-            { q: "What if I miss a few classes?", a: "Your 3-year Flexi Pass lets you rejoin any live batch, so you never lose a topic." },
-            { q: "Does this AI course in Bangalore cover machine learning?", a: "Yes. Module 2 covers machine learning, deep learning and NLP before you move to LLMs, RAG and AI agents, so it works as a complete artificial intelligence and machine learning program." },
-            { q: "Is Learnbay's AI course in Bangalore right for working professionals?", a: "Pick one with live classes, real projects, placement support and timings that fit work. Learnbay's AI training in Bangalore runs on weekday evenings or weekends online, or weekday mornings at BTM Layout, in 25-seat batches." },
-            { q: "Where is Learnbay's AI institute in Bangalore?", a: "Our Project Innovation Lab is at 2nd Floor, 6, Outer Ring Rd, BTM 1st Stage, Bengaluru 560068, a short ride from Koramangala, HSR Layout and Jayanagar." },
+            { q: "Why choose Learnbay for artificial intelligence in Bangalore?", a: "Look for live mentors, real projects, placement support and timings that fit your day. So Learnbay runs live online batches and a classroom at BTM Layout, with 25 seats per batch. You also earn IBM, Microsoft and IIT Patna certificates and get assured AI job interviews." },
+            { q: "How does Learnbay's AI training in Bangalore compare with university and self-paced options?", a: "Bangalore has three kinds of options. First, university and executive programs, such as IISc, IIM Bangalore and IIIT Bangalore. Second, live job-focused institutes with classrooms, such as Learnbay at BTM Layout. Third, self-paced online platforms. So compare them on live mentoring, projects, placement support, fees and batch timings." },
+            { q: "What is the best course in AI?", a: "For most working professionals in 2027, the best course teaches machine learning, generative AI and agentic AI through real projects. For example, Learnbay's GenAI and Agentic AI Master Program covers Python, ML, LLMs, RAG, AI agents and LLMOps in 9 months." },
+            { q: "Is this AI course good for freshers?", a: "Yes. You need no prerequisites, because Module 1 starts with Python basics. Freshers also get extra mentor support. Just plan for 8-10 hours a week." },
+            { q: "What is the AI course fee in Bangalore at Learnbay?", a: "The GenAI and Agentic AI Master Program costs ₹1,59,000 + 18% GST. But you can pay by EMI from ₹7,999 a month. Also, a profile review can get you up to 25% scholarship." },
+            { q: "How long is the AI course in Bangalore?", a: "It runs for 9 months, with 400+ hours of live artificial intelligence classes. Online weekday batches meet Monday to Thursday, 8:00 to 10:30 PM IST. Weekend batches, on the other hand, meet Saturday and Sunday, 8:00 AM to 12:00 PM IST." },
+            { q: "Can I attend AI classes offline in Bangalore?", a: "Yes. Our BTM Layout classroom meets Monday to Thursday, 8:00 to 10:00 AM IST. You can also learn live online. Or go hybrid: theory online, then builds and interview prep at the lab." },
+            { q: "Are there weekend AI classes in Bangalore?", a: "Yes. Our live online weekend batches meet Saturday and Sunday, 8:00 AM to 12:00 PM IST. The BTM classroom, however, runs on Monday to Thursday mornings." },
+            { q: "How many seats are there in each batch?", a: "25 seats per batch, so each learner gets time with the mentors." },
+            { q: "Can I visit the BTM classroom before I enroll?", a: "Yes. Book a visit first. Then meet the mentors, see the lab and hold your seat in the next batch." },
+            { q: "What will I build in the AI course?", a: "You build a deployed GenAI app, a RAG assistant and AI agents that automate a workflow. You also do 2 industry electives and AI Co-Lab projects with startups." },
+            { q: "What is AI Co-Lab?", a: "It is Learnbay's program where you build real GenAI, Agentic AI and AI automation projects with 30+ AI startups. So your portfolio shows work that shipped." },
+            { q: "Are there prerequisites for this AI course in Bangalore?", a: "No. Beginners are welcome, because Module 1 starts with Python basics. Freshers and non-IT learners also get extra support along the way." },
+            { q: "Which certifications will I get after the AI course?", a: "You get certificates from IBM, Microsoft and IIT Patna. You also earn a capstone certificate for your real-time project." },
+            { q: "What if I miss a few classes?", a: "Your 3-year Flexi Pass covers you. It lets you rejoin any live batch, so you never lose a topic." },
+            { q: "Does this AI course in Bangalore cover machine learning?", a: "Yes. Module 2 covers machine learning, deep learning and NLP. Then you move on to LLMs, RAG and AI agents. So it works as a complete artificial intelligence and machine learning program." },
+            { q: "Is Learnbay's AI course in Bangalore right for working professionals?", a: "Pick a course with live classes, real projects, placement support and timings that fit your job. Learnbay's AI training in Bangalore runs online on weekday evenings or weekends. Or you can attend weekday mornings at BTM Layout instead. Either way, each batch has 25 seats." },
+            { q: "Where is Learnbay's AI institute in Bangalore?", a: "Our Project Innovation Lab is at 2nd Floor, 6, Outer Ring Rd, BTM 1st Stage, Bengaluru 560068. It is also a short ride from Koramangala, HSR Layout and Jayanagar." },
         ],
     },
     {
         id: "fees",
         label: "Fees & Scholarship",
         items: [
-            { q: "What is the cost of an AI course in Bangalore?", a: "AI courses in Bangalore cost from about ₹16,000 for short classroom courses to ₹1.4-2.25 lakh for university and executive programs (institute websites, December 2026). Learnbay's 9-month AI course is ₹1,59,000 + GST, with EMIs from ₹7,999 a month and up to 25% scholarship." },
-            { q: "What is the cost of AI training?", a: "It depends on length and format: short tool courses cost less, while 6-12 month programs with live mentors, projects and placement support cost more. Learnbay's live AI training in Bangalore is ₹1,59,000 + GST, or from ₹7,999 a month on no-cost EMI." },
-            { q: "Can I pay the AI course fee in instalments?", a: "Yes. EMIs start at ₹7,999 a month, with 6, 9 and 12-month no-cost EMI plans, or a zero-interest loan with your Aadhaar, PAN and 3 months' salary slips." },
-            { q: "Is there a scholarship or group discount?", a: "Up to 25% scholarship on profile review. Joining with friends adds a group discount: 5% for 2, 8% for 3 and up to 10% for 4 or more." },
-            { q: "What is the 3-year Flexi Pass?", a: "Access to every live batch for 3 years, so you can repeat topics or switch batches. Ideal for shift or weekend workers." },
-            { q: "What is the refund policy?", a: "Refunds follow Learnbay's refund and cancellation policy, published at learnbay.co/refund-cancellation-policy." },
+            { q: "What is the cost of an AI course in Bangalore?", a: "Short classroom AI courses in Bangalore start at about ₹16,000. University and executive programs, however, cost ₹1.4-2.25 lakh (institute websites, December 2026). Learnbay's 9-month AI course is ₹1,59,000 + GST. You can also pay by EMI from ₹7,999 a month and get up to 25% scholarship." },
+            { q: "What is the cost of AI training?", a: "It depends on length and format. Short tool courses cost less. But 6-12 month programs with live mentors, projects and placement support cost more. For example, Learnbay's live AI training in Bangalore is ₹1,59,000 + GST, or from ₹7,999 a month on no-cost EMI." },
+            { q: "Can I pay the AI course fee in instalments?", a: "Yes. No-cost EMI plans run for 6, 9 or 12 months, from ₹7,999 a month. You can also choose a zero-interest loan with your Aadhaar, PAN and last 3 months' salary slips." },
+            { q: "Is there a scholarship or group discount?", a: "Yes. A profile review can earn you a scholarship of up to 25%. And if friends join with you, the group discount is 5% for 2 people, 8% for 3, and up to 10% for 4 or more." },
+            { q: "What is the 3-year Flexi Pass?", a: "It gives you access to every live batch for 3 years. So you can repeat topics or switch batches. That makes it ideal for shift or weekend workers." },
+            { q: "What is the refund policy?", a: "Refunds follow Learnbay's refund and cancellation policy. You can read it at learnbay.co/refund-cancellation-policy." },
         ],
     },
     {
         id: "placement",
         label: "Placement",
         items: [
-            { q: "Does Learnbay's AI course in Bangalore come with placement assistance?", a: "Yes: a reviewed project portfolio, resume rebuild, mock interviews, referrals to 350+ hiring partners and assured AI job interviews. No course can guarantee a job." },
-            { q: "Is AI a high paid job?", a: "Yes. AI engineers in India earn about ₹6-10 LPA as freshers and ₹12-30 LPA at 3-6 years, and Bengaluru pays the most: ₹15-40 LPA for mid-level roles (Taggd, 2026). Jobs that need AI skills pay 56% more on average than similar roles (PwC, 2025)." },
-            { q: "What salary hike do Learnbay AI alumni report?", a: "It depends on your experience and role. Learnbay alumni report a 129% average salary hike (self-reported and indicative; past record is no guarantee)." },
-            { q: "Who is eligible for job assistance?", a: "Learners who score at least 70% in assessments, finish the assignments and case studies, and complete the recommended real-time projects." },
-            { q: "How long does job assistance last?", a: "1 year after you complete the course, with mock interviews, portfolio reviews and referrals." },
+            { q: "Does Learnbay's AI course in Bangalore come with placement assistance?", a: "Yes. You get a project portfolio that mentors review, a resume rebuild and mock interviews. You also get referrals to 350+ hiring partners and assured AI job interviews. Still, no course can guarantee a job." },
+            { q: "Is AI a high paid job?", a: "Yes. In India, AI engineers earn about ₹6-10 LPA as freshers and ₹12-30 LPA at 3-6 years. Bengaluru also pays the most: ₹15-40 LPA for mid-level roles (Taggd, 2026). In addition, jobs that need AI skills pay 56% more on average than similar roles (PwC, 2025)." },
+            { q: "What salary hike do Learnbay AI alumni report?", a: "It depends on your experience and role. Overall, Learnbay alumni report a 129% average salary hike (self-reported and indicative; past record is no guarantee)." },
+            { q: "Who is eligible for job assistance?", a: "You qualify once you score at least 70% in assessments and finish the assignments and case studies. You also need to complete the recommended real-time projects." },
+            { q: "How long does job assistance last?", a: "It lasts 1 year after you complete the course. In that year, you also get mock interviews, portfolio reviews and referrals." },
         ],
     },
     {
         id: "projects",
         label: "Projects & Domains",
         items: [
-            { q: "How are projects done in Bangalore?", a: "In small groups, each with a dedicated project mentor, at the BTM lab or live online." },
-            { q: "Can I change my domain elective later?", a: "Yes, any time within your course access period." },
+            { q: "How are projects done in Bangalore?", a: "You work in small groups at the BTM lab or live online. Also, each group has a dedicated project mentor." },
+            { q: "Can I change my domain elective later?", a: "Yes. You can switch it any time within your course access period." },
         ],
     },
 ];
@@ -940,7 +1041,7 @@ function schema(next = { onsite: null, online: null }) {
                     educationalCredentialAwarded: "IBM, Microsoft and IIT Patna certificates, plus a capstone project certificate",
                     financialAidEligible: "Scholarship up to 25% on profile review; no-cost EMI over 6, 9 or 12 months",
                     offers: { "@type": "Offer", category: "Paid", price: "159000", priceCurrency: "INR" },
-                    syllabusSections: PROGRAM_MODULES.map((m) => ({
+                    syllabusSections: BLR_MODULES.map((m) => ({
                         "@type": "Syllabus",
                         name: m.title,
                         ...(m.body ? { description: m.body } : {}),
@@ -1013,7 +1114,7 @@ function schema(next = { onsite: null, online: null }) {
                     contentUrl: `https://www.youtube.com/watch?v=${YT_ID}`,
                     publisher: { "@id": ORG_ID },
                 },
-                { "@type": "Organization", "@id": ORG_ID, name: "Learnbay", url: "https://www.learnbay.co/", logo: { "@type": "ImageObject", url: LOGO } },
+                ORG_NODE,
                 {
                     "@type": "BreadcrumbList",
                     "@id": `${URL}#breadcrumb`,
@@ -1062,7 +1163,7 @@ export function applyBangaloreAi(d) {
             h1: "AI (Artificial Intelligence) Course in Bangalore",
             h1Span: "with Placement Assistance",
             // both head terms once each, right after the H1: "AI training in Bangalore" (bold) and "AI courses in Bangalore"
-            lede: ["Live ", k("AI training in Bangalore"), " for working professionals. Learnbay's AI courses in Bangalore teach GenAI, Agentic AI and machine learning through real projects, online or in our classroom, with mock interviews and placement support."],
+            lede: ["Live ", k("AI training in Bangalore"), " for working professionals. Learnbay's AI courses in Bangalore teach GenAI, Agentic AI and machine learning through real projects. Learn online or in our classroom. You also get mock interviews and placement support."],
             highlights: ["35,000+ learners since 2015", "129%* average salary hike", "400+ hours of live classes", "Online + BTM classroom"],
         },
         stories: d.stories && d.stories.kind === "quotes" ? { ...d.stories, sub: "Real career moves by Learnbay learners" } : d.stories,
@@ -1071,7 +1172,7 @@ export function applyBangaloreAi(d) {
                 ...d.fee,
                 h2: "AI Course Fees in Bangalore & Batch Details",
                 sub: "One transparent fee, paid monthly with no-cost EMI",
-                scholarship: { ...d.fee.scholarship, body: "Get up to 25% off the fee, based on a quick profile review." },
+                scholarship: { ...d.fee.scholarship, body: "A quick profile review can get you up to 25% off the fee." },
             }
             : null,
         nav: [
@@ -1107,7 +1208,7 @@ export function applyBangaloreAi(d) {
                 // the syllabus intro and modules, then the GenAI and Agentic AI H2, then mentors and the syllabus buttons
                 blocks: [...syllabus.slice(0, 3), ...genaiAgentic, ...syllabus.slice(3)],
                 // all 7 modules of the GenAI and Agentic AI Master Program (structure synced, copy unique)
-                modules: PROGRAM_MODULES,
+                modules: BLR_MODULES,
             },
             { id: "Tools", label: "Tools & Tech Stack", blocks: tools },
             { ...sec("Job"), blocks: placement },
@@ -1209,7 +1310,7 @@ export function applyBangaloreAi(d) {
             schedule: {
                 seats: SEATS,
                 seatsNote: "batches filling",
-                flexi: "Miss a class? Your 3-year Flexi Pass lets you rejoin any live batch.",
+                flexi: "Miss a class? Then use your 3-year Flexi Pass to rejoin any live batch.",
                 online: {
                     title: "Live Online",
                     rows: [
@@ -1241,7 +1342,7 @@ export function applyBangaloreAi(d) {
             },
             closing: {
                 title: "Still deciding? Check your AI skill gap in 10 minutes.",
-                body: "Take a 10-minute online test and see where you stand against the AI roles hiring in Bangalore. Prefer to talk first? WhatsApp or call us.",
+                body: "Take a 10-minute online test. Then see where you stand against the AI roles hiring in Bangalore. Prefer to talk first? Just WhatsApp or call us.",
                 related: ["Still comparing AI courses in Bangalore? See ", link("how 10 Bangalore AI programs compare", BLOG), ". Want data science instead? Explore the ", link("Data Science Course in Bangalore", DS_BANGALORE), "."],
             },
             feeAfter: "Projects",

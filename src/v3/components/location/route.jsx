@@ -1,4 +1,5 @@
 import { FloatingActions } from "@/v3/components/site/floating-actions";
+import { unshipped } from "@/v3/content/locations/course-city/unshipped";
 import { RevealHeads } from "@/v3/components/home/reveal-heads";
 import { BANGALORE_AI_PATH, BANGALORE_FDE_PATH, getBangaloreFde, getFdeCity, getLocation } from "@/v3/content/locations";
 
@@ -10,6 +11,7 @@ export const INDEXABLE = {
 };
 import { locationJsonLd, locationMetadata } from "@/v3/content/locations/json-ld";
 import { LocationProgramPage } from "./location-page";
+import { MastersProgramPage } from "./masters-page";
 import { upcoming } from "@/v3/content/locations/batches";
 import { gateFdeLinks } from "@/v3/content/fde-release";
 
@@ -39,7 +41,52 @@ const FDE_CITY_PATH = /^\/artificial-intelligence\/forward-deployed-engineer-cou
 export function locationPageMetadata(d) {
     // the finished Bangalore AI and FDE pages are indexable (client, 3 Dec 2026), and so is every FDE city page
     // (India and Hyderabad: client, 7 Dec 2026)
-    return d.path === BANGALORE_AI_PATH || d.path === BANGALORE_FDE_PATH || FDE_CITY_PATH.test(d.path) ? { ...locationMetadata(d), robots: INDEXABLE } : locationMetadata(d);
+    if (d.path === BANGALORE_AI_PATH || d.path === BANGALORE_FDE_PATH || FDE_CITY_PATH.test(d.path))
+        return { ...locationMetadata(d), robots: INDEXABLE };
+    // release 2026-12-11: the course-city pages and the MSc pages carry their own robots (live URLs: index, follow;
+    // a new URL: noindex until the client approves it)
+    // no meta keywords on the finished v3 pages (client, 3 and 4 Dec 2026): the MSc data carries live keywords
+    if (d.meta.robots === "index, follow")
+        return { ...locationMetadata(d), keywords: undefined, robots: INDEXABLE };
+    if (d.meta.robots === "noindex, nofollow")
+        return { ...locationMetadata(d), keywords: undefined, robots: { index: false, follow: false } };
+    // the MSc pages keep the live robots ("ALL", sent site-wide by _document)
+    if (isMastersPage(d)) return { ...locationMetadata(d), keywords: undefined };
+    return locationMetadata(d);
+}
+
+/**
+ * Release 2026-12-11 (set existing-pages): a course-city page (AI, DS, ML city and country pages) is its live page's
+ * data run through its city file's apply function. Each page file imports only its own data and city file, so no
+ * page ships another page's data.
+ */
+export function courseCityPage(base, apply) {
+    // learnbay_v3: links to sets not shipped yet are taken out (course-city/unshipped.js)
+    return unshipped(apply(structuredClone(base)));
+}
+
+/** the online MSc (Woolf) pages: their own Woolf-style template on the approved live copy (client, 10 Dec 2026) */
+export const isMastersPage = (d) => /^masters?-degree-in-/.test(d.slug);
+
+/** A master's page body: the approved copy in the Woolf-style template, with a breadcrumb (visible + BreadcrumbList).
+ *  The learnbay_v3 Navbar / Footer wrap it in the page file. */
+export function MastersView({ d: page }) {
+    const d = {
+        ...page,
+        breadcrumb: page.breadcrumb ?? [
+            { name: "Home", href: "/" },
+            { name: "Data Science Courses", href: "/data-science-courses" },
+            { name: page.hero.h1.replace(/,\s*awarded by Woolf$/i, ""), href: page.path },
+        ],
+    };
+    return (<div className="v9">
+      {locationJsonLd(d, { onsite: null, online: null }).map((o, i) => (<script key={i} type="application/ld+json" dangerouslySetInnerHTML={ld(o)}/>))}
+      <div id="main">
+        <MastersProgramPage d={d}/>
+      </div>
+      <FloatingActions />
+      <RevealHeads />
+    </div>);
 }
 
 /** next batch dates (the next 3 months), from the page's own list; recomputed hourly (ISR). */

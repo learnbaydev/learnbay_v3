@@ -1,7 +1,7 @@
 import { HIKE_NOTE } from "@/v3/content/figma-home";
 import { ASCI_LINE } from "@/v3/content/home";
 import { mentorsLive, polaroids } from "@/v3/content/people";
-import { LOGO, ORG_ID } from "@/v3/components/article-copy/json-ld";
+import { LOGO, ORG_ID, ORG_NODE } from "@/v3/components/article-copy/json-ld";
 import { AI_ROLE, ALUMNI_COMPANIES, EXPERIENCE, FDE_PROJECTS, FEE, MONTHLY, PROGRAM, PROGRAM_MODULES, SKILLSNXT, TOOL_GROUPS, YT_ID, YT_TITLE, isoDuration, } from "./bangalore-fde";
 import { ASSET } from "@/v3/lib/asset";
 
@@ -589,7 +589,7 @@ export function schema(c, faq, courseDescription, modules = PROGRAM_MODULES) {
                         contentUrl: `https://www.youtube.com/watch?v=${YT_ID}`,
                         publisher: { "@id": ORG_ID },
                     },
-                    { "@type": "Organization", "@id": ORG_ID, name: "Learnbay", url: "https://www.learnbay.co/", logo: { "@type": "ImageObject", url: LOGO } },
+                    ORG_NODE,
                     {
                         "@type": "BreadcrumbList",
                         "@id": `${URL}#breadcrumb`,

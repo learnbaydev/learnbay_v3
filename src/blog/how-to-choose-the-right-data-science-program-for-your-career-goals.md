@@ -1,11 +1,15 @@
 ---
-title: 'How to Choose the Right Data Science Program for Your Career Goals'
-Stitle: 'Choose the Right Data Science Program for Career | Learnbay'
-description: 'Learn how to choose the right data science program by evaluating goals, skills, and learning modes to build a successful and future-ready career.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'How to Choose a Data Science Course: 10-Point Checklist'
+Stitle: 'How to Choose a Data Science Course: 10-Point Checklist'
+description: 'How to choose a data science course in 10 checks: your goal, syllabus, live hours, projects, mentors, certificates, career support, cost and reviews.'
 keywords: 'data science courses online,online data science course, best data science course,	data science jobs in india,	data science program,	data science course fees,	data science skills,	data science with generative ai course'
 date: '03/04/2026'
 author: 'Manas Kochar'
-readTime: '6.5 min'
+readTime: '9 min'
 image: 'https://learnbay-wb.s3.ap-south-1.amazonaws.com/main-blog/blog/dscg.webp'
 alt: 'Data Science and AI Master Program, Data science online program, learn data science online'
 publishedDate: '2026-04-03T00:00:00+05:30'

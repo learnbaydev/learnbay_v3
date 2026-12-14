@@ -1,0 +1,657 @@
+{
+ "path": "/datascience/canada/machine-learning-course-training-in-canada",
+ "area": "datascience",
+ "place": "canada",
+ "slug": "machine-learning-course-training-in-canada",
+ "meta": {
+  "title": "Machine Learning Certification Course in Canada - Learnbay",
+  "description": "Learnbay's Most Comprehensive Machine Learning Training Program in Canada specifically designed for working professionals. Enroll Now.",
+  "canonical": "https://www.learnbay.co/datascience/canada/machine-learning-course-training-in-canada",
+  "keywords": "Machine learning course in Canada, Machine learning training in Canada, Machine learning institute in Canada, best Machine learning institute in Canada, Machine learning course in Canada, Machine learning certification in Canada, Machine learning training institute in Canada, advanced Machine learning course in Canada, Machine learning course with Placement Assistance, Machine learning course",
+  "ogTitle": "Machine Learning Certification Course in Canada - Learnbay",
+  "ogDescription": "Learnbay's Most Comprehensive Machine Learning Training Program in Canada specifically designed for working professionals. Enroll Now.",
+  "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
+  "robots": "ALL"
+ },
+ "hero": {
+  "eyebrow": "Machine Learning Course For Experienced Tech Professionals",
+  "h1": "Machine Learning Course",
+  "h1Span": "Training In Canada",
+  "lede": [
+   "Be eligible to work as an AI/ML expert in MNC/PRODUCT Based Companies. Earn the most advanced industrial machine learning skill via fast-paced industry capstones. Be pros of NLP and computer vision."
+  ],
+  "collabLabel": "In Collaboration With",
+  "collabLogos": [
+   {
+    "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/ibm%26microsoft.webp",
+    "alt": "IBM & Microsoft Collaboration",
+    "width": 230,
+    "height": 50
+   }
+  ],
+  "rotating": [
+   "Job-ready with interview support",
+   "Job-ready with interview support"
+  ],
+  "highlights": [
+   "1:1 Doubt Session",
+   "Job-ready with interview support",
+   "IBM Project Certificate",
+   "Designed For Professionals"
+  ]
+ },
+ "stories": {
+  "kind": "quotes",
+  "title": "Our Alumni Speak",
+  "sub": "Discover the impact of our programs on career growth",
+  "items": [
+   {
+    "name": "Preksha Mishra",
+    "org": "HCL",
+    "hike": "140% Hike",
+    "quote": "I had a great learning experience at Learnbay. The faculties here are top notch. Right from enrollment to getting a good job ...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/preksha-testimonial.webp"
+   },
+   {
+    "name": "Shubham Kumar",
+    "org": "Cendrol Technology",
+    "hike": "210% Hike",
+    "quote": "I moved from teaching to data science with Learnbay's help. Their course was easy to follow, even for someone like me without a tech...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Shubham-kumar-thumb+.webp"
+   },
+   {
+    "name": "Arvind Kumar",
+    "org": "The Math Company",
+    "hike": "150% Hike",
+    "quote": "Choosing Learnbay was my best decision ever. The instructors were encouraging and glad to answer questions. The best feature is that...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/aravind-k-thumb.webp"
+   },
+   {
+    "name": "Jaya sinha",
+    "org": "Amazon",
+    "hike": "150% Hike",
+    "quote": "Transitioning from a non-tech role, LearnBay's IBM data science certification equipped me with the skills needed in today's...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/jaya-sinha-thumb.webp"
+   }
+  ]
+ },
+ "fee": {
+  "h2": "Fee & Batch Details",
+  "sub": "Invest in your future with affordable program fees and flexible batch options",
+  "scholarship": {
+   "title": "Scholarship Details",
+   "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+   "cta": "Check Scholarship Eligibility"
+  },
+  "label": "Program Fee",
+  "cut": null,
+  "amount": "₹ 1,59,000",
+  "gst": "+ 18% GST",
+  "emiLabel": "EMI Options",
+  "paymentHead": null,
+  "paymentOptions": []
+ },
+ "nav": [
+  {
+   "id": "Program",
+   "label": "About the Program"
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization"
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details"
+  },
+  {
+   "id": "Module",
+   "label": "Module Details"
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program"
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects"
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni"
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Program",
+   "label": "About The Program",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Industrial Program For Working Professionals in Canada"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay is focused on providing the best Machine Learning course training for ML practitioners with a varied selection of domain electives in Canada. It focuses on theoretical and practical approaches for machine learning enthusiasts."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The incredible part of this machine learning course in Canada is giving customizable modules with multiple domain options, including marketing, banking, cloud computing, DevOps, etc. This course is intended for professionals with little or no prior experience in machine learning and set out to provide a gentle yet thorough industrial introduction to the field."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our Machine learning course, co-powered by IBM, is taught by PRODUCT Based Companies machine learning experts via live interactive sessions. They are always available to solve your queries with highly personalized attention. Students will learn about real-world machine learning algorithms and walk away with ML projects that they can implement on their own."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay has designed this course along with the industry's leading professionals, who assisted us in developing a program that's understandable to all. Our experts have also compiled a collection of AI and ML tools along with practical examples based on the latest developments in machine learning. This 13 months machine learning course is both flexible and affordable for everyone."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learn more about Artificial Intelligence and Machine Learning Training Program by Learnbay in Canada."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay has designed this course along with the industry's leading professionals, who assisted us in developing a program that's understandable to all. Our experts have also compiled a collection of AI and ML tools along with practical examples based on the latest developments in machine learning. This 13 months machine learning course is both flexible and affordable for everyone."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learn more about Artificial Intelligence and Machine Learning Training Program by Learnbay in Canada."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Why Domain Specialization?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay is dedicated to delivering high-quality modules with a focus on domain knowledge. Our machine learning training program in Canada is customized according to students’ chosen domains. Nowadays, individuals jump right into skill development without first acquiring domain knowledge. Whereas, the reality is recruiters mostly prefer candidates having domain-based AI and ML skills for more efficient business performance. This is why domain expertise is of utmost importance for learning artificial intelligence and machine learning."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Below are the available domain electives machine learning course in Canada:"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "BFSI",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Banking%2C+Finance+and+Insurance+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Manufacturing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Manufacturing%2C+Mechanical+and+Telecom+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Energy, Oil and Gas",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Energy%2C+Oil+and+Gas+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Healthcare",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Healthcare%2C+Pharma+and+Clinical+Research+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Supply Chain, E-Commerce & Retail",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay has made a collaboration with IBM to provide students with all-inclusive machine learning modules. After finishing the professional machine learning course, you will be provided the course completion IBM certificate. Overall, you will receive 6 certificates for successfully completing different modules of artificial intelligence and machine learning courses. The IBM project experience certificate is the most crucial one, which will give weight to your portfolio and get you shortlisted instantly."
+     ]
+    },
+    {
+     "k": "certs"
+    }
+   ],
+   "certs": [
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/dsai.webp",
+     "alt": "Learnbay - Sample IBM Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
+     "alt": "Learnbay - Sample Learnbay Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Azure%2BAI%2BFundamentals.png",
+     "alt": "Learnbay - Sample Certificate Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/GenerativeAICertificateProgramCertificate.webp",
+     "alt": "Learnbay - Sample GenAI IBM Certificate Course"
+    }
+   ]
+  },
+  {
+   "id": "Module",
+   "label": "Module-Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s IBM machine learning course provides a comprehensive journey in Machine Learning and artificial intelligence. It covers topics such as regression algorithms, decision tree methods, and clustering techniques. Our artificial intelligence and machine learning course gives an equal emphasis to theoretical foundations and practical applications of these algorithms so that you can understand the mechanics behind each method & algorithm. The Machine Learning course in Canada is a 13 months training program that covers the essential foundational material of intelligent systems from an interdisciplinary perspective and provides exposure to real-world machine learning applications."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Module 0 :"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Programming is the basic skill you need in the machine learning field. Students are expected to have some familiarity with the Basics of Programming. As a result, we have launched Module 0 in our IBM machine learning course for non-coders. Students will be given special access to programming classes in order to keep pace with the need of each and every course. Apart from that, we arrange exclusive hackathons so that student can self-assess their growing coding abilities and improve the same accordingly."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module Details:"
+     ]
+    },
+    {
+     "k": "modules"
+    },
+    {
+     "k": "button",
+     "label": "View Detailed Syllabus",
+     "href": null
+    }
+   ],
+   "modules": [
+    {
+     "title": "INDUCTION + ORIENTATION",
+     "duration": "3 Days",
+     "body": "Understand the GenAI & Agentic AI landscape, tools, expectations, and how this program aligns with your career goals."
+    },
+    {
+     "title": "PYTHON FOR GENAI",
+     "duration": "1 Months",
+     "body": "Build a strong Python foundation tailored for developing, integrating, and controlling GenAI workflows."
+    },
+    {
+     "title": "FOUNDATION FOR GENAI",
+     "duration": "1 Months",
+     "body": "Learn core ML, deep learning, and NLP concepts that power modern large language models."
+    },
+    {
+     "title": "ADVANCED GENERATIVE AI",
+     "duration": "1.5 Months",
+     "body": "Design, build, and optimize LLM-based applications using prompts, embeddings, RAG, and fine-tuning."
+    }
+   ]
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "What is the Job Assist Program in Machine learning Certification Course in Canada at Learnbay?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Job Assistance in Machine Learning certification includes 1:1 career counseling, resume preparation, and soft skills training workshops. Additionally, personalized mock interviews are conducted in accordance with the candidate experience standards of major MNCs across Canada. This cornerstone of Learnbay has benefitted hundreds of machine learning aspirants in confidently cracking interviews and securing top positions in major tech corporations like JP Morgan, Adobe, and Salesforce. Further, Learnbay has a network of Learners working at 350+ companies"
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "What is Machine Learning?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Machine learning is the study of algorithms that allow computers to adapt behavior based on data fed to them. Data scientists and ML engineers have been using statistical techniques and machine learning methods for decades. In simple terms, Machine learning, also known as Artificial Intelligence (AI), refers to techniques by which computer software or a system learns from data. Mastering machine learning tools and techniques are essential to solving any kind of data problem. Machine Learning is a powerful technique that can be used in a wide variety of applications, regardless of the industry. It is not an easy task for beginners, though, and that's where this professional machine learning course comes in."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s unique feature of cloud lab has aided students by allowing them to participate in various live machine Learning and artificial intelligence projects. This will facilitate the learning process of our students to prepare for the real world. In the IBM machine learning course, you will get a chance to work on 15 live industrial MNC projects along with 2 fresh capstone projects based on your selected domain(s). Following the completion of the projects, you’ll obtain an IBM project certificate. Our alumni have already worked on various projects, which are listed below."
+     ]
+    },
+    {
+     "k": "projects"
+    },
+    {
+     "k": "button",
+     "label": "View All Projects",
+     "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/learnbay/Data+Science+and+AI+Projects.pdf"
+    }
+   ],
+   "projects": [
+    {
+     "title": "Samsung Health Monitor App",
+     "body": "Samsung will launch a new healthcare app soon. The key goal of this app is the accurate human activity tracking and providing relevant health-related recommendations. Continuous analysis of a massive amount of mobile data is required for such an app.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/SAMSUNG.png"
+    },
+    {
+     "title": "IBM HR Analytics",
+     "body": "IBM intends to boost its HR department by identifying employees' masked inconsistency. They need models to identify the graphical variations in their 14000+ employees' performances. Help them build models with your regressions and other ML abilities.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/IBM.png"
+    },
+    {
+     "title": "Amazon Customer Review Analysis",
+     "body": "Amazon has made a goal to identify the most successful consumer electronic products. For these, they require live customer review analysis. You can take part in the assisting project of customer insight regeneration from the ongoing and existing reviews via a suitable data visualization approach.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/amazon1.png"
+    },
+    {
+     "title": "BMW Used Car Price Optimization",
+     "body": "BMW allows existing customers to sell used cars but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, and so on. Develop your analytical skills through such projects.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/BMW.png"
+    }
+   ]
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "The purpose of Learnbay is to develop world-class competent machine learning professionals across Canada. It has already satisfied the professions of many aspirants within a span of course training. They have taken advantage of our job support in the machine learning and artificial intelligence course, which helped them land their desired positions in top learning MNCs. Read the success stories of our satisfied learners:"
+     ]
+    },
+    {
+     "k": "reviews"
+    },
+    {
+     "k": "button",
+     "label": "View All Reviews",
+     "href": "/reviews"
+    }
+   ],
+   "reviews": [
+    {
+     "name": "Deveraj",
+     "quote": "The quality of the content is very nice. What I liked the most was mainly the instructor concentrating on the practical part, live project sessions make you feel confident to attend interviews. Multiple batch options, access for any instructor class videos or materials. The totally positive environment around.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg"
+    },
+    {
+     "name": "Shezan Baig",
+     "quote": "Learnbay is one of the most remarkable Machine Learning institutes I've come across. Compared to other institutes in India, it offers a Machine Learning course at a low cost. Excellent value for money. Finally, I achieved job satisfaction. I would strongly advise everyone to attend this institute.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shezan.png"
+    },
+    {
+     "name": "Viraj Ghodke",
+     "quote": "For me, learning using the Learnbay platform has been a great experience. The teaching and management team are very helpful. They are constantly willing to clarify each individual's doubts and meet the needs of working professionals. The practice interview sessions were simply like a clone of MNC interviews.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/viraj.png"
+    },
+    {
+     "name": "Shubhangi J. Waghmare",
+     "quote": "The best in Industry offerings from both cost and curriculum wise. One advantage of joining here is you can access their resources for a lifetime, unlike others where you have accessibility only for a year or so. Most importantly, there is continuous assistance for recruitment.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shubhangi.png"
+    }
+   ]
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions",
+   "blocks": []
+  }
+ ],
+ "faq": {
+  "h4": "FAQs",
+  "sub": "Curriculum is specifically engineered to meet the expectations of leading tech companies.",
+  "groups": [
+   {
+    "id": "course-related",
+    "label": "Course Related",
+    "items": [
+     {
+      "q": "What are the prerequisites for the Machine Learning course with Domain Specialization in Canada?",
+      "a": "Basic programming & mathematics knowledge is enough. For strengthening your programming skills we provide special programming classes. We teach required statistics from a very basic level."
+     },
+     {
+      "q": "What if I miss a few classes due to an emergency?",
+      "a": "In case you miss a few classes, you will be provided with backup classes in other batches. But if you could not attend more classes, you can opt for batch change and join the next batch."
+     },
+     {
+      "q": "What is a Flexi Subscription in the Machine learning certification course of Learnbay in Canada?",
+      "a": "Those who enroll for machine learning live classroom training are eligible for a Flexi Pass. With this option, we will share access to all the ongoing batch details for a period of 3 years, so that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends."
+     },
+     {
+      "q": "What’s the duration of this Machine Learning course in Canada?",
+      "a": "The duration of this machine learning course in Canada is 13 months."
+     },
+     {
+      "q": "What is the mode of ML training at Learnbay, in Canada?",
+      "a": "We provide both classroom and online machine learning training modes. Based on your requirement, you can choose your preferred mode."
+     },
+     {
+      "q": "How can I opt for a Hybrid mode of learning?",
+      "a": "Simply, you can choose an online mode of study for the theoretical classes and a classroom mode for all the capstone projects and interview preparation sessions."
+     }
+    ]
+   },
+   {
+    "id": "domain-electives",
+    "label": "Domain Electives",
+    "items": [
+     {
+      "q": "What is domain specialization associated with the Learnbay machine learning certification course in Canada?",
+      "a": "We offer industry-specific full-stack ML modules, via which you learn the respective industry’s best practices."
+     },
+     {
+      "q": "What are the available elective domain options?",
+      "a": "HR, Marketing, & sales; Retail, e-commerce & supply chain; Healthcare, pharma & clinical research; Banking, finance & Insurance domain; Manufacturing, mechanical & telecom domain; Media, hospitality & transportation domain; Energy, oil & gas domain, Advanced Data Structure & algo; Automotive, IoT & Embedded; Cloud & DevOps, etc."
+     },
+     {
+      "q": "Which domain elective is best suited for me?",
+      "a": "You can select your domain based on your prior work experience, academics, and career goals. Book a slot with our industry expert for free profile review and career guidance."
+     },
+     {
+      "q": "Why is domain specialization important?",
+      "a": "After enrolling in the ML with domain specialization course, one must opt for domain electives. It is essential to have business/industry knowledge that is useful in feature engineering and modeling. Prior knowledge of the industry and domain aids in the development of more precise and accurate predictive models based on the dataset's attributes. Furthermore, the model will be more observable in a real-world situation."
+     },
+     {
+      "q": "Can I select multiple domain electives and do I need to pay extra charges?",
+      "a": "You can select up to 4 domain electives based on your interest and career goals. No, you don’t need to pay any extra charges as domain electives and capstone projects are part of our curriculum."
+     },
+     {
+      "q": "What if I don't have any prior experience in any domain?",
+      "a": "If you don't have any prior work experience, you can opt for any electives to gain domain expertise and work on real-time industrial projects."
+     },
+     {
+      "q": "Can I change my domain electives later?",
+      "a": "Yes, you can change your electives or repeat the training anytime but within the course accessibility duration."
+     }
+    ]
+   },
+   {
+    "id": "payments-and-scholarships",
+    "label": "Payments and Scholarships",
+    "items": [
+     {
+      "q": "What is the total Fee for this machine learning course in Canada?",
+      "a": "The total program fee for the Artificial Intelligence and Machine Learning Program is INR1,59,000/- Inclusive of GST."
+     },
+     {
+      "q": "Can I pay in installments for 1,59,000/-?",
+      "a": "Yes, you can pay the installments using a credit card with a no-cost EMI option for INR 7,539/month up to 18 months. You can also choose an interest-free loan by submitting an Aadhar card, Pan Card, and 3-month salary slip."
+     },
+     {
+      "q": "Is there any scholarship available for the Machine Learning certification? What is Group Discount?",
+      "a": "Learnbay offers a 15 - 20% scholarship for early birds occasionally. Please check our websites or contact our sales team to know more about the applicable discounts. Group Discount : Group Discount is applicable only if you’re joining with your friends. 5% extra discount: Group of 2 8% extra discount: Group of 3 Max 10% discount: Groupe of 4+"
+     },
+     {
+      "q": "What is the refund policy for this Machine Learning training course at Learnbay in Canada?",
+      "a": "Candidates are advised to read"
+     }
+    ]
+   },
+   {
+    "id": "capstone-and-real-time-projects",
+    "label": "Capstone and Real-Time Projects",
+    "items": [
+     {
+      "q": "How many capstone machine learning projects will be there?",
+      "a": "In this course, you’ll be required to work on 2 fresh capstone projects. This will help you get exposure to hands-on projects by implementing your theoretical knowledge gained throughout the training."
+     },
+     {
+      "q": "How many real-time projects will be there?",
+      "a": "We have a set of 15 Real-time projects from multiple domains such as HR, Marketing, & sales; Retail, e-commerce & supply chain; Healthcare, pharma & clinical research; Banking, finance & Insurance domain; Manufacturing, mechanical & telecom domain; Media, hospitality & transportation domain; Energy, oil & gas domain, AdvancedData Structure & algo; Automotive, IoT & Embedded; Cloud & DevOps, etc. Based on your interest you can choose your project to work on."
+     },
+     {
+      "q": "How will the project be executed?",
+      "a": "At Learnbay, you will be required to work in a group where your project group will be assigned a specific project mentor with complete assistance and guidance."
+     }
+    ]
+   },
+   {
+    "id": "certification",
+    "label": "Certification",
+    "items": [
+     {
+      "q": "Is there any accredited certification after this machine learning course completion in Canada?",
+      "a": "Yes, you will be awarded 6 separate IBM accredited Certificates on successful course completion of the Artificial Intelligence and AI Course."
+     },
+     {
+      "q": "What categories of certifications might I expect to receive?",
+      "a": "Deep Learning Fundamentals Deep Learning with TensorFlow Machine Learning with Python Accelerating Deep Learning with GPUs Advance AI & ML Certificate (final) Capstone Project Certificate by IBM"
+     }
+    ]
+   },
+   {
+    "id": "job-assistance",
+    "label": "Job Assistance",
+    "items": [
+     {
+      "q": "What's the eligibility for a job assistance program at Learnbay?",
+      "a": "You should have completed the course with : A minimum score of 70% in assessments Should have completed the assignments and case studies Worked and successfully completed the minimum recommended number of real-time projects."
+     },
+     {
+      "q": "How long will I get support for job assistance?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     },
+     {
+      "q": "What is a job-readiness program?",
+      "a": "Job readiness programs help you prepare for interviews which include: Resume Preparation sessions Preparing projects for a strong portfolio Interview guidance and prep sessions 1:1 Mock interviews based on targeted companies and roles"
+     },
+     {
+      "q": "Will I get job referrals at Learnbay?",
+      "a": "Yes, we provide placement assistance by referring your profile to our partnered consultancies and companies."
+     }
+    ]
+   },
+   {
+    "id": "mentorship",
+    "label": "Mentorship",
+    "items": [
+     {
+      "q": "Until when will the Learnbay students in Canada get the facility of mentorship?",
+      "a": "Our Mentors will provide ML training to the students until the completion of the course depending on the specialization. Post completion, students can reach out to special mentors for project and placement purposes."
+     },
+     {
+      "q": "Can a Learnbay student in Canada choose to study from their desired mentor?",
+      "a": "Every batch has its respective mentor, but if a student is not satisfied with its mentor’s teaching method, they can raise the issue to management and resolve the issues by replacing them with other mentors."
+     }
+    ]
+   },
+   {
+    "id": "support",
+    "label": "Support",
+    "items": [
+     {
+      "q": "When is the job assistance provided and for how long I will get the service?",
+      "a": "Placement assistance is provided after the completion of the course. It includes build-up sessions, mock interviews, and referrals from top MNCs/startups. This assistance is provided until one gets placed in a company."
+     },
+     {
+      "q": "How long will I get Job referrals?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     }
+    ]
+   }
+  ]
+ },
+ "support": {
+  "tag": "24X7 Learner’s Support",
+  "top": "Got more questions?",
+  "title": "Talk to our team directly",
+  "body": "Contact us and our academic counsellor will get in touch with you shortly",
+  "links": [
+   {
+    "label": "Enquire Now",
+    "href": "https://api.whatsapp.com/send?phone=916366841343"
+   },
+   {
+    "label": "+917795687988",
+    "href": "tel:+917795687988"
+   }
+  ]
+ },
+ "cityText": [],
+ "map": null,
+ "duration": {
+  "text": "13 months",
+  "q": "What’s the duration of this Machine Learning course in Canada?"
+ },
+ "placeName": "Canada",
+ "kind": "country",
+ "labId": null,
+ "ld": {
+  "types": [
+   "Product",
+   "Course",
+   "FAQPage",
+   "Organization"
+  ],
+  "workload": "P11M",
+  "mode": "Online",
+  "localBusiness": null,
+  "localAddress": null,
+  "localGeo": null
+ }
+}

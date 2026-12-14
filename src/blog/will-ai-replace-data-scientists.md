@@ -1,11 +1,15 @@
 ---
-title: 'Are Data Scientist Jobs Declining Due to AI Agents?'
-Stitle: 'The Truth About AI Replacing Data Science Jobs – Learnbay'
-description: 'Is AI replacing data science jobs? Explore facts, myths, & insights about future careers to understand how data scientists can stay relevant in the AI era.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Will AI Replace Data Scientists? Facts, Myths and Skills'
+Stitle: 'Will AI Replace Data Scientists? Facts, Myths and Skills'
+description: 'Will AI replace data scientists? No, but AI agents are changing the job. See the facts, five myths, the skill gaps and the skills that keep you ahead.'
 keywords: 'data scientist jobs,data science skills,data science career opportunities,what are ai agents,will ai replace data scientists,data science vs ai,ai in data science,future of data scientists'
 date: '14/01/2026'
 author: 'Sonalisha Mohanty'
-readTime: '12 min'
+readTime: '10 min'
 image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Blog+banner+image+titled+-+will+ai+replace+data+scientists.webp'
 imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Blog+banner+image+titled+-+will+ai+replace+data+scientists.webp'
 alt: 'Will AI agents replace data scientists? Blog banner with a glowing AI brain and floating icons.'

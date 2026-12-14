@@ -24,6 +24,7 @@ const CARD_ICON = {
     cpu: Cpu,
 };
 import { cn } from "@/v3/lib/utils";
+import { ASSET } from "@/v3/lib/asset";
 
 function Mark({ s }) {
     let node = s.t;
@@ -33,9 +34,12 @@ function Mark({ s }) {
         node = <strong>{node}</strong>;
     if (s.href) {
         const external = /^https?:/.test(s.href);
-        node = (<a href={s.href} className={external ? "loc-ext" : undefined} {...(external ? { target: "_blank", rel: "nofollow noopener" } : {})}>
+        // a job-post citation links to our own screenshot of the post (client, 11 Dec 2026: no job-post links, posts
+        // expire); it opens in a new tab like a source, but stays an internal (followed) link
+        const shot = s.href.startsWith("/images/job-posts/");
+        node = (<a href={shot ? `${ASSET}${s.href}` : s.href} className={external || shot ? "loc-ext" : undefined} {...(external ? { target: "_blank", rel: "nofollow noopener" } : shot ? { target: "_blank", rel: "noopener" } : {})}>
         {node}
-        {external ? <span className="visually-hidden"> (opens in a new tab)</span> : null}
+        {external || shot ? <span className="visually-hidden"> (opens in a new tab)</span> : null}
       </a>);
     }
     return node;

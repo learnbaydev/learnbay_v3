@@ -1,11 +1,12 @@
 ---
-layout: v2
-title: 'Best Data Analytics Course in India in 2027: 10 Programs for Career Switchers'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best Data Analytics Course in India (2027): Top 10 Ranked'
 titleHighlight: 10 Programs for Career Switchers
 Stitle: 'Best Data Analytics Course in India (2027): Top 10 Ranked'
-description:
-  Compare the best data analytics course in India for 2027. Ten data and business analytics
-  programs ranked on SQL, Power BI, GenAI and job support.
+description: 'Compare the best data analytics course in India for 2027. Ten data and business analytics programs ranked on SQL, Power BI, GenAI and job support.'
 keywords:
   best data analytics course in india, best data analytics course, best data analyst course with
   placement, best data analyst course in india, best data analytics courses in india with
@@ -25,7 +26,7 @@ author: Sonalisha Mohanty
 authorInitials: SM
 authorBio: Senior Content Strategist, Learnbay.
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
-readTime: 25 minutes
+readTime: '22 min'
 canonicalUrl: https://www.learnbay.co/blogs/best-data-analytics-course-in-india
 image: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DaIndiaHero121126.webp
 imagephone: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DaIndiaHero121126.webp

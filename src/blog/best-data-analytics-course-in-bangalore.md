@@ -1,11 +1,12 @@
 ---
-layout: v2
-title: 'Best Data Analytics Course in Bangalore in 2027: 10 Programs for Product and GCC Roles'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best Data Analytics Course in Bangalore (2027): 10 Compared'
 titleHighlight: 10 Programs for Product and GCC Roles
 Stitle: 'Best Data Analytics Course in Bangalore (2027): 10 Compared'
-description:
-  Find the best data analytics course in Bangalore for 2027. Ten programs compared on SQL, Power BI,
-  AI skills, A/B testing and GCC and startup hiring.
+description: 'Find the best data analytics course in Bangalore for 2027. Ten programs compared on SQL, Power BI, AI skills, A/B testing and GCC and startup hiring.'
 keywords:
   best data analytics course in bangalore, best data analyst course in bangalore, data analytics
   courses in iim bangalore, best data analyst course in bangalore with placement, data analyst course
@@ -25,7 +26,7 @@ author: Sonalisha Mohanty
 authorInitials: SM
 authorBio: Senior Content Strategist, Learnbay.
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
-readTime: 24 minutes
+readTime: '22 min'
 canonicalUrl: https://www.learnbay.co/blogs/best-data-analytics-course-in-bangalore
 image: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DaBangaloreHero181126.webp
 imagephone: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DaBangaloreHero181126.webp

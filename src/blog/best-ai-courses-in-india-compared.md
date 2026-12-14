@@ -1,11 +1,15 @@
 ---
-title: 'Best AI Course in India With Placement Support (2026): After Comparing 50+, Here Are The 9 That Stand Out'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best AI Courses in India: Top 9 Programs Compared | Learnbay'
 Stitle: 'Best AI Courses in India: Top 9 Programs Compared | Learnbay'
 description: 'Compare the 9 best AI courses in India by fees, curriculum, certification, projects, placement support, and career fit to choose the right program.'
 keywords: 'Best AI Course in India, ai certificate course, ai course in india, best ai courses'
 date: '21/08/2026'
 author: 'Nivin Biswas'
-readTime: '55 min'
+readTime: '46 min'
 image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Best+AI+Course+in+India+With+Placement+Support+_++After+Comparing+50%2B%2C+Here+Are+The+9+That+Stand+Out).webp'
 imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Best+AI+Course+in+India+With+Placement+Support+_++After+Comparing+50%2B%2C+Here+Are+The+9+That+Stand+Out).webp'
 alt: 'Best AI Courses in India with placement support: illustration of a woman at a laptop'

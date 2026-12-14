@@ -1,0 +1,1534 @@
+{
+ "path": "/datascience/mumbai/data-science-course-training-in-mumbai",
+ "area": "datascience",
+ "place": "mumbai",
+ "slug": "data-science-course-training-in-mumbai",
+ "meta": {
+  "title": "Data Science Course in Mumbai With IBM Certification",
+  "description": "Gain Competitive Edge In Todays World With Learnbay’s Data Science Course In Mumbai. Enrol Now To Learn From Industry Experts And Boost Your Data Science Career",
+  "canonical": "https://www.learnbay.co/datascience/mumbai/data-science-course-training-in-mumbai",
+  "keywords": "data science course in Mumbai, data science training in Mumbai, data science institute in Mumbai, best data science institute in Mumbai, data scientist course in Mumbai,data scientist certification in Mumbai, data science training institute in Mumbai, advanced data science course in Mumbai, data science course with Placement Assistance, data science course",
+  "ogTitle": "Data Science Course in Mumbai With IBM Certification",
+  "ogDescription": "Gain Competitive Edge In Todays World With Learnbay’s Data Science Course In Mumbai. Enrol Now To Learn From Industry Experts And Boost Your Data Science Career",
+  "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
+  "robots": "ALL"
+ },
+ "hero": {
+  "eyebrow": "Foundational and Advance Job-ready Program",
+  "h1": "Data Science Course in Mumbai",
+  "h1Span": "- Enroll Now",
+  "lede": [
+   "Enhance your career with industry-level data science courses in Mumbai. Learn and understand cutting-edge data science techniques with advanced IBM certifications. This will enhance your expertise in tools like Python, Power BI, machine learning, etc. You will receive in-depth data science training from industry leaders and experts, allowing you to gain the most in-demand data science and AI skills."
+  ],
+  "collabLabel": "In Collaboration With",
+  "collabLogos": [
+   {
+    "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/NewDesignImage/ibm-single-home.png",
+    "alt": "IBM Collaboration",
+    "width": 127,
+    "height": 51
+   }
+  ],
+  "rotating": [
+   "Job-ready with interview support",
+   "Job-ready with interview support"
+  ],
+  "highlights": [
+   "1:1 Doubt Session",
+   "Job-ready with interview support",
+   "IBM Project Certificate",
+   "Designed For Professionals"
+  ]
+ },
+ "stories": {
+  "kind": "quotes",
+  "title": "Our Alumni Speak",
+  "sub": "Discover the impact of our programs on career growth",
+  "items": [
+   {
+    "name": "Preksha Mishra",
+    "org": "HCL",
+    "hike": "140% Hike",
+    "quote": "I had a great learning experience at Learnbay. The faculties here are top notch. Right from enrollment to getting a good job ...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/preksha-testimonial.webp"
+   },
+   {
+    "name": "Shubham Kumar",
+    "org": "Cendrol Technology",
+    "hike": "210% Hike",
+    "quote": "I moved from teaching to data science with Learnbay's help. Their course was easy to follow, even for someone like me without a tech...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Shubham-kumar-thumb+.webp"
+   },
+   {
+    "name": "Arvind Kumar",
+    "org": "The Math Company",
+    "hike": "150% Hike",
+    "quote": "Choosing Learnbay was my best decision ever. The instructors were encouraging and glad to answer questions. The best feature is that...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/aravind-k-thumb.webp"
+   },
+   {
+    "name": "Jaya sinha",
+    "org": "Amazon",
+    "hike": "150% Hike",
+    "quote": "Transitioning from a non-tech role, LearnBay's IBM data science certification equipped me with the skills needed in today's...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/jaya-sinha-thumb.webp"
+   }
+  ]
+ },
+ "fee": {
+  "h2": "Fee & Batch Details",
+  "sub": "Invest in your future with affordable program fees and flexible batch options",
+  "scholarship": {
+   "title": "Scholarship Details",
+   "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+   "cta": "Check Scholarship Eligibility"
+  },
+  "label": "Program Fee",
+  "cut": null,
+  "amount": "₹1,20,000",
+  "gst": "+ 18% GST",
+  "emiLabel": "EMI Options",
+  "paymentHead": null,
+  "paymentOptions": []
+ },
+ "nav": [
+  {
+   "id": "Program",
+   "label": "About the Program"
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization"
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details"
+  },
+  {
+   "id": "Module",
+   "label": "Module Details"
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program"
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects"
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni"
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Program",
+   "label": "About The Program",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay provides an exceptional ",
+      {
+       "t": "data science course in Mumbai",
+       "b": 1
+      },
+      " taught by renowned industry professionals. These trainers come from reputed MNCs, making Learnbay a reliable choice for those looking to learn data science. Both tech and non-tech applicants who want to make a career switch can also choose this course. Learnbay offers it online as well as in hybrid mode."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our courses are created by professionals having in-depth knowledge of Data Science. They are designed to be simpler to understand for people unfamiliar with coding and analytical methods. The focus is always on hiring the best data science subject matter experts to design course modules."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s ",
+      {
+       "t": "data science course in Mumbai",
+       "b": 1
+      },
+      " is intended to help working individuals transition smoothly into a new job. The program also offers industry-based practical training in a well-supervised learning environment. It has been specially created to train professionals for the growing need for data scientists in the commercial sector."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "You will receive the greatest and most reliable ",
+      {
+       "t": "online data science training in Mumbai",
+       "b": 1
+      },
+      " at Learnbay, which is created to match the expectations of the current competitive job market. Learnbay's ",
+      {
+       "t": "data science course in Mumbai",
+       "b": 1
+      },
+      " is a great option for people wishing to succeed in this sector because of the dramatic rise in the production and use of data in the twenty-first century."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "There are many benefits to choosing ",
+      {
+       "t": "online data scientist training in Mumbai",
+       "b": 1
+      },
+      ". With more data being produced daily, corporations largely depend on data science, and Mumbai is quickly becoming one of India's top job hubs. As a result, Mumbai offers a variety of opportunities for ",
+      {
+       "t": "online data science training",
+       "b": 1
+      },
+      ". However, when securing job placement, the list of reliable options becomes shorter. Moreover, considering the cost-effectiveness of the course, the list of reliable options shrinks even further."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In Mumbai, data science has become incredibly popular in recent years. With a 31% share of job vacancies, Mumbai has emerged as India's second-largest hotspot for analytics and data science jobs, according to recent research by Analytics India Magazine. The survey also notes a 45% growth in demand for data scientists in Mumbai over the course of the previous year. These figures emphasize the significance of obtaining top-notch ",
+      {
+       "t": "data science training in Mumbai",
+       "b": 1
+      },
+      " to satisfy the rising demand for qualified specialists."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "We cover the data science course using various modules, some of which are mentioned below:"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Cohort Orientation"
+      ],
+      [
+       "Special Programming Classes"
+      ],
+      [
+       "Basic Python Programming"
+      ],
+      [
+       "Special Python Programming"
+      ],
+      [
+       "Statistics"
+      ],
+      [
+       "Machine Learning"
+      ],
+      [
+       "SQL"
+      ],
+      [
+       "Tableau"
+      ],
+      [
+       "Deep Learning"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The course duration of the online ",
+      {
+       "t": "Data Science training in Mumbai",
+       "b": 1
+      },
+      " is 250+ hours. Our trained professionals will tutor you for almost 9 months."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The structured course consists of ",
+      {
+       "t": "4 terms.",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Note:",
+       "b": 1
+      },
+      " This is a draft module. Our modules keep changing as per the trending job market demand. For the latest and updated Syllebus, check the brochure in the detailed Module Section. (link to the module section)"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 0: Preparatory Session",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This module helps you familiarize yourself with the basics of Data Science and Machine Learning. It is a preliminary phase to help individuals, particularly non-programmers, become comfortable with the basics of maths, programming, and data science foundation. It covers basic Python And R, Basic Mathematics, Essential Statistics for Data Science, Introduction to Anaconda, Jupyter notebook, Git and GitHub for data science, and other practical materials."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module 0 will teach you the basics of programming, including the flavors of Python, introduction to Git, GitHub, and memory management in Python. Learners will also get a brief knowledge of the fundamentals of statistics, including the mean, median, and mode. This module is for those with a non-technical background or those working in the non-IT Sector. Some tools covered in Module 0 are Anaconda, Jupyter, Git, and GitHub."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Term 1 - Python for Data Science"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (1) - Python Programming",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This module, which includes full-time, focused training sessions delivered through ",
+      {
+       "t": "live instructor-led online training",
+       "b": 1
+      },
+      ", is an important part of the course. It digs into Python programming foundations, a crucial skill for anyone looking to start a career as a modern data scientist. During this module, you will learn about fundamental programming ideas, Python data types, functions, modules, and libraries like Numpy and Pandas. Additionally, you will participate in case studies using Python libraries and show how these tools are applied in actual situations. You will have a strong foundation in Python programming by the end of this module, giving you the knowledge and abilities needed to start working as a data scientist."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Term 2 - Statistics and Machine Learning"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (1) - Statistics",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The next lesson, vital for data science, focuses on teaching fundamental and statistical ideas. After this program, you will understand probability, inferential and descriptive statistics, exploratory data analysis (EDA), and data processing. You will also have the chance to complete four practice assignments relating to statistics to enrich your learning experience further. You can use your newly learned information in these practical exercises, promoting experiential learning."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (2) - Machine Learning",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This module gives you access to the most current machine-learning methods and tools necessary for building models and reaching wise conclusions. The advanced machine learning techniques covered in this subject include support vector machines, principal component analysis (PCA), clustering, K-nearest neighbors (KNN) models, and regression and classification models. (SVM). Your instructor will walk you through each of these methods, giving you in-depth explanations and examples from the real world to help you understand. After finishing this subject, you'll be prepared to use cutting-edge machine-learning techniques to build solid models and analyze difficult data sets."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Term 3 - Data Science Tools"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 1 - SQL",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 2 - Mongo DB",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 3 - Tableau",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 4 - PowerBI",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 5 - Big Data and Spark Analytics",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 6 - Time Series",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Term 4: Artificial Intelligence Tools"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 1 - Deep Learning using TensorFlow",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 2 - Natural Language Processing",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 3 - Model Training and Deployment using ( AWS GCP)",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Premium Features of Data Science Training in Mumbai"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Some of the premium features of online data science training in Mumbai are"
+     ]
+    },
+    {
+     "k": "ol",
+     "items": [
+      [
+       {
+        "t": "Live Interactive Classes:",
+        "b": 1
+       },
+       " Trained professionals take classes in the most interactive and hassle-free way."
+      ],
+      [
+       {
+        "t": "One-on-one Mentorship:",
+        "b": 1
+       },
+       " You get a mentor who helps you throughout the process. You get assistance till placements."
+      ],
+      [
+       {
+        "t": "Live Project Sessions:",
+        "b": 1
+       },
+       " These give you an idea of industry standards. An exclusive feature of cloud lab is also available."
+      ],
+      [
+       {
+        "t": "Doubt Clearance Sessions:",
+        "b": 1
+       },
+       " After your live classes, you can take expert doubt clearance sessions to clear any doubts."
+      ],
+      [
+       {
+        "t": "Resume Building Support:",
+        "b": 1
+       },
+       " Our experts teach you how to make a resume to get interviews in top MNCs and product-based startups."
+      ],
+      [
+       {
+        "t": "Interview Preparation:",
+        "b": 1
+       },
+       " Learnbay trainers will equip you with the latest and in-demand interview Q&A to confidently face the tricky MAANG interviews. Also, by participating in several mock interviews, our professionals will assist you in improving your interview success rate and accelerating the hiring process."
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science and Gen AI Program in Mumbai Master Program with Placement Assistance"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "This course enhances your learning potential with industry-specific training."
+      ],
+      [
+       "It is good for learners who belong to a non-technical background. If you are a working professional looking forward to switching your career, the foundation program will make it easy for you."
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of the Data Science and Gen AI Program in Mumbai"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "This course offers an immersive and thorough learning experience, covering a variety of important subjects and approaches in data science, with more than 200 hours of live sessions."
+      ],
+      [
+       "You get lifetime access to ",
+       {
+        "t": "recorded live classroom recordings",
+        "b": 1
+       },
+       ", allowing you to review and solidify your understanding of key ideas at your own speed."
+      ],
+      [
+       "Additionally, you will get to work on ",
+       {
+        "t": "offline live projects",
+        "b": 1
+       },
+       " in the project innovation lab as part of the course, giving you practical experience using data science techniques to solve real-world issues."
+      ],
+      [
+       "The course involves 8+ hours of real-world industrial projects, heavy reading, and lab work. These projects will help you advance your knowledge and abilities while giving you significant job experience."
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Advance Data Science and AI Course in Mumbai with Placement Assistance"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "This program is ideal for students seeking in-depth instruction and a deeper understanding of the field. It will help you advance your knowledge of data science."
+      ],
+      [
+       "For anyone wishing to change careers or advance their skills, this extensive course is meant to give a solid understanding of data science."
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of Advance Data Science and AI Course in Mumbai"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "250+ hours of rigorous training"
+      ],
+      [
+       "Assured Interview calls"
+      ],
+      [
+       "Premium mentoring by MAANG and MNC experts"
+      ],
+      [
+       "2 years flexible subscription of learning materials"
+      ],
+      [
+       "12+ real-time industrial projects"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science and Gen AI Program in Mumbai"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "If you are a manager or a leader with over 8+ years of experience, this course is best suited for you."
+      ],
+      [
+       "Managers in every organization must have a strong understanding of data science to make data-driven decisions effectively and boost revenue growth."
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of Data Science and AI Program for Managers and Leaders in Mumbai"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Consists of 400+ hours of live sessions"
+      ],
+      [
+       "15+ real-time industrial projects"
+      ],
+      [
+       "Online sessions guided by professionals working in top MNCs"
+      ],
+      [
+       "A variety of financing options are available to make it more economical"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science and AI Master Program in Mumbai with Placement Assistance"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Looking to become a specialized data scientist? Look no further than our comprehensive training, covering everything you need to succeed in this field."
+      ],
+      [
+       "Our master's program in data science is designed to provide a thorough education in this rapidly-evolving field, with flexible scheduling options to suit your needs."
+      ],
+      [
+       "Ready to take your data science skills to the next level? Our program will help you become an expert in this field with the knowledge and expertise you need to lead teams at top companies."
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of Data Science and AI Master Program in Mumbai with Placement Assistance"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Consists of 500+ hours of live sessions"
+      ],
+      [
+       "35 LPA - 50 LPA salary package"
+      ],
+      [
+       "20+ real-time industrial projects."
+      ],
+      [
+       "Practical covering of real-time industrial projects and case studies"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Note:",
+       "b": 1
+      },
+      " All data science courses at Learnbay come with the option of no-cost EMI."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science Trends in Mumbai"
+    },
+    {
+     "k": "p",
+     "r": [
+      "In Mumbai, the subject of data science is expanding quickly and has recently seen several trends. Artificial intelligence (AI) and machine learning (ML) across various businesses are among the most noticeable trends. Businesses are now using these technologies to analyze massive amounts of data to gain insights to help make better business choices."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Another trend is the rising usage of cloud-based data processing and storage technology. Due to this development, businesses can process and store massive data efficiently and economically. A prominent trend in Mumbai has also been combining data science with other industries, such as healthcare and finance."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The demand for talented data scientists is anticipated to grow as businesses rely on data-driven insights, making it a viable career choice for anyone wishing to enter the area."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Best Data Science Training Institute in Mumbai"
+    },
+    {
+     "k": "p",
+     "r": [
+      "The ",
+      {
+       "t": "best data science training institute in Mumbai",
+       "b": 1
+      },
+      " is ",
+      {
+       "t": "Learnbay",
+       "href": "/data-science-course-training-in-mumbai"
+      },
+      ". It offers ",
+      {
+       "t": "online data science training",
+       "b": 1
+      },
+      " to give students a hands-on, business-based education. Some of the most knowledgeable professionals in the field who work for premier MNCs teach the course. This guarantees that it is current with the industry's most recent trends and innovations. It is additionally created to satisfy the requirements of today's fiercely competitive job market, making it a solid option for anyone wishing to enter the field of data science."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay's course materials are created by experts and experienced professionals who have done a considerable study to simplify it for those new to coding and analytical approaches to learning. Additionally, Learnbay's data science course offers both theoretical and practical knowledge in a well-managed learning environment. The course has a high job placement rate and is specifically created to assist working professionals in making a successful career shift. It is also inexpensive, making it the perfect option for those who wish to master data science without going over budget. Learnbay has established itself as one of the best data science institutes in Mumbai with the help of all these qualities"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay's course materials are created by experts and experienced professionals who have done a considerable study to simplify it for those new to coding and analytical approaches to learning. Additionally, ",
+      {
+       "t": "Learnbay's data science course",
+       "b": 1
+      },
+      " offers both theoretical and practical knowledge in a well-managed learning environment. The course has a high job placement rate and is specifically created to assist working professionals in making a successful career shift. It is also inexpensive, making it the perfect option for those who wish to master data science without going over budget. Learnbay has established itself as one of the best ",
+      {
+       "t": "data science institutes in Mumbai",
+       "b": 1
+      },
+      " with the help of all these qualities."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Why Choose Learnbay Data Science Training Institute in Mumbai?"
+    },
+    {
+     "k": "ol",
+     "items": [
+      [
+       {
+        "t": "Affordability:",
+        "b": 1
+       },
+       " As one of India’s highly expensive cities, Mumbai’s professional training courses are higher. But the artificial intelligence and data science courses provided by Learnbay are comparatively much more affordable than the others. Sometimes, It might not seem cheaper to you if you compare only the price, but if you compare the benefits, certainly it's the best option across Mumbai. At Learnbay, we never compromise the quality of our data science certification course."
+      ],
+      [
+       {
+        "t": "Learning Flexibility:",
+        "b": 1
+       },
+       " With such an affordable and cost-effective course, you get flexible learning hours with our trainers and industry experts. And you can choose your instructor or change your instructor, depending on your personal preferences. Learnbay also offers doubt-clearing sessions with industry-based MAANG experts and data scientists. Keeping the preferences of learners in mind, Learnbay offers online as well as hybrid modes of teaching. Here you can opt and use Learnbay LMS on your mobile device, which will help you learn and get updated with the daily course on the go."
+      ],
+      [
+       {
+        "t": "Expertise:",
+        "b": 1
+       },
+       " Our instructors are working professionals with more than 8+ years of experience in the field, such as Senior Data Scientists, Machine Learning Engineers, AI Engineers, BI Developers, Big Data Architects, and Senior Data Analysts from top-class organizations."
+      ],
+      [
+       {
+        "t": "Promising Support:",
+        "b": 1
+       },
+       " Post-enrolment dedicated learning support is the most significant thing you should look into while searching for the ",
+       {
+        "t": "best data science training institute in Mumbai",
+        "b": 1
+       },
+       ". We provide the surety of 100% job assistance. We provide the maximum possible data science career support based on your performance and ability. Apart from this, there are plenty of different courses to choose from on our website. You can choose your custom-fit course based on your career stage and upcoming career goal. If someone lacks coding knowledge, they can take additional basic coding classes."
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Did You Know?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "In Mumbai, data science is assuming greater importance. Companies now rely more on data science to help them make wise decisions due to the volume of data created daily. Worldwide data production is predicted to reach a startling 463 exabytes by 2032. In comparison, just 5 exabytes of data have been uttered by humans as a whole. As a result, Mumbai will see an increase in demand for qualified data scientists."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Additionally, data science is a profitable field; in Mumbai, the average ",
+      {
+       "t": "data scientist salary in Mumbai",
+       "b": 1
+      },
+      " is INR 10 lakhs. Learnbay offers the ",
+      {
+       "t": "best data science training in Mumbai",
+       "b": 1
+      },
+      " if you're interested in a career in data science."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The course is taught by some of the top professionals in the field and is meant to give students practical, online, and industry-based training. Learnbay also provides offline project sessions for",
+      {
+       "t": "machine learning",
+       "href": "/machine-learning-course-training-in-mumbai"
+      },
+      " and ",
+      {
+       "t": "artificial intelligence",
+       "href": "/artificial-intelligence-ai-course-training-mumbai"
+      },
+      " courses in Mumbai."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "What is data science and why should you study it?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "To be precise, the science of data is all about assessing information, where you can easily manage the data and create some significant insights. It provides an integrated approach to statistics, Artificial Intelligence (AI), mathematics, data engineering, etc., that helps deal with and analyze enormous data sets."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learning data science can have a significant impact on your career transition. With the rise in the current job scenario for data scientists, it could be the safest and most future-proof job option. In addition, working professionals can entail data science courses with domain specialization. This can help them to give a satisfactory career boost in the field of data science with prior job roles."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "What is ‘Domain Specialization?’"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Most learners opting for courses in the field of data science aren't aware of the term Domain specialization. But it can be very beneficial when you choose a career transition in data science."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Domain specialization is one of the most important aspects that will help you advance in the sector in which you work. It offers working professionals an opportunity to work on an existing domain with expertise in data science."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "What makes ‘Domain Specialization’ crucial?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "In Mumbai, there are a lot of people who want a successful career transition. But just having a certification is not enough to become a professional data scientist. If you are a working professional, domain expertise will make you stand out by enhancing your working experience and providing significant growth as a data scientist."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Here are a few points which prove the importance of domain specialization:-"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "• Helps in decreasing the training time"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "• Enhances the functional workflow and process"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "• Increases the understanding of technical terminology"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "• Improves productivity in learning techniques"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "• Offers better"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "At Learnbay, you can opt for your desired domain and specialize in the same during your data science training. The domain specialization provided by Learnbay are given below:-"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "BFSI",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Banking%2C+Finance+and+Insurance+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Manufacturing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Manufacturing%2C+Mechanical+and+Telecom+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Energy, Oil and Gas",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Energy%2C+Oil+and+Gas+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Healthcare",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Healthcare%2C+Pharma+and+Clinical+Research+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Supply Chain, E-Commerce & Retail",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "IBM Certification for data science course in Mumbai"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Having a well-recognized certification in a specific field is important when it comes to data science courses. Learnbay provides IBM certification upon course completion, which is globally recognized and can help you stand out."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "You will also be accredited with various IBM certifications for different sorts of data science and AI micro-skills."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "You will get 1 to 8 certifications depending on the course you opt for, which becomes essential to career advancement. Here, with capstone project certificates, you may boost your profile and get recognized by leading MNCs."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "What is the certification process for a data science course?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "• While completing the course and training procedure, one should maintain the proper attendance facilitated by Learnbay."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "• Not only that, learners need to qualify for all the tests with a pre-specified percentage. Then only learners are awarded the IBM Data Science and AI Certificate."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "• For the IBM Project Completion Certificate, one has to achieve a course completion certificate and complete a unique domain-specialized capstone project under the direct supervision of Learnbay-partnered industry experts."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Are certifications in data science worthwhile?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "The answer is yes if you pursue the right course. Having a data science certification gives you an advantage over other applicants during interviews and enables you to highlight your skills in various data science technologies."
+     ]
+    },
+    {
+     "k": "certs"
+    }
+   ],
+   "certs": [
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/dsai.webp",
+     "alt": "Learnbay - Sample IBM Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
+     "alt": "Learnbay - Sample Learnbay Certification Course"
+    }
+   ]
+  },
+  {
+   "id": "Module",
+   "label": "Module-Details",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "What are the crucial tools and modules covered under the data science course in Mumbai?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "In Learnbay, Python and R are the two most prominent programming languages that will be implemented throughout the learning process. The modules created for data science courses are based on current market and industry trends. Moreover, in order to stay up with the changes, we prefer to update our training module accordingly."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Here you will master the modules such as:-"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "• Statistics and Machine learning (Matplotlib, Scikit-Learn, Seaborn, Multiple Linear Regression, Linear Regression, Simple Linear Regression)",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "• Data science tools (SQL, MongoDB, Tableau, PowerBI, Big Data & Spark Analytics, Time Series, Data Visualizations)",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "• Artificial Intelligence tools (Deep Learning, NLP, Deployment (AWS+GCP))",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In addition to this advanced module, each of the data science and AI courses in Mumbai contains a plethora of assignments and practicals that are updated on a regular basis. Additionally, all modules will be taught from beginner to advanced level."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "How do Learnbay data science learning modules become highly profitable for working professionals?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay data science modules are solely focused on your domain expertise. All the tools and algorithms are managed specifically, offering an industry's best practices-based training."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "How might the data science learning module help non-tech professionals?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay provides free coding classes to professionals who are from a non-coding background. It has also added (Module 0) in data science learning which proves to be very beneficial for non-tech professionals. Here are the basic specification of (Module 0):-"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "1. This module provides a detailed overview of the basics of Python and R programming languages which becomes an essential requirement for learning data science courses."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "2. Module (0) also contains a basic outline of tools related to data, real-time projects, and capstone projects."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "3. It suggests the significance of decision-making and the scope of data in R&D. Additionally, it shows how industrial operations and evaluations tend to perform customer segmentation on the basis of data."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "4. It also provides a basic understanding of various coding platforms and editors, such as Jupyter notebooks, Githubs, Git, and Anaconda."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "5. This module (0) deals with a few terminologies in statistics such as (Mean, Median, Mode Standard Deviation, Average, Probability, permutations, combinations and Introduction to Linear Algebra)"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module Details:"
+     ]
+    },
+    {
+     "k": "modules"
+    },
+    {
+     "k": "button",
+     "label": "View Detailed Syllabus",
+     "href": null
+    }
+   ],
+   "modules": [
+    {
+     "title": "INDUCTION + ORIENTATION",
+     "duration": "3 Days",
+     "body": "Understand the GenAI & Agentic AI landscape, tools, expectations, and how this program aligns with your career goals."
+    },
+    {
+     "title": "PYTHON FOR GENAI",
+     "duration": "1 Months",
+     "body": "Build a strong Python foundation tailored for developing, integrating, and controlling GenAI workflows."
+    },
+    {
+     "title": "FOUNDATION FOR GENAI",
+     "duration": "1 Months",
+     "body": "Learn core ML, deep learning, and NLP concepts that power modern large language models."
+    },
+    {
+     "title": "ADVANCED GENERATIVE AI",
+     "duration": "1.5 Months",
+     "body": "Design, build, and optimize LLM-based applications using prompts, embeddings, RAG, and fine-tuning."
+    }
+   ]
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "What is a job assistance program?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "While enrolling in any course or program, there is always thought persisting in learners about the jobs and placement after the course completion. So, here the job assistance program comes to play."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay has introduced the Job assist program, which helps students in assisting in placements. Additionally, it also includes Job-ready with interview support for learners in a few courses."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "How does the Job assistance program work?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Job assistance program helps in interview preparation through mock interviews and tests. Apart from that, the top instructor from Learnbay helps in the preparation of a proficient portfolio and CV that allows learners to achieve satisfactory results in data science interviews."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learners working at 350+ companies include top MNCs and startups across the globe. Additionally, we have a dedicated placement cell that helps in prioritizing the smooth career transition for working professionals. Because of Learnbay’s job assistance program, most of the successful alumni are hired in their desired firm one month prior to course completion."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "What is special about Learnbay’s data science interview preparation sessions?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay offers a 1:1 mock interview round, with the industry and PRODUCT Based Companies experts, which helps them to get prepared for the actual interviews. Apart from that, the learners are offered ten interview calls after the successful completion of the course."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Why are projects important?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Projects act as a crucial foundation for an addition to any data science courses. It facilitates learning new procedures and technology for working professionals. Learnbay offers live industrial data science projects, where you can choose any projects from the listed 15+ domains."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In addition to that, Learnbay has introduced its own project innovation lab that can help the learner to understand the projects with ease."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "What is a Project Innovation Lab?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Project Innovation Lab can help you learn and complete the course online under the guidance of the top MNCS and PRODUCT Based Companies experts, after which you can complete your projects offline in Learnbay-authorized learning centers."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Additionally, you get a chance to work on various capstone projects, for which capstone project, you will be accredited with IBM certifications. Below are the details about a few of our projects:-"
+     ]
+    },
+    {
+     "k": "projects"
+    },
+    {
+     "k": "button",
+     "label": "View All Projects",
+     "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/learnbay/Data+Science+and+AI+Projects.pdf"
+    }
+   ],
+   "projects": [
+    {
+     "title": "Samsung Health Monitor App",
+     "body": "Samsung will launch a new healthcare app soon. The key goal of this app is the accurate human activity tracking and providing relevant health-related recommendations. Continuous analysis of a massive amount of mobile data is required for such an app.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/SAMSUNG.png"
+    },
+    {
+     "title": "IBM HR Analytics",
+     "body": "IBM intends to boost its HR department by identifying employees' masked inconsistency. They need models to identify the graphical variations in their 14000+ employees' performances. Help them build models with your regressions and other ML abilities.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/IBM.png"
+    },
+    {
+     "title": "Amazon Customer Review Analysis",
+     "body": "Amazon has made a goal to identify the most successful consumer electronic products. For these, they require live customer review analysis. You can take part in the assisting project of customer insight regeneration from the ongoing and existing reviews via a suitable data visualization approach.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/amazon1.png"
+    },
+    {
+     "title": "BMW Used Car Price Optimization",
+     "body": "BMW allows existing customers to sell used cars but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, and so on. Develop your analytical skills through such projects.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/BMW.png"
+    }
+   ]
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "60% of Learnbay students in Mumbai secured lucrative data scientist and other Data science job positions within 2 to 3 months of course completion. 30% of the rest also got placed within a year. Even 300+ alumni of the different data science and AI courses are working in leads and managerial positions."
+     ]
+    },
+    {
+     "k": "reviews"
+    },
+    {
+     "k": "button",
+     "label": "View All Reviews",
+     "href": "/reviews"
+    }
+   ],
+   "reviews": [
+    {
+     "name": "Deveraj",
+     "quote": "The quality of the content is very nice. What I liked the most was mainly the instructor concentrating on the practical part, live project sessions make you feel confident to attend interviews. Multiple batch options, access for any instructor class videos or materials. The totally positive environment around.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg"
+    },
+    {
+     "name": "Shezan Baig",
+     "quote": "Learnbay is one of the most remarkable data science institutes I've come across. Compared to other institutes in India, it offers a data science course at a low cost. Excellent value for money. Finally, I achieved job satisfaction. I would strongly advise everyone to attend this institute.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shezan.png"
+    },
+    {
+     "name": "Viraj Ghodke",
+     "quote": "For me, learning using the Learnbay platform has been a great experience. The teaching and management team are very helpful. They are constantly willing to clarify each individual's doubts and meet the needs of working professionals. The practice interview sessions were simply like a clone of MNC interviews.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/viraj.png"
+    },
+    {
+     "name": "Shubhangi J. Waghmare",
+     "quote": "The best in Industry offerings from both cost and curriculum wise. One advantage of joining here is you can access their resources for a lifetime, unlike others where you have accessibility only for a year or so. Most importantly, there is continuous assistance for recruitment.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shubhangi.png"
+    }
+   ]
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions",
+   "blocks": []
+  }
+ ],
+ "faq": {
+  "h4": "FAQs",
+  "sub": "Curriculum is specifically engineered to meet the expectations of leading tech companies.",
+  "groups": [
+   {
+    "id": "course-related",
+    "label": "Course Related",
+    "items": [
+     {
+      "q": "What are Data Science Courses available at Learnbay in Mumbai?",
+      "a": "Foundational Data Science Training Course, Advance Data Science Certification Course, Data Science Certification Course for Managers and Leaders, Data Science Training with Placement Assistance"
+     },
+     {
+      "q": "What are the prerequisites for these Data Science Courses in Mumbai?",
+      "a": "There are no prerequisites for this Data Science Foundation course as all modules are beginner-friendly and are taught from scratch. We provide special classes and assistance for Non-IT/Non-Programmers. However, basic knowledge of applied Mathematics/Statistics is a must."
+     },
+     {
+      "q": "What if I miss a few classes due to an emergency?",
+      "a": "In case you miss a few classes, you will be provided with backup classes in other batches. But if you could not attend more classes, you can opt for batch change and join the next batch."
+     },
+     {
+      "q": "What is a Flexi Subscription in these advanced data science courses in Mumbai?",
+      "a": "Those who enroll for Data Science live classroom training are eligible for a Flexi Pass. With this option, we will share access to all the ongoing batch details for a period of 1 -3 years, so that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends. Flexi Subscription Time-line: Foundational Data Science and AI Training course- 1 Year, Advance Data Science and AI Certification course- 3 Years, Data Science and AI Certification Course for Managers and Leaders- 3 Years, Data Science and AI Training with Placement Assistance - 3-years."
+     },
+     {
+      "q": "What’s the duration of these advanced data science courses in Mumbai?",
+      "a": "The duration of these courses varies from 9 to 13 months."
+     },
+     {
+      "q": "What is the mode of data science in Mumbai at Learnbay?",
+      "a": "We provide both classroom and online data science training modes. Based on your requirement, you can choose your preferred mode."
+     },
+     {
+      "q": "How can I opt for a Hybrid mode of learning in IBM data science training courses in Mumbai, At Learnbay?",
+      "a": "Simply, you can choose an online mode of study for the theoretical classes and a classroom mode for all the capstone projects and interview preparation sessions."
+     }
+    ]
+   },
+   {
+    "id": "domain-electives",
+    "label": "Domain Electives",
+    "items": [
+     {
+      "q": "What is domain specialization in the professional data science certification courses provided by Learnbay in Mumbai?",
+      "a": "We offer industry-specific full-stack data science modules, via which you learn the respective industry’s best practices. But this added benefit is available in all the three mentioned courses, except the foundational data science course."
+     },
+     {
+      "q": "What are the available elective domain options in the different data science training courses of Learnbay in Mumbai?",
+      "a": "Advanced Data Structure & algo; Automotive, IoT & Embedded; Cloud & DevOps; Sales, Marketing, & HR; Retail, E-Commerce, & Supply Chain; Healthcare, Pharma, & Clinical Research; BFSI; Manufacturing, Mechanical, & Telecom; Media, Hospitality, & Transportation; Oil, Gas, & Energy"
+     },
+     {
+      "q": "Which data science specialization domain elective is best suited for me?",
+      "a": "You can select your domain based on your prior work experience, academics, and career goals. Book a slot with our industry expert for free profile review and career guidance."
+     },
+     {
+      "q": "Why is domain specialization important in professional data science certification?",
+      "a": "After enrolling in the advanced data science courses, one must opt for domain electives. It is essential to have business/industry knowledge that is useful in feature engineering and modeling. Prior knowledge of the industry and domain aids in the development of more precise and accurate predictive models based on the dataset's attributes. Furthermore, the model will be more observable in a real-world situation."
+     },
+     {
+      "q": "Can I select multiple domain electives and do I need to pay extra charges in any of the eligible data science courses?",
+      "a": "You can select a pre-set maximum number (based on course) of domain electives (both tech and non-tech) based on your interest and career goals. Advance Data Science and AI Certification course- Maximum 2 domains. Data Science and AI Certification Course for Managers and Leaders- All domains Data Science and AI Training with Placement Assistance- All domains No, you don’t need to pay any extra charges as domain electives and capstone projects are part of our curriculum."
+     },
+     {
+      "q": "What if I don't have any prior experience in any domain?",
+      "a": "If you don't have any prior work experience, you can opt for any electives to gain domain expertise and work on real-time industrial projects."
+     },
+     {
+      "q": "Can I change my domain electives later?",
+      "a": "Yes, you can change your electives or repeat the training anytime but within the course accessibility duration."
+     }
+    ]
+   },
+   {
+    "id": "payments-and-scholarships",
+    "label": "Payments and Scholarships",
+    "items": [
+     {
+      "q": "What is the total fee for Data Science Certifications courses in Mumbai?",
+      "a": "The total course fees depend on which particular course you choose from the data science and agentic AI category. Usually course price will vary from 1,20,000 to 1,59,000 INR, exclusive of GST."
+     },
+     {
+      "q": "Can I pay in installments for these Data Science Certification courses in Mumbai?",
+      "a": "Yes, you can pay the installments using a credit card with a no-cost EMI option for up to 9 months. You can also choose an interest-free loan by submitting an Aadhar card, Pan Card, and 3-month salary slip."
+     },
+     {
+      "q": "Is there any scholarship/discount available for these Data Science training courses available in Mumbai? What is Group Discount?",
+      "a": "you will get a total of 3 to 4 certifications: Course Completion Certification from IBM Certification, Gen AI Certification from IBM, and Capstone Project Certification. For a few advanced and Master Program there will be additional IBM certification also."
+     },
+     {
+      "q": "What is the refund policy for the Data Science Certification courses at Learnbay?",
+      "a": "Candidates are advised to Learnbay’s"
+     }
+    ]
+   },
+   {
+    "id": "capstone-and-real-time-projects",
+    "label": "Capstone and Real-Time Projects",
+    "items": [
+     {
+      "q": "How many capstone projects will be there?",
+      "a": "Depending on the course you choose the number of capstone projects will vary. Foundational Data Science and AI Training Course - 1 Capstone. Advance Data Science and AI Certification Course -2 Capstones. Data Science and AI Certification Course for Managers and Leaders- 2 Capstones. Data Science and AI Training with Placement Assistance- 3 Capstones. How many real-time projects/case studies will be covered in these Data Science certification courses in Mumbai? Depending on the course you choose the number of live projects will vary. Foundational Data Science and AI Training course- 8 projects. Advance Data Science and AI Certification course-12 projects. Data Science and AI Certification Course for Managers and Leaders- 15 projects. Data Science and AI Training with Placement Assistance- 15 projects. Click here to download the list of the projects."
+     },
+     {
+      "q": "How will the projects be executed in Mumbai?",
+      "a": "At Learnbay, you will be required to work in a group where your project group will be assigned a specific project mentor with complete assistance and guidance."
+     }
+    ]
+   },
+   {
+    "id": "certification",
+    "label": "Certification",
+    "items": [
+     {
+      "q": "Is there any accredited data science certification after course completion?",
+      "a": "Yes, you will receive 3 to 4 certifications: the Course Completion Certification from IBM Certification, the Gen AI Certification from IBM, and the Capstone Project Certification. For a few advanced and Master Programs, there will also be additional IBM certification."
+     }
+    ]
+   },
+   {
+    "id": "job-assistance",
+    "label": "Job Assistance",
+    "items": [
+     {
+      "q": "What's the eligibility for a job assistance Program in Learnbay Data science training courses in Mumbai?",
+      "a": "You should have completed the course with : A minimum score of 70% in assessments Should have completed the assignments and case studies Worked and successfully completed the minimum recommended number of real-time projects."
+     },
+     {
+      "q": "How long will I get support for job assistance at Learnbay in Mumbai?",
+      "a": "At Learnbay, you’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     },
+     {
+      "q": "What is a job-readiness program?",
+      "a": "The Job readiness program helps you prepare for interviews which include: Resume preparation sessions, Preparing projects for a strong portfolio, Interview guidance and prep sessions, 1:1 Mock interviews based on targeted companies and roles."
+     },
+     {
+      "q": "Will I get job referrals at Learnbay?",
+      "a": "Yes, we offer dedicated placement assistance by referring to your profile through our partnered consultancies and companies."
+     }
+    ]
+   },
+   {
+    "id": "mentorship",
+    "label": "Mentorship",
+    "items": [
+     {
+      "q": "Until when do the students get the facility of mentorship?",
+      "a": "Our mentors will provide data science training to the students until the completion of the course."
+     },
+     {
+      "q": "Can a Learnbay student in Mumbai choose to study from their desired mentor?",
+      "a": "Every batch has its respective mentor, but if a student is not satisfied with its mentor’s teaching method, they can raise the issue to management and resolve the issues by replacing them with other mentors."
+     }
+    ]
+   },
+   {
+    "id": "support",
+    "label": "Support",
+    "items": [
+     {
+      "q": "When is the job assistance provided at Learnbay and how long will I get it?",
+      "a": "Job assistance is provided after the completion of the course. It includes build-up sessions, mock interviews, and referrals from top MNC’s/startups. This assistance is provided unless one gets placed in a company."
+     },
+     {
+      "q": "How long will I get Job referrals?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     }
+    ]
+   }
+  ]
+ },
+ "support": {
+  "tag": "24X7 Learner’s Support",
+  "top": "Got more questions?",
+  "title": "Talk to our team directly",
+  "body": "Contact us and our academic counsellor will get in touch with you shortly",
+  "links": [
+   {
+    "label": "Enquire Now",
+    "href": "https://api.whatsapp.com/send?phone=916366841343"
+   },
+   {
+    "label": "+917795687988",
+    "href": "tel:+917795687988"
+   }
+  ]
+ },
+ "cityText": [],
+ "map": null,
+ "duration": {
+  "text": "9–13 months",
+  "q": "What’s the duration of these advanced data science courses in Mumbai?"
+ },
+ "placeName": "Mumbai",
+ "kind": "city",
+ "labId": "mumbai",
+ "ld": {
+  "types": [
+   "Product",
+   "Course",
+   "FAQPage",
+   "Organization"
+  ],
+  "workload": "P9M",
+  "mode": "Online",
+  "localBusiness": null,
+  "localAddress": null,
+  "localGeo": null
+ }
+}

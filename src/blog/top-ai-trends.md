@@ -1,7 +1,11 @@
 ---
-title: 'What Are the Next Big Trends in AI? | Latest AI Trends to Look Out'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Top AI Trends You Must Know to Stay Ahead - Learnbay'
 Stitle: 'Top AI Trends You Must Know to Stay Ahead - Learnbay'
-description: 'Explore The Latest AI Trends You Should Know, From Generative And Agentic AI To NLP, And Learn How They Are Revolutionising Industries And Shaping The Future.'
+description: 'The top AI trends to know: agentic AI, generative AI search, NLP, AI in healthcare, computer vision, AI ethics, cybersecurity and what they mean for you.'
 keywords: 'AI trends, latest innovations in artificial intelligence, Agentic AI, AI in healthcare, Artificial intelligence future trends, latest AI trend, new AI trends, AI ethics'
 date: '10/10/2025'
 author: 'Sonalisha Mohanty'

@@ -1,11 +1,15 @@
 ---
-title: 'Work on Real-World Agentic AI Projects to Crack Your Dream Role in 2026'
-Stitle: 'Build an Agentic AI Project That Gets You Hired | Learnbay'
-description: 'Learn how to build an Agentic AI portfolio with real-world projects, practical skills, and compelling case studies that help you stand out in front of recruiters.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Agentic AI Projects That Get You Hired: Portfolio Guide'
+Stitle: 'Agentic AI Projects That Get You Hired: Portfolio Guide'
+description: 'Agentic AI projects that get you hired: 5 project ideas by level, a portfolio structure, a 5-layer write-up and a 90-day plan to build and publish them.'
 keywords: 'agentic ai projects, agentic ai courses, agentic ai use cases, agentic ai roadmap, agentic ai platforms, agentic ai certification, what is agentic ai, agentic ai frameworks, agentic ai vs generative ai, agentic ai tools, agentic ai jobs, agentic ai de6inition'
 date: '29/06/2026'
 author: 'Sonalisha Mohanty'
-readTime: '15 mins'
+readTime: '8 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/How_to_Build_an_Agentic_AI_Portfolio_That_Gets_You_Hired_in_2026.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/How_to_Build_an_Agentic_AI_Portfolio_That_Gets_You_Hired_in_2026.webp'
 alt: 'Professional building an Agentic AI portfolio on a laptop with AI workflow icons, illustrating how to create an Agentic AI portfolio that helps secure AI jobs in 2026.'

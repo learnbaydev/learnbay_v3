@@ -1,11 +1,15 @@
 ---
-title: 'How to Pick an AI Course in India (2026): A 5-Learning-Models Guide'
-Stitle: 'How to Choose an AI Course in India: 5 Learning Models'
-description: 'Learn how to choose the right AI course in India with a 5-learning-model framework covering live training, projects, mentorship, and career goals.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'How to Choose an AI Course: 7-Question Checklist (2027)'
+Stitle: 'How to Choose an AI Course: 7-Question Checklist (2027)'
+description: 'How to choose an AI course: match one of 5 learning models to your stage, score each course on 7 questions, check live hours and projects, spot red flags.'
 keywords: 'ai course in india, best ai course in india, top ai course in india, best ai course in india with placement'
 date: '23/07/2026'
 author: 'Nivin Biswas'
-readTime: '15 min'
+readTime: '10 min'
 image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/How+to+Choose+an+AI+Course+in+India+The+5-Learning-Models+Framework.webp'
 imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/How+to+Choose+an+AI+Course+in+India+The+5-Learning-Models+Framework.webp'
 alt: ' A blog banner image titled Top AI Trends You Need to Know – Woman with glowing digital globe showing AI innovations.'

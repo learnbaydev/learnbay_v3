@@ -1,11 +1,15 @@
 ---
-title: 'Top Courses to Master: AI, Cybersecurity, Data Science, Machine Learning'
-Stitle: 'Top AI, Data Science & ML Courses | Learnbay'
-description: 'Upgrade your career with top AI, ML, data science, and cybersecurity courses. Gain practical skills and stay ahead in today’s competitive job market.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'AI in Cybersecurity Courses: Skills and Certifications'
+Stitle: 'AI in Cybersecurity Courses: Skills and Certifications'
+description: 'AI in cybersecurity courses explained: the skills employers want, CompTIA SecAI+ and SANS AI certifications, and how they compare with AI and ML courses.'
 keywords: 'machine learning certification, cybersecurity certification, advanced data analytics training, Artificial Intelligence (AI) training'
 date: '01/04/2026'
 author: 'Sonalisha Mohanty'
-readTime: '5.5 min'
+readTime: '8 min'
 image: 'https://learnbay-wb.s3.ap-south-1.amazonaws.com/main-blog/blog/top-course-banner.png'
 imagephone: 'https://learnbay-wb.s3.ap-south-1.amazonaws.com/main-blog/blog/top-course-banner.png'
 alt: 'Learnbay blog banner of top courses to master data science and AI.'

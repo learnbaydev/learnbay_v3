@@ -31,6 +31,7 @@ import { DEMO_ID, DemoForm, DemoLink, VISIT_ID, WhatsAppLink } from "./demo-form
 import { WhatsAppGlyph } from "@/v3/components/site/floating-actions";
 import { BatchList, nextBatchShort, nextBatchText } from "./batches";
 import { BatchToggle } from "./batch-toggle";
+import { FeeConvert } from "./fee-convert";
 import { SkillJump } from "@/v3/components/site/skill-jump";
 import { ScrollGate } from "@/v3/components/site/scroll-pin";
 import { skillJumpFor } from "@/v3/content/skill-jump";
@@ -168,6 +169,8 @@ export function LocationProgramPage({ d, batches = [], }) {
               {x?.feeNote ? (<p className="mt-3 max-w-[40ch] text-[1rem] leading-snug font-medium text-char/85">
                   {x.feeNote}
                 </p>) : null}
+              {/* country pages: the INR fee in USD / local currency at the day's rate + 7% (client, 4 Dec 2026) */}
+              {x?.feeConvert ? <FeeConvert {...x.feeConvert}/> : null}
               {nextText && !x?.schedule ? (<p className="mt-3 inline-flex items-center gap-2 self-start rounded-full bg-white/70 px-3 py-1.5 text-sm font-semibold">
                   <CalendarDays aria-hidden strokeWidth={2} className="size-4 text-sapphire"/>
                   Next batch: {nextText}
@@ -186,7 +189,7 @@ export function LocationProgramPage({ d, batches = [], }) {
                   <BadgeCheck aria-hidden strokeWidth={2} className="size-4 text-sapphire"/>
                   {d.fee.emiLabel}
                 </p>) : null}
-              <PaymentMethods className="mt-4" emi={!!d.fee.emiLabel} india={d.fee.amount.includes("₹")}/>
+              <PaymentMethods className="mt-4" emi={!!d.fee.emiLabel} india={d.fee.amount.includes("₹") && !x?.feeConvert}/>
               <div className="mt-auto flex flex-wrap gap-2 pt-8">
                 <CtaCounsel {...preset}>Apply Now</CtaCounsel>
                 {d.fee.emiLabel ? (<CounsellingButton className="v9-ghost" intent="emi" {...preset}>
@@ -225,9 +228,9 @@ export function LocationProgramPage({ d, batches = [], }) {
           <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14">
             <div className="@container flex flex-col items-start">
               {/* visible breadcrumb, the same trail as the BreadcrumbList schema */}
-              {x?.breadcrumb ? (<nav aria-label="Breadcrumb" className="mb-4">
+              {(x?.breadcrumb ?? d.breadcrumb) ? (<nav aria-label="Breadcrumb" className="mb-4">
                   <ol className="m-0 flex list-none flex-wrap items-center gap-x-1.5 gap-y-1 pl-0 text-[0.8125rem] text-smoke">
-                    {x.breadcrumb.map((c, i, all) => (<li key={c.href} className="inline-flex items-center gap-1.5">
+                    {(x?.breadcrumb ?? d.breadcrumb ?? []).map((c, i, all) => (<li key={c.href} className="inline-flex items-center gap-1.5">
                         {i < all.length - 1 ? (<>
                             <a href={c.href} className="underline-offset-4 hover:text-sapphire hover:underline">
                               {c.name}
@@ -566,7 +569,7 @@ export function LocationProgramPage({ d, batches = [], }) {
 /* ------------------------------------------------------------------ */
 
 /** Section-specific blocks inside the live prose: modules, certificates, projects, reviews, buttons. */
-function SpecialBlock({ sec, b, preset, trust, }) {
+export function SpecialBlock({ sec, b, preset, trust, }) {
     if (b.k === "modules" && sec.modules?.length)
         return <Modules sec={sec}/>;
     if (b.k === "certs" && sec.certs?.length)
@@ -608,8 +611,7 @@ function SpecialBlock({ sec, b, preset, trust, }) {
       </a>
     </div>);
 }
-
-function Stories({ d }) {
+export function Stories({ d }) {
     const s = d.stories;
     if (s.kind === "real") {
         const people = s.people.map((k) => realStories[k]).filter(Boolean);

@@ -1,11 +1,15 @@
 ---
-title: 'Data Science Roadmap 2026: Beginner to Specialist in Simple Steps'
-Stitle: 'Data Science Roadmap – Beginner to Specialist | Learnbay'
-description: 'Step-by-step data science roadmap: learn Python, SQL, ML, GenAI, MLOps, and cloud while creating real projects to grow your career and skills quickly.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Data Science Roadmap 2027: Stages and Full Syllabus'
+Stitle: 'Data Science Roadmap 2027: Stages and Full Syllabus'
+description: 'Data science roadmap 2027 in 5 phases, from Python and SQL to GenAI and MLOps, with a full data science syllabus table and whether it is a good career.'
 keywords: 'data science roadmap, data science training program, roadmap for data science, data science certificate programs, data science online course, data scientist roadmap, roadmap for data science learning, best roadmap for data science'
 date: '15/04/2026'
 author: 'Nivin Biswas'
-readTime: '7 min'
+readTime: '10 min'
 image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Advanced+Data+Science+Roadmap_+Beginner+to+Specialist_.webp'
 imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Advanced+Data+Science+Roadmap_+Beginner+to+Specialist_.webp'
 alt: 'Blog banner image: Advanced Data Science Roadmap: Beginner to Specialist featuring a person in VR.'

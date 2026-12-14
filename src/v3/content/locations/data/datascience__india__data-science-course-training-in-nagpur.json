@@ -1,0 +1,927 @@
+{
+ "path": "/datascience/india/data-science-course-training-in-nagpur",
+ "area": "datascience",
+ "place": "india",
+ "slug": "data-science-course-training-in-nagpur",
+ "meta": {
+  "title": "Best Data Science Course in Nagpur | Learnbay",
+  "description": "Enroll in the best data science course in Nagpur. Gain hands-on experience on generative AI modules and earn globally recognized certifications.",
+  "canonical": "https://www.learnbay.co/datascience/india/data-science-course-training-in-nagpur",
+  "keywords": "data science course in nagpur, best data science course in nagpur, data science classes in nagpur, data science institute in nagpur, data science training in nagpur, data science in nagpur, data science course fees in nagpur          ",
+  "ogTitle": "Best Data Science Course in Nagpur | Learnbay",
+  "ogDescription": "Enroll in the best data science course in Nagpur. Gain hands-on experience on generative AI modules and earn globally recognized certifications.",
+  "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
+  "robots": "ALL"
+ },
+ "hero": {
+  "eyebrow": "Foundational and Advance Job-ready Program",
+  "h1": "Best Online Data Science Course in Nagpur",
+  "h1Span": null,
+  "lede": [
+   "Stay ahead in your career by joining the leading data science course in Nagpur. Learn from industry experts, get hands-on experience on the latest tools, and earn certificates from IBM."
+  ],
+  "collabLabel": "In Collaboration With",
+  "collabLogos": [
+   {
+    "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/NewDesignImage/ibm-single-home.png",
+    "alt": "IBM Collaboration",
+    "width": 127,
+    "height": 51
+   }
+  ],
+  "rotating": [
+   "Job-ready with interview support",
+   "Job-ready with interview support"
+  ],
+  "highlights": [
+   "1:1 Doubt Session",
+   "Job-ready with interview support",
+   "IBM Project Certificate",
+   "Designed For Professionals"
+  ]
+ },
+ "stories": {
+  "kind": "real",
+  "h2": "Real Stories, Real Success",
+  "sub": "Discover what our learners say about us",
+  "people": [
+   "jaya",
+   "shubham",
+   "arvind",
+   "preksha",
+   "israr",
+   "lakshmi"
+  ],
+  "stats": [
+   {
+    "value": "9K+",
+    "label": "Successful Career Transitions"
+   },
+   {
+    "value": "175%",
+    "label": "Average Salary Hike"
+   }
+  ]
+ },
+ "fee": {
+  "h2": "Fee & Batch Details",
+  "sub": "Invest in your future with affordable program fees and flexible batch options",
+  "scholarship": {
+   "title": "Scholarship Details",
+   "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+   "cta": "Check Scholarship Eligibility"
+  },
+  "label": "Program Fee",
+  "cut": null,
+  "amount": "₹1,20,000",
+  "gst": "+ 18% GST",
+  "emiLabel": "EMI Options",
+  "paymentHead": null,
+  "paymentOptions": []
+ },
+ "nav": [
+  {
+   "id": "Program",
+   "label": "About the Program"
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization"
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details"
+  },
+  {
+   "id": "Module",
+   "label": "Module Details"
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program"
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects"
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni"
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Program",
+   "label": "About The Program",
+   "blocks": [
+    {
+     "k": "h4",
+     "t": "About Data Science Institute in Nagpur in Alliance with IBM"
+    },
+    {
+     "k": "p",
+     "r": [
+      "In the 21st Century, an increasing reliance on digital creations is noticed. Businesses prefer data-driven operations over the customary ones, lifting the profit margins. Data science is one of the technologically advancing trends lifting business yields with exciting gains. Meanwhile, employers of leading MNCs search for skilled data experts, altering the job market outlook."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Data science in Nagpur has been thrilling in recent years. Startups and MNCs in Nagpur see an upward trend in the demand for data science professionals. A seamless link of data science with leading sectors is vital in driving alluring profits. Thus, skill uprises have become crucial for experts in various fields to see actual career shifts."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay embraces the digital world with the best data science course in Nagpur, enriching career values for many experts. Its cutting-edge data science classes in Nagpur equip experts with proven skills according to the latest trends. Experts eager to redefine their careers can join us for 360-degree career progress."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "We foresee a digital-friendly career future for many working experts to thrive in today’s ever-evolving era. Upskilling via an industry-driven data science course in Nagpur boosts earning prospects with global-level gains. Our Generative AI-rich course modules equip learners with prime skills to face the competitive world. Here, experts can gain abstract and practical learning scope to ascertain success."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Plus, our industry alliance with IBM releases true career potential for busy experts in various sectors. Regardless of the data science course in Nagpur fees, many experts enroll here for globally valued certifications. All eligible learners obtain course completion and project certificates from IBM with better job offers."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "These globally recognized credentials help experts ace job interviews with the leading MNCs. Attesting valuable certificates to your static career unlocks a global-level career path with exciting returns. Hence, if you are eager to modernize your career in data science Nagpur, enroll in our leading courses."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Before this, you must consider the requisites –"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Basic knowledge of applied Mathematics/Statistics"
+      ],
+      [
+       "Basic domain skills"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Note:",
+       "b": 1
+      },
+      " Experts with bachelor’s degrees from IT/non-IT fields can join our comprehensively designed data science classes in Nagpur to cherish vital gains."
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "What prime career gains will you receive via Learnbay’s data science institute in Nagpur?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay is popularly known for its industry-specific training courses, inclusively curated for backing working experts from various fields. Its live instructor-led training sessions guide learners to master the front-age tools to stay competitive."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Meanwhile, the advent of GenAI-rich functions triggers the need for upskilling with the latest tools and trends. Hence, upskilling from the best data science course in Nagpur with vital career gains has become a need of the hour."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Some proven career benefits are –",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "GenAI-relevant course module:",
+        "b": 1
+       },
+       " You will gain practical knowledge of the latest GenAI-rich tools (ChatGPT) enriching your skill sets."
+      ],
+      [
+       {
+        "t": "Practice-based learning:",
+        "b": 1
+       },
+       " Here, you will gain hands-on learning of tools and trends via 12+ real-time projects in your domain."
+      ],
+      [
+       {
+        "t": "Domain-specific upskilling:",
+        "b": 1
+       },
+       " Experts will get an open learning scope to master leading tools and boost their prior domain skills."
+      ],
+      [
+       {
+        "t": "Global certifications:",
+        "b": 1
+       },
+       "A proven learning space to validate learned skills via IBM credentials."
+      ],
+      [
+       {
+        "t": "100% Job and placement support services:",
+        "b": 1
+       },
+       " A proven training institute to increase your job selection rates with our hassle-free career support services (Career Service PRO)."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Amidst fast-paced digital shifts, skill upgrades according to the latest trends have become crucial for working experts from diverse fields. To be precise, domain-specific learning is becoming a trend for many experts eager to rebuild their careers in data science. Nagpur's digital landscape welcomes major tech creations that require definite skills to deal with. Hence, joining a cutting-edge data science course in Nagpur is useful for experts willing to modernize their careers."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay is a domain-specific data science institute in Nagpur that helps you master in-demand skills to thrive. The city’s diversified job market dynamics impose many career threats, while proper learning can help you overcome them. Thus, at Learnbay, you will get enough scope to refine your domain-focused skills and attain success."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Here are some domains that you can choose as per your career interests –"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "BFSI",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Banking%2C+Finance+and+Insurance+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Manufacturing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Manufacturing%2C+Mechanical+and+Telecom+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Energy, Oil and Gas",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Energy%2C+Oil+and+Gas+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Healthcare",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Healthcare%2C+Pharma+and+Clinical+Research+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Supply Chain, E-Commerce & Retail",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf"
+       }
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Working pros willing to enrich their skills and fortify prior domain knowledge can enroll in our trending data science programs in Nagpur. Are you worried about the prerequisites to enroll in o ur programs? Then, take no stress; with at least six months of work experience in any domain, you can enroll here. So, join today to enrich your career values regardless of data science course fees in Nagpur."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Certification and Training Benefits"
+    },
+    {
+     "k": "p",
+     "r": [
+      "With the advent of data science trends, many firms rely on data-driven methods to do specific tasks or meet their necessities. Hence, skills validation has become an effective success metric for working pros in any domain. No wonder upskilling from a reputed data science course Nagpur is beneficial for growth. However, carrying a generic career with no validation or global recognition can limit your success metrics."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Certifications are crucial to provide enough validation and recognition from esteemed companies to do a specific job. Thus, you must enroll in top-tier data science certification courses that offer globally accredited validation. Such certificates enhance your professional credibility to land dream roles in your chosen field. Thus, many join us regardless of data scientist course fees in Nagpur."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s industry alliance with top-notch leaders IBM unleashes prime career potential with global-scale gains. Experts enrolling in our top data science training programs in Nagpur will obtain globally valued certifications from IBM . Each learner will acquire course completion and project certificates from IBM and MS to demonstrate their expertise. These valuable certifications help experts crack desirable jobs with attractive packages. Additionally, it offers global exposure to learners with endless opportunities for career transitions and stands out against the competition."
+     ]
+    },
+    {
+     "k": "certs"
+    }
+   ],
+   "certs": [
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/dsai.webp",
+     "alt": "Learnbay - Sample IBM Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
+     "alt": "Learnbay - Sample Learnbay Certification Course"
+    }
+   ]
+  },
+  {
+   "id": "Module",
+   "label": "Module-Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "The data science institute in Nagpur offers undeniable career support via its Generative AI-integrated course syllabus to make your career competitive. The syllabus anticipates a global-level data science career where experts develop abstract and practical skills."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Learning Outcomes and Skill Development"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Fundamental knowledge of statistical functions"
+      ],
+      [
+       "MS Excel – Beginners and Advanced"
+      ],
+      [
+       "Programming languages (Python, SQL, & R)"
+      ],
+      [
+       "Big data and data visualization tools (Power BI, Tableau)"
+      ],
+      [
+       "Dashboard design with insights"
+      ],
+      [
+       "Data Structures and algorithms"
+      ],
+      [
+       "Deep learning, Natural language processing, Machine learning algorithms"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our data science course in Nagpur supports real-time upskilling with exciting career gains. Working pros eager to redefine their static careers in the emerging data-driven world must build strong skills to face the competition and attain success. Hence, learning with Learnbay’s data science classes in Nagpur paves the way toward in-demand skills building."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In addition, our industry-focused course modules help busy working pros learn everything without affecting their hectic work schedules. Our modules include abstract plus practice-based learning via case studies and projects. Thus, joining our courses will guide you in learning everything from basic programming to deploying complex models. Therefore, join Learnbay’s industry-specific data science training in Nagpur to master the trending tools and build a financially rewarding future."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module Details:"
+     ]
+    },
+    {
+     "k": "modules"
+    },
+    {
+     "k": "button",
+     "label": "View Detailed Syllabus",
+     "href": null
+    }
+   ],
+   "modules": [
+    {
+     "title": "INDUCTION + ORIENTATION",
+     "duration": "3 Days",
+     "body": "Understand the GenAI & Agentic AI landscape, tools, expectations, and how this program aligns with your career goals."
+    },
+    {
+     "title": "PYTHON FOR GENAI",
+     "duration": "1 Months",
+     "body": "Build a strong Python foundation tailored for developing, integrating, and controlling GenAI workflows."
+    },
+    {
+     "title": "FOUNDATION FOR GENAI",
+     "duration": "1 Months",
+     "body": "Learn core ML, deep learning, and NLP concepts that power modern large language models."
+    },
+    {
+     "title": "ADVANCED GENERATIVE AI",
+     "duration": "1.5 Months",
+     "body": "Design, build, and optimize LLM-based applications using prompts, embeddings, RAG, and fine-tuning."
+    }
+   ]
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "What specialized skills (technical) can you build with Learnbay’s best data science course in Nagpur?"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Fundamental knowledge of data cleansing"
+      ],
+      [
+       "Developing coding skills"
+      ],
+      [
+       "Python for data science"
+      ],
+      [
+       "Dashboard visualization and design with facts"
+      ],
+      [
+       "Database handling (SQL & R)"
+      ],
+      [
+       "Statistical analysis"
+      ],
+      [
+       "Big data analytics"
+      ],
+      [
+       "Predictive modeling"
+      ],
+      [
+       "Exploratory data analysis (EDA)"
+      ],
+      [
+       "ML, NLP, Deep learning"
+      ],
+      [
+       "Generative AI skills"
+      ],
+      [
+       "Hands-on learning of deployment and evaluation (AWS & Azure)"
+      ],
+      [
+       "Business case studies in your domain and Experimental exposure to real-world business issues via projects"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Developing specialized data skills is vital for working experts from diverse domains in the fast-paced digital shifts. Learnbay’s data science classes in Nagpur deliver industry-focused mentorship that equips you with proven digital skills."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Experts willing to modernize their careers in data science must join us and acquire in-demand skills to ace critical job interviews. Our exclusively curated syllabus helps learners gain technical and soft skills and behavioral refinement."
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "Career Service Pro"
+    },
+    {
+     "k": "p",
+     "r": [
+      "No wonder data science brings a promising career path with endless options for growth and success. In the upcoming years, firms expect an alluring rise in the demand for skilled data experts. Thus, upskilling has become one of the effective ways to ascertain career-driven success."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Unlike generic courses, Learnbay offers industry-focused upskilling and 100% job and placement support. Our data science institute in Nagpur offers end-to-end career support services – from mock interviews to resume optimization. The eligible learners (with a minimum score of 70% in tasks) will receive career support services, making the way for exciting returns."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Career Service Pro feature provides –",
+       "b": 1,
+       "i": 1
+      }
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Uninterrupted job and placement support for three years"
+      ],
+      [
+       "Six 1:1 mock interviews with any of the 350+ leading MNCs & unicorn startups"
+      ],
+      [
+       "Resume building & optimization & LinkedIn profile review"
+      ],
+      [
+       "Endless job calls from Nagpur-based MNCs and other regions"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Note: For further queries or career-related questions, experts can contact our expert counselors, who are available 24/7."
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "Does Learnbay’s leading-edge data science classes in Nagpur offer career-worthy results?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Many startups and MNCs in Nagpur extend their working segments for data-driven methods, resulting in optimal gains. Data science crafts a tempting career path with limitless options for growth and success. Thereon, demand for skilled data science professionals keeps rising, altering the future job market dynamics. Thus, upskilling is vital for experts to overcome career hurdles and confirm success."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Upskilling via a data science course in Nagpur unlocks the door toward global-level career shifts with top-tier MNCs. Learnbay offers career-worthy solutions via its GenAI-rich syllabus, project-based learning, and global certifications."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our alliance with tech leaders IBM paves the way for alluring success with fortunate gains. Global certifications from IBM & MS extend earning limits with exciting hikes and promotions. Plus, our leading MNCs & unicorn startupship with 450+ MNCs assists with effortless job and placement support. Hence, joining Learnbay’s cutting-edge courses brings proven gains you should not miss."
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "What specific career roles can you crack with Learnbay’s online data science courses in Nagpur?"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Data Analyst (Commercial & E-commerce)"
+      ],
+      [
+       "Data Scientist"
+      ],
+      [
+       "Data Quality Assurance Engineer"
+      ],
+      [
+       "MIS Specialist"
+      ],
+      [
+       "Data Engineer (Azure, Graph)"
+      ],
+      [
+       "Artificial Intelligence Engineer"
+      ],
+      [
+       "Database Manager"
+      ],
+      [
+       "Data Architect and Data Warehouse Engineer"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Working experts willing to join the leading data science jobs can enroll in our data science classes in Nagpur and unleash their prospects for a competitive edge."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "How can Learnbay’s capstone projects assist in modernizing a data science career in Nagpur?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Data science is an ever-changing field that modernizes static careers to establish global-scale success. Hence, constant skill upgrades per the latest data science trends have become vital for working pros in diversified domains."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay intends to offer in-depth data science training in Nagpur, lifting career growth chances with limitless gains. Experts willing to redefine their outpaced careers in data science must join us for quality upskilling. Here, you will get GenAI-inclusive learning scope to restore your careers with proven gains. The USP of our training programs is project-based learning methods. In short, experts will gain hands-on learning scope with leading tools via capstone projects."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "We provide the best data science course in Nagpur, where learners enrich their skill sets through projects and devise better solutions. Direct insights into real-world business issues help experts develop optimal ways to tackle them. Right upskilling guides learners in staying informed of the current trends and ace critical interviews. Hence, learning with projects is vital for career success."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "With Learnbay, you can refine data science skills in your prior or chosen domain. We cover the industry’s leading domains, such as BFSI, HR, Marketing, Healthcare, Supply Chain, and Manufacturing. Plus, successful completion of projects attests IBM project certificate to your career, enriching its values."
+     ]
+    },
+    {
+     "k": "projects"
+    },
+    {
+     "k": "button",
+     "label": "View All Projects",
+     "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/learnbay/Data+Science+and+AI+Projects.pdf"
+    }
+   ],
+   "projects": [
+    {
+     "title": "Samsung Health Monitor App",
+     "body": "Samsung will launch a new healthcare app soon. The key goal of this app is accurate human activity tracking and providing relevant health-related recommendations. Continuous analysis of a massive amount of mobile data is required for such an app.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/SAMSUNG.png"
+    },
+    {
+     "title": "IBM HR Analytics",
+     "body": "IBM intends to boost its HR department by identifying employees' masked inconsistency. They need models to identify the graphical variations in their 14000+ employees' performances. Help them build models with your regressions and other Data science abilities.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/IBM.png"
+    },
+    {
+     "title": "Amazon Customer Review Analysis",
+     "body": "Amazon has made a goal to identify the most successful consumer electronic products. For these, they require live customer review analysis. You can participate in the assisting project of customer insight regeneration from the ongoing and existing reviews via a suitable data visualization approach.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/amazon1.png"
+    },
+    {
+     "title": "BMW Used Car Price Optimization",
+     "body": "BMW allows existing customers to sell used cars but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, etc. Develop your analytical skills through such projects.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/BMW.png"
+    }
+   ]
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "We have emplaced numerous candidates in top global companies and startups. More than 1000+ Learnbay alumni have already started working as soon as they completed the course. Rest got recruited in a few months. Even 300+ candidates have directly joined data science project leadership or manager designation after completing the Data Science and AI program for Managers and leaders. Here are some of our alumni sharing their hard work and success:"
+     ]
+    },
+    {
+     "k": "reviews"
+    },
+    {
+     "k": "button",
+     "label": "View All Reviews",
+     "href": "/reviews"
+    }
+   ],
+   "reviews": [
+    {
+     "name": "Deveraj",
+     "quote": "The quality of the content is very nice. What I liked the most was mainly the instructor concentrating on the practical part, live project sessions make you feel confident to attend interviews. Multiple batch options, access for any instructor class videos or materials. The totally positive environment around.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg"
+    },
+    {
+     "name": "Shezan Baig",
+     "quote": "Learnbay is one of the most remarkable data science institutes I've come across. Compared to other institutes in India, it offers a data science course at a low cost. Excellent value for money. Finally, I achieved job satisfaction. I would strongly advise everyone to attend this institute.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shezan.png"
+    },
+    {
+     "name": "Viraj Ghodke",
+     "quote": "For me, learning using the Learnbay platform has been a great experience. The teaching and management team are very helpful. They are constantly willing to clarify each individual's doubts and meet the needs of working professionals. The practice interview sessions were simply like a clone of MNC interviews.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/viraj.png"
+    },
+    {
+     "name": "Shubhangi J. Waghmare",
+     "quote": "The best in Industry offerings from both cost and curriculum wise. One advantage of joining here is you can access their resources for a lifetime, unlike others where you have accessibility only for a year or so. Most importantly, there is continuous assistance for recruitment.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shubhangi.png"
+    }
+   ]
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions",
+   "blocks": []
+  }
+ ],
+ "faq": {
+  "h4": "FAQs",
+  "sub": "Curriculum is specifically engineered to meet the expectations of leading tech companies.",
+  "groups": [
+   {
+    "id": "course-related",
+    "label": "Course Related",
+    "items": [
+     {
+      "q": "How long does the data science course in Nagpur typically take to complete?",
+      "a": "The duration of the data science and Gen AI course is 9-13 months."
+     },
+     {
+      "q": "What topics are covered in the curriculum of the data science course?",
+      "a": ""
+     },
+     {
+      "q": "Can I attend classes online, or is it only available in a physical classroom?",
+      "a": "We provide both classroom and online instructor-led training sessions at Learnbay. You upskill with the best institute for data science in Nagpur with an industry-led course curriculum. You can opt for online or offline sessions according to your working schedules and flexibility."
+     },
+     {
+      "q": "Do you offer flexibility in scheduling for working professionals?",
+      "a": "Yes, we offer a flexible learning platform for working professionals in any domain to maintain a work-learn balance. Learners get a hybrid learning facility here and can choose their batch timings (weekday or weekend) at their convenience to upskill with data science programs in Nagpur."
+     }
+    ]
+   },
+   {
+    "id": "domain-electives",
+    "label": "Domain Electives",
+    "items": [
+     {
+      "q": "How do I decide which domain elective best fits my career goals?",
+      "a": "If you are confused about which domain elective to choose for the best career transition, reach out to Learnbay’s career consultants at +91 7795687988. A career counselor will have a 1:1 discussion with you before enrolling and guide you through current industry trends."
+     },
+     {
+      "q": "Are the domain electives updated to reflect industry trends?",
+      "a": "Yes, domain electives and associated projects are updated according to industry trends. Domain electives are inspired by the sectors that are trending with attractive job offers for data scientists and have been thriving in recent years."
+     },
+     {
+      "q": "What are the domain electives offered in the data science course?",
+      "a": "Learnbay’s data science course offers 6 domain electives, and you can choose anyone from them to continue upskilling. Electives are –"
+     }
+    ]
+   },
+   {
+    "id": "payments-and-scholarships",
+    "label": "Payments and Scholarships",
+    "items": [
+     {
+      "q": "What is the cost of the data science course, and are there any installment options?",
+      "a": "The total course fees depend on which particular course you choose from the data science and agentic AI categories. Usually, the course price varies from 1,20,000 to 1,59,000 INR, exclusive of GST."
+     },
+     {
+      "q": "Do you offer any scholarships, discounts, or financial assistance programs?",
+      "a": "Learnbay offers flexible financing options for paying data science course fees in Nagpur. You can opt for no-cost EMI, installments, or interest-free loans to pay the fee within 12 months. We also occasionally offer a 15%-20% discount for early birds. Yet, a group discount is available for learners who join with one or more friends."
+     },
+     {
+      "q": "Is there a refund policy if I need to withdraw from the course?",
+      "a": "Learners opting for the data science course at Learnbay are advised to go through its Refund/Cancellation Policy before"
+     }
+    ]
+   },
+   {
+    "id": "capstone-and-real-time-projects",
+    "label": "Capstone and Real-Time Projects",
+    "items": [
+     {
+      "q": "What is a capstone project, and how does it work?",
+      "a": "A capstone project is a way of evaluating the practical learning and expertise of professionals with real-world cases. A capstone project is developed on a specific topic, subject, or field to assess a learner’s ability to tackle the issues in real time. These projects are generally group projects where learners work on specific tasks under a mentor’s supervision."
+     },
+     {
+      "q": "Are real-time projects included in the course?",
+      "a": "Yes, this course consists of 10 – 12+ real-time projects to refine the existing skill sets of learners. Based on the expertise and domain elective, a learner is assigned real-time projects to practice with learned data science tools and trends."
+     },
+     {
+      "q": "Can I choose my capstone project?",
+      "a": "Yes, you can. After enrolling, learners can choose their desired domain electives and continue upskilling. They can also choose their own capstone project as per their domain electives. Then, they are assigned their project group and mentor to guide them through the learning process."
+     }
+    ]
+   },
+   {
+    "id": "certification",
+    "label": "Certification",
+    "items": [
+     {
+      "q": "Is the certification internationally recognized?",
+      "a": "Yes, you will receive 3 to 4 certifications: the Course Completion Certification from IBM Certification and the Capstone Project Certification. For a few advanced and Master Programs, there will also be additional IBM certifications."
+     }
+    ]
+   },
+   {
+    "id": "job-assistance",
+    "label": "Job Assistance",
+    "items": [
+     {
+      "q": "What's the eligibility for a job assistance Program in Learnbay Data science training courses in India?",
+      "a": "You should have completed the course with : A minimum score of 70% in assessments Should have completed the assignments and case studies Worked and successfully completed the minimum recommended number of real-time projects."
+     },
+     {
+      "q": "How long will I get support for job assistance at Learnbay in India?",
+      "a": "At Learnbay, you’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     },
+     {
+      "q": "What is a job-readiness program?",
+      "a": "The Job readiness program helps you prepare for interviews which include: Resume preparation sessions, Preparing projects for a strong portfolio, Interview guidance and prep sessions, 1:1 Mock interviews based on targeted companies and roles."
+     },
+     {
+      "q": "Will I get job referrals at Learnbay?",
+      "a": "Yes, we offer dedicated placement assistance by referring to your profile through our partnered consultancies and companies."
+     }
+    ]
+   },
+   {
+    "id": "mentorship",
+    "label": "Mentorship",
+    "items": [
+     {
+      "q": "Until when do the students get the facility of mentorship?",
+      "a": "Our mentors will provide data science training to the students until the completion of the course."
+     },
+     {
+      "q": "Can a Learnbay student in India choose to study from their desired mentor?",
+      "a": "Every batch has its respective mentor, but if a student is not satisfied with its mentor’s teaching method, they can raise the issue to management and resolve the issues by replacing them with other mentors."
+     }
+    ]
+   },
+   {
+    "id": "support",
+    "label": "Support",
+    "items": [
+     {
+      "q": "How can I get technical support during the course?",
+      "a": "Learnbay is available 24/7 to provide uninterrupted technical assistance. You can call the helpline number to reach the desired service providers to help you with any technical issues (login, sessions, projects, chat, or course materials) with the course training platform or Learnbay application."
+     },
+     {
+      "q": "Is there a discussion forum or community for students?",
+      "a": "Learners will get access to a customized ‘Learnbay App’ where batch-wise students are added along with their mentors. They can directly reach out to their mentors to resolve queries (related to coursework, projects, & placement) in case of need and discuss doubts with peers."
+     },
+     {
+      "q": "What if I miss a class or must catch up on a topic?",
+      "a": "Learnbay offers live-instructor-led training sessions that are also recorded for future use. If you miss a class, you can access pre-recorded sessions to go through what you have learned. If you wish to catch up on a topic or clarify doubts, our mentors are available 24/7 on call/chat. Apart from this, you can request batch/timing changes if you find it difficult to manage your class timings and miss them."
+     },
+     {
+      "q": "How can I contact your support team for non-technical issues?",
+      "a": "Learnbay is available 24/7 to support its learners. For non-technical issues, you can contact our team or learning consultant directly at +91 7795687988 and get your queries resolved shortly."
+     }
+    ]
+   }
+  ]
+ },
+ "support": {
+  "tag": "24X7 Learner’s Support",
+  "top": "Got more questions?",
+  "title": "Talk to our team directly",
+  "body": "Contact us and our academic counsellor will get in touch with you shortly",
+  "links": [
+   {
+    "label": "Enquire Now",
+    "href": "https://api.whatsapp.com/send?phone=916366841343"
+   },
+   {
+    "label": "+917795687988",
+    "href": "tel:+917795687988"
+   }
+  ]
+ },
+ "cityText": [],
+ "map": null,
+ "duration": {
+  "text": "9–13 months",
+  "q": "How long does the data science course in Nagpur typically take to complete?"
+ },
+ "placeName": "Nagpur",
+ "kind": "city",
+ "labId": null,
+ "ld": {
+  "types": [
+   "Product",
+   "Course",
+   "FAQPage",
+   "Organization"
+  ],
+  "workload": "P9M",
+  "mode": "Online",
+  "localBusiness": null,
+  "localAddress": null,
+  "localGeo": null
+ }
+}

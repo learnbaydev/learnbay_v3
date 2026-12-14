@@ -1,11 +1,15 @@
 ---
-title: 'Top Generative AI Skills to Master in 2026 to Get You Hired'
-Stitle: 'Top Generative AI Skills to Get Hired | Learnbay'
-description: 'Explore generative AI skills—LLMs, prompt engineering, RAG, and AI agents—with Learnbay to build job-ready expertise and grow your career.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Top Generative AI Skills to Get Hired in 2027 | Learnbay'
+Stitle: 'Top Generative AI Skills to Get Hired in 2027 | Learnbay'
+description: 'Generative AI skills to get hired: Python, ML, LLMs, prompting, RAG, fine-tuning and LLMOps, plus the agentic AI skills (tools, MCP, memory) firms want.'
 keywords: 'generative ai skills, generative ai, generative ai engineer skills, generative ai platforms, generative ai for beginners, generative ai and agentic ai, generative ai course with certificate, generative ai vs agentic ai, what is generative ai'
 date: '23/04/2026'
 author: 'Nivin Biswas'
-readTime: '7 mins'
+readTime: '16 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Master+the+Top+Generative+AI+Skills+to+Crack+the+Hiring+Game-1.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Master+the+Top+Generative+AI+Skills+to+Crack+the+Hiring+Game-1.webp'
 alt: 'Learnbay blog banner of Master the Top Generative AI Skills to Crack the Hiring Game.'

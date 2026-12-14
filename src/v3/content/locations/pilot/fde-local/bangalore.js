@@ -21,15 +21,14 @@ const YS_SEMI = "https://yourstory.com/2026/11/karnataka-global-hub-frontier-tec
 const AIM_POLICY = "https://analyticsindiamag.com/ai-news-updates/karnataka-brings-gcc-policy-aims-to-create-3-5-lakh-jobs-by-2029";
 const AIM_SARVAM = "https://analyticsindiamag.com/ai-news/sarvam-ai-opens-hiring-for-forward-deployed-engineers";
 // job listings located in Bengaluru, read 7 Dec 2026 (several already closed)
-const JOB_WEEKDAY = "https://apply.workable.com/weekday-1/jobs/view/9EB532529D.md";
-const JOB_SARVAM = "https://jobs.khoslaventures.com/companies/sarvam-ai-2/jobs/85423907-forward-deployed-engineer";
-const JOB_HANDSHAKE = "https://jobs.notablecap.com/companies/joinhandshake-com/jobs/87482687-forward-deployed-engineer-i";
-const JOB_GOOGLE_GENAI = "https://jobs.anitab.org/companies/google-24698/jobs/76054950-forward-deployed-engineer-genai-google-cloud";
-const JOB_GOOGLE_CAAI = "https://jobs.anitab.org/companies/google-24698/jobs/70592921-forward-deployed-engineer-cloud-applied-ai";
-const JOB_NEURON7 = "https://jobs.lever.co/neuron7/3c8a38fe-00bf-43cd-9622-1b9e4824775f";
-const JOB_GUSHWORK = "https://jobs.lever.co/gushwork/bf544796-090e-47fd-b05d-79b0b5339f92";
-const JOB_SPRINTO = "https://jobs.accel.com/companies/sprinto-2/jobs/75481368-forward-deployment-engineer";
-
+const JOB_WEEKDAY = "/images/job-posts/apply-weekday-1-jobs-view-md.webp";
+const JOB_SARVAM = "/images/job-posts/jobs-companies-sarvam-ai-2-jobs-forward-deployed-engineer.webp";
+const JOB_HANDSHAKE = "/images/job-posts/jobs-companies-joinhandshake-com-jobs-forward-deployed-engineer-i.webp";
+const JOB_GOOGLE_GENAI = "/images/job-posts/jobs-companies-google-24698-jobs-forward-deployed-engineer-genai-google-clo.webp";
+const JOB_GOOGLE_CAAI = "/images/job-posts/jobs-companies-google-24698-jobs-forward-deployed-engineer-cloud-applied-ai.webp";
+const JOB_NEURON7 = "/images/job-posts/jobs-neuron7.webp";
+const JOB_GUSHWORK = "/images/job-posts/jobs-gushwork.webp";
+const JOB_SPRINTO = "/images/job-posts/jobs-companies-sprinto-2-jobs-forward-deployment-engineer.webp";
 export const LOCAL = {
     city: "Bangalore",
     market: [

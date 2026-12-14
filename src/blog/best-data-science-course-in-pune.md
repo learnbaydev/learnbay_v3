@@ -1,11 +1,12 @@
 ---
-layout: v2
-title: 'Best Data Science Course in Pune in 2027: 10 Programs for Hinjewadi and Kharadi Jobs'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best Data Science Course in Pune (2027): 10 Compared'
 titleHighlight: 10 Programs for Hinjewadi and Kharadi Jobs
 Stitle: 'Best Data Science Course in Pune (2027): 10 Compared'
-description:
-  Find the best data science course in Pune for 2027. Ten programs compared on syllabus, projects,
-  Pune classrooms and job support, with honest verdicts.
+description: 'Find the best data science course in Pune for 2027. Ten programs compared on syllabus, projects, Pune classrooms and job support, with honest verdicts.'
 keywords:
   best data science course in pune, top 10 data science institute in pune, top 10 data science
   colleges in pune, best data science classes in pune, data science training institute in pune,
@@ -24,7 +25,7 @@ author: Sonalisha Mohanty
 authorInitials: SM
 authorBio: Senior Content Strategist, Learnbay.
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
-readTime: 21 minutes
+readTime: '19 min'
 canonicalUrl: https://www.learnbay.co/blogs/best-data-science-course-in-pune
 image: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DsPuneHero061126.webp
 imagephone: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DsPuneHero061126.webp

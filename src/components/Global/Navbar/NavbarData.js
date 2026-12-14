@@ -20,4 +20,12 @@ export const menuItem = [
     name: 'AI Co-lab',
     url: '/ai-co-lab',
   },
+  {
+    id: 6,
+    name: 'Hire from us',
+    // the career portal's recruiter page (Learnbay-owned, so the link stays followed)
+    url: 'https://career.lbayms.in/hire',
+    newTab: true,
+    badge: 'New',
+  },
 ];

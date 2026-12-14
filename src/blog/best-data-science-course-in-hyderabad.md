@@ -1,11 +1,12 @@
 ---
-layout: v2
-title: 'Best Data Science Course in Hyderabad in 2027: 10 Programs for GCC and Pharma Careers'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best Data Science Course in Hyderabad (2027): 10 Compared'
 titleHighlight: 10 Programs for GCC and Pharma Careers
 Stitle: 'Best Data Science Course in Hyderabad (2027): 10 Compared'
-description:
-  Pick the best data science course in Hyderabad for 2027. Ten programs compared on syllabus,
-  projects, HITEC City classroom options and GCC hiring support.
+description: 'Pick the best data science course in Hyderabad for 2027. Ten programs compared on syllabus, projects, HITEC City classrooms and GCC hiring support.'
 keywords:
   best data science course in hyderabad, best data science training in hyderabad, best data
   science training institute in hyderabad, best data science course in hyderabad with placements,
@@ -24,7 +25,7 @@ author: Sonalisha Mohanty
 authorInitials: SM
 authorBio: Senior Content Strategist, Learnbay.
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
-readTime: 23 minutes
+readTime: '20 min'
 canonicalUrl: https://www.learnbay.co/blogs/best-data-science-course-in-hyderabad
 image: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DsHydHero101126.webp
 imagephone: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/DsHydHero101126.webp

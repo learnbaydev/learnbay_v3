@@ -1,0 +1,645 @@
+{
+ "path": "/datascience/hyderabad/machine-learning-course-training-in-hyderabad",
+ "area": "datascience",
+ "place": "hyderabad",
+ "slug": "machine-learning-course-training-in-hyderabad",
+ "meta": {
+  "title": "Best Machine Learning Course in Hyderabad with GenAI | Learnbay",
+  "description": "Learnbay offers the Best Machine Learning Training program in Hyderabad with the highly-skilled trainers, IBM, MS Certificates, 15+ projects. Enroll Now.",
+  "canonical": "https://www.learnbay.co/datascience/hyderabad/machine-learning-course-training-in-hyderabad",
+  "keywords": "Machine learning course in Hyderabad, Machine learning training in Hyderabad, Machine learning institute in Hyderabad, best Machine learning institute in Hyderabad, Machine learning course in Hyderabad, Machine learning certification in Hyderabad, Machine learning training institute in Hyderabad, advanced Machine learning course in Hyderabad, Machine learning course with Placement Assistance, Machine learning course",
+  "ogTitle": "Best Machine Learning Course in Hyderabad with GenAI | Learnbay ",
+  "ogDescription": "Learnbay offers the Best Machine Learning Training program in Hyderabad with the highly-skilled trainers, IBM, MS Certificates, 15+ projects. Enroll Now.",
+  "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
+  "robots": "ALL"
+ },
+ "hero": {
+  "eyebrow": "Machine Learning Course For Experienced Tech Professionals",
+  "h1": "Machine Learning Course",
+  "h1Span": "Training In Hyderabad",
+  "lede": [
+   "Be eligible to work as an AI/ML expert in MNC/PRODUCT Based Companies. Earn the most advanced industrial machine learning skill via fast-paced industry capstones. Be pros of NLP and computer vision."
+  ],
+  "collabLabel": "In Collaboration With",
+  "collabLogos": [
+   {
+    "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/ibm%26microsoft.webp",
+    "alt": "IBM & Microsoft Collaboration",
+    "width": 230,
+    "height": 50
+   }
+  ],
+  "rotating": [
+   "Job-ready with interview support",
+   "Job-ready with interview support"
+  ],
+  "highlights": [
+   "1:1 Doubt Session",
+   "Job-ready with interview support",
+   "IBM Project Certificate",
+   "Designed For Professionals"
+  ]
+ },
+ "stories": {
+  "kind": "quotes",
+  "title": "Our Alumni Speak",
+  "sub": "Discover the impact of our programs on career growth",
+  "items": [
+   {
+    "name": "Preksha Mishra",
+    "org": "HCL",
+    "hike": "140% Hike",
+    "quote": "I had a great learning experience at Learnbay. The faculties here are top notch. Right from enrollment to getting a good job ...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/preksha-testimonial.webp"
+   },
+   {
+    "name": "Shubham Kumar",
+    "org": "Cendrol Technology",
+    "hike": "210% Hike",
+    "quote": "I moved from teaching to data science with Learnbay's help. Their course was easy to follow, even for someone like me without a tech...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Shubham-kumar-thumb+.webp"
+   },
+   {
+    "name": "Arvind Kumar",
+    "org": "The Math Company",
+    "hike": "150% Hike",
+    "quote": "Choosing Learnbay was my best decision ever. The instructors were encouraging and glad to answer questions. The best feature is that...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/aravind-k-thumb.webp"
+   },
+   {
+    "name": "Jaya sinha",
+    "org": "Amazon",
+    "hike": "150% Hike",
+    "quote": "Transitioning from a non-tech role, LearnBay's IBM data science certification equipped me with the skills needed in today's...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/jaya-sinha-thumb.webp"
+   }
+  ]
+ },
+ "fee": {
+  "h2": "Fee & Batch Details",
+  "sub": "Invest in your future with affordable program fees and flexible batch options",
+  "scholarship": {
+   "title": "Scholarship Details",
+   "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+   "cta": "Check Scholarship Eligibility"
+  },
+  "label": "Program Fee",
+  "cut": null,
+  "amount": "₹ 1,59,000",
+  "gst": "+ 18% GST",
+  "emiLabel": "EMI Options",
+  "paymentHead": null,
+  "paymentOptions": []
+ },
+ "nav": [
+  {
+   "id": "Program",
+   "label": "About the Program"
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization"
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details"
+  },
+  {
+   "id": "Module",
+   "label": "Module Details"
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program"
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects"
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni"
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Program",
+   "label": "About The Program",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Be a part of Learnbay's Hyderabad-based tech domain-specific machine learning course, which offers learners a wide selection of domain specialization options. For working professionals in Hyderabad, Learnbay Machine Learning and training course is one of the best institutes for students and professionals in Hyderabad."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "We conduct interactive classes led by professionals in Machine Learning from PRODUCT Based Companies firms."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay provides industrial experience to students through real-time and capstone projects, allowing them to learn from the real world. Students receive six IBM credentials in Machine Learning."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Why pursue Learnbay Machine learning course training in Hyderabad?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "You get a wide range of domains to choose from and specialize in with this professional machine learning certification."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "It includes a 3-year Flexi pass, smooth live classes, and access to any batch/instructor at the learners' convenience."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "There is lifetime free access to Learnbay LMS for all study materials and recorded copies of attended lessons. It may be used to learn from anywhere, even on mobile devices."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Why Domain Specialization?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay examines your profile and recommends a domain that is ideal for you. Students apply Machine learning technologies and work in their domains to gain proficiency in a certain industry's ML skills. Learnbay's Machine Learning training course in Hyderabad allows you to be the master of a specific industry’s ML best practices, enabling you to stand out in the domain and excel in it."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay in Hyderabad offers a diverse choice of domain electives for students to pick from:"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "BFSI",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Banking%2C+Finance+and+Insurance+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Manufacturing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Manufacturing%2C+Mechanical+and+Telecom+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Energy, Oil and Gas",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Energy%2C+Oil+and+Gas+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Healthcare",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Healthcare%2C+Pharma+and+Clinical+Research+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Supply Chain, E-Commerce & Retail",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Students receive 6 IBM certificates by completing Machine Learning course training in Hyderabad."
+     ]
+    },
+    {
+     "k": "certs"
+    }
+   ],
+   "certs": [
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/dsai.webp",
+     "alt": "Learnbay - Sample IBM Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
+     "alt": "Learnbay - Sample Learnbay Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Azure%2BAI%2BFundamentals.png",
+     "alt": "Learnbay - Sample Certificate Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/GenerativeAICertificateProgramCertificate.webp",
+     "alt": "Learnbay - Sample GenAI IBM Certificate Course"
+    }
+   ]
+  },
+  {
+   "id": "Module",
+   "label": "Module-Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay's Machine Learning course in Hyderabad includes 300 hours of hassle-free live classes with PRODUCT Based Companies experts. Students can quickly gain advanced industry expertise with the help of 18+ well-planned machine learning modules. Not only that, but each of the modules has a succession of submodules ranging from basic to advanced, allowing everyone, even a total novice of ML, to benefit from the course."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay assists students in learning the fundamentals of coding for novice programmers. Our professors update code assignments regularly, and we even host webinars and hackathons for students to study together. Learnbay's industrial ML course focuses on tools and abilities, including big data analytics, data structure and algorithm, NLP, time- analytics, and so on, based on current industry developments."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module Details:"
+     ]
+    },
+    {
+     "k": "modules"
+    },
+    {
+     "k": "button",
+     "label": "View Detailed Syllabus",
+     "href": null
+    }
+   ],
+   "modules": [
+    {
+     "title": "INDUCTION + ORIENTATION",
+     "duration": "3 Days",
+     "body": "Understand the GenAI & Agentic AI landscape, tools, expectations, and how this program aligns with your career goals."
+    },
+    {
+     "title": "FOUNDATION OF GENAI",
+     "duration": "2.5 Months",
+     "body": "Build Python, ML, DL, and NLP foundations for modern GenAI workflows."
+    },
+    {
+     "title": "ADVANCED GENERATIVE AI",
+     "duration": "1 Month",
+     "body": "Design and optimize LLM-based applications and autonomous AI agents using prompts, embeddings, RAG, and fine-tuning."
+    },
+    {
+     "title": "AGENTIC AI & AUTOMATION",
+     "duration": "1 Month",
+     "body": "Design autonomous AI agents that plan, reason, and automate complex workflows end to end."
+    }
+   ]
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay is the best machine learning training institute in Hyderabad with job assistance. Our specialist faculty can help you prepare for product MNC Machine learning interviews in the most effective way possible. Candidates are given mock interviews and job referrals that are the best fit. You will also receive assistance with creating a resume and portfolio so that they remain at the top of the recruiter's list. Please keep in mind that we help you to get interview calls."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In addition, there are several industry-specific hackathons and webinars to attend. Referrals are also more likely as a result of this."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Be a part of Learnbay's Hyderabad-based tech domain-specific machine learning course, which offers learners a wide selection of domain specialization options. For working professionals in Hyderabad, Learnbay Machine Learning and training course is one of the best institutes for students and professionals in Hyderabad."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "We conduct interactive classes led by professionals in Machine Learning from PRODUCT Based Companies firms."
+     ]
+    },
+    {
+     "k": "projects"
+    },
+    {
+     "k": "button",
+     "label": "View All Projects",
+     "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/learnbay/Data+Science+and+AI+Projects.pdf"
+    }
+   ],
+   "projects": [
+    {
+     "title": "Samsung Health Monitor App",
+     "body": "Samsung will launch a new healthcare app soon. The key goal of this app is accurate human activity tracking and providing relevant health-related recommendations. Continuous analysis of a massive amount of mobile data is required for such an app.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/SAMSUNG.png"
+    },
+    {
+     "title": "IBM HR Analytics",
+     "body": "IBM intends to boost its HR department by identifying employees' masked inconsistency. They need models to identify the graphical variations in their 14000+ employees' performances. Help them build models with your regressions and other Data science abilities.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/IBM.png"
+    },
+    {
+     "title": "Amazon Customer Review Analysis",
+     "body": "Amazon has made a goal to identify the most successful consumer electronic products. For these, they require live customer review analysis. You can participate in the assisting project of customer insight regeneration from the ongoing and existing reviews via a suitable data visualization approach.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/amazon1.png"
+    },
+    {
+     "title": "BMW Used Car Price Optimization",
+     "body": "BMW allows existing customers to sell used cars but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, etc. Develop your analytical skills through such projects.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/BMW.png"
+    }
+   ]
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "We have a success rate of almost 100% on placements after course completion. The Learnbay machine learning certification course is gaining a lot of traction every day. We have placed more than 1000+ employees in reputed MNCs and lead start-ups. In most of the cases, our students got their offer letter while at the 80-85% level of course completion. Hear what our alumni say about their success achieved through Learnbay :"
+     ]
+    },
+    {
+     "k": "reviews"
+    },
+    {
+     "k": "button",
+     "label": "View All Reviews",
+     "href": "https://www.google.com/search?q=learnbay+hyderabad&cs=0&sca_esv=7629c63154606f1e&tbm=lcl&ei=s5OlaK6HKeiQ4-EPwaSVuAs&ved=0ahUKEwjurIGIiJmPAxVoyDgGHUFSBbcQ4dUDCAo&uact=5&oq=learnbay+hyderabad&gs_lp=Eg1nd3Mtd2l6LWxvY2FsIhJsZWFybmJheSBoeWRlcmFiYWQyCxAAGIAEGJECGIoFMgsQABiABBiRAhiKBTILEAAYgAQYkQIYigUyBhAAGBYYHjIGEAAYFhgeMgYQABgWGB4yCxAAGIAEGIYDGIoFMgsQABiABBiGAxiKBTILEAAYgAQYhgMYigUyCBAAGIAEGKIESOUtUOsNWNwrcAB4AJABAJgB3QGgAekQqgEGMC4xMC4yuAEDyAEA-AEBmAIMoALyEcICChAAGIAEGEMYigXCAgUQABiABMICBRAAGO8FmAMAiAYBkgcFMC44LjSgB4RMsgcFMC44LjS4B_IRwgcHMi03LjQuMcgHeg&sclient=gws-wiz-local#lkt=LocalPoiReviews&rlfi=hd:;si:2202913007236505057,l,ChJsZWFybmJheSBoeWRlcmFiYWRI_-vJ8uSwgIAIWiAQABgAGAEiEmxlYXJuYmF5IGh5ZGVyYWJhZCoECAIQAJIBG3NvZnR3YXJlX3RyYWluaW5nX2luc3RpdHV0ZaoBSgoNL2cvMTFqdDc1NHloXxABMh8QASIb39ZDxZuh0mdsw1oREE36BZys-4it5SOk6JNbMhYQAiISbGVhcm5iYXkgaHlkZXJhYmFk;mv:[[17.483459477319027,78.3937432941066],[17.48309952268097,78.3933659058934]]"
+    }
+   ],
+   "reviews": [
+    {
+     "name": "Deveraj",
+     "quote": "The quality of the content is very nice. What I liked the most was mainly the instructor concentrating on the practical part, live project sessions make you feel confident to attend interviews. Multiple batch options, access for any instructor class videos or materials. The totally positive environment around.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg"
+    },
+    {
+     "name": "Shezan Baig",
+     "quote": "Learnbay is one of the most remarkable data science institutes I've come across. Compared to other institutes in India, it offers a data science course at a low cost. Excellent value for money. Finally, I achieved job satisfaction. I would strongly advise everyone to attend this institute.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shezan.png"
+    },
+    {
+     "name": "Viraj Ghodke",
+     "quote": "For me, learning using the Learnbay platform has been a great experience. The teaching and management team are very helpful. They are constantly willing to clarify each individual's doubts and meet the needs of working professionals. The practice interview sessions were simply like a clone of MNC interviews.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/viraj.png"
+    },
+    {
+     "name": "Shubhangi J. Waghmare",
+     "quote": "The best in Industry offerings from both cost and curriculum wise. One advantage of joining here is you can access their resources for a lifetime, unlike others where you have accessibility only for a year or so. Most importantly, there is continuous assistance for recruitment.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shubhangi.png"
+    }
+   ]
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions",
+   "blocks": []
+  }
+ ],
+ "faq": {
+  "h4": "FAQs",
+  "sub": "Curriculum is specifically engineered to meet the expectations of leading tech companies.",
+  "groups": [
+   {
+    "id": "course-related",
+    "label": "Course Related",
+    "items": [
+     {
+      "q": "What are the prerequisites for the Machine Learning course with Domain Specialization in Hyderabad?",
+      "a": "Basic programming & mathematics knowledge is enough. For strengthening your programming skills we provide special programming classes. We teach required statistics from a very basic level."
+     },
+     {
+      "q": "What if I miss a few classes due to an emergency?",
+      "a": "In case you miss a few classes, you will be provided with backup classes in other batches. But if you could not attend more classes, you can opt for batch change and join the next batch."
+     },
+     {
+      "q": "What is a Flexi Subscription in the Machine learning certification course of Learnbay in Hyderabad?",
+      "a": "Those who enroll for machine learning live classroom training are eligible for a Flexi Pass. With this option, we will share access to all the ongoing batch details for a period of 3 years, so that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends."
+     },
+     {
+      "q": "What’s the duration of this Machine Learning course in Hyderabad?",
+      "a": "The duration of the machine learning course in Hyderabad is 13 months. However, it might vary based on the weekend or weekday batch you choose."
+     },
+     {
+      "q": "What is the mode of ML training at Learnbay, in Hyderabad?",
+      "a": "We provide both classroom and online machine learning training modes. Based on your requirement, you can choose your preferred mode."
+     },
+     {
+      "q": "How can I opt for a Hybrid mode of learning?",
+      "a": "Simply, you can choose an online mode of study for the theoretical classes and a classroom mode for all the capstone projects and interview preparation sessions."
+     }
+    ]
+   },
+   {
+    "id": "domain-electives",
+    "label": "Domain Electives",
+    "items": [
+     {
+      "q": "What is domain specialization associated with the Learnbay machine learning certification course in Hyderabad?",
+      "a": "We offer industry-specific full-stack ML modules, via which you learn the respective industry’s best practices."
+     },
+     {
+      "q": "What are the available elective domain options?",
+      "a": "HR, Marketing, & sales; Retail, e-commerce & supply chain; Healthcare, pharma & clinical research; Banking, finance & Insurance domain; Manufacturing, mechanical & telecom domain; Media, hospitality & transportation domain; Energy, oil & gas domain, Advanced Data Structure & algo; Automotive, IoT & Embedded; Cloud & DevOps, etc."
+     },
+     {
+      "q": "Which domain elective is best suited for me?",
+      "a": "You can select your domain based on your prior work experience, academics, and career goals. Book a slot with our industry expert for free profile review and career guidance."
+     },
+     {
+      "q": "Why is domain specialization important?",
+      "a": "After enrolling in the ML with domain specialization course, one must opt for domain electives. It is essential to have business/industry knowledge that is useful in feature engineering and modeling. Prior knowledge of the industry and domain aids in the development of more precise and accurate predictive models based on the dataset's attributes. Furthermore, the model will be more observable in a real-world situation."
+     },
+     {
+      "q": "Can I select multiple domain electives and do I need to pay extra charges?",
+      "a": "You can select up to 4 domain electives based on your interest and career goals. No, you don’t need to pay any extra charges as domain electives and capstone projects are part of our curriculum."
+     },
+     {
+      "q": "What if I don't have any prior experience in any domain?",
+      "a": "If you don't have any prior work experience, you can opt for any electives to gain domain expertise and work on real-time industrial projects."
+     },
+     {
+      "q": "Can I change my domain electives later?",
+      "a": "Yes, you can change your electives or repeat the training anytime but within the course accessibility duration."
+     }
+    ]
+   },
+   {
+    "id": "payments-and-scholarships",
+    "label": "Payments and Scholarships",
+    "items": [
+     {
+      "q": "What is the total Fee for this machine learning course in Hyderabad?",
+      "a": "The total program fee for the Artificial Intelligence and Machine Learning Program is INR 1,59,000/- Inclusive of GST."
+     },
+     {
+      "q": "Can I pay in installments for 1,59,000/-?",
+      "a": "Yes, you can pay the installments using a credit card with a no-cost EMI option. You can also choose an interest-free loan by submitting an Aadhar card, Pan Card, and 3-month salary slip."
+     },
+     {
+      "q": "Is there any scholarship available for the Machine Learning certification? What is Group Discount?",
+      "a": "Learnbay offers a 15 - 20% scholarship for early birds occasionally. Please check our websites or contact our sales team to know more about the applicable discounts. Group Discount : Group Discount is applicable only if you’re joining with your friends. 5% extra discount: Group of 2 8% extra discount: Group of 3 Max 10% discount: Groupe of 4+"
+     },
+     {
+      "q": "What is the refund policy for this Machine Learning training course at Learnbay in Hyderabad?",
+      "a": "Candidates are advised to read"
+     }
+    ]
+   },
+   {
+    "id": "capstone-and-real-time-projects",
+    "label": "Capstone and Real-Time Projects",
+    "items": [
+     {
+      "q": "How many capstone machine learning projects will be there?",
+      "a": "In this course, you’ll be required to work on 2 fresh capstone projects. This will help you get exposure to hands-on projects by implementing your theoretical knowledge gained throughout the training."
+     },
+     {
+      "q": "How many real-time projects will be there?",
+      "a": "We have a set of 15 Real-time projects from multiple domains such as HR, Marketing, & sales; Retail, e-commerce & supply chain; Healthcare, pharma & clinical research; Banking, finance & Insurance domain; Manufacturing, mechanical & telecom domain; Media, hospitality & transportation domain; Energy, oil & gas domain, AdvancedData Structure & algo; Automotive, IoT & Embedded; Cloud & DevOps, etc. Based on your interest you can choose your project to work on."
+     },
+     {
+      "q": "How will the project be executed?",
+      "a": "At Learnbay, you will be required to work in a group where your project group will be assigned a specific project mentor with complete assistance and guidance."
+     }
+    ]
+   },
+   {
+    "id": "certification",
+    "label": "Certification",
+    "items": [
+     {
+      "q": "Is there any accredited certification after this machine learning course completion in Hyderabad?",
+      "a": "Yes, you will be awarded gen AI and microsoft certification on successful course completion of the Artificial Intelligence and AI Course."
+     },
+     {
+      "q": "What categories of certifications might I expect to receive?",
+      "a": "Deep Learning Fundamentals Deep Learning with TensorFlow Machine Learning with Python Accelerating Deep Learning with GPUs Advance AI & ML Certificate (final) Capstone Project Certificate by IBM"
+     }
+    ]
+   },
+   {
+    "id": "job-assistance",
+    "label": "Job Assistance",
+    "items": [
+     {
+      "q": "What's the eligibility for a job assistance program at Learnbay?",
+      "a": "You should have completed the course with : A minimum score of 70% in assessments Should have completed the assignments and case studies Worked and successfully completed the minimum recommended number of real-time projects."
+     },
+     {
+      "q": "How long will I get support for job assistance?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     },
+     {
+      "q": "What is a job-readiness program?",
+      "a": "Job readiness programs help you prepare for interviews which include: Resume Preparation sessions Preparing projects for a strong portfolio Interview guidance and prep sessions 1:1 Mock interviews based on targeted companies and roles"
+     },
+     {
+      "q": "Will I get job referrals at Learnbay?",
+      "a": "Yes, we provide placement assistance by referring your profile to our partnered consultancies and companies."
+     }
+    ]
+   },
+   {
+    "id": "mentorship",
+    "label": "Mentorship",
+    "items": [
+     {
+      "q": "Until when will the Learnbay students in Hyderabad get the facility of mentorship?",
+      "a": "Our Mentors will provide ML training to the students until the completion of the course depending on the specialization. Post completion, students can reach out to special mentors for project and placement purposes."
+     },
+     {
+      "q": "Can a Learnbay student in Hyderabad choose to study from their desired mentor?",
+      "a": "Every batch has its respective mentor, but if a student is not satisfied with its mentor’s teaching method, they can raise the issue to management and resolve the issues by replacing them with other mentors."
+     }
+    ]
+   },
+   {
+    "id": "support",
+    "label": "Support",
+    "items": [
+     {
+      "q": "When is the job assistance provided and for how long I will get the service?",
+      "a": "Placement assistance is provided after the completion of the course. It includes build-up sessions, mock interviews, and referrals from top MNCs/startups. This assistance is provided until one gets placed in a company."
+     },
+     {
+      "q": "How long will I get Job referrals?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     }
+    ]
+   }
+  ]
+ },
+ "support": {
+  "tag": "24X7 Learner’s Support",
+  "top": "Got more questions?",
+  "title": "Talk to our team directly",
+  "body": "Contact us and our academic counsellor will get in touch with you shortly",
+  "links": [
+   {
+    "label": "Enquire Now",
+    "href": "https://api.whatsapp.com/send?phone=916366841343"
+   },
+   {
+    "label": "+917795687988",
+    "href": "tel:+917795687988"
+   }
+  ]
+ },
+ "cityText": [],
+ "map": null,
+ "duration": {
+  "text": "13 months",
+  "q": "What’s the duration of this Machine Learning course in Hyderabad?"
+ },
+ "placeName": "Hyderabad",
+ "kind": "city",
+ "labId": "hyderabad",
+ "ld": {
+  "types": [
+   "Product",
+   "Course",
+   "FAQPage",
+   "Organization"
+  ],
+  "workload": "P13M",
+  "mode": "Online",
+  "localBusiness": null,
+  "localAddress": null,
+  "localGeo": null
+ }
+}

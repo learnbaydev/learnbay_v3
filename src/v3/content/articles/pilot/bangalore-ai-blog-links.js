@@ -7,11 +7,11 @@ import { ln } from "./blog-interlinks";
 export const AI_BLOG_LINKS = [
     {
         section: "why-the-bangalore-ai-job-market-changed-in-2026",
-        html: `For the roles behind these numbers, see the ${ln("/blogs/ai-jobs-in-india", "high-value AI jobs in India")} and ${ln("/blogs/impact-of-ai-on-indias-job-market", "how AI is changing India's job market")}.`,
+        html: `For the roles behind these numbers, see the ${ln("/blogs/ai-jobs-in-india", "high-value AI jobs in India")}. Also read ${ln("/blogs/impact-of-ai-on-indias-job-market", "how AI is changing India's job market")}.`,
     },
     {
         section: "the-skill-shift-that-broke-old-syllabi",
-        html: `To see what hiring managers test for now, read about the ${ln("/blogs/top-generative-ai-skills-to-get-hired", "generative AI skills that get you hired")} and our guide to ${ln("/blogs/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics", "agentic AI frameworks and use cases")}.`,
+        html: `To see what hiring managers test for now, read about the ${ln("/blogs/top-generative-ai-skills-to-get-hired", "generative AI skills that get you hired")}. Then see our guide to ${ln("/blogs/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics", "agentic AI frameworks and use cases")}.`,
     },
     {
         section: "best-genai-and-agentic-ai-courses-in-bangalore",
@@ -35,7 +35,7 @@ export const AI_BLOG_LINKS = [
     },
     {
         section: "five-mistakes-bangalore-learners-keep-making",
-        html: `Before you commit, look at the ${ln("/blogs/agentic-ai-projects-that-get-you-hired", "agentic AI projects that get you hired")} and check that the course lets you build them.`,
+        html: `Before you commit, look at the ${ln("/blogs/agentic-ai-projects-that-get-you-hired", "agentic AI projects that get you hired")}. Then check that the course lets you build them.`,
     },
 ];
 
@@ -77,6 +77,8 @@ export const AI_BLOG_PANEL = {
                 { label: "Machine Learning Course in Bangalore", href: "/datascience/bangalore/machine-learning-course-training-in-bangalore" },
                 { label: "Data Science Course in Bangalore", href: "/datascience/bangalore/data-science-course-training-in-bangalore" },
                 { label: "Data Analytics Course in Bangalore", href: "/datascience/bangalore/data-analytics-course-training-in-bangalore" },
+                // the Bangalore data analytics comparison (redesigned 4 Dec 2026), so the comparison blogs link to each other
+                { label: "Best Data Analytics Courses in Bangalore", href: B("best-data-analytics-course-in-bangalore") },
             ],
         },
     ],

@@ -1,0 +1,1368 @@
+{
+ "path": "/datascience/delhi/data-science-course-training-in-delhi",
+ "area": "datascience",
+ "place": "delhi",
+ "slug": "data-science-course-training-in-delhi",
+ "meta": {
+  "title": "Data Science Course in Delhi With IBM Certification",
+  "description": "Advance Your Career With Learnbay's Data Science Course In Delhi. Get Dual Certifications, Updated Curriculum, And Hands-On Project Experience. Join Now!",
+  "canonical": "https://www.learnbay.co/datascience/delhi/data-science-course-training-in-delhi",
+  "keywords": "data science course in Delhi, data science training in Delhi, data science institute in Delhi, best data science institute in Delhi, data scientist course in Delhi,data scientist certification in Delhi, data science training institute in Delhi, advanced data science course in Delhi, data science course with Placement Assistance, data science course",
+  "ogTitle": "Data Science Course in Delhi With IBM Certification",
+  "ogDescription": "Advance Your Career With Learnbay's Data Science Course In Delhi. Get Dual Certifications, Updated Curriculum, And Hands-On Project Experience. Join Now!",
+  "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
+  "robots": "ALL"
+ },
+ "hero": {
+  "eyebrow": "Foundational and Advance Job-ready Program",
+  "h1": "Data Science Course in Delhi",
+  "h1Span": "- Enroll Now",
+  "lede": [
+   "Enhance your Data Science career with our comprehensive Data Science course in Delhi with IBM Certification. Our advanced Data Science training in Delhi will help you to make experts in Python, Power BI, etc. You will get training from industry leaders and masters. to gain the most in-demand data science and AI skills."
+  ],
+  "collabLabel": "In Collaboration With",
+  "collabLogos": [
+   {
+    "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/NewDesignImage/ibm-single-home.png",
+    "alt": "IBM Collaboration",
+    "width": 127,
+    "height": 51
+   }
+  ],
+  "rotating": [
+   "Job-ready with interview support",
+   "Job-ready with interview support"
+  ],
+  "highlights": [
+   "1:1 Doubt Session",
+   "Job-ready with interview support",
+   "IBM Project Certificate",
+   "Designed For Professionals"
+  ]
+ },
+ "stories": {
+  "kind": "quotes",
+  "title": "Our Alumni Speak",
+  "sub": "Discover the impact of our programs on career growth",
+  "items": [
+   {
+    "name": "Preksha Mishra",
+    "org": "HCL",
+    "hike": "140% Hike",
+    "quote": "I had a great learning experience at Learnbay. The faculties here are top notch. Right from enrollment to getting a good job ...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/preksha-testimonial.webp"
+   },
+   {
+    "name": "Shubham Kumar",
+    "org": "Cendrol Technology",
+    "hike": "210% Hike",
+    "quote": "I moved from teaching to data science with Learnbay's help. Their course was easy to follow, even for someone like me without a tech...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/Shubham-kumar-thumb+.webp"
+   },
+   {
+    "name": "Arvind Kumar",
+    "org": "The Math Company",
+    "hike": "150% Hike",
+    "quote": "Choosing Learnbay was my best decision ever. The instructors were encouraging and glad to answer questions. The best feature is that...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/aravind-k-thumb.webp"
+   },
+   {
+    "name": "Jaya sinha",
+    "org": "Amazon",
+    "hike": "150% Hike",
+    "quote": "Transitioning from a non-tech role, LearnBay's IBM data science certification equipped me with the skills needed in today's...",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/jaya-sinha-thumb.webp"
+   }
+  ]
+ },
+ "fee": {
+  "h2": "Fee & Batch Details",
+  "sub": "Invest in your future with affordable program fees and flexible batch options",
+  "scholarship": {
+   "title": "Scholarship Details",
+   "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+   "cta": "Check Scholarship Eligibility"
+  },
+  "label": "Program Fee",
+  "cut": null,
+  "amount": "₹1,20,000",
+  "gst": "+ 18% GST",
+  "emiLabel": "EMI Options",
+  "paymentHead": null,
+  "paymentOptions": []
+ },
+ "nav": [
+  {
+   "id": "Program",
+   "label": "About the Program"
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization"
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details"
+  },
+  {
+   "id": "Module",
+   "label": "Module Details"
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program"
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects"
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni"
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Program",
+   "label": "About The Program",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "The ",
+      {
+       "t": "Data Scientist course in Delhi",
+       "b": 1
+      },
+      " is in high demand. Learnbay has collaborated with IBM to provide the ",
+      {
+       "t": "data science course",
+       "b": 1
+      },
+      ". Once you complete the course, you get globally recognized dual certification. It paves your way to becoming an industry-competent data scientist. Learnbay has a strong team of experts, instructors, and mentors to guide you throughout the process. The experts have an industrial experience of more than 8 years. The ",
+      {
+       "t": "online data science training",
+       "b": 1
+      },
+      " is provided keeping in mind your domain and industry requirements."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Recent research found that quintillions of data are produced yearly, and Data Science comes to the rescue when managing huge amounts of data. No matter which sector, every company produces vast amounts of data daily, which is difficult to manage without proper methods and techniques."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s ",
+      {
+       "t": "Data Science training in Delhi",
+       "b": 1
+      },
+      " focuses on live learning, which allows learners to grasp knowledge while sitting in the comfort of their homes. A ",
+      {
+       "t": "Data Science course",
+       "b": 1
+      },
+      " can give you a new range of job opportunities and a lucrative salary hike. Our data science learning modules are the best, providing the right knowledge to get into a good company."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "To balance the learning process, we have curated the ",
+      {
+       "t": "data science training",
+       "b": 1
+      },
+      " so that you get practical and theoretical learning in a 70:30 ratio. Learnbay Institute offers the most cost-effective ",
+      {
+       "t": "Data Science course in Delhi",
+       "b": 1
+      },
+      ". Wondering what the best part is? You will be offered a full-stack data science course and job placement assistance."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Choosing ",
+      {
+       "t": "online Data Scientist training in Delhi",
+       "b": 1
+      },
+      " comes with a lot of benefits. Delhi is becoming one of the most significant job hubs in India. Since large quantities of data are being produced daily, companies are becoming dependent on Data Science. You get a wide range of ",
+      {
+       "t": "Data Science training",
+       "b": 1
+      },
+      " options in Delhi. However, the list becomes short if we discuss getting assured job placement. When evaluating the cost-effectiveness of the course, the list becomes even shorter."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s ",
+      {
+       "t": "Data Science course in Delhi",
+       "b": 1
+      },
+      " is one of the best choices you can make since we provide domain-specific training. Even if you have a non-technical background, our online ",
+      {
+       "t": "Data Science training",
+       "b": 1
+      },
+      " will help you get on the same level as learners with a technical background. We have a flexible lesson schedule for you to learn at your own pace."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "We cover the ",
+      {
+       "t": "data science course",
+       "b": 1
+      },
+      " using various modules, some of which are mentioned below:"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Cohort Orientation"
+      ],
+      [
+       "Special Programming Classes"
+      ],
+      [
+       "Basic Python Programming"
+      ],
+      [
+       "Special Python Programming"
+      ],
+      [
+       "Statistics"
+      ],
+      [
+       "Machine Learning"
+      ],
+      [
+       "SQL"
+      ],
+      [
+       "Tableau"
+      ],
+      [
+       "Deep Learning"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The course duration of the online ",
+      {
+       "t": "Data Science training in Delhi",
+       "b": 1
+      },
+      " is 250+ hours. Our trained professionals will tutor you for almost 9 months."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The structured course consists of 4 terms."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 0: Cohort Orientation + Special Programming Classes",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In this module, you will learn the importance of data and how it is managed in everyday life. This module is best suited for those belonging to a non-technical background. The module is curated to help you get along with learners with technical backgrounds and professional experience. Our experts ensure you learn to cope with other terms and modules efficiently. From the fundamentals of programming to the fundamentals of statistics, the module covers the basic topics. Some tools covered in this are Anaconda, Jupyter, Git, and GitHub."
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Term 1 - Python Programming (Basic and Advanced)"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 1: Basic Python Programming",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module 1 teaches you the programming basics and environment setup. You will learn how to install Anaconda and operate basic GitHub commands. With this module, you get familiar with Git, GitHub, and version control. Learners will also find detailed knowledge about various operators and their precedence. They will also learn how to get user input and multiline comments."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In the first few classes, students will learn about Strings, Decisions, Loop Control, Python Data Types, Functions, and Modules. Additionally, our application teaches regular expressions and file I/O exceptional handling. Data analysis with NumPy and Pandas is the subject of another chapter, which discusses ideas such as array generation, fundamental operations, and data import into Python Pandas. Each module or several chapters will end with a final assignment that allows students to assess their newfound knowledge and abilities. This exercise consists of coding exercises on subjects like functions and Lambda and questions on Python programming."
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Term 2 - Statistics and Machine Learning"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 1: Statistics",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learners will master the principles of probability and mathematics in this subject, from comprehending probability distribution functions to using Baye's theorem to resolve probability issues. The program is 30 hours long and covers a variety of subjects, such as population vs. sample, sample size, systematic sampling, convenience sampling, and quotation sampling. Learners will also be introduced to descriptive statistics, inferential statistics, statistical thinking, and an introduction to statistics."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "You will learn how to use matrices in Python, including Element indexing, matrix multiplication, and matrix transpose, as well as data processing and exploratory data analysis, in Learnbay's ",
+      {
+       "t": "data science course",
+       "b": 1
+      },
+      ". Beginning in week 2, the curriculum will also cover case studies employing statistics and problem-solving techniques. Learners will complete a total of 4 practice sets and assignments to assess their understanding of the material."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module 2: Machine Learning",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This 40-hour course explores the complexities of machine learning, which is necessary to land a well-paying job offer. Learners will be provided with a thorough grasp of machine learning's components and an introduction to its concept, examples, and significance in the first chapter. The differences between MAE, MSE, and RMSE will also be covered in this lesson, along with how to design a linear regression model and assess its effectiveness using the Python tool Sklearn."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "This module will cover data preprocessing, logistic regression models, valuation metrics for classification models, and K Nearest Neighbor models. These topics are important chapters in the study of data science. This module will also cover the decision tree and random forest models. By the end of this term, students will have a thorough knowledge of all machine learning algorithms, and to further their understanding, real-world case studies will be offered for each method."
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Term 3 - Data Science Tools"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (1) - SQL",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (2) - MongoDB",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (3) - Tableau",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (4) - PowerBI",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (5) - Big Data and Spark Analytics",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (6) - Time Series",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Term 4 - Artificial Intelligence Tools"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (1) - Deep learning using TensorFlow",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (2) - Natural Language Processing (NLP)",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Module (3) - Model Training and Deployment (Using AWS GCP)",
+       "b": 1
+      }
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Lastly, it supports the students to practise their knowledge at a cloud lab at their convenience."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Upon completing these structured 4-Terms ",
+      {
+       "t": "Learnbay's Data Science Training",
+       "b": 1
+      },
+      ", you will be confident in your ability to perform your \"SuperHero duty\" as a Data Scientist in leading firms."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Premium Features of Data Scientist Training in Delhi"
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "100% Live Online Classes:",
+       "b": 1
+      },
+      " You can attend Learnbay's 100% live online classes from the convenience of your home. During the live sessions, our knowledgeable instructors are accessible to help you at any stage of your learning process and clear up any questions you may have."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Dedicated Placement Assistance Cell:",
+       "b": 1
+      },
+      " To ensure you are completely ready and confident when landing a job, our dedicated placement assistance cell offers comprehensive support, from resume writing to interview training. Learnbay is the perfect choice for people wishing to begin a career in data science because we also provide employment recommendations in product-based MNCs."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "International Accreditation:",
+       "b": 1
+      },
+      " When you successfully complete your course, Learnbay offers domain-specific capstone projects in partnership with IBM, offering you the chance to get practical experience and a globally recognized certification. We stand apart from other education providers because of our dual certification and international accreditation."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "1:1 Mentorship:",
+       "b": 1
+      },
+      " With 1:1 personal mentorship, our specialists are always accessible to help you with any doubts you may have, even after the live lessons. We also offer those options if you like to take lessons from several mentors or alter your batches."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Special Classes:",
+       "b": 1
+      },
+      " Our carefully designed programming workshops for beginners will help you learn from scratch whether you are a recent college graduate or a working professional wishing to launch a career in data science."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Project Innovation Lab:",
+       "b": 1
+      },
+      " We provide a project innovation lab where you can work on offline, industry-recognized projects at our data science course in Delhi. Collaborate with project mentors and other learners to obtain hands-on experience across multiple areas and strengthen your abilities."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science Foundation Program in Delhi with Placement Assistance"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Do you want to pursue a successful career in data science? To meet your needs, Learnbay provides a variety of programs."
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "The Data Science Foundation Program is appropriate for beginners with a non-IT background."
+      ],
+      [
+       "The program will teach you the fundamentals of Python, Anaconda, and Jupyter Notebook for just 1,10,000 + 18% GST."
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of the Data Science Foundation Program in Delhi"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "200+ hours of rigorous training"
+      ],
+      [
+       "Industry-specific training"
+      ],
+      [
+       "Global recognition from IBM"
+      ],
+      [
+       "Hands-on experience with real-world projects"
+      ],
+      [
+       "8+ real-time industrial projects"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Advance Data Science and AI Program in Delhi with Placement Assistance"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "The Advance Data Science and AI Program is a wonderful option for students seeking more in-depth knowledge of data science."
+      ],
+      [
+       "This course provides in-depth training and helps you deeply understand the subject."
+      ],
+      [
+       "It's great for people wishing to swap domains,."
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of the Advance Data Science and AI Program in Delhi"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "250+ hours of rigorous training"
+      ],
+      [
+       "Assured Interview calls"
+      ],
+      [
+       "Premium mentoring by MAANG and MNC experts"
+      ],
+      [
+       "2 years flexible subscription of learning materials"
+      ],
+      [
+       "12+ real-time industrial projects"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science and AI program for Managers and Leaders in Delhi with Placement Assistance"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Learnbay's data science and artificial intelligence program is the best choice for managers and leaders with 8+ years of experience."
+      ],
+      [
+       "The course helps you with a smooth transition, and domain-specific projects offer you an edge over others."
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of Data Science and AI Program for Managers and Leaders in Delhi"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Earn capstone project certification"
+      ],
+      [
+       "400+ hours of rigorous training"
+      ],
+      [
+       "15+ real-time industrial projects"
+      ],
+      [
+       "A variety of financing options are available to make it more economical"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science and AI Master Program in Delhi with Placement Assistance"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "If you’re an employed professional seeking first-rate mentoring and practical experience on real-world projects, this program is for you."
+      ],
+      [
+       "This custom-fit course lets you master Data Science and AI effectively and efficiently, with intensive training of 500+ hours."
+      ],
+      [
+       "With Learnbay's professional programs, you may begin your Data Science path right away!"
+      ]
+     ]
+    },
+    {
+     "k": "h3",
+     "t": "Highlights of Data Science and AI Master Program in Delhi"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "500+ hours of rigorous training"
+      ],
+      [
+       "IBM certification"
+      ],
+      [
+       "Project Innovation lab"
+      ],
+      [
+       "20+ real-time industrial projects"
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Learnbay’s Domain-Specific Data Science Course in Delhi"
+    },
+    {
+     "k": "ol",
+     "items": [
+      [
+       {
+        "t": "BFSI Domain:",
+        "b": 1
+       },
+       " Data science helps people understand best practices in the financial industry in the BFSI domain. The course allows learners to work on real-time projects using current data from businesses like JP Morgan and HDFC. Building recommendation systems or forecasting the stock market's future trends require data science."
+      ],
+      [
+       {
+        "t": "Sales, Marketing, and HR Domain:",
+        "b": 1
+       },
+       " Data Science provides data-driven consumer and market insights in the Sales, Marketing, and HR sectors. It is simpler to comprehend the needs and functionality of the retail sector thanks to the practical Capstone projects that get students involved with business management's functional components."
+      ],
+      [
+       {
+        "t": "Healthcare Domain:",
+        "b": 1
+       },
+       " Data science courses help students incorporate future-proof techniques in the healthcare industry. Professionals with experience may expect higher earnings and job security."
+      ],
+      [
+       {
+        "t": "Retail and E-Commerce Domain:",
+        "b": 1
+       },
+       " The use of data science can help business requirements and functionality in the retail and e-commerce domains. It can assist in identifying consumer preferences and industry trends that help organizations keep one step ahead of the competition."
+      ],
+      [
+       {
+        "t": "Media and Hospitality Domain:",
+        "b": 1
+       },
+       " The course emphasizes customized marketing and revenue management to support business growth in the media and hospitality sector. Non-programmers can also take specialized classes."
+      ],
+      [
+       {
+        "t": "Manufacturing Domain:",
+        "b": 1
+       },
+       " The course sheds light on the uses of data science in manufacturing and the automotive industries in the manufacturing sector. Nanotechnology, computer-aided design, and robotics are some topics covered in the course."
+      ],
+      [
+       {
+        "t": "Energy, Oil, and Gas Domain: ",
+        "b": 1
+       },
+       " The course offers a real-time recording of drilling data in the Energy, Oil, and Gas domain, giving learners a greater knowledge of how the sector grows exponentially with the help of AI."
+      ]
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Data Science Trends in Delhi"
+    },
+    {
+     "k": "p",
+     "r": [
+      "From banking, cyber security, and financial institutions to the education and healthcare sectors, there is a huge scope for the application of data science. By 2030, the data science market trends will reach a valuation of ",
+      {
+       "t": "USD 378.7 billion",
+       "b": 1
+      },
+      "."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "People interested in enrolling in a ",
+      {
+       "t": "Data Science Course in Delhi",
+       "b": 1
+      },
+      " can choose from various flexible learning alternatives at Learnbay. To accommodate their schedules, students can attend classes on weekdays or weekends and alter the scheduling and number of sessions."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Best Data Science Training Institute in Delhi"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay is the ",
+      {
+       "t": "best data training institute in Delhi",
+       "b": 1
+      },
+      " thanks to its individualized and industry-specific courses, which provide students with a competitive advantage. Learnbay delivers real-time, qualitative training at affordable pricing."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Learnbay institute",
+       "href": "/"
+      },
+      " has proudly assisted over 500+ aspirants in pursuing their dream careers. ",
+      {
+       "t": "IBM",
+       "b": 1
+      },
+      ", being our accreditation partner, has global recognition. Looking forward to getting high-quality and cost-effective ",
+      {
+       "t": "online data science training in Delhi",
+       "b": 1
+      },
+      "? Well, look no further. Learnbay training is one of the best choices you will make to kickstart your career as a data scientist."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "Did you know?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Data science is a lucrative area because the ",
+      {
+       "t": "average data scientist salary in Delhi",
+       "b": 1
+      },
+      " is close to INR 9.5 lakhs. ",
+      {
+       "t": "Learnbay",
+       "b": 1
+      },
+      " also provides classroom mode for ",
+      {
+       "t": "machine learning",
+       "href": "/datascience/delhi/machine-learning-course-training-in-delhi"
+      },
+      " and artificial intelligence courses in Delhi and data science ."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Considering the current facts and statistics, every company needs a data scientist to organize their data. By 2025, the generation of everyday data is expected to reach 463 exabytes globally. It’s a number that is very hard to envision. To add to the amazement, humans have collectively spoken only 5 exabytes of data."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Why Domain Specialization?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "6 out of 10 job applicants hold a data science Course in Delhi. One of these 2 makes a successful data science career transfer within a year of completing a course. Especially when it comes to mid-senior level data scientist roles, then having a generic certificate in data science does not help much. Here, recruiters search for domain-specific data science skills."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "You can't provide precise insights or analytical solutions without domain understanding and job experience. As a result, recruiters will categorize your profiles as not a good fit for data scientist jobs in Delhi. Learnbay data science courses in Delhi come with domain elective options that why the job after the course becomes assured."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "The Domain Electives At Learnbay Are:"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "BFSI",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Banking%2C+Finance+and+Insurance+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Manufacturing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Manufacturing%2C+Mechanical+and+Telecom+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Energy, Oil and Gas",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Energy%2C+Oil+and+Gas+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Healthcare",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Healthcare%2C+Pharma+and+Clinical+Research+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Supply Chain, E-Commerce & Retail",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "You may take advantage of live lessons with different instructors through Learnbay's IBM Data Scientist Course without dealing with any difficulties. Aside from that, you'll get IBM certifications for several data sciences and AI micro-skills. As a result, it's essentially a data science course with a Job Assistance. You will receive 1 to 8 certifications depending on the course you choose. The best thing is that you will receive an IBM Project Experience Certificate once you finish the capstone project related to Delhi's Data Science and AI course. For additional information about micro-skill certificates, please see the course syllabus."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "For more details about the certification, you can read our syllabus"
+     ]
+    },
+    {
+     "k": "certs"
+    }
+   ],
+   "certs": [
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/dsai.webp",
+     "alt": "Learnbay - Sample IBM Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
+     "alt": "Learnbay - Sample Learnbay Certification Course"
+    }
+   ]
+  },
+  {
+   "id": "Module",
+   "label": "Module-Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Throughout your Data scientist career in Delhi, the two most important programming languages will be Python and R. The most important module, however, will be 'STATISTICS.' Aside from that, you must master modules such as 'MACHINE LEARNING,' 'TIME SERIES,' 'POWER-BI,' 'ADVANCE EXCEL,' 'TABLEAU,' 'BIG DATA,' 'MONGO DB,' 'SPARK ANALYTICS,' and 'SQL' to acquire the industrial competency.'"
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay's data science and AI courses in Delhi contain plenty of up-to-date practical tasks in each subject."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our learning courses are all based completely on your domain knowledge. As a result, all of the skills and technologies you learn here provide best practices-based training for your chosen business."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "For non-programmers, we've provided a module option. These modules also include 6 to 8 hours of live and interactive data science programming training in R and Python. Even if you don't have any programming knowledge, these extra classes are free and ensure that you stay on track with your data science classes."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module Details:"
+     ]
+    },
+    {
+     "k": "modules"
+    },
+    {
+     "k": "button",
+     "label": "View Detailed Syllabus",
+     "href": null
+    }
+   ],
+   "modules": [
+    {
+     "title": "INDUCTION + ORIENTATION",
+     "duration": "3 Days",
+     "body": "Understand the GenAI & Agentic AI landscape, tools, expectations, and how this program aligns with your career goals."
+    },
+    {
+     "title": "FOUNDATION OF GENAI",
+     "duration": "2.5 Months",
+     "body": "Build Python, ML, DL, and NLP foundations for modern GenAI workflows."
+    },
+    {
+     "title": "ADVANCED GENERATIVE AI",
+     "duration": "1 Month",
+     "body": "Design and optimize LLM-based applications and autonomous AI agents using prompts, embeddings, RAG, and fine-tuning."
+    },
+    {
+     "title": "AGENTIC AI & AUTOMATION",
+     "duration": "1 Month",
+     "body": "Design autonomous AI agents that plan, reason, and automate complex workflows end to end."
+    }
+   ]
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Data science certifications at Learnbay will help you prepare for interviews. Several company-specific mock interviews bolster our students' confidence at the interview table. Learnbay instructors ensure that your resume and portfolio are up to date to attract recruiters. You will receive domain-specific full-stack data scientist training, which will be reflected in your interview preparation."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our data science course in Delhi comes with a support of an interview with a prominent MNC or a rising startup or India. However, if you enroll in a Data Science Certification course in Delhi with a Job Assistance, you can get a refund if you don't get hired (which is very rare in Learnbay). More than 10000 Learnbay alumni are proudly employed in various data science positions throughout Delhi."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "We work on placements with various firms, including IBM, TCS, Accenture, EY, JP Morgan, and others."
+     ]
+    },
+    {
+     "k": "h2",
+     "t": "What are the advantages of working as a Data scientist?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "IBM Certified Data Scientists have a worldwide reputation. Everyone needs a team of data scientists who are experts in the relevant industrial domain, whether they work for a global corporation or a startup. As a result, specialists transitioning to the field of data science are in high demand rather than fresh recruits. Aside from data science, you can't fathom a 200-400 percent increase with plenty of job stability. The salary range for data scientists has been rapidly expanding."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Live Industrial Data Science Projects:"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay's unique cloud lab feature allows users access to live data science projects from international businesses, as well as data science coaching from professionals. You can select a live industrial project from a list of 15+ alternatives from your chosen domain (s). You can immediately see and perform data filtering, data mining, data wrangling, and process in the cloud lab while working on live MNC data science projects in Delhi."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Additionally, you will have the opportunity to work on two to three new data science capstone projects. IBM issues project completion certificates for these capstone projects. Some of Learnbay's data science initiatives are listed here"
+     ]
+    },
+    {
+     "k": "projects"
+    },
+    {
+     "k": "button",
+     "label": "View All Projects",
+     "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/learnbay/Data+Science+and+AI+Projects.pdf"
+    }
+   ],
+   "projects": [
+    {
+     "title": "Samsung Health Monitor App",
+     "body": "Samsung will launch a new healthcare app soon. The key goal of this app is accurate human activity tracking and providing relevant health-related recommendations. Continuous analysis of a massive amount of mobile data is required for such an app.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/SAMSUNG.png"
+    },
+    {
+     "title": "IBM HR Analytics",
+     "body": "IBM intends to boost its HR department by identifying employees' masked inconsistency. They need models to identify the graphical variations in their 14000+ employees' performances. Help them build models with your regressions and other ML abilities.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/IBM.png"
+    },
+    {
+     "title": "Amazon Customer Review Analysis",
+     "body": "Amazon has made a goal to identify the most successful consumer electronic products. For these, they require live customer review analysis. You can take part in the assisting project of customer insight regeneration from the ongoing and existing reviews via a suitable data visualization approach.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/amazon1.png"
+    },
+    {
+     "title": "BMW Used Car Price Optimization",
+     "body": "BMW allows existing customers to sell used cars but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, and so on. Develop your analytical skills through such projects.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/BMW.png"
+    }
+   ]
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Within 2 to 3 months of course completion, 60% of Learnbay students in Delhi got lucrative data scientist and other Data science job offers. Within a year, 30% of the remaining candidates were hired. Even more than 700+ graduates of the various data science courses in Delhi hold leadership and management roles."
+     ]
+    },
+    {
+     "k": "reviews"
+    },
+    {
+     "k": "button",
+     "label": "View All Reviews",
+     "href": "https://www.google.com/search?cs=0&sca_esv=7629c63154606f1e&output=search&tbm=lcl&kgmid=/g/11tfbcc6wl&q=Learnbay+-+Data+Analytics,+Data+Science+Course+Training+in+Delhi&shndl=30&source=sh/x/kp/local/m1/1&kgs=84ca66be5e686974#lkt=LocalPoiReviews&rlfi=hd:;si:10427489309293925908,l,CkBMZWFybmJheSAtIERhdGEgQW5hbHl0aWNzLCBEYXRhIFNjaWVuY2UgQ291cnNlIFRyYWluaW5nIGluIERlbGhpSPK21qW1uYCACFpvEAAQARACEAMQBBAFEAYYABgBGAIYAxgEGAUYBhgHGAgiPWxlYXJuYmF5IGRhdGEgYW5hbHl0aWNzIGRhdGEgc2NpZW5jZSBjb3Vyc2UgdHJhaW5pbmcgaW4gZGVsaGkqDggCEAAQAxADEAQQBRAGkgEbc29mdHdhcmVfdHJhaW5pbmdfaW5zdGl0dXRlqgF1Cg0vZy8xMXRmYmNjNndsEAEyHxABIhuW9z8glrme8GhKn_zjdDMDLGQ4xMlHsoYoJ5UyQRACIj1sZWFybmJheSBkYXRhIGFuYWx5dGljcyBkYXRhIHNjaWVuY2UgY291cnNlIHRyYWluaW5nIGluIGRlbGhp;mv:[[28.633679720941412,77.23703113968686],[28.623810490962708,77.21716123703445]]"
+    }
+   ],
+   "reviews": [
+    {
+     "name": "Deveraj",
+     "quote": "The quality of the content is very nice. What I liked the most was mainly the instructor concentrating on the practical part, live project sessions make you feel confident to attend interviews. Multiple batch options, access for any instructor class videos or materials. The totally positive environment around.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg"
+    },
+    {
+     "name": "Shezan Baig",
+     "quote": "Learnbay is one of the most remarkable data science institutes I've come across. Compared to other institutes in India, it offers a data science course at a low cost. Excellent value for money. Finally, I achieved job satisfaction. I would strongly advise everyone to attend this institute.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shezan.png"
+    },
+    {
+     "name": "Viraj Ghodke",
+     "quote": "For me, learning using the Learnbay platform has been a great experience. The teaching and management team are very helpful. They are constantly willing to clarify each individual's doubts and meet the needs of working professionals. The practice interview sessions were simply like a clone of MNC interviews.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/viraj.png"
+    },
+    {
+     "name": "Shubhangi J. Waghmare",
+     "quote": "The best in Industry offerings from both cost and curriculum wise. One advantage of joining here is you can access their resources for a lifetime, unlike others where you have accessibility only for a year or so. Most importantly, there is continuous assistance for recruitment.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shubhangi.png"
+    }
+   ]
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions",
+   "blocks": []
+  }
+ ],
+ "faq": {
+  "h4": "FAQs",
+  "sub": "Curriculum is specifically engineered to meet the expectations of leading tech companies.",
+  "groups": [
+   {
+    "id": "course-related",
+    "label": "Course Related",
+    "items": [
+     {
+      "q": "What are Data Science Training courses available at Learnbay in Delhi?",
+      "a": "Gen AI and Data Science Training Course, Advanced GenAI Master Data Science Certification Course, Gen Ai and Data Science Certification Course for Managers and Leaders. All Data Science Training with Placement Assistance."
+     },
+     {
+      "q": "What are the prerequisites for these Data Science training Courses in Delhi?",
+      "a": ""
+     },
+     {
+      "q": "What if I miss a few classes due to an emergency?",
+      "a": "In case you miss a few classes, you will be provided with backup classes in other batches. But if you could not attend more classes, you can opt for batch change and join the next batch."
+     },
+     {
+      "q": "What is a Flexi Subscription in these advanced data science courses in Delhi?",
+      "a": "Those who enroll for Data Science live classroom training are eligible for a Flexi Pass. With this option, we will share access to all the ongoing batch details for a period of 1 -3 years, so that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends. Flexi Subscription Time-line: Foundational Data Science and AI Training course- 1 Year, Advance Data Science and AI Certification course- 3 Years, Data Science and AI Certification Course for Managers and Leaders- 3 Years, Data Science and AI Training with Placement Assistance - 3-years."
+     },
+     {
+      "q": "What’s the duration of these advanced data science courses in Delhi?",
+      "a": "The data science course duration varies from course to course. Usually basic to master course varies between 9 months and 13 months."
+     },
+     {
+      "q": "What is the mode of data science training in Delhi at Learnbay?",
+      "a": "We provide both classroom and online data science training modes. Based on your requirement, you can choose your preferred mode."
+     },
+     {
+      "q": "How can I opt for a Hybrid mode of learning in IBM data science training courses in Delhi, At Learnbay?",
+      "a": "Simply, you can choose an online mode of study for the theoretical classes and a classroom mode for all the capstone projects and interview preparation sessions."
+     }
+    ]
+   },
+   {
+    "id": "domain-electives",
+    "label": "Domain Electives",
+    "items": [
+     {
+      "q": "What is domain specialization in the professional data science certification courses provided by Learnbay in Delhi?",
+      "a": "We offer industry-specific full-stack data science modules, via which you learn the respective industry’s best practices. But this added benefit is available in all the three mentioned courses, except the foundational data science course."
+     },
+     {
+      "q": "What are the available elective domain options in the different data science training courses of Learnbay in Delhi?",
+      "a": "Advanced Data Structure & algo; Automotive, IoT & Embedded; Cloud & DevOps; Sales, Marketing, & HR; Retail, E-Commerce, & Supply Chain; Healthcare, Pharma, & Clinical Research; BFSI; Manufacturing, Mechanical, & Telecom; Media, Hospitality, & Transportation; Oil, Gas, & Energy"
+     },
+     {
+      "q": "Which data science specialization domain elective is best suited for me?",
+      "a": "You can select your domain based on your prior work experience, academics, and career goals. Book a slot with our industry expert for free profile review and career guidance."
+     },
+     {
+      "q": "Why is domain specialization important in professional data science certification?",
+      "a": "After enrolling in the advanced data science courses, one must opt for domain electives. It is essential to have business/industry knowledge that is useful in feature engineering and modeling. Prior knowledge of the industry and domain aids in the development of more precise and accurate predictive models based on the dataset's attributes. Furthermore, the model will be more observable in a real-world situation."
+     },
+     {
+      "q": "Can I select multiple domain electives and do I need to pay extra charges in any of the eligible data science courses?",
+      "a": "You can select a pre-set maximum number (based on course) of domain electives (both tech and non-tech) based on your interest and career goals. Advance Data Science and AI Certification course- Maximum 2 domains. Data Science and AI Certification Course for Managers and Leaders- All domains Data Science and AI Training with Placement Assistance- All domains No, you don’t need to pay any extra charges as domain electives and capstone projects are part of our curriculum."
+     },
+     {
+      "q": "What if I don't have any prior experience in any domain?",
+      "a": "If you don't have any prior work experience, you can opt for any electives to gain domain expertise and work on real-time industrial projects."
+     },
+     {
+      "q": "Can I change my domain electives later?",
+      "a": "Yes, you can change your electives or repeat the training anytime but within the course accessibility duration."
+     }
+    ]
+   },
+   {
+    "id": "payments-and-scholarships",
+    "label": "Payments and Scholarships",
+    "items": [
+     {
+      "q": "What is the total fee for Data Science Certifications courses in Delhi?",
+      "a": "The total course fee for the Data Science and Gen AI Training course is 1,20,000/- exclusive of GST. Advance Data Science and Gen AI Certification course is 1,20,000/- exclusive of GST."
+     },
+     {
+      "q": "Can I pay in installments for these Data Science Certification courses in Delhi?",
+      "a": "Yes, you can pay the installments using a credit card with a no-cost EMI option for up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, Pan Card, and 3-month salary slip."
+     },
+     {
+      "q": "Is there any scholarship/discount available for these Data Science training courses available in Delhi? What is Group Discount?",
+      "a": "Learnbay offers a 15 - 20% scholarship for early birds occasionally. Please check our websites or contact our sales team to know more about the applicable discounts. Group Discount : Group Discount is applicable only if you’re joining with your friends. 5% extra discount: Group of 2 8% extra discount: Group of 3 Max 10% discount: Groupe of 4+"
+     },
+     {
+      "q": "What is the refund policy for the Data Science Certification courses at Learnbay?",
+      "a": "Candidates are advised to read"
+     }
+    ]
+   },
+   {
+    "id": "capstone-and-real-time-projects",
+    "label": "Capstone and Real-Time Projects",
+    "items": [
+     {
+      "q": "How many capstone projects will be there?",
+      "a": "Depending on the course you choose the number of capstone projects will vary. Foundational Data Science and AI Training Course - 1 Capstone. Advance Data Science and AI Certification Course -2 Capstones. Data Science and AI Certification Course for Managers and Leaders- 2 Capstones. Data Science and AI Training with Placement Assistance- 3 Capstones. How many real-time projects/case studies will be covered in these Data Science certification courses in Delhi? Depending on the course you choose the number of live projects will vary. Foundational Data Science and AI Training course- 8 projects. Advance Data Science and AI Certification course-12 projects. Data Science and AI Certification Course for Managers and Leaders- 15 projects. Data Science and AI Training with Placement Assistance- 15 projects. Click here to download the list of the projects."
+     },
+     {
+      "q": "How will the projects be executed in Delhi?",
+      "a": "At Learnbay, you will be required to work in a group where your project group will be assigned a specific project mentor with complete assistance and guidance."
+     }
+    ]
+   },
+   {
+    "id": "certification",
+    "label": "Certification",
+    "items": [
+     {
+      "q": "Is there any accredited data science certification after course completion?",
+      "a": "Yes, you will receive two professional certificates in data science, one is for Data science and Gen AI course completion and the second one for the project work."
+     }
+    ]
+   },
+   {
+    "id": "job-assistance",
+    "label": "Job Assistance",
+    "items": [
+     {
+      "q": "What's the eligibility for a job assistance Program in Learnbay Data science training courses in Delhi?",
+      "a": "You should have completed the course with : A minimum score of 70% in assessments Should have completed the assignments and case studies Worked and successfully completed the minimum recommended number of real-time projects."
+     },
+     {
+      "q": "How long will I get support for job assistance at Learnbay in Delhi?",
+      "a": "At Learnbay, you’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     },
+     {
+      "q": "What is a job-readiness program?",
+      "a": "The Job readiness program helps you prepare for interviews which include: Resume preparation sessions, Preparing projects for a strong portfolio, Interview guidance and prep sessions, 1:1 Mock interviews based on targeted companies and roles."
+     },
+     {
+      "q": "Will I get job referrals at Learnbay?",
+      "a": "Yes, we offer dedicated placement assistance by referring to your profile through our partnered consultancies and companies."
+     }
+    ]
+   },
+   {
+    "id": "mentorship",
+    "label": "Mentorship",
+    "items": [
+     {
+      "q": "Until when do the students get the facility of mentorship?",
+      "a": "Our mentors will provide data science training to the students until the completion of the course."
+     },
+     {
+      "q": "Can a Learnbay student in Delhi choose to study from their desired mentor?",
+      "a": "Every batch has its respective mentor, but if a student is not satisfied with its mentor’s teaching method, they can raise the issue to management and resolve the issues by replacing them with other mentors."
+     }
+    ]
+   },
+   {
+    "id": "support",
+    "label": "Support",
+    "items": [
+     {
+      "q": "When is the job assistance provided at Learnbay and how long will I get it?",
+      "a": "Job assistance is provided after the completion of the course. It includes build-up sessions, mock interviews, and referrals from top MNC’s/startups. This assistance is provided unless one gets placed in a company."
+     },
+     {
+      "q": "How long will I get Job referrals?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     }
+    ]
+   }
+  ]
+ },
+ "support": {
+  "tag": "24X7 Learner’s Support",
+  "top": "Got more questions?",
+  "title": "Talk to our team directly",
+  "body": "Contact us and our academic counsellor will get in touch with you shortly",
+  "links": [
+   {
+    "label": "Enquire Now",
+    "href": "https://api.whatsapp.com/send?phone=916366841343"
+   },
+   {
+    "label": "+917795687988",
+    "href": "tel:+917795687988"
+   }
+  ]
+ },
+ "cityText": [],
+ "map": null,
+ "duration": {
+  "text": "9–13 months",
+  "q": "What’s the duration of these advanced data science courses in Delhi?"
+ },
+ "placeName": "Delhi",
+ "kind": "city",
+ "labId": "delhi",
+ "ld": {
+  "types": [
+   "LocalBusiness",
+   "Course",
+   "Product",
+   "FAQPage",
+   "Organization"
+  ],
+  "workload": "P9M",
+  "mode": "Online",
+  "localBusiness": {
+   "name": "Learnbay - Data Analytics, Data Science Course Training in Delhi",
+   "description": "Advance Your Career With Learnbay's Data Science Course In Delhi. Get Dual Certifications, Updated Curriculum, And Hands-On Project Experience. Join Now!",
+   "telephone": "(+91) 77956 87988",
+   "email": "contacts@learnbay.co",
+   "priceRange": "₹ 1,20,000 + 18% GST"
+  },
+  "localAddress": null,
+  "localGeo": null
+ }
+}

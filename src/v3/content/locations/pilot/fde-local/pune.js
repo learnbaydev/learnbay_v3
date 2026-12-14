@@ -20,14 +20,13 @@ const AP_SKODA = "https://www.autocarpro.in/NEWS/new-pune-rd-facility-will-help-
 const AP_JSW = "https://www.autocarpro.in/news/jsw-motors-and-tata-elxsi-establish-pune-technology-center-132237";
 const AP_HYUNDAI = "https://www.autocarpro.in/news/hyundai-motor-india-opens-pune-plant-marking-expansion-beyond-chennai-base-135235";
 // job listings (Pune or Pune-eligible), read 7 Dec 2026
-const JOB_IFS = "https://careers.ta.com/companies/ifs/jobs/74872272-forward-deployment-engineer";
-const JOB_GL = "https://www.globallogic.com/careers/forward-deployed-engineer-irc300053/";
-const JOB_COMPRINNO = "https://comprinno.keka.com/careers/jobdetails/141562";
-const JOB_RESILINC = "https://www.builtinsf.com/job/software-engineer-forward-deployed-engineer-enterprise-ai-solutions-india-remote/9280210";
-const JOB_BLITZY = "https://standout.work/jobs/forward-deployed-engineer-at-blitzy-2";
-const JOB_MP = "https://www.michaelpage.co.in/job-detail/forward-deployed-ai-engineer-pune/ref/jn-112026-7138352";
-const JOB_BITMAPLE = "https://getmereferred.com/in/job-listing/forward-deployed-engineer-generative-ai-bitmaple-inmhpunecity-4-to-6-years-experience-21c4bc49-6f33-4d92-bd4e-97457401b7c2";
-
+const JOB_IFS = "/images/job-posts/careers-companies-ifs-jobs-forward-deployment-engineer.webp";
+const JOB_GL = "/images/job-posts/globallogic-careers-forward-deployed-engineer-irc300053.webp";
+const JOB_COMPRINNO = "/images/job-posts/comprinno-careers-jobdetails.webp";
+const JOB_RESILINC = "/images/job-posts/builtinsf-job-software-engineer-forward-deployed-engineer-enterprise-ai-solution.webp";
+// job post, no longer linked (client, 11 Dec 2026: no job-post links; the post is gone and no copy could be captured): standout.work, Blitzy FDE
+const JOB_MP = "/images/job-posts/michaelpage-job-detail-forward-deployed-ai-engineer-pune-ref-jn.webp";
+const JOB_BITMAPLE = "/images/job-posts/getmereferred-in-job-listing-forward-deployed-engineer-generative-ai-bitmaple-inmhpu.webp";
 export const LOCAL = {
     city: "Pune",
     market: [
@@ -92,7 +91,7 @@ export const LOCAL = {
                 ", ",
                 src("Michael Page", JOB_MP),
                 ", ",
-                src("standout.work", JOB_BLITZY),
+                "standout.work",
                 " and ",
                 src("getmereferred", JOB_BITMAPLE),
                 ". The common ground:",
@@ -179,7 +178,7 @@ export const LOCAL = {
         `${JOB_GL} | GlobalLogic FDE, Pune among locations, hybrid: 10-15+ yrs, agents, RAG, MCP, core-banking integration, client-embedded (posted 10 Aug 2026) | read 7 Dec 2026`,
         `${JOB_COMPRINNO} | Comprinno Forward Deployment Engineer, Pune: 5-8 yrs, AWS Bedrock/Lambda, LangChain/LangGraph, discovery workshops, client-site deployment, AWS SA cert desirable | read 7 Dec 2026`,
         `${JOB_RESILINC} | Resilinc FDE, India remote incl. Pune: 2-5 yrs, Python, Databricks, Snowflake, ERP pipelines (removed 30 Jun 2026) | read 7 Dec 2026`,
-        `${JOB_BLITZY} | Blitzy FDE, Pune HQ2, in person: 4-10 yrs, Java 17, Spring Boot, US time-zone overlap, Rs 40-75 LPA | read 7 Dec 2026`,
+        `standout.work listing (no longer linked) | Blitzy FDE, Pune HQ2, in person: 4-10 yrs, Java 17, Spring Boot, US time-zone overlap, Rs 40-75 LPA | read 7 Dec 2026`,
         `${JOB_MP} | Michael Page Forward Deployed AI Engineer, Pune: chemical manufacturer, Rs 30-55 LPA, build/deploy/monitor AI with business users | read 7 Dec 2026`,
         `${JOB_BITMAPLE} | BitMaple FDE Generative AI, Pune City remote: Python/JS/Java, LLMs, RAG, APIs, client discussions (posted 2 Jun 2026) | read 7 Dec 2026`,
     ],

@@ -2,7 +2,35 @@ import { organizationJsonLd, SITE } from "@/v3/content/home";
 import { feePrice, labFor } from "./index";
 
 const LOGO = "https://learnbay-wb.s3.ap-south-1.amazonaws.com/main/learnbayMain/learnbay-logo.png";
-
+/**
+ * The online MSc (Woolf) pages: one English page per country, so hreflang tells Google which country each serves
+ * (client OK, 10 Dec 2026: "Yes, add them"). Markup only; the approved copy is unchanged. No x-default: none of the
+ * three is the general version. The URLs are the pages' own live canonicals.
+ */
+export const MASTERS_HREFLANG = {
+    "en-US": "https://www.learnbay.co/datascience/usa/masters-degree-in-data-science-in-usa",
+    "en-AU": "https://www.learnbay.co/datascience/australia/masters-degree-in-data-science-in-australia",
+    "en-DE": "https://www.learnbay.co/datascience/germany/master-degree-in-data-science-in-germany",
+};
+const isMasters = (d) => Object.values(MASTERS_HREFLANG).includes(d.meta.canonical);
+/**
+ * Fuller Course schema for the MSc pages, using only facts the approved copy states word for word
+ * ("The MSc is awarded by Woolf and carries 90 ECTS credits at EQF level 7"). Woolf's guide: Woolf awards the degree;
+ * no "accredited", "partner" or recognisedBy claims. Each field is added only if its wording is on the page.
+ */
+function mastersCourseFields(d) {
+    if (!isMasters(d))
+        return {};
+    const text = JSON.stringify(d.sections);
+    const out = {};
+    if (/MSc is awarded by Woolf/.test(text))
+        out.educationalCredentialAwarded = "MSc awarded by Woolf";
+    if (/90 ECTS credits/.test(text))
+        out.numberOfCredits = { "@type": "StructuredValue", value: 90, unitText: "ECTS credits" };
+    if (/EQF level 7/.test(text))
+        out.educationalLevel = "EQF level 7";
+    return out;
+}
 /** Live title, description, canonical, keywords and OG/Twitter tags. */
 export function locationMetadata(d) {
     const m = d.meta;
@@ -16,7 +44,7 @@ export function locationMetadata(d) {
         title: m.title,
         description: m.description,
         keywords: m.keywords || undefined,
-        alternates: { canonical: m.canonical },
+        alternates: { canonical: m.canonical, ...(isMasters(d) ? { languages: MASTERS_HREFLANG } : {}) },
         openGraph: { url: m.canonical, type: "website", siteName: "Learnbay", locale: "en_IN", title: ogTitle, description: ogDescription, images },
         twitter: { card: "summary_large_image", site: "@Learnbay", creator: "@Learnbay", title: ogTitle, description: ogDescription, images },
         // tags the live site also sends (twitter:domain / twitter:url / copyright), so nothing is lost at launch
@@ -54,6 +82,7 @@ export function locationJsonLd(d, next = { onsite: null, online: null }) {
                 description: d.meta.description,
                 url: d.meta.canonical,
                 provider: { "@type": "Organization", name: "Learnbay", sameAs: `${SITE}/` },
+                ...mastersCourseFields(d),
                 ...(price ? { offers: { "@type": "Offer", price: price.price, priceCurrency: price.currency, category: "Educational" } } : {}),
                 hasCourseInstance: {
                     "@type": "CourseInstance",
@@ -116,6 +145,14 @@ export function locationJsonLd(d, next = { onsite: null, online: null }) {
         else if (type === "Organization") {
             out.push(organizationJsonLd);
         }
+    }
+    // a page on the live template with its own visible breadcrumb (the master's country pages): the same trail as schema
+    if (d.breadcrumb?.length) {
+        out.push({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: d.breadcrumb.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: `${SITE}${c.href}` })),
+        });
     }
     return out;
 }

@@ -1,11 +1,15 @@
 ---
-title: 'What Is Generative AI? All You Need To Know!'
-Stitle: 'Generative AI Guide: Deepfake & Data Insights | Learnbay'
-description: 'Learn what generative AI is, how deepfakes and synthetic data work, their benefits, risks, and impact on modern businesses and communication.'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'What Is Generative AI? Meaning, Types, Examples, Uses'
+Stitle: 'What Is Generative AI? Meaning, Types, Examples, Uses'
+description: 'What is generative AI? A plain definition, how LLMs, transformers and diffusion models work, main types, examples, uses, limits and GenAI vs agentic AI.'
 keywords: 'generative AI, deepfake technology, AI-generated media, text generation, speech cloning, Face-swapping, Lip-syncing, deep learning algorithms, AI in marketing'
 date: '13/05/2026'
 author: 'Nivin Biswas'
-readTime: '7 mins'
+readTime: '12 min'
 image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/What+Is+Generative+AI.webp'
 imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/What+Is+Generative+AI.webp'
 alt: 'Blog banner image titled "What Is Generative AI?" with a 3D character and glowing AI microchip.'

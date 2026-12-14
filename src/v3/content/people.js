@@ -116,6 +116,14 @@ export const mentorsLive = [
     { name: "Ankur K.", company: "Walmart", photo: `${CDN}/web/s3_main/learnbayMain/AnkurK.webp`, tile: "pink" },
     { name: "Disha M.", photo: `${CDN}/web/s3_main/mentor-sec-min.webp`, tile: "sand" },
 ];
+/** Mentors from the client's own pack (D:/Learnbay/Testimonial Images/Mentors/Mentors.zip, 9 Dec 2026): name and company
+    from the file names (both Data Scientists); photos cropped to head and shoulders in public/images/mentors. FDE V4 for
+    now. The mentor pills show the company only, no role, and the short company name (client, 9 Dec 2026: "only shows
+    their company, not the role ... just show Learnbay or Learnvista"). */
+export const mentorsPack = [
+    { name: "Swetha Pattar", company: "Learnvista", photo: `${ASSET}/images/mentors/swetha-pattar-320.webp`, tile: "yellow" },
+    { name: "Afreen Fathima", company: "Landmark Group", photo: `${ASSET}/images/mentors/afreen-fathima-320.webp`, tile: "mint" },
+];
 export const polaroids = [
     ...alumni.map((a) => ({ name: a.name, caption: `${a.from} → ${a.to}${a.employer ? ` · ${a.employer}` : ""}`, src: a.photo.replace(/\.webp$/, "-440.webp"), crop: "photo", href: a.linkedin ?? "/reviews", company: a.employer, logo: companyLogo(a.employer) })),
     ...featuredAlumni.map((a) => ({

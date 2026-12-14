@@ -21,7 +21,12 @@ export const AIM_IT = "https://analyticsindiamag.com/it-services/inside-indian-i
 
 export const a = (href, text) => `<a href="${href}">${text}</a>`;
 /** an outbound link: nofollow, new tab (site rule for every external link) */
-export const ext = (href, text) => `<a href="${href}" target="_blank" rel="nofollow noopener noreferrer">${text}</a>`;
+export const ext = (href, text) => 
+// a job-post citation points at our own screenshot of the post (client, 11 Dec 2026: no job-post links, they
+// expire): it still opens in a new tab, but as an internal, followed link
+href.startsWith("/images/job-posts/")
+    ? `<a href="${ASSET}${href}" target="_blank" rel="noopener">${text}</a>`
+    : `<a href="${href}" target="_blank" rel="nofollow noopener noreferrer">${text}</a>`;
 export const slug = (t) => t
     .toLowerCase()
     .replace(/&/g, "and")

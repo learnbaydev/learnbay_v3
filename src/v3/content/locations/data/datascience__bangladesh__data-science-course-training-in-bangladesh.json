@@ -1,0 +1,914 @@
+{
+ "path": "/datascience/bangladesh/data-science-course-training-in-bangladesh",
+ "area": "datascience",
+ "place": "bangladesh",
+ "slug": "data-science-course-training-in-bangladesh",
+ "meta": {
+  "title": "Best Data Science Certification Course Online in Bangladesh",
+  "description": "Top online data science certification course in Bangladesh. Gain practical skills, hands-on experience, and industry recognition with Learnbay's program.",
+  "canonical": "https://www.learnbay.co/datascience/bangladesh/data-science-course-training-in-bangladesh",
+  "keywords": "Data Science Course in bangladesh, data scientist course in bangladesh, best data science courses in bangladesh, data science training in bangladesh, data science course, data science certificate, data science certification course, best data science certification          ",
+  "ogTitle": "Data Science Course bangladesh | Data Scientist Course bangladesh | Learnbay",
+  "ogDescription": "Enroll for Data Science Course and Certification Training in bangladesh from Learnbay in association with IBM. This Data Scientist course in bangladesh will give you hands-on experience with technologies and job assistance. ",
+  "ogImage": "https://www.learnbay.co/_next/image?url=https%3A%2F%2Flearnbay-wb.s3.ap-south-1.amazonaws.com%2Fmain%2FLearnbay-Logo.webp&w=256&q=100",
+  "robots": "ALL"
+ },
+ "hero": {
+  "eyebrow": "Foundational and Advanced Job-ready",
+  "h1": "Best Online Data Science Course in Bangladesh",
+  "h1Span": null,
+  "lede": [
+   "Drive yourself towards multi-faceted career excellence with Learnbay’s industry-driven data science course in Bangladesh. Engage in Learnbay’s comprehensively curated GenAI-rich course syllabus to ace global job interviews. Our gainful alliance with IBM (MS) supports insightful upskilling with data-driven tools."
+  ],
+  "collabLabel": "In Collaboration With",
+  "collabLogos": [
+   {
+    "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/NewDesignImage/ibm-single-home.png",
+    "alt": "IBM Collaboration",
+    "width": 127,
+    "height": 51
+   }
+  ],
+  "rotating": [
+   "Job-ready with interview support",
+   "Job-ready with interview support"
+  ],
+  "highlights": [
+   "1:1 Doubt Session",
+   "Job-ready with interview support",
+   "IBM Project Certificate",
+   "Designed For Professionals"
+  ]
+ },
+ "stories": {
+  "kind": "real",
+  "h2": "Real Stories, Real Success",
+  "sub": "Discover what our learners say about us",
+  "people": [
+   "jaya",
+   "shubham",
+   "arvind",
+   "preksha",
+   "israr",
+   "lakshmi"
+  ],
+  "stats": [
+   {
+    "value": "9K+",
+    "label": "Successful Career Transitions"
+   },
+   {
+    "value": "175%",
+    "label": "Average Salary Hike"
+   }
+  ]
+ },
+ "fee": {
+  "h2": "Program Fee Details",
+  "sub": "Invest in your future with affordable program fees",
+  "scholarship": {
+   "title": "Scholarship Details",
+   "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+   "cta": "Check Scholarship Eligibility"
+  },
+  "label": "Program Fee",
+  "cut": null,
+  "amount": "₹ 1,20,000 + 18% GST",
+  "gst": null,
+  "emiLabel": null,
+  "paymentHead": "We provide the following options for one-time payment",
+  "paymentOptions": [
+   "Internet Banking",
+   "Credit/Debit Card"
+  ]
+ },
+ "nav": [
+  {
+   "id": "Program",
+   "label": "About the Program"
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization"
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details"
+  },
+  {
+   "id": "Module",
+   "label": "Module Details"
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program"
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects"
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni"
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions"
+  }
+ ],
+ "sections": [
+  {
+   "id": "Program",
+   "label": "About The Program",
+   "blocks": [
+    {
+     "k": "h4",
+     "t": "Presenting Learnbay’s Data Science Certification Course in Bangladesh"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Bangladesh is one of the digitally growing countries with infinite scopes of success. The rapid growth of big data and analytics alters the job market outlook in the country. All government and private sector works depend on two prime data centers in Bangladesh. Indeed, the demand for a data-driven culture keeps on increasing, paving the way for prime job offers."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Amidst tech-driven shifts, the demand for industry-focused ",
+      {
+       "t": "data science training in Bangladesh",
+       "b": 1
+      },
+      " soars. Working pros in diverse domains come forward to upgrade their skill sets as per the current data trends. Learnbay’s premium data science courses support real-time career rise with 100% job support."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay aims for hassle-free career shifts with promising skills upgrades. The industry-driven course syllabus justifies our vision to revamp stagnant careers across diverse fields. Meanwhile, our alliance with IBM supports this dynamic approach to assure career gains."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Working pros eager to re-establish themselves in their career zones enroll in Learnbay’s ",
+      {
+       "t": "data science course in Bangladesh.",
+       "b": 1
+      },
+      " Our live training sessions by industry experts help you gain domain-specific knowledge. Expert feedback and 1:1 doubt-clearing sessions offer an in-depth learning experience."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Plus, Learnbay offers the best ",
+      {
+       "t": "data science certification",
+       "b": 1
+      },
+      " in alliance with IBM . It enriches career paths with global job offers and better hikes in your dream roles."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Our upskilling programs have an inclusive learning set-up, but before that, you must fulfil vital requisites. They are –"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Basic knowledge of mathematics or statistics"
+      ],
+      [
+       "Basic domain skills"
+      ]
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "What career gains can you expect from Learnbay’s data science certification course?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay is widely known for the ",
+      {
+       "t": "best data science courses",
+       "b": 1
+      },
+      " available in Bangladesh. It helps working from diverse fields rethink their career paths and redefine them with better job offers. Experts interested in having an effortless career switch can opt for our premium courses. Also, to get into top-tier job roles, one can opt for a master’s degree program in Data Science & AI."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "You are eligible for upskilling if –",
+       "i": 1
+      }
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "A graduate with consistent academic records"
+      ],
+      [
+       "A minimum of 6 months work experience (any domain, full-time/part-time)"
+      ],
+      [
+       "Early and mid-career level, managerial level, business owners"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "An upskilling with project-based learning will deliver valuable career gains to kickstart a global career. They are –"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "2 IBM Certifications (Course completion & Project experience)"
+      ],
+      [
+       "Job offers with hikes across Bangladesh and overseas"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Domain",
+   "label": "Domain Specialization",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "The fast-paced rise of digitization shows a heavy reliance on automated and data-driven tools. MNCs across Bangladesh and overseas are developing domain-specific job roles to lessen the work burden and optimize yields. Unlike earlier times, today’s job market demands skilled data scientists in respective domains."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s data science course in Bangladesh offers custom-fit training to improve your domain skills. Learners get exposure to real cases of business issues and remedial ways. So, as per your career goals and interests, you can any domain from the following –"
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       {
+        "t": "BFSI",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Banking%2C+Finance+and+Insurance+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "HR",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Sales,+Marketing+and+HR+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Marketing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Sales,+Marketing+and+HR+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Manufacturing",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Manufacturing%2C+Mechanical+and+Telecom+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Healthcare",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Healthcare%2C+Pharma+and+Clinical+Research+Domain.pdf"
+       }
+      ],
+      [
+       {
+        "t": "Supply Chain",
+        "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Certification",
+   "label": "Certification Details",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s data science certification course in Bangladesh supports career upskilling in alliance with IBM & MS. Two eminent global digital leaders (IBM & MS) envision a hassle-free career shift with alluring job offers."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s alliance with IBM supports your industry-paced upskilling and practical learning. Experts upgrade their skills via live projects that unlock their door to real-world business. Plus, IBM project certification validates your career, ensuring unbeatable success."
+     ]
+    },
+    {
+     "k": "certs"
+    }
+   ],
+   "certs": [
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/dsai.webp",
+     "alt": "Learnbay - Sample IBM Certification Course"
+    },
+    {
+     "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
+     "alt": "Learnbay - Sample Learnbay Certification Course"
+    }
+   ]
+  },
+  {
+   "id": "Module",
+   "label": "Module-Details",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "Learning Objectives"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Basic knowledge of applied mathematics and statistical functions"
+      ],
+      [
+       "Basics of Excel and Dashboard creation with data sets"
+      ],
+      [
+       "DSA and Programming languages (Python, R, SQL)"
+      ],
+      [
+       "Data visualization (Power BI, Tableau)"
+      ],
+      [
+       "Machine learning, Deep Learning & NLP techniques"
+      ],
+      [
+       "Generative AI tools & trends"
+      ],
+      [
+       "AWS & MS Azure and Hands-on learning projects"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Experts enrolling in Learnbay’s data science training in Bangladesh will learn via custom-fit course modules. Mentors train our learners with real-life examples that broaden their knowledge sphere. We follow industry trends and constantly update our modules for valuable upskilling."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Module Details:"
+     ]
+    },
+    {
+     "k": "modules"
+    },
+    {
+     "k": "button",
+     "label": "View Detailed Syllabus",
+     "href": null
+    }
+   ],
+   "modules": [
+    {
+     "title": "INDUCTION + ORIENTATION",
+     "duration": "3 Days",
+     "body": "Understand the GenAI & Agentic AI landscape, tools, expectations, and how this program aligns with your career goals."
+    },
+    {
+     "title": "FOUNDATION OF GENAI",
+     "duration": "2.5 Months",
+     "body": "Build Python, ML, DL, and NLP foundations for modern GenAI workflows."
+    },
+    {
+     "title": "ADVANCED GENERATIVE AI",
+     "duration": "1 Month",
+     "body": "Design and optimize LLM-based applications and autonomous AI agents using prompts, embeddings, RAG, and fine-tuning."
+    },
+    {
+     "title": "AGENTIC AI & AUTOMATION",
+     "duration": "1 Month",
+     "body": "Design autonomous AI agents that plan, reason, and automate complex workflows end to end."
+    }
+   ]
+  },
+  {
+   "id": "Job",
+   "label": "Job Assist Program",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "What job-oriented skills can I develop with Learnbay’s Course and Job Assist Program?"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Data-driven skills"
+      ],
+      [
+       "Coding efficiency"
+      ],
+      [
+       "Proven skills in Python programming for data analysis"
+      ],
+      [
+       "Dashboard designing skills"
+      ],
+      [
+       "SQL techniques"
+      ],
+      [
+       "Statistical analysis"
+      ],
+      [
+       "Exploratory data analysis"
+      ],
+      [
+       "Deep learning & NLP for handling complex data sets"
+      ],
+      [
+       "Generative AI skills"
+      ],
+      [
+       "Hands-on learning of deployment, evaluation, & analysis (AWS & Azure)"
+      ],
+      [
+       "Practical exposure to real-world business issues via projects"
+      ],
+      [
+       "R for database handling"
+      ],
+      [
+       "NLP for handling complex data sets"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Today’s data science field demands cutting-edge skills to drive competitive success for your career and businesses. Gone are the days when generic skills were enough to continue a career. The current digital age demands 360-degree data literacy with practical insights. Learnbay’s data science online course in Bangladesh helps you gain job-oriented skills and ace interviews."
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "Career Assistance"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Owing to the rising data-driven trends, the demand for a data science course with placement assistance increases. Eligible learners (at least 70% score in assessments) get the privilege of ‘Career Service Pro’ – Learnbay’s job assist program. With this program experts clear their course-related doubts, attend mock interviews, refine soft skills, and optimize their resumes."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Major highlights are –",
+       "b": 1,
+       "i": 1
+      }
+     ]
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Hassle-free job and placement support for 3 years (global job offers)"
+      ],
+      [
+       "Six 1:1 mock interviews (any of 350+ leading MNCs & unicorn startups)"
+      ],
+      [
+       "Resume Review"
+      ],
+      [
+       "LinkedIn Profiling"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Unlike generic courses, Learnbay’s industry-driven data science courses help you revamp a slow-paced career with proven expertise. Uninterrupted job support guides you to see through current market trends and prepare yourself."
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "Is Learnbay’s data science course in Bangladesh worth it for swift career promotions?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learnbay’s data science training in Bangladesh elevates the chances of swift career promotions with attractive hikes. Working pros from diverse domains can enroll in our programs to get industry-driven upskilling. Industry experts share their insightful experiences with learners for practical learning."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Learners opt for our data science courses due to their inclusive learning setup with the benefits of kickstarting global-level careers. Our alliance with IBM & MS offers globally recognized certificates that unlock competitive success."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Plus, our 350+ leading MNCs & unicorn startups (MNC/MAANG) add more value to your career with global placements and perks. It helps in placement programs, preparing you for critical job interviews with leading MNCs."
+     ]
+    },
+    {
+     "k": "h4",
+     "t": "What are the career roles that you can unlock with our data science course?"
+    },
+    {
+     "k": "ul",
+     "items": [
+      [
+       "Data Analyst and Business Analyst"
+      ],
+      [
+       "Data and Process Analyst"
+      ],
+      [
+       "Data Scientist Engineer"
+      ],
+      [
+       "Python Engineer (AI/ML) and Business Intelligence Developer"
+      ],
+      [
+       "Data Engineer and Graph Data Engineer"
+      ],
+      [
+       "Azure Data Engineer and Big Data Analyst"
+      ],
+      [
+       "ML/AI Engineer and Database Manager"
+      ],
+      [
+       "Data Warehouse Engineer and Data Architect"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Experts enrolling in Learnbay’s Data Science and AI course will unlock potential career growth options at every level. These roles have multiple levels (entry – seniority) that you can crack with your current skill sets and experience."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      {
+       "t": "Note: Experts enrolling for Learnbay’s master’s degree program in Data Science and AI have more chances to unlock managerial positions in these roles.",
+       "i": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Projects",
+   "label": "Know Our Projects",
+   "blocks": [
+    {
+     "k": "h2",
+     "t": "How do live projects help in developing invincible skills development?"
+    },
+    {
+     "k": "p",
+     "r": [
+      "Bangladesh is one of the fastest-growing countries with heavy reliance on data. A massive growth of data science in the country spreads across vital sectors, uplifting their yields. Thus, MNCs in Bangladesh urge to have skilled data scientists embarking on competitive success."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Skills upgrades have become a prime way to ensure data-driven career success with leading MNCs in Bangladesh. Learnbay’s data science course in Bangladesh ensures 360-degree upskilling to thrive in today’s era. We offer you practical learning space with live projects in your chosen domain."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Live projects help experts gain practical insights into business issues and learn better ways to combat them. Our data science online course in Bangladesh consists of live projects in the trending domains. Such domains are – BFSI, HR, Marketing, Healthcare, Supply Chain, and Manufacturing."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "In addition, you will receive IBM certifications once you complete your projects. It validates your skill sets and attests prime job offers to your career."
+     ]
+    },
+    {
+     "k": "p",
+     "r": [
+      "Below are a few projects from the Learnbay alumni profiles:"
+     ]
+    },
+    {
+     "k": "projects"
+    },
+    {
+     "k": "button",
+     "label": "View All Projects",
+     "href": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/learnbay/Data+Science+and+AI+Projects.pdf"
+    }
+   ],
+   "projects": [
+    {
+     "title": "Samsung Health Monitor App",
+     "body": "Samsung will launch a new healthcare app soon. The key goal of this app is accurate human activity tracking and providing relevant health-related recommendations. Continuous analysis of a massive amount of mobile data is required for such an app.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/SAMSUNG.png"
+    },
+    {
+     "title": "IBM HR Analytics",
+     "body": "IBM intends to boost its HR department by identifying employees' masked inconsistency. They need models to identify the graphical variations in their 14000+ employees' performances. Help them build models with your regressions and other Data science abilities.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/IBM.png"
+    },
+    {
+     "title": "Amazon Customer Review Analysis",
+     "body": "Amazon has made a goal to identify the most successful consumer electronic products. For these, they require live customer review analysis. You can participate in the assisting project of customer insight regeneration from the ongoing and existing reviews via a suitable data visualization approach.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/amazon1.png"
+    },
+    {
+     "title": "BMW Used Car Price Optimization",
+     "body": "BMW allows existing customers to sell used cars but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, etc. Develop your analytical skills through such projects.",
+     "logo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/BMW.png"
+    }
+   ]
+  },
+  {
+   "id": "Alumni",
+   "label": "Hear From Our Alumni",
+   "blocks": [
+    {
+     "k": "p",
+     "r": [
+      "We have emplaced numerous candidates in top global companies and startups. More than 1000+ Learnbay alumni have already started working as soon as they completed the course. Rest got recruited in a few months. Even 300+ candidates have directly joined data science project leadership or manager designation after completing the Data Science and AI program for Managers and leaders. Here are some of our alumni sharing their hard work and success:"
+     ]
+    },
+    {
+     "k": "reviews"
+    },
+    {
+     "k": "button",
+     "label": "View All Reviews",
+     "href": "/reviews"
+    }
+   ],
+   "reviews": [
+    {
+     "name": "Deveraj",
+     "quote": "The quality of the content is very nice. What I liked the most was mainly the instructor concentrating on the practical part, live project sessions make you feel confident to attend interviews. Multiple batch options, access for any instructor class videos or materials. The totally positive environment around.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg"
+    },
+    {
+     "name": "Shezan Baig",
+     "quote": "Learnbay is one of the most remarkable data science institutes I've come across. Compared to other institutes in India, it offers a data science course at a low cost. Excellent value for money. Finally, I achieved job satisfaction. I would strongly advise everyone to attend this institute.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shezan.png"
+    },
+    {
+     "name": "Viraj Ghodke",
+     "quote": "For me, learning using the Learnbay platform has been a great experience. The teaching and management team are very helpful. They are constantly willing to clarify each individual's doubts and meet the needs of working professionals. The practice interview sessions were simply like a clone of MNC interviews.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/viraj.png"
+    },
+    {
+     "name": "Shubhangi J. Waghmare",
+     "quote": "The best in Industry offerings from both cost and curriculum wise. One advantage of joining here is you can access their resources for a lifetime, unlike others where you have accessibility only for a year or so. Most importantly, there is continuous assistance for recruitment.",
+     "photo": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/shubhangi.png"
+    }
+   ]
+  },
+  {
+   "id": "FAQ",
+   "label": "Frequently Asked Questions",
+   "blocks": []
+  }
+ ],
+ "faq": {
+  "h4": "FAQs",
+  "sub": "Curriculum is specifically engineered to meet the expectations of leading tech companies.",
+  "groups": [
+   {
+    "id": "course-related",
+    "label": "Course Related",
+    "items": [
+     {
+      "q": "What are Data Science Training courses available at Learnbay in Bangladesh?",
+      "a": "Data Science and GenAI Certification Program, Advance Data Science and GenAI Master program, GenAI and Agentic AI Program for Managers and Leaders are available in Bangladesh."
+     },
+     {
+      "q": "What are the prerequisites for these Data Science training Courses in Bangladesh?",
+      "a": "There are no prerequisites for this Data Science Foundation course as all modules are beginner-friendly and are taught from scratch. We provide special classes and assistance for Non-IT/Non-Programmers. However, basic knowledge of applied Mathematics/Statistics is a must."
+     },
+     {
+      "q": "What if I miss a few classes due to an emergency?",
+      "a": "In case you miss a few classes, you will be provided with backup classes in other batches. But if you could not attend more classes, you can opt for batch change and join the next batch."
+     },
+     {
+      "q": "What is a Flexi Subscription in these advanced data science courses in Bangladesh?",
+      "a": "Those who enroll for Data Science live classroom training are eligible for a Flexi Pass. With this option, we will share access to all the ongoing batch details for a period of 1 -3 years, so that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends. Flexi Subscription Time-line: Foundational Data Science and AI Training course- 1 Year, Advance Data Science and AI Certification course- 3 Years, Data Science and AI Certification Course for Managers and Leaders- 3 Years, Data Science and AI Training with Placement Assistance - 3-years."
+     },
+     {
+      "q": "What’s the duration of these advanced data science courses in Bangladesh?",
+      "a": "The total duration of these courses is about 9-13 months, which includes live lectures, hands-on practical training on live projects, and interview preparations. Classes will be conducted on weekdays and weekend batches. In the case of a non-master program, around 9 months is the timeline, while the master program is of around 13 months."
+     },
+     {
+      "q": "What is the mode of data science training in Bangladesh at Learnbay?",
+      "a": "We provide both classroom and online data science training modes. Based on your requirement, you can choose your preferred mode."
+     },
+     {
+      "q": "How can I opt for a Hybrid mode of learning in IBM data science training courses in Bangladesh, At Learnbay?",
+      "a": "Simply, you can choose an online mode of study for the theoretical classes and a classroom mode for all the capstone projects and interview preparation sessions."
+     }
+    ]
+   },
+   {
+    "id": "domain-electives",
+    "label": "Domain Electives",
+    "items": [
+     {
+      "q": "What is domain specialization in the professional data science certification courses provided by Learnbay in Bangladesh?",
+      "a": "We offer industry-specific full-stack data science modules, via which you learn the respective industry’s best practices. But this added benefit is available in all the three mentioned courses, except the foundational data science course."
+     },
+     {
+      "q": "What are the available elective domain options in the different data science training courses of Learnbay in Bangladesh?",
+      "a": "Advanced Data Structure & algo; Automotive, IoT & Embedded; Cloud & DevOps; Sales, Marketing, & HR; Retail, E-Commerce, & Supply Chain; Healthcare, Pharma, & Clinical Research; BFSI; Manufacturing, Mechanical, & Telecom; Media, Hospitality, & Transportation; Oil, Gas, & Energy"
+     },
+     {
+      "q": "Which data science specialization domain elective is best suited for me?",
+      "a": "You can select your domain based on your prior work experience, academics, and career goals. Book a slot with our industry expert for free profile review and career guidance."
+     },
+     {
+      "q": "Why is domain specialization important in professional data science certification?",
+      "a": "After enrolling in the advanced data science courses, one must opt for domain electives. It is essential to have business/industry knowledge that is useful in feature engineering and modeling. Prior knowledge of the industry and domain aids in the development of more precise and accurate predictive models based on the dataset's attributes. Furthermore, the model will be more observable in a real-world situation."
+     },
+     {
+      "q": "Can I select multiple domain electives and do I need to pay extra charges in any of the eligible data science courses?",
+      "a": "You can select a pre-set maximum number (based on course) of domain electives (both tech and non-tech) based on your interest and career goals. Advance Data Science and AI Certification course- Maximum 2 domains. Data Science and AI Certification Course for Managers and Leaders- All domains Data Science and AI Training with Placement Assistance- All domains No, you don’t need to pay any extra charges as domain electives and capstone projects are part of our curriculum."
+     },
+     {
+      "q": "What if I don't have any prior experience in any domain?",
+      "a": "If you don't have any prior work experience, you can opt for any electives to gain domain expertise and work on real-time industrial projects."
+     },
+     {
+      "q": "Can I change my domain electives later?",
+      "a": "Yes, you can change your electives or repeat the training anytime but within the course accessibility duration."
+     }
+    ]
+   },
+   {
+    "id": "payments-and-scholarships",
+    "label": "Payments and Scholarships",
+    "items": [
+     {
+      "q": "What is the total fee for Data Science Certifications courses in Bangladesh?",
+      "a": "The total course fee for the Foundational Data Science and AI Training course is 1,20,000/- exclusive of GST. Advance Data Science and AI Certification course is 1,59,000/- exclusive of GST."
+     },
+     {
+      "q": "Can I pay in installments for these Data Science Certification courses in Bangladesh?",
+      "a": "Yes, you can pay the installments using a credit card with a no-cost EMI option for up to 9 months. You can also choose an interest-free loan by submitting an Aadhar card, Pan Card, and 3-month salary slip."
+     },
+     {
+      "q": "Is there any scholarship/discount available for these Data Science training courses available in Bangladesh? What is Group Discount?",
+      "a": "Learnbay offers a 15 - 20% scholarship for early birds occasionally. Please check our websites or contact our sales team to know more about the applicable discounts. Group Discount : Group Discount is applicable only if you’re joining with your friends. 5% extra discount: Group of 2 8% extra discount: Group of 3 Max 10% discount: Groupe of 4+"
+     },
+     {
+      "q": "What is the refund policy for the Data Science Certification courses at Learnbay?",
+      "a": "Candidates are advised to read"
+     }
+    ]
+   },
+   {
+    "id": "capstone-and-real-time-projects",
+    "label": "Capstone and Real-Time Projects",
+    "items": [
+     {
+      "q": "How many capstone projects will be there?",
+      "a": "Depending on the course you choose, the number of capstone projects will vary. Usually, you get multiple capstone projects. Also, you can build your own project through our BYOP feature. Click here to download the list of the projects."
+     },
+     {
+      "q": "How will the projects be executed in Bangladesh?",
+      "a": "At Learnbay, you will be required to work in a group where your project group will be assigned a specific project mentor with complete assistance and guidance."
+     }
+    ]
+   },
+   {
+    "id": "certification",
+    "label": "Certification",
+    "items": [
+     {
+      "q": "Is there any accredited data science certification after course completion?",
+      "a": "The data science course in Bangladesh comes with an integrated dual Certification from IBM (one course completion and one project certificate). In case you choose the Master program, then you get an additional certification."
+     }
+    ]
+   },
+   {
+    "id": "job-assistance",
+    "label": "Job Assistance",
+    "items": [
+     {
+      "q": "What's the eligibility for a job assistance Program in Learnbay Data science training courses in Bangladesh?",
+      "a": "You should have completed the course with : A minimum score of 70% in assessments Should have completed the assignments and case studies Worked and successfully completed the minimum recommended number of real-time projects."
+     },
+     {
+      "q": "How long will I get support for job assistance at Learnbay in Bangladesh?",
+      "a": "At Learnbay, you’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     },
+     {
+      "q": "What is a job-readiness program?",
+      "a": "The Job readiness program helps you prepare for interviews which include: Resume preparation sessions, Preparing projects for a strong portfolio, Interview guidance and prep sessions, 1:1 Mock interviews based on targeted companies and roles."
+     },
+     {
+      "q": "Will I get job referrals at Learnbay?",
+      "a": "Yes, we offer dedicated placement assistance by referring to your profile through our partnered consultancies and companies."
+     }
+    ]
+   },
+   {
+    "id": "mentorship",
+    "label": "Mentorship",
+    "items": [
+     {
+      "q": "Until when do the students get the facility of mentorship?",
+      "a": "Our mentors will provide data science training to the students until the completion of the course."
+     },
+     {
+      "q": "Can a Learnbay student in Bangladesh choose to study from their desired mentor?",
+      "a": "Every batch has its respective mentor, but if a student is not satisfied with its mentor’s teaching method, they can raise the issue to management and resolve the issues by replacing them with other mentors."
+     }
+    ]
+   },
+   {
+    "id": "support",
+    "label": "Support",
+    "items": [
+     {
+      "q": "When is the job assistance provided at Learnbay and how long will I get it?",
+      "a": "Job assistance is provided after the completion of the course. It includes build-up sessions, mock interviews, and referrals from top MNC’s/startups. This assistance is provided unless one gets placed in a company."
+     },
+     {
+      "q": "How long will I get Job referrals?",
+      "a": "You’ll be provided with job assistance after the completion of the course for a period of 1 year."
+     }
+    ]
+   }
+  ]
+ },
+ "support": {
+  "tag": "24X7 Learner’s Support",
+  "top": "Got more questions?",
+  "title": "Talk to our team directly",
+  "body": "Contact us and our academic counsellor will get in touch with you shortly",
+  "links": [
+   {
+    "label": "Enquire Now",
+    "href": "https://api.whatsapp.com/send?phone=916366841343"
+   },
+   {
+    "label": "+917795687988",
+    "href": "tel:+917795687988"
+   }
+  ]
+ },
+ "cityText": [],
+ "map": null,
+ "duration": {
+  "text": "9–13 months",
+  "q": "What’s the duration of these advanced data science courses in Bangladesh?"
+ },
+ "placeName": "Bangladesh",
+ "kind": "country",
+ "labId": null,
+ "ld": {
+  "types": [
+   "Product",
+   "Course",
+   "FAQPage",
+   "Organization"
+  ],
+  "workload": "P9M",
+  "mode": "Online",
+  "localBusiness": null,
+  "localAddress": null,
+  "localGeo": null
+ }
+}

@@ -1,4 +1,4 @@
-import { isArticleSlug } from "@/v3/content/articles";
+import { isArticleSlug } from "@/v3/content/articles/slugs";
 import { FDE_PAGES_BUILT } from "@/v3/content/locations";
 
 /**

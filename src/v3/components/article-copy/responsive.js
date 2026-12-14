@@ -7,6 +7,12 @@ const COPIES = {
     "https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Decisionflowchart4.webp": { name: "ai-course-decision-flowchart" },
     // the Bangalore FDE blog's cover (made for it, 3 Dec 2026, from a real BTM Layout classroom photo)
     [`${ASSET}/images/blog/best-fde-courses-bangalore-cover-1200.webp`]: { name: "best-fde-courses-bangalore-cover" },
+    // the other FDE city blog covers, one design each (client, 11 Dec 2026: "the design and the content shall vary")
+    [`${ASSET}/images/blog/best-fde-courses-delhi-cover-1200.webp`]: { name: "best-fde-courses-delhi-cover" },
+    [`${ASSET}/images/blog/best-fde-courses-pune-cover-1200.webp`]: { name: "best-fde-courses-pune-cover" },
+    [`${ASSET}/images/blog/best-fde-courses-hyderabad-cover-1200.webp`]: { name: "best-fde-courses-hyderabad-cover" },
+    [`${ASSET}/images/blog/best-fde-courses-chennai-cover-1200.webp`]: { name: "best-fde-courses-chennai-cover" },
+    [`${ASSET}/images/blog/best-fde-courses-india-cover-1200.webp`]: { name: "best-fde-courses-india-cover" },
 };
 
 /**

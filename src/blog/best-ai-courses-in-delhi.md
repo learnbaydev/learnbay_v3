@@ -1,11 +1,12 @@
 ---
-layout: v2
-title: 'Best AI Courses in Delhi NCR (2026): Fees, Syllabus and Placement Compared'
+# layout v3 (release 2026-12-11): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the article data in
+# src/v3/content/articles (the live data + its comparison config / retarget). This frontmatter only feeds the blog
+# index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Best AI Courses in Delhi (2027): Fees, Syllabus & Placement'
 titleHighlight: Fees, Syllabus and Placement Compared
-Stitle: 'Best AI Courses in Delhi (2026): Fees, Syllabus & Placement'
-description:
-  Compare the 10 best AI courses in Delhi NCR for 2026 on syllabus depth, fees, placement support,
-  classroom access and learner reviews.
+Stitle: 'Best AI Courses in Delhi (2027): Fees, Syllabus & Placement'
+description: 'Compare the 10 best AI courses in Delhi NCR for 2027 on syllabus depth, fees, placement support, classroom access and learner reviews.'
 keywords:
   best AI courses in Delhi, AI course in Delhi, artificial intelligence course in Delhi, AI course in
   Delhi with placement, AI course fees in Delhi, generative AI course in Delhi, agentic AI course in
@@ -21,7 +22,7 @@ authorBio:
   Writes Learnbay’s long-form course comparisons, reading published syllabi module by module
   against what 2026 hiring managers actually test for.
 authorUrl: https://www.learnbay.co/
-readTime: 30 minutes
+readTime: '32 min'
 canonicalUrl: https://www.learnbay.co/blogs/best-ai-courses-in-delhi
 image: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/BestAicoursesinDelhi+NCR.webp
 imagephone: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/BestAicoursesinDelhi+NCR.webp
