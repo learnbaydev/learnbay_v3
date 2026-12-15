@@ -151,7 +151,10 @@
 
 @media (min-width: 961px) and (max-width: 1070px),
 (min-width: 799px) and (max-width: 960px) {
+  /* full width under the 60px bar, so it can't run off the right edge */
   .MenuTabs {
+    left: 0;
+    top: 60px;
     padding: 20px;
     width: 100%;
   }
@@ -161,20 +164,44 @@
     width: 300px;
   }
 
+  /* two columns that share the space left of the list (three fixed 247px cards ran off the screen) */
+  .middlePanel {
+    min-width: 0;
+  }
+
+  .RowWrap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 12px;
+    align-content: start;
+  }
+
+  .Row a {
+    display: block;
+    width: 100%;
+  }
+
   .Program {
-    width: 247px;
+    width: auto;
+    height: auto;
+    min-height: 76px;
+    margin: 6px 0;
+    padding: 10px 14px;
+  }
+
+  .Program h5 {
+    font-size: 14px;
   }
 }
 
 @media (min-width: 320px) and (max-width: 798px) {
   .MenuTabs {
     left: 0;
-    height: 100vh;
+    height: calc(100vh - 60px);
     overflow-y: auto;
     width: 100vw;
     flex-flow: column;
     padding: 20px 20px 120px 20px;
-    top: 47px;
+    top: 60px;
   }
 
   .leftPanel {

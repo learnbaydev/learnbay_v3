@@ -1,3 +1,5 @@
+/* One row at every width: nothing in the bar wraps, and the side padding and gaps scale with the screen.
+   The bar stays 80px tall (60px up to 1070px): page tops and the sticky sub-menus are set to those heights. */
 .nav {
   width: 100%;
   scroll-behavior: smooth;
@@ -8,69 +10,83 @@
   right: 0;
   left: 0;
   height: 80px;
-  padding: 0px 140px 0px 125px;
+  /* on very wide screens the content stops at 1440px and stays centred */
+  padding: 0 max(clamp(20px, 3.5vw, 48px), calc((100% - 1440px) / 2));
   background: #fff;
 }
 
 .left {
-  gap: 50px;
+  gap: clamp(16px, 2vw, 32px);
+  flex-shrink: 0;
 }
 .logo {
-  width: 230px;
+  width: 200px;
+  flex-shrink: 0;
+}
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .left button,
 .right button,
 .righta button {
-  border-radius: 2.67px;
+  border-radius: 4px;
   color: #fff;
-  font-size: 16px;
+  font-size: 15px;
   font-style: normal;
   font-weight: 500;
-  padding: 8px 15px;
-  letter-spacing: 0.7px;
+  line-height: 1.25;
+  padding: 9px 16px;
+  letter-spacing: 0.3px;
   display: flex;
   align-items: center;
+  white-space: nowrap;
 }
 
 .right button,
 .righta button {
-  font-size: 16px;
   padding: 10px 20px;
+}
+
+/* Button.css turns Courses white on hover, so its text has to turn blue */
+.left button:hover {
+  color: #0072bc;
 }
 
 .icon {
   margin-left: 10px;
 }
 
-.ham {
-  display: inline;
-  justify-self: flex-start;
-  color: #0072bc;
-  cursor: pointer;
-  font-size: 28px;
-  margin-right: 10px;
-  margin-left: 5px;
-  margin-top: -5px;
+.right {
+  gap: clamp(16px, 2.2vw, 36px);
+  flex-shrink: 0;
 }
 
-.right span,
+.right span {
+  cursor: pointer;
+}
+
 .righta button {
-  margin-right: 50px;
   cursor: pointer;
   font-weight: 400;
 }
 
 .right a {
   font-weight: 500;
-  font-size: 18px;
+  font-size: 16px;
+  white-space: nowrap;
+  transition: color 0.2s ease;
 }
 
-.right span:hover {
+.right a:hover {
   color: #0072bc;
-  transform: scale(1) translate(-0%, -20%);
-  transition: all 0.5s ease-in-out;
-  scroll-behavior: smooth;
+}
+
+/* the AI Co-lab outline sits outside its text: this keeps the gaps around it even */
+.right .highlightSquare {
+  margin: 0 10px;
 }
 
 .hide {
@@ -132,106 +148,68 @@
   position: absolute;
 }
 
-@media (max-width: 1281px) {
-  .nav {
-    padding: 0 20px;
-  }
-  .right span {
-    margin-right: 30px;
-    font-size: 14px;
-    cursor: pointer;
-    font-weight: 400;
-  }
-}
-
 @media (max-width: 1070px) {
-  /* 22px clears the AI Co-lab outline, which sits 10px outside its text. */
-  .right span {
-    margin-right: 22px;
+  .nav {
+    height: 60px;
+  }
+  .logo {
+    width: 180px;
+  }
+  .left button,
+  .right button,
+  .righta button {
+    font-size: 14px;
+    padding: 8px 14px;
   }
   .right a {
     font-size: 15px;
-    white-space: nowrap;
   }
+}
+
+/* the tightest width that still shows the full menu */
+@media (min-width: 802px) and (max-width: 960px) {
   .nav {
-    padding: 0px 20px;
-    width: 100%;
-    height: 60px;
-    background: #fff;
-  }
-  .left button {
-    padding: 8px 15px;
-    color: #fff;
-    font-size: 14px;
-    font-style: normal;
-    font-weight: 700;
-    border-radius: 2px;
+    padding: 0 16px;
   }
   .left {
-    gap: 15px;
+    gap: 12px;
   }
-  .right button {
-    padding: 10px 12px;
-    font-size: 14px;
-    white-space: nowrap;
-    color: #0072bc;
-    background-color: transparent;
-    border: 2px solid #0072bc;
-    font-weight: 500;
-  }
-}
-
-@media (max-width: 900px) {
-  .right span {
-    margin-right: 18px;
-  }
-  .right a {
-    font-size: 14px;
-  }
-}
-
-/* room for "Hire from us" between 802px and 960px */
-@media (min-width: 802px) and (max-width: 960px) {
   .logo {
-    width: 170px;
+    width: 145px;
   }
-  .logo img {
-    width: 170px;
-    height: auto;
-  }
-  .right span {
-    margin-right: 12px;
+  .right {
+    gap: 13px;
   }
   .right a {
     font-size: 13px;
   }
+  .left button,
   .right button {
-    padding: 8px 10px;
     font-size: 13px;
+    padding: 8px 11px;
   }
 }
 
+/* phones and small tablets: menu icon, logo, Courses */
 @media (max-width: 801px) {
   .nav {
+    padding: 0 14px;
+  }
+  .left {
     width: 100%;
-    padding: 0px 10px;
+    flex-shrink: 1;
+    justify-content: space-between;
+    gap: 10px;
   }
   .logo {
     width: 160px;
   }
-  .left {
-    width: 100%;
-    gap: 0;
-  }
-  .megaMenu {
-    position: absolute;
-  }
   .ham {
     display: flex;
-    font-size: 28px;
-    margin-right: 10px;
-    margin-left: 5px;
-    margin-top: -5px;
+    flex-shrink: 0;
+    color: #0072bc;
+    cursor: pointer;
+    font-size: 26px;
   }
   .right {
     display: none;
@@ -240,63 +218,52 @@
     width: 70%;
     justify-content: flex-end;
   }
-  .righta button {
-    margin-right: 0;
-  }
   .dropdown {
-    display: none;
-  }
-  .right span {
     display: none;
   }
 
   .mobileWrapper .mobileMenu {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    top: 70px;
-    left: 0;
-    margin: auto;
-    width: 99vw;
-    height: max-content;
-    border-radius: 0 5px 5px 0;
-    background-color: white;
     flex-flow: column;
     position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 6px 0;
+    border-top: 1px solid #e6e9ee;
+    background-color: #fff;
+    box-shadow: 0 12px 24px -12px rgba(17, 17, 20, 0.25);
     z-index: 999;
   }
   .mobileWrapper .mobileMenu a {
     text-decoration: none;
   }
   .mobileWrapper .mobileMenu span {
-    font-size: 18px;
-    padding: 10px;
+    font-size: 16px;
+    padding: 12px 20px;
     font-weight: 500;
     cursor: pointer;
     width: 100%;
     text-align: left;
   }
   .mobileWrapper .mobileMenu span:hover {
-    color: #fff;
-    background-color: #2d9cd7;
+    color: #0072bc;
+    background-color: #f2f7fb;
+  }
+  /* in the list AI Co-lab lines up with the other links: coloured text, no box */
+  .mobileWrapper .mobileMenu .highlightSquare::after,
+  .mobileWrapper .mobileMenu .highlightSquare::before {
+    display: none;
   }
 }
 
-/* Below ~350px the hamburger + 160px logo + CTA no longer fit the 300px of
-   content width the nav has left, so trim the logo rather than overflow. */
+/* the smallest phones */
 @media (max-width: 350px) {
   .logo {
-    width: 140px;
+    width: 130px;
   }
-}
-
-@media (max-width: 801px) {
-  .left {
-    width: 100%;
-    justify-content: space-between;
-  }
-  .nav {
-    width: 100%;
+  .left button {
+    padding: 8px 11px;
   }
 }
 
