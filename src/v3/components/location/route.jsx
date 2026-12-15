@@ -3,6 +3,9 @@ import { unshipped } from "@/v3/content/locations/course-city/unshipped";
 import { RevealHeads } from "@/v3/components/home/reveal-heads";
 import { BANGALORE_AI_PATH, BANGALORE_FDE_PATH, getBangaloreFde, getFdeCity, getLocation } from "@/v3/content/locations";
 
+/** The WhatsApp chat the floating button opens on pages whose data has no `whatsappLauncher` of its own. */
+export const WHATSAPP_LAUNCHER = "https://api.whatsapp.com/send/?phone=%2B916366841343&text&type=phone_number&app_absent=0";
+
 /** overrides the root layout's preview noindex for a finished page */
 export const INDEXABLE = {
     index: true,
@@ -84,7 +87,7 @@ export function MastersView({ d: page }) {
       <div id="main">
         <MastersProgramPage d={d}/>
       </div>
-      <FloatingActions />
+      <FloatingActions whatsapp={WHATSAPP_LAUNCHER}/>
       <RevealHeads />
     </div>);
 }
