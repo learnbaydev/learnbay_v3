@@ -6,7 +6,7 @@ import { FloatingActions } from '@/v3/components/site/floating-actions';
 import { RevealHeads } from '@/v3/components/home/reveal-heads';
 import { ClassicProgramPage } from '@/v3/components/program-classic/classic-page';
 import { ORG_NODE } from '@/v3/components/article-copy/json-ld';
-import { INDEXABLE } from '@/v3/components/location/route';
+import { INDEXABLE, WHATSAPP_LAUNCHER } from '@/v3/components/location/route';
 import { classicJsonLd, classicMetadata } from '@/v3/content/program-classic/json-ld';
 // audit patch (10 Dec 2026) over the generated page: house rules, heading order, India-wide sections
 import { dataScienceCourseTrainingInIndiaPage as data } from '@/v3/content/program-classic/data-science-course-training-in-india-patch';
@@ -38,7 +38,7 @@ export default function DataScienceCourseTrainingInIndiaPage() {
           <div id="main">
             <ClassicProgramPage d={data} />
           </div>
-          <FloatingActions />
+          <FloatingActions whatsapp={WHATSAPP_LAUNCHER} />
           <RevealHeads />
         </div>
       </V3Root>
