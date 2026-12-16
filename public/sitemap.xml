@@ -898,4 +898,29 @@
 		<changefreq>daily</changefreq>
 		<priority>0.90</priority>
 	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/ai-course-fees-in-india</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/ai-engineer-salary-in-india</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/how-to-become-an-ai-engineer</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/ai-projects</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/ai-vs-machine-learning</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
 </urlset>

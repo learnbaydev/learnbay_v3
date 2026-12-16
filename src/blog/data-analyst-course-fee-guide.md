@@ -1,5 +1,9 @@
 ---
-title: 'Data Analyst Course Fee: A Complete Cost Guide for 2026'
+# layout v3 (set blogs-da, shipped 16 Dec 2026): the page is rendered by src/components/Blog/v3/BlogV3.jsx from the
+# article data in src/v3/content/articles/data/data-analyst-course-fee-guide.json. This frontmatter only feeds the
+# blog index, author pages and related-post cards; title, meta and JSON-LD come from the article data.
+layout: v3
+title: 'Data Analyst Course Fee: A Complete Cost Guide for 2027'
 Stitle: 'Data Analyst Course Fee: Complete Cost & Pricing Guide'
 description: 'Explore Data Analyst course fees, compare costs, certifications, EMI options, and key factors affecting data analytics program pricing in detail today.'
 keywords: 'data analyst course fee, data analyst course fee 2026, data analytics course cost, data analyst certification fee, data analyst training fees in india, data analytics course price, online data analyst course fee, data analyst course with placement, affordable data analyst course, best data analyst course in india, data analyst certification course, data analytics training program, business analytics course fee, data analyst bootcamp cost, data analyst classes online, data analyst learning path, data analytics certification india, data analyst program fees, data analyst career guide, data analytics course comparison'

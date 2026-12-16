@@ -41,6 +41,8 @@ export const RELEASE_1211_BLOG_SLUGS = [
     "best-data-science-course-in-pune",
     "best-domains-for-data-science-and-ai",
     "best-generative-ai-agentic-ai-courses",
+    // set blogs-da, missed on 14 Dec and shipped 16 Dec 2026
+    "data-analyst-course-fee-guide",
     "data-science-roadmap-beginner-to-specialist",
     "generative-ai-complete-guide",
     "how-to-choose-best-ai-course-in-india-with-placement",
@@ -55,7 +57,20 @@ export const RELEASE_1211_BLOG_SLUGS = [
     "will-ai-replace-data-scientists",
 ];
 
-export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS];
+/**
+ * The course-city plan's new blogs (pilot/course-blogs), one release set per day from 16 Dec 2026. When a set ships,
+ * add its slugs here and take them out of UNSHIPPED in content/locations/course-city/links.js.
+ */
+export const COURSE_BLOG_SLUGS = [
+    // 16 Dec 2026: set new-ai-guides
+    "ai-course-fees-in-india",
+    "ai-engineer-salary-in-india",
+    "ai-projects",
+    "ai-vs-machine-learning",
+    "how-to-become-an-ai-engineer",
+];
+
+export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS];
 const SLUG_SET = new Set(ARTICLE_SLUGS);
 
 export function isArticleSlug(slug) {
