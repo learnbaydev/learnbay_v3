@@ -31,6 +31,7 @@ import j_best_data_science_course_in_india from "./data/best-data-science-course
 import j_best_data_science_course_in_pune from "./data/best-data-science-course-in-pune.json";
 import j_best_domains_for_data_science_and_ai from "./data/best-domains-for-data-science-and-ai.json";
 import j_best_generative_ai_agentic_ai_courses from "./data/best-generative-ai-agentic-ai-courses.json";
+import j_data_analyst_course_fee_guide from "./data/data-analyst-course-fee-guide.json";
 import j_data_science_roadmap_beginner_to_specialist from "./data/data-science-roadmap-beginner-to-specialist.json";
 import j_generative_ai_complete_guide from "./data/generative-ai-complete-guide.json";
 import j_how_to_choose_best_ai_course_in_india_with_placement from "./data/how-to-choose-best-ai-course-in-india-with-placement.json";
@@ -75,6 +76,12 @@ import { retarget as retarget_18 } from "./pilot/retargets/top-generative-ai-ski
 import { retarget as retarget_19 } from "./pilot/retargets/best-generative-ai-agentic-ai-courses";
 import { retarget as retarget_20 } from "./pilot/retargets/step-by-step-generative-ai-learning-path";
 import { retarget as retarget_21 } from "./pilot/retargets/agentic-ai-projects-that-get-you-hired";
+// the course-city plan's new blogs: 16 Dec 2026, set new-ai-guides
+import { article as guide_ai_course_fees_in_india } from "./pilot/course-blogs/ai-course-fees-in-india";
+import { article as guide_ai_engineer_salary_in_india } from "./pilot/course-blogs/ai-engineer-salary-in-india";
+import { article as guide_ai_projects } from "./pilot/course-blogs/ai-projects";
+import { article as guide_ai_vs_machine_learning } from "./pilot/course-blogs/ai-vs-machine-learning";
+import { article as guide_how_to_become_an_ai_engineer } from "./pilot/course-blogs/how-to-become-an-ai-engineer";
 
 export * from "./slugs";
 
@@ -103,6 +110,7 @@ const sources = {
     "best-data-science-course-in-pune": j_best_data_science_course_in_pune,
     "best-domains-for-data-science-and-ai": j_best_domains_for_data_science_and_ai,
     "best-generative-ai-agentic-ai-courses": j_best_generative_ai_agentic_ai_courses,
+    "data-analyst-course-fee-guide": j_data_analyst_course_fee_guide,
     "data-science-roadmap-beginner-to-specialist": j_data_science_roadmap_beginner_to_specialist,
     "generative-ai-complete-guide": j_generative_ai_complete_guide,
     "how-to-choose-best-ai-course-in-india-with-placement": j_how_to_choose_best_ai_course_in_india_with_placement,
@@ -115,6 +123,12 @@ const sources = {
     "top-generative-ai-skills-to-get-hired": j_top_generative_ai_skills_to_get_hired,
     "top-indian-women-in-ai-global-impact": j_top_indian_women_in_ai_global_impact,
     "will-ai-replace-data-scientists": j_will_ai_replace_data_scientists,
+    // ---- 16 Dec 2026: set new-ai-guides ----
+    "ai-course-fees-in-india": guide_ai_course_fees_in_india,
+    "ai-engineer-salary-in-india": guide_ai_engineer_salary_in_india,
+    "ai-projects": guide_ai_projects,
+    "ai-vs-machine-learning": guide_ai_vs_machine_learning,
+    "how-to-become-an-ai-engineer": guide_how_to_become_an_ai_engineer,
 };
 
 /** release 2026-12-11: the comparison blogs' configs (pilot/comparison-blog-kit.js upgrades the live article) */

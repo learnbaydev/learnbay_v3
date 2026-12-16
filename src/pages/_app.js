@@ -10,6 +10,7 @@ import { PopupProvider, usePopup } from "../context/PopupContext";
 import Popup from "../components/Popup/Popup";
 import { useRouter } from "next/router";
 import DSAPopupWrapper from "@/components/CoursePage/NewDSA/DSAPopup/DSAPopup";
+import { isArticleSlug } from "@/v3/content/articles/slugs";
 
 // Rendered once here so every route gets the floating WhatsApp button.
 const WhatsappFloat = dynamic(() =>
@@ -95,7 +96,11 @@ const V3_PAGES = new Set([
   "/datascience/germany/master-degree-in-data-science-in-germany",
   "/datascience/data-science-course-training-in-india",
 ]);
-const isV3Page = (asPath = "") => V3_PAGES.has(asPath.split(/[?#]/)[0]);
+// every v3 blog counts too (slug list only, no article data), so a new blog needs no line above
+const isV3Page = (asPath = "") => {
+  const path = asPath.split(/[?#]/)[0].replace(/\/$/, "");
+  return V3_PAGES.has(path) || (path.startsWith("/blogs/") && isArticleSlug(path.slice(7)));
+};
 
 const georama = Poppins({
   weight: ["300", "400", "500", "600", "700", "800"],
