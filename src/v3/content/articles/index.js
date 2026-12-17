@@ -83,6 +83,9 @@ import { article as guide_ai_projects } from "./pilot/course-blogs/ai-projects";
 import { article as guide_ai_vs_machine_learning } from "./pilot/course-blogs/ai-vs-machine-learning";
 import { article as guide_how_to_become_an_ai_engineer } from "./pilot/course-blogs/how-to-become-an-ai-engineer";
 
+// 17 Dec 2026, set new-genai-guides
+import { article as guide_agentic_ai_vs_generative_ai } from "./pilot/course-blogs/agentic-ai-vs-generative-ai";
+
 export * from "./slugs";
 
 const sources = {
@@ -129,6 +132,8 @@ const sources = {
     "ai-projects": guide_ai_projects,
     "ai-vs-machine-learning": guide_ai_vs_machine_learning,
     "how-to-become-an-ai-engineer": guide_how_to_become_an_ai_engineer,
+    // ---- 17 Dec 2026: set new-genai-guides ----
+    "agentic-ai-vs-generative-ai": guide_agentic_ai_vs_generative_ai,
 };
 
 /** release 2026-12-11: the comparison blogs' configs (pilot/comparison-blog-kit.js upgrades the live article) */

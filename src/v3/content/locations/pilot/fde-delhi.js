@@ -72,8 +72,8 @@ const CXO_TALENT = "https://cxotoday.com/media-coverage/bengaluru-leads-while-hy
 // CXOToday, 3 Aug 2026, citing CIEL HR: Delhi-NCR second after Bengaluru for FDE demand; demand up 130%
 const CXO_CIEL = "https://cxotoday.com/ai/ai-boom-fuels-130-surge-in-demand-for-forward-deployed-engineers-ciel-hr/";
 // Live NCR FDE roles: MongoDB (Gurugram), GlobalLogic (Noida, Gurgaon), SquadStack (Noida), Spyne (Gurugram)
-const MONGODB_FDE = "https://www.mongodb.com/careers/job/?gh_jid=8153125";
-const GLOBALLOGIC_FDE = "https://www.globallogic.com/careers/forward-deployed-engineer-irc300053/";
+const MONGODB_FDE = "/images/job-posts/mongodb-careers-job-gh-jid.webp";
+const GLOBALLOGIC_FDE = "/images/job-posts/globallogic-careers-forward-deployed-engineer-irc300053.webp";
 /* ---------- local blocks (same shapes and facts as the kit's, worded for this page) ---------- */
 /** admission: the brochure's steps (eligibility test, profile screening, admission) and the weekly hours */
 const JOIN = [
@@ -264,7 +264,7 @@ const placement = [
             " lists more.",
         ],
     },
-    { k: "p", r: ["Before applying, run through the ", link("GenAI skills employers look for", "/blogs/top-generative-ai-skills-for-genai-practitioners"), "."] },
+    { k: "p", r: ["Before applying, run through the ", link("GenAI skills employers look for", "/blogs/top-generative-ai-skills-to-get-hired"), "."] },
     ...salary("Which number you see depends on who is counting. Job-platform data, which people report themselves, runs lower; staffing firms put a higher price on engineers who can point to client deployments:"),
 ];
 /* ---------- FAQ (the kit's core questions, answered in this page's own words) ---------- */

@@ -56,11 +56,11 @@ const EY = "https://www.ey.com/en_in/newsroom/2026/09/coimbatore-could-host-near
 const WIKI = "https://en.wikipedia.org/wiki/Economy_of_Coimbatore";
 // Indeed India, live page on 9 Dec 2026: header "100 Data Scientist Job Vacancies in Coimbatore"; Bosch Group, Blue
 // Yonder and ZF among employers listed
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Coimbatore,-Tamil-Nadu";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India, live page on 9 Dec 2026: header "100 Data Analyst Job Vacancies in Coimbatore"; Infosys, Capgemini
 // Engineering, ZF, KG Hospital, Gusti Leder GmbH, Paramount Assure, Boost Tech among employers; posts asked for Power BI or
 // Tableau, SQL, Excel, Python, DAX, data validation
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Coimbatore,-Tamil-Nadu";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // (WIKI above, read again 9 Dec 2026): motor and pump industry "supplies over 40% of India's requirements"; Maruti Suzuki
 // and Tata Motors "source up to 30% of their automotive components from Coimbatore"; Wipro at ELCOT SEZ; Bosch,
 // Cognizant and NTT Data at KGISL SEZ

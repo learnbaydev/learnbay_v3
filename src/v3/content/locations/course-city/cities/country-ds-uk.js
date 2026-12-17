@@ -82,7 +82,7 @@ export const DS_UK_COUNTRY = {
     region: "England",
     centre: null,
     title: "Data Science Course UK - Live Online with IBM - Learnbay",
-    description: "Data science course UK learners take live online: 9 months of Python, ML, GenAI and real projects, with IBM certificates. ₹1,20,000 + GST, charged in INR.",
+    description: "Data science course in the UK, live online: 9 months of Python, ML, GenAI and real projects with IBM certificates. ₹1,20,000 + GST, charged in INR.",
     ogDescription: "A live online data science program for UK professionals: Python, statistics, machine learning, GenAI and dashboards over 9 months, domain projects, IBM certificates and the fee in INR with a GBP estimate.",
     keywords: ["data science course UK", "data science course in UK", "online data science course UK", "data science training UK", "data science course fees UK"],
     updated: "2026-12-10",

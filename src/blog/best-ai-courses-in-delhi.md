@@ -6,7 +6,7 @@ layout: v3
 title: 'Best AI Courses in Delhi (2027): Fees, Syllabus & Placement'
 titleHighlight: Fees, Syllabus and Placement Compared
 Stitle: 'Best AI Courses in Delhi (2027): Fees, Syllabus & Placement'
-description: 'Compare the 10 best AI courses in Delhi NCR for 2027 on syllabus depth, fees, placement support, classroom access and learner reviews.'
+description: 'Compare the 9 best AI courses in Delhi NCR for 2027 on syllabus depth, fees, placement support, classroom access and learner reviews.'
 keywords:
   best AI courses in Delhi, AI course in Delhi, artificial intelligence course in Delhi, AI course in
   Delhi with placement, AI course fees in Delhi, generative AI course in Delhi, agentic AI course in
@@ -24,9 +24,9 @@ authorBio:
 authorUrl: https://www.learnbay.co/
 readTime: '32 min'
 canonicalUrl: https://www.learnbay.co/blogs/best-ai-courses-in-delhi
-image: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/BestAicoursesinDelhi+NCR.webp
-imagephone: https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/BestAicoursesinDelhi+NCR.webp
-alt: Best AI courses in Delhi NCR 2026 compared on syllabus, fees and placement
+image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/best-ai-courses-delhi-ncr-2027.webp'
+imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/best-ai-courses-delhi-ncr-2027.webp'
+alt: 'Best AI courses in Delhi NCR 2027 compared on syllabus, fees and placement'
 facts:
   - value: '10'
     label: courses compared

@@ -69,7 +69,7 @@ const QUESS = "https://cxotoday.com/cybersecurity/the-specialized-talent-surge-3
 // Business Today, 1 Jul 2026 (foundit): Chennai ~9% of GCC hiring in 2026
 const FOUNDIT = "https://www.businesstoday.in/jobs/story/at-5-1-lakh-jobs-indias-global-capability-centre-hiring-boom-scales-new-peak-540328-2026-07-01";
 // Indeed India, live count read 9 Dec 2026: about 900 ML vacancies in Chennai; PayPal, Conde Nast, Infosys listed
-const INDEED = "https://in.indeed.com/Machine-Learning-jobs-in-Chennai,-Tamil-Nadu";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, 21 Apr 2026: city table, Chennai mid-level AI engineers ₹10-20 LPA
 const TAGGD = "https://taggd.in/blogs/ai-engineer-salary/";
 const CENTRE = FDE_CENTRES.chennai;
@@ -955,7 +955,7 @@ const COPY = {
         `${DTE} | Tamil Nadu ~40% of India's EV production, 50%+ of electric two-wheelers (Down To Earth, 25 Aug 2026) | read 9 Dec 2026`,
         `${QUESS} | Quess: AI, data, cybersecurity 30.3% of GCC tech demand; 38-42% AI/data supply gap; manufacturing 23.7% (CXOToday, 5 Nov 2026) | read 9 Dec 2026`,
         `${FOUNDIT} | foundit: Chennai ~9% of GCC hiring in 2026 (Business Today, 1 Jul 2026) | read 9 Dec 2026`,
-        `${INDEED} | about 900 ML vacancies in Chennai; PayPal, Conde Nast, Infosys in listings (live count) | read 9 Dec 2026`,
+        `in.indeed.com/Machine-Learning-jobs-in-Chennai,-Tamil-Nadu | about 900 ML vacancies in Chennai; PayPal, Conde Nast, Infosys in listings (live count) | read 9 Dec 2026`,
         `${TAGGD} | Chennai mid-level AI engineers ₹10-20 LPA (city table); national bands (Taggd, 21 Apr 2026) | read 9 Dec 2026`,
         `${JLL} | Chennai a manufacturing and automotive hub, plus IT/ITeS, BFSI, engineering R&D (JLL, 17 Feb 2026) | read 9 Dec 2026`,
         `${ZINNOV_BFSI} | 333 BFSI GCC units in India; Chennai 35 (Zinnov, 16 Jun 2026) | read 9 Dec 2026; re-read 10 Dec 2026`,

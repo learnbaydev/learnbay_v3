@@ -30,7 +30,8 @@ const L_DATABRICKS = "/images/job-posts/jobs-companies-databricks-jobs-senior-fo
 const L_SARVAM = "/images/job-posts/jobs-companies-sarvam-ai-2-jobs-strategic-deployment-engineer-chanakya.webp";
 const L_HACKERRANK = "/images/job-posts/jobs-companies-hackerrank-jobs-forward-deployed-engineer.webp";
 const L_QDRANT = "/images/job-posts/builtin-job-forward-deployed-engineer-india.webp";
-const L_OPENAI = "https://openai.com/careers/ai-deployment-engineer-delhi-india/";
+// no job-post links (client, 17 Dec 2026): openai.com refuses screenshots, so the source is named without a link
+const L_OPENAI = "";
 
 export const LOCAL = {
     city: "India",
@@ -206,7 +207,7 @@ export const LOCAL = {
         `${L_SARVAM} | Sarvam AI Strategic Deployment Engineer (search snippet date 23 Apr 2026; page says 6+ months ago): Delhi; 3-6 years; Python, Docker, Linux, CI/CD; vLLM/TGI/Ollama, RAG; on-prem and air-gapped; technical SPOC; clients incl. lenders and insurers | 7 Dec 2026`,
         `${L_HACKERRANK} | HackerRank FDE (posted 6+ months earlier, closed): Bengaluru; Ruby or Python; leads discovery, pilots and demos onsite with customers; HR tech | 7 Dec 2026`,
         `${L_QDRANT} | Qdrant FDE, India (removed 10 Aug 2026): remote, APAC; 2+ years customer-facing delivery; Python; RAG, agentic AI, semantic search | 7 Dec 2026`,
-        `${L_OPENAI} | OpenAI careers list: Manager, Applied AI Architect (India), Technical Success, Bangalore - Remote; other India roles in Delhi | 7 Dec 2026`,
+        `OpenAI careers list: Manager, Applied AI Architect (India), Technical Success, Bangalore - Remote; other India roles in Delhi | 7 Dec 2026`,
         "https://fde.academy/blog/forward-deployed-engineer-jobs-in-india | FAQ question titles only (remote roles, freshers, which cities); its figures are unsourced and not used | 7 Dec 2026",
         "https://www.simpliaxis.com/resources/companies-hiring-fdes-india | Company types hiring FDEs (6 Oct 2026); its 70% city figure is unsourced and not used | 7 Dec 2026",
     ],

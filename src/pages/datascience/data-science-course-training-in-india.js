@@ -17,12 +17,31 @@ import styles from '@/v3/styles/classic.module.css';
  * set existing-pages, ported from the reference repo), between the site's own Navbar and Footer. Copy and schema
  * come from src/v3/content/program-classic/data-science-course-training-in-india(-patch).js.
  */
+// the share tags the page missed (SEO check, 17 Dec 2026)
+const base = classicMetadata(data);
+const image = { url: data.meta.ogImage, width: 1200, height: 630, type: 'image/webp', alt: data.meta.title };
+const metadata = {
+  ...base,
+  openGraph: { ...base.openGraph, siteName: 'Learnbay', locale: 'en_IN', images: [image] },
+  twitter: { ...base.twitter, images: [{ url: image.url, alt: image.alt }] },
+  other: { 'twitter:domain': 'learnbay.co', 'twitter:url': data.meta.canonical },
+};
+/** Course names Learnbay by @id (the Organization below) and its online instance. */
+const course = (o) =>
+  o['@type'] === 'Course'
+    ? {
+        ...o,
+        inLanguage: 'en-IN',
+        provider: { '@id': ORG_NODE['@id'] },
+        hasCourseInstance: [{ '@type': 'CourseInstance', courseMode: 'Online' }],
+      }
+    : o;
 const ld = (o) => ({ __html: JSON.stringify(o).replace(/</g, '\\u003c') });
 
 export default function DataScienceCourseTrainingInIndiaPage() {
   return (
     <>
-      <MetaHead m={{ ...classicMetadata(data), robots: INDEXABLE }}>
+      <MetaHead m={{ ...metadata, robots: INDEXABLE }}>
         <link
           rel="icon"
           href="https://d32and0ii3b8oy.cloudfront.net/web/s3_main/cloud-computing/website-icon.webp"
@@ -32,7 +51,7 @@ export default function DataScienceCourseTrainingInIndiaPage() {
       <V3Root styles={styles}>
         <div className="v9">
           {/* + the full Learnbay Organization (5 official profiles), as on the city pages (final audit, 10 Dec 2026) */}
-          {[...classicJsonLd(data), { '@context': 'https://schema.org', ...ORG_NODE }].map((o, i) => (
+          {[...classicJsonLd(data).map(course), { '@context': 'https://schema.org', ...ORG_NODE }].map((o, i) => (
             <script key={i} type="application/ld+json" dangerouslySetInnerHTML={ld(o)} />
           ))}
           <div id="main">

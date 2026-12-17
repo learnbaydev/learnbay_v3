@@ -9,8 +9,10 @@ import { MODIFIED_10_DEC, splitPara, swapText } from "./best-data-science-course
  *     to sentences across the body and FAQ (same facts), split the longest sentences and the one paragraph over 60
  *     words. Most of the reworded sentences are ones this page shared word for word with the AI Pune guide, which
  *     also lifts the page's unique share.
- *  3. Local institutes (IIT Delhi CEP, IIIT-Delhi, NIELIT, AnalytixLabs, BIA), syllabus depth (skills table) and
+ *  3. Local institutes (IIT Delhi CEP, NIELIT, AnalytixLabs, BIA), syllabus depth (skills table) and
  *     "a higher fee is not more value" (fee vs skills chart, budget section) were already on the page: kept as is.
+ *  4. 17 Dec 2026 (SEO check): the IIIT-Delhi PG diploma is closed, so its review, table rows and chart entries are
+ *     gone and the guide compares nine courses.
  */
 const NAMING = [["Learnbay + IBM + IIT Patna", "Learnbay + IIT Patna + IBM"]];
 const READ = [
@@ -67,7 +69,6 @@ const READ = [
     ["MLOps and LLMOps sit in the companion program", "MLOps and LLMOps also sit in the companion program"],
     ["Agentic AI sits in an elective masterclass", "But Agentic AI sits in an elective masterclass"],
     ["MCP, MLOps and LLMOps are absent.", "MCP, MLOps and LLMOps are also absent."],
-    ["Classes are live online, despite the Delhi institute brand.", "Instead, classes are live online, despite the Delhi institute brand."],
     ["Reviewers praise the structured curriculum and mock interviews.", "Reviewers especially praise the structured curriculum and mock interviews."],
     ["Complaints repeat around placement outcomes", "Yet complaints repeat around placement outcomes"],
     ["The Delhi centre address is not published.", "But the Delhi centre address is not published."],
@@ -79,7 +80,6 @@ const READ = [
     ["A higher fee does not always mean more job-ready skills.", "But a higher fee does not always mean more job-ready skills."],
     ["A full topic counts as one point", "Also, a full topic counts as one point"],
     ["is left off the chart, as its fee is not published.", "is left off the chart because its fee is not published."],
-    ["IIIT-Delhi costs more than Learnbay and teaches classical CS", "IIIT-Delhi costs more than Learnbay, yet teaches classical CS"],
     ["Hence, compare the skills you get for every rupee", "So compare the skills you get for every rupee"],
     ["Fees in this market change often.", "Fees in this market also change often."],
     ["The listed price is the safest basis for comparison.", "So the listed price is the safest basis for comparison."],

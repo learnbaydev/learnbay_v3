@@ -62,7 +62,7 @@ const AI_CHN = C.aiCity;
 // Analytics India Magazine, 30 Sep 2026: "more than 400 GCCs", "over 2.1 lakh professionals" in Chennai
 const AIM_GCC_CHN = "https://analyticsindiamag.com/gcc/chennais-gcc-boom-is-getting-bigger-but-is-there-room-for-smaller-occupiers";
 // Naukri: 72 Chennai listings for the keyword (Accenture 9, Wipro 4, Infosys 2, HCLTech 2 in the filters)
-const NAUKRI_CHN = "https://www.naukri.com/forward-deployed-engineer-jobs-in-chennai";
+const NAUKRI_CHN = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Analytics India Magazine, 23 Oct 2026: LTM BlueVerse Industrial AI Lab in Chennai
 const AIM_LTM = "https://analyticsindiamag.com/ai-news/ltm-launches-blueverse-industrial-ai-lab-in-chennai";
 // BW People, 30 Nov 2026: FedEx Data & AI GCC office in Chennai
@@ -254,7 +254,7 @@ const placement = [
             " covers more roles.",
         ],
     },
-    { k: "p", r: ["Then measure yourself against ", link("the GenAI skills working practitioners rely on", "/blogs/top-generative-ai-skills-for-genai-practitioners"), "."] },
+    { k: "p", r: ["Then measure yourself against ", link("the GenAI skills working practitioners rely on", "/blogs/top-generative-ai-skills-to-get-hired"), "."] },
     ...salary("Which number you see depends on who collected it. Salary platforms built on self-reports show less; staffing firms quote higher for engineers with client deployments on their record:"),
 ];
 /* ---------- FAQ ---------- */

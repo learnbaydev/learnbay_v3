@@ -1,3 +1,4 @@
+import { organizationLd } from "@/v3/content/company/org";
 import { organizationJsonLd, SITE } from "@/v3/content/home";
 import { feePrice, labFor } from "./index";
 
@@ -13,6 +14,8 @@ export const MASTERS_HREFLANG = {
     "en-DE": "https://www.learnbay.co/datascience/germany/master-degree-in-data-science-in-germany",
 };
 const isMasters = (d) => Object.values(MASTERS_HREFLANG).includes(d.meta.canonical);
+/** MSc pages whose Product block is dropped: Course already states the price (SEO check, Dec 2026). Australia keeps it. */
+const NO_PRODUCT = [MASTERS_HREFLANG["en-US"], MASTERS_HREFLANG["en-DE"]];
 /**
  * Fuller Course schema for the MSc pages, using only facts the approved copy states word for word
  * ("The MSc is awarded by Woolf and carries 90 ECTS credits at EQF level 7"). Woolf's guide: Woolf awards the degree;
@@ -39,7 +42,7 @@ export function locationMetadata(d) {
     // our own 1200x630 share images carry their size; live CDN images keep just the URL
     const own = m.ogImage && /\/images\/.*og-/.test(m.ogImage);
     const type = m.ogImage && /\.webp$/.test(m.ogImage) ? { type: "image/webp" } : {};
-    const images = m.ogImage ? [{ url: m.ogImage, alt: ogTitle, ...type, ...(own ? { width: 1200, height: 630 } : {}) }] : undefined;
+    const images = m.ogImage ? [{ url: m.ogImage, alt: ogTitle, ...type, ...(own ? { width: 1200, height: 630 } : {}), ...(m.ogImageType ? { width: 1200, height: 630, type: m.ogImageType } : {}) }] : undefined;
     return {
         title: m.title,
         description: m.description,
@@ -73,7 +76,21 @@ export function locationJsonLd(d, next = { onsite: null, online: null }) {
     const price = feePrice(d.fee?.amount);
     const lab = labFor(d);
     const out = [];
+    const masters = isMasters(d);
+    // the MSc pages name Learnbay once, by @id, and describe the page itself (SEO check, Dec 2026)
+    if (masters)
+        out.push({
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": `${d.meta.canonical}#webpage`,
+            url: d.meta.canonical,
+            name: d.meta.title,
+            description: d.meta.description,
+            inLanguage: "en",
+            isPartOf: { "@type": "WebSite", "@id": `${SITE}/#website`, name: "Learnbay", url: `${SITE}/` },
+        });
     for (const type of d.ld.types) {
+        if (type === "Product" && NO_PRODUCT.includes(d.meta.canonical)) continue;
         if (type === "Course") {
             out.push({
                 "@context": "https://schema.org",
@@ -81,7 +98,7 @@ export function locationJsonLd(d, next = { onsite: null, online: null }) {
                 name: d.meta.title,
                 description: d.meta.description,
                 url: d.meta.canonical,
-                provider: { "@type": "Organization", name: "Learnbay", sameAs: `${SITE}/` },
+                provider: masters ? { "@id": organizationLd["@id"] } : { "@type": "Organization", name: "Learnbay", sameAs: `${SITE}/` },
                 ...mastersCourseFields(d),
                 ...(price ? { offers: { "@type": "Offer", price: price.price, priceCurrency: price.currency, category: "Educational" } } : {}),
                 hasCourseInstance: {
@@ -143,7 +160,7 @@ export function locationJsonLd(d, next = { onsite: null, online: null }) {
             });
         }
         else if (type === "Organization") {
-            out.push(organizationJsonLd);
+            out.push(masters ? { "@context": "https://schema.org", ...organizationLd } : organizationJsonLd);
         }
     }
     // a page on the live template with its own visible breadcrumb (the master's country pages): the same trail as schema

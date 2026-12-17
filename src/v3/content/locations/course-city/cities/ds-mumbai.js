@@ -58,7 +58,7 @@ import { COURSE_PAGES } from "../links";
 // (Data Intelligence Agentic Engineer), Crimson AI (Data Scientist), Viridien (Data Scientist, Airoli, Navi Mumbai),
 // Trium Info (Data Scientist), PCDS Infotech (AI / GenAI Engineer), coto (Growth & Data Analyst, Marol), PCPL (Junior
 // Data Analyst, Kandivali East); several titles are analyst or AI roles
-const INDEED_MUM = "https://in.indeed.com/Data-Scientist-jobs-in-Mumbai,-Maharashtra";
+const INDEED_MUM = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Savills, Office Market Watch Mumbai H1 2026: 6.0 mn sq ft Grade A gross absorption; BFSI 26%, tech 13%; Central
 // Mumbai, Eastern and Western Suburbs 55% of leasing
 const SAVILLS = "https://www.savills.co.uk/research_articles/256536/238390-1";

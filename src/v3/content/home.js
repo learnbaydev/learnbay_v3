@@ -463,9 +463,10 @@ export const stories = {
     glimpses: {
         heading: "Insider glimpses:",
         body: "Click to see real conversations with our learners",
+    // alt = the reviewer, not the image address the live page prints (SEO check, Dec 2026)
         avatars: ["komal", "girish", "gautam", "amrit", "satya", "sohel", "soniya"].map((n) => ({
             src: cdn(`/web/s3_main/MobileReview/${n}-img.webp`),
-            alt: "",
+            alt: `${n[0].toUpperCase()}${n.slice(1)}, Learnbay learner`,
         })),
         cta: "Free Career Counselling from Experts",
     },

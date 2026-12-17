@@ -66,9 +66,9 @@ import { COURSE_PAGES, FDE_PAGES } from "../links";
 // Indeed India, live counts on 9 Dec 2026 (they change daily): "400" data scientist vacancies in Gurugram (Cars24,
 // HCLTech, Bain, EXL Service, American Express, PayU, Maruti Suzuki, Evalueserve on page one), "400" in Noida (Moody's,
 // Optum, myKaarma, Amity University), "200" in Delhi (Gap Inc., Bain & Company, HCLTech, WinZO)
-const INDEED_GGN = "https://in.indeed.com/Data-Scientist-jobs-in-Gurgaon,-Haryana";
-const INDEED_NOIDA = "https://in.indeed.com/Data-Scientist-jobs-in-Noida,-Uttar-Pradesh";
-const INDEED_DEL = "https://in.indeed.com/Data-Scientist-jobs-in-Delhi,-Delhi";
+const INDEED_GGN = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
+const INDEED_NOIDA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
+const INDEED_DEL = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // JLL, Delhi NCR Grade A office, Q2 2026 (published 14 Aug 2026): Gurgaon 56% and Noida 30% of net absorption
 // (fact and URL from pilot/fde-local/delhi.ts, read there 7 Dec 2026)
 const JLL_Q2 = "https://research.jllapsites.com/appd-market-report/q4-2025-office-delhi/";

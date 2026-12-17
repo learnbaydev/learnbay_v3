@@ -61,11 +61,11 @@ const JB_OUTLOOK = "https://www.jobbank.gc.ca/outlookreport/occupation/24510";
 // Technologies (Mississauga, lead data scientist, $95,000/yr), The Semios Group (Vancouver, data engineer,
 // $95,000-115,000/yr), Project X (Toronto, data engineer, $120,000-145,000/yr), 49 Solutions (Ottawa, data engineer,
 // $150,000-250,000/yr), E6 Asset Management (Moncton, $90,000/yr)
-const JB_SEARCH = "https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=data+scientist&sort=M";
+const JB_SEARCH = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Shopify careers, Data discipline, 10 Dec 2026: Staff Product Data Scientists (Remote - Americas), Senior Data
 // Scientist - External Insights (Remote - Canada), data science managers; staff data engineers build pipelines over
 // petabytes; "Turn data into decisions"
-const SHOPIFY = "https://www.shopify.com/careers/disciplines/data";
+const SHOPIFY = "/images/job-posts/shopify-data-roles-remote.webp"; // our own screenshot, no job-board link (client, 17 Dec 2026)
 // WorkBC (Government of British Columbia), Data scientists (NOC 21211) career profile, read 10 Dec 2026: "Forecasted Job
 // Openings (2025-2035): 1,150" (B.C. Labour Market Outlook); Mainland/Southwest 1,050; "Data science is a new and
 // expanding field, and demand for workers is high." No last-updated date on the page.
@@ -632,8 +632,8 @@ const COPY = {
     sources: [
         `${JB_WAGES} | NOC 21211 wages, CA$/hour low/median/high: Canada 31.30/49.66/76.92; ON 32.69/51.37/81.03; BC 32.00/51.92/86.54; QC 32.69/46.15/60.44; AB 26.44/43.27/71.79; NS 30.00/47.90/73.85; SK 32.69/48.56/69.71; MB 26.44/44.95/60.10; NB 25.28/44.99/71.14; NL 36.00/45.87/66.67; updated 18 Nov 2026, reference 2024-2025 | 10 Dec 2026`,
         `${JB_OUTLOOK} | data scientists 2025-2027 outlook: Moderate NS, NB, SK, AB, BC; Limited QC, ON; ON ~23,450 employed; QC ~8,300; AB ~4,150, most openings in Calgary or Edmonton; BC duties changing with digital innovation | 10 Dec 2026`,
-        `${JB_SEARCH} | 29 results for "data scientist"; employers and pay as listed in the local table | 10 Dec 2026`,
-        `${SHOPIFY} | Staff Product Data Scientists (Remote - Americas), Senior Data Scientist - External Insights (Remote - Canada), data science managers, staff data engineers on petabyte pipelines | 10 Dec 2026`,
+        `www.jobbank.gc.ca/jobsearch/jobsearch?searchstring=data+scientist&sort=M | 29 results for "data scientist"; employers and pay as listed in the local table | 10 Dec 2026`,
+        `www.shopify.com/careers/disciplines/data | Staff Product Data Scientists (Remote - Americas), Senior Data Scientist - External Insights (Remote - Canada), data science managers, staff data engineers on petabyte pipelines | 10 Dec 2026`,
         `${WORKBC} | WorkBC data scientists (NOC 21211): forecasted job openings 2025-2035: 1,150 (B.C. Labour Market Outlook); Mainland/Southwest 1,050; "demand for workers is high" | 10 Dec 2026`,
         `${STATCAN} | Statistics Canada, The Daily, 17 Jun 2026: generative AI use among Canadian workers 17% (Sep 2024) to 30% (Jul 2025); 49% in natural and applied science occupations | 10 Dec 2026`,
         `${QUEBEC} | Gouvernement du Québec, Data Scientists (21211), updated 19 Jun 2026: hourly wage min $31.73, median $45.45, max $63.46, averaged 2023-2025 | 10 Dec 2026`,

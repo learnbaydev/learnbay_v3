@@ -1001,7 +1001,7 @@
   {
    "type": "h2",
    "id": "curriculum-depth-this-is-the-location-of-the-2026-topics",
-   "text": "Curriculum Depth. This is the location of the 2026 Topics",
+   "text": "Curriculum Depth. This is the location of the 2027 Topics",
    "live": "Curriculum Depth. This is the location of the 2026 Topics"
   },
   {
@@ -1095,7 +1095,7 @@
   {
    "type": "h2",
    "id": "what-should-be-included-in-a-gen-ai-portfolio-by-the-year-2026",
-   "text": "What should be included in a Gen AI portfolio by the year 2026?",
+   "text": "What should be included in a Gen AI portfolio by the year 2027?",
    "live": "What should be included in a Gen AI portfolio by the year 2026?"
   },
   {
@@ -1249,7 +1249,7 @@
   {
    "type": "h2",
    "id": "how-ai-hiring-in-india-works-in-2026",
-   "text": "How AI hiring in India works in 2026",
+   "text": "How AI hiring in India works in 2027",
    "live": "How AI hiring in India works in 2026"
   },
   {
@@ -1597,7 +1597,7 @@
   {
    "type": "h2",
    "id": "glossary-the-2026-terms-that-will-be-on-every-syllabus",
-   "text": "Glossary: The 2026 terms that will be on every syllabus",
+   "text": "Glossary: The 2027 terms that will be on every syllabus",
    "live": "Glossary: The 2026 terms that will be on every syllabus"
   },
   {
@@ -1697,7 +1697,7 @@
   {
    "type": "h2",
    "id": "how-much-is-an-ai-course-in-india-in-2026",
-   "text": "How much is an AI course in India in 2026?",
+   "text": "How much is an AI course in India in 2027?",
    "live": "How much is an AI course in India in 2026?"
   },
   {
@@ -1757,7 +1757,7 @@
   {
    "type": "h2",
    "id": "what-is-agentic-ai-and-why-is-it-on-almost-all-2026-syllabi",
-   "text": "What is agentic AI and why is it on almost all 2026 syllabi?",
+   "text": "What is agentic AI and why is it on almost all 2027 syllabi?",
    "live": "What is agentic AI and why is it on almost all 2026 syllabi?"
   },
   {
@@ -1893,7 +1893,7 @@
     "a": "The first step is identifying what outcome you expect from the course. Do you wish to switch jobs, get promoted, learn for the sake of learning, or obtain a degree? Do you have any coding skills? How many hours a week can you dedicate to the course? Do the roles you desire to apply for require depth in classical ML or GenAI? Lastly, what is your budget, including GST? After that, check the syllabus of 10 live job postings you see for the role you wish to apply for and see if the course teaches the required frameworks."
    },
    {
-    "q": "How much is an AI course in India in 2026?",
+    "q": "How much is an AI course in India in 2027?",
     "a": "The price range for AI courses in India is roughly between 6,999 INR and over 5,00,000 INR. Some self-paced beginner options cost around 6,999 INR (PW Skills). IIT Roorkee's certification costs less than 60,000 INR. Live professional courses cost between 99,000 INR to 1,59,000 INR (Simplilearn - 1,53,400 INR, Learnbay - 1,59,000 INR). Great Learning's UT Austin program costs 2,75,000 INR. upGrad offers an accredited master's degree program above 5,00,000 INR. Make sure the course price listed includes the 18% GST."
    },
    {
@@ -1917,7 +1917,7 @@
     "a": "Traditional AI/ML focuses on data and algorithms, as well as regression analysis and classification. GenAI and agentic AI focus on LLMs, prompts, RAG, and other pipelines, as well as the use of smart agents that deploy tools to perform several tasks. While agentic AI is the most rapidly growing area of hiring in 2026, this is still the best area to learn classical ML before continuing to build on LLM systems."
    },
    {
-    "q": "What is agentic AI and why is it on almost all 2026 syllabi?",
+    "q": "What is agentic AI and why is it on almost all 2027 syllabi?",
     "a": "Agentic AI is focused on the development of systems that perform tasks like prompting, calling APIs, and goal-directed action, rather than tasks that provide single-step responses. It is the most rapidly growing area of hiring in 2026, as the primary use cases of Gen AI in the enterprise are agent-based workflows. Frameworks like LangGraph, CrewAI, AutoGen, and MCP should be on your syllabus."
    },
    {

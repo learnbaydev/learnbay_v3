@@ -15,7 +15,7 @@ const SLUG = "ai-projects";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
 const PROGRAM = "/genai-and-agentic-ai-master-program";
 const AI_HUB = "/datascience/india/artificial-intelligence-ai-course-training-india";
-const COVER = `${ASSET}/images/blog/best-genai-agentic-courses-thumb-1200.webp`;
+const COVER = `${ASSET}/images/blog/best-genai-agentic-courses-2027-thumb-1200.webp`;
 const COVER_ALT = "A professional working with floating generative and agentic AI panels, illustrating the AI projects in this guide";
 // GitHub Octoverse 2025 (published 28 Oct 2025, updated 28 Feb 2026), read 9 Dec 2026
 const OCTOVERSE = "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/";
@@ -592,8 +592,8 @@ export const article = {
     ],
     author: AUTHOR,
     reviewer: REVIEWER,
-    published: "2026-12-16T00:00:00+05:30",
-    modified: "2026-12-16T00:00:00+05:30",
+    published: "2026-12-17T00:00:00+05:30",
+    modified: "2026-12-17T00:00:00+05:30",
     readTime: readTime(body),
     cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 400 },
     program: {

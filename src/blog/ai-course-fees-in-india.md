@@ -8,8 +8,8 @@ Stitle: 'AI Course Fees in India 2027: GenAI, Agentic AI & ML'
 description: 'AI course fees in India for GenAI, agentic AI and AI/ML, from 25 official pages: IIT, IISc, platforms and bootcamps, plus cost per hour, EMI, GST and ROI.'
 keywords: 'ai course fees, ai course fees in india, generative ai course fees, agentic ai course fees, ai ml course fees, artificial intelligence course cost'
 category: 'Artificial intelligence, Course fees'
-date: 16/12/2026
-publishedDate: '2026-12-16T00:00:00+05:30'
+date: 17/12/2026
+publishedDate: '2026-12-17T00:00:00+05:30'
 author: Sonalisha Mohanty
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
 readTime: 8 min

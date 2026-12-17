@@ -50,7 +50,7 @@ const GLASSDOOR = "https://www.glassdoor.co.in/Salaries/forward-deployed-enginee
 const AMBITIONBOX = "https://www.ambitionbox.com/profile/forward-deployed-software-engineer-salary";
 const LEVELS = "https://www.levels.fyi/t/software-engineer/title/forward-deployed-engineer/locations/india";
 // Naukri, "896 Forward Deployed Engineer Job Vacancies", read 4 Dec 2026 (keyword matches)
-const NAUKRI = "https://www.naukri.com/forward-deployed-engineer-jobs";
+const NAUKRI = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Salesforce News, 18 Mar 2026: FDE team tripled in six months
 const SALESFORCE_FDE = "https://www.salesforce.com/news/stories/forward-deployed-engineers-making-ai-jobs-more-human/";
 // OpenAI, 11 May 2026: the deployment company, about 150 FDEs and deployment specialists via an acquisition

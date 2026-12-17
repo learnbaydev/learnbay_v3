@@ -350,8 +350,8 @@ export const article = {
     ],
     author: AUTHOR,
     reviewer: REVIEWER,
-    published: "2026-12-16T00:00:00+05:30",
-    modified: "2026-12-16T00:00:00+05:30",
+    published: "2026-12-17T00:00:00+05:30",
+    modified: "2026-12-17T00:00:00+05:30",
     readTime: readTime(blocks),
     cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 470 },
     program: {

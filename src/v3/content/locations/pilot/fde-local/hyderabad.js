@@ -32,13 +32,13 @@ const YS_SPLASHBI = "https://yourstory.com/2026/11/splashbi-opens-gcc-in-hyderab
 
 // Hyderabad FDE listings read on 7 Dec 2026 (summarised as a group; no listing text copied)
 const L_ACCENTURE = "/images/job-posts/dreamworkhq-job.webp";
-const L_GENZEON = "https://freehire.me/jobs/ai-forward-deployed-engineer-ai-ml-agent-engineering-hyderabad-genzeon-india-private-zozm2g3t";
-const L_ARTECH = "https://freehire.me/jobs/forward-deployed-engineer-python-ai-artech-sq6c2ebv";
-const L_AUTOMUS = "https://freehire.me/jobs/forward-deployed-engineer-ai-ml-automus-consulting-quohyje3";
+const L_GENZEON = "/images/job-posts/genzeon-ai-forward-deployed-engineer-hyderabad.webp";
+const L_ARTECH = "/images/job-posts/artech-forward-deployed-engineer-hyderabad.webp";
+const L_AUTOMUS = "/images/job-posts/automus-forward-deployed-engineer-hyderabad.webp";
 const L_DARWINBOX = "/images/job-posts/jobfound-job-darwinbox-is-hiring-for-forward-deployed-engineer-hyderabad-telang.webp";
-const L_EY = "https://vibehackers.io/jobs/forward-deployed-software-engineer-ey";
+const L_EY = "/images/job-posts/ey-forward-deployed-software-engineer.webp";
 const L_WORKATO = "/images/job-posts/builtin-job-forward-deployed-engineer.webp";
-const L_NUSTUDIO = "https://nustudio.ai/careers/";
+const L_NUSTUDIO = "/images/job-posts/nustudio-forward-deployed-engineer.webp";
 
 const AI_HYD = "/datascience/hyderabad/artificial-intelligence-ai-course-training-hyderabad";
 

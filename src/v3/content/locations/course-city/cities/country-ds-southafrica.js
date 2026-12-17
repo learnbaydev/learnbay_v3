@@ -50,9 +50,9 @@ const LV_DS = "https://www.levels.fyi/t/data-scientist/locations/south-africa";
 // R975,658; Cape Town median R934,356; Johannesburg median R584,542
 const LV_SWE = "https://www.levels.fyi/t/software-engineer/locations/south-africa";
 // Capitec Bank careers: "Data Scientist", Stellenbosch, dated 15 May 2026 (position filled)
-const CAPITEC = "/images/job-posts/careers-job-stellenbosch-data-scientist.webp";
+const CAPITEC = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Nedbank careers: "Data Scientist", Johannesburg (advert closed)
-const NEDBANK = "/images/job-posts/jobs-job-johannesburg-data-scientist.webp";
+const NEDBANK = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // SAnews, 5 Jun 2026: Cabinet approved the withdrawal of the Draft National AI Policy (published for comment in March
 // 2026) after fictitious sources were found in its reference list; to be reworked
 const AI_POLICY = "https://www.sanews.gov.za/south-africa/cabinet-approves-withdrawal-ai-policy";
@@ -584,8 +584,8 @@ const COPY = {
         `${PNET} | Pnet Job Market Trends, Aug 2025: AI skills demand +77% y-o-y, +352% since 2019, AI-skilled roles +488% in six years; Gauteng 58%, Western Cape 24%, international 3%, remote 2% of AI vacancies; most requested skills (12 Sep 2025) | 10 Dec 2026`,
         `${LV_DS} | data scientist, South Africa: median total pay R609k/yr, 37 salaries, 25th R523,757, 75th R996,952, 90th R1,263,142 (updated 9 Dec 2026) | 10 Dec 2026`,
         `${LV_SWE} | software engineer, South Africa: median R693k, 84 salaries, 25th R492,299, 75th R975,658; Cape Town R934,356; Johannesburg R584,542 (updated 10 Dec 2026) | 10 Dec 2026`,
-        `${CAPITEC} | Capitec Bank "Data Scientist", Stellenbosch, dated 15 May 2026, filled | 10 Dec 2026`,
-        `${NEDBANK} | Nedbank "Data Scientist", Johannesburg, advert closed | 10 Dec 2026`,
+        `/images/job-posts/careers-job-stellenbosch-data-scientist.webp | Capitec Bank "Data Scientist", Stellenbosch, dated 15 May 2026, filled | 10 Dec 2026`,
+        `/images/job-posts/jobs-job-johannesburg-data-scientist.webp | Nedbank "Data Scientist", Johannesburg, advert closed | 10 Dec 2026`,
         `${AI_POLICY} | Cabinet approved withdrawal of the Draft National AI Policy (5 Jun 2026) after fictitious references; rework planned | 10 Dec 2026`,
         `${TALENT} | AI talent shortage column (13 Jul 2026): governance and legacy systems slow AI in financial services; Discovery Bank and GoTyme built AI with partners | 10 Dec 2026`,
         `${POPIA} | Information Regulator: monitors and enforces compliance with POPIA by public and private bodies | 10 Dec 2026`,

@@ -2,6 +2,8 @@
 title: 'Top Generative AI Skills Every GenAI Practitioner Should Master'
 Stitle: 'Essential Generative AI Skills: A Complete Technical Guide'
 description: 'A guide to Master generative AI skills using prompt engineering, LLMs, fine-tuning, RAG, and hands-on AI insights for tech professionals.'
+# this URL redirects (next.config.js), so the blog index and author page must not list it
+canonicalUrl: 'https://www.learnbay.co/blogs/top-generative-ai-skills-to-get-hired'
 keywords: 'Generative AI skills, Technical guide to generative AI, Essential AI skills, Generative AI for developers, Prompt engineering, Large language models (LLMs), Retrieval-augmented generation (RAG), Fine-tuning AI models, AI model training, Generative AI tools, Generative AI technical skills for beginners, Best generative AI skills to learn '
 date: '28/05/2026'
 author: 'Abhishek Gupta'

@@ -8,13 +8,13 @@ Stitle: 'AI Engineer Salary in India 2027: Freshers to Senior'
 description: 'AI engineer salary in India is typically ₹14.7-16.2 LPA on AmbitionBox. See AI ML engineer pay by experience, city and employer, plus premium skills.'
 keywords: 'ai engineer salary in india, ai ml engineer salary, ai engineer salary, ai engineer salary for freshers, ai engineer salary per month, ai ml engineer salary in india, generative ai engineer salary india, ai engineer salary bangalore'
 category: 'Careers & hiring'
-date: 16/12/2026
-publishedDate: '2026-12-16T00:00:00+05:30'
+date: 17/12/2026
+publishedDate: '2026-12-17T00:00:00+05:30'
 author: Sonalisha Mohanty
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
 readTime: 8 min
 canonicalUrl: https://www.learnbay.co/blogs/ai-engineer-salary-in-india
-image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/ai-hiring-trends-thumb-1200.webp
-imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/ai-hiring-trends-thumb-1200.webp
-alt: 'AI Hiring Trends banner with a professional on rising steps, the cover of the AI engineer salary in India guide'
+image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/ai-jobs-in-india-thumb-1200.webp
+imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/ai-jobs-in-india-thumb-1200.webp
+alt: 'AI jobs in India banner with a professional on rising steps, the cover of the AI engineer salary in India guide'
 ---

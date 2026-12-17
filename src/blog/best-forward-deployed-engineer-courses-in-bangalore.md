@@ -4,8 +4,8 @@
 # author pages and related-post cards; title, meta and JSON-LD come from the article data, so edit
 # the copy there.
 layout: v3
-title: '8 Best Forward Deployed Engineer (FDE) Courses in Bangalore 2027'
-Stitle: '8 Best Forward Deployed Engineer (FDE) Courses in Bangalore 2027'
+title: '8 Best FDE Courses in Bangalore (2027): Fees and Projects'
+Stitle: '8 Best FDE Courses in Bangalore (2027): Fees and Projects'
 description:
   We compared the 8 best forward deployed engineer (FDE) courses in Bangalore on syllabus, client
   projects, fees, placement and classroom access.

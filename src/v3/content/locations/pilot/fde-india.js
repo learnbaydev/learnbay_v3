@@ -82,7 +82,7 @@ const C = INDIA;
 
 // Sources (read at source on 4 Dec 2026 for the India blog, the city pages and the salary guide)
 // Naukri "Forward Deployed Engineer" search: 896 India-wide (keyword matches), city counts in the city table
-const NAUKRI = "https://www.naukri.com/forward-deployed-engineer-jobs";
+const NAUKRI = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // CXOToday, 4 Nov 2026, FDE Academy talent study: Hyderabad 14%, Delhi NCR 13%, Pune 12% of India's FDE talent
 const CXO_TALENT = "https://cxotoday.com/media-coverage/bengaluru-leads-while-hyderabad-emerges-as-a-growing-fde-hub-study-by-fde-academy/";
 // Analytics India Magazine, Nov 2026, same study: Bengaluru 34%

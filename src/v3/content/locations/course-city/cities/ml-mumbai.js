@@ -64,7 +64,7 @@ const KPMG = "https://kpmg.com/in/en/insights/2026/06/pune-a-strong-growth-front
 // Business Today, 1 Jul 2026 (foundit): Mumbai ~11% of GCC hiring in 2026
 const FOUNDIT = "https://www.businesstoday.in/jobs/story/at-5-1-lakh-jobs-indias-global-capability-centre-hiring-boom-scales-new-peak-540328-2026-07-01";
 // Indeed India, live count read 9 Dec 2026: about 900 machine learning vacancies in Mumbai
-const INDEED = "https://in.indeed.com/Machine-Learning-jobs-in-Mumbai,-Maharashtra";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, 21 Apr 2026: city table, Mumbai mid-level AI engineers ₹14-35 LPA
 const TAGGD = "https://taggd.in/blogs/ai-engineer-salary/";
 // Audit fix (10 Dec 2026): sources for the "projects in demand" table and the employer section, each read 10 Dec 2026
@@ -955,7 +955,7 @@ const COPY = {
         `${JLL} | Mumbai: BFSI primary GCC sector; banks, FIs, MNCs (JLL, 17 Feb 2026) | read 9 Dec 2026`,
         `${KPMG} | Maharashtra GCC Policy 2025: 400 new GCCs, 4 lakh jobs (KPMG in India, 3 Jun 2026) | read 9 Dec 2026`,
         `${FOUNDIT} | foundit: Mumbai ~11% of GCC hiring in 2026 (Business Today, 1 Jul 2026) | read 9 Dec 2026`,
-        `${INDEED} | about 900 ML vacancies in Mumbai (live count) | read 9 Dec 2026`,
+        `in.indeed.com/Machine-Learning-jobs-in-Mumbai,-Maharashtra | about 900 ML vacancies in Mumbai (live count) | read 9 Dec 2026`,
         `${TAGGD} | Mumbai mid-level AI engineers ₹14-35 LPA (city table); national bands (Taggd, 21 Apr 2026) | read 9 Dec 2026`,
         "https://www.office-hub.com/in/properties/3-dinshaw-vacha-rd-near-kc-college-churchgate-mumbai-maharashtra-a0vQg00000GPBezIAH | Apeejay House near K.C. College; Churchgate station a short walk (listing) | read 9 Dec 2026",
     ],

@@ -1,6 +1,22 @@
-import { Html, Head, Main, NextScript } from 'next/document';
+import NextDocument, { Html, Head, Main, NextScript } from 'next/document';
 
-export default function Document() {
+const ORG_ID = 'https://www.learnbay.co/#organization';
+
+// Frozen until the end of December 2026 (client): its markup must not change at all.
+const FROZEN_PAGES = ['/datascience/bangalore/data-science-course-training-in-bangalore'];
+
+/** True when the page prints its own full Learnbay Organization node (v3 city pages, blogs, MSc pages). */
+const hasOwnOrganization = (html) =>
+  (html.match(/<script[^>]*application\/ld\+json[^>]*>[\s\S]*?<\/script>/g) || []).some((block) =>
+    new RegExp(`"@id":"${ORG_ID}","name":"Learnbay"`).test(block)
+  );
+
+/*
+ * The site-wide Organization block. It used to have no @id, so on pages with their own Organization node search
+ * engines saw a second, unnamed Learnbay (SEO check, 17 Dec 2026). Now it is left out on those pages, and
+ * carries the same @id everywhere else.
+ */
+export default function Document({ ownOrganization, frozen }) {
   return (
     <Html lang="en">
       <Head>
@@ -28,6 +44,7 @@ export default function Document() {
           as="image"
         /> */}
 
+        {!ownOrganization && (
         <script
           defer
           async
@@ -35,7 +52,8 @@ export default function Document() {
           dangerouslySetInnerHTML={{
             __html: ` {
               "@context": "https://schema.org",
-              "@type": "Organization",
+              "@type": "Organization",${frozen ? '' : `
+              "@id": "${ORG_ID}",`}
               "url": "https://www.learnbay.co/",
               "sameAs": [
                 "https://www.facebook.com/learnbay/",
@@ -67,6 +85,7 @@ export default function Document() {
             } `,
           }}
         />
+        )}
       </Head>
       <body>
         <Main />
@@ -75,3 +94,9 @@ export default function Document() {
     </Html>
   );
 }
+
+Document.getInitialProps = async (ctx) => {
+  const initialProps = await NextDocument.getInitialProps(ctx);
+  const frozen = FROZEN_PAGES.includes(ctx.pathname);
+  return { ...initialProps, frozen, ownOrganization: !frozen && hasOwnOrganization(initialProps.html || '') };
+};

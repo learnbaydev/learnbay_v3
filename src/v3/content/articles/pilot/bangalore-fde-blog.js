@@ -1140,7 +1140,7 @@ export const fdeBangaloreBlog = {
     slug: FDE_BLOG_SLUG,
     layout: "v2",
     // 58 characters
-    title: `${N} Best Forward Deployed Engineer (FDE) Courses in Bangalore 2027`,
+    title: `${N} Best FDE Courses in Bangalore (2027): Fees and Projects`,
     // leads with the blog's own keyword (client, 3 Dec 2026); "(FDE)" and "client projects" added (SEO audit, client
     // approved, 3 Dec 2026)
     description: `We compared the ${N} best forward deployed engineer (FDE) courses in Bangalore on syllabus, client projects, fees, placement and classroom access.`,

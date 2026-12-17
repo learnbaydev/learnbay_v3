@@ -30,8 +30,8 @@ const AB_AIML = "https://www.ambitionbox.com/profile/ai-ml-engineer-salary";
 const AB_GENAI = "https://www.ambitionbox.com/profile/gen-ai-engineer-salary";
 const AB_MLOPS = "https://www.ambitionbox.com/profile/mlops-engineer-salary";
 const INDEED = "https://in.indeed.com/career/ai-engineer/salaries";
-const NAUKRI = "https://www.naukri.com/ai-engineer-jobs";
-const NAUKRI_FRESH = "https://www.naukri.com/ai-engineer-jobs?experience=0";
+const NAUKRI = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
+const NAUKRI_FRESH = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 const JOBSPEAK_OCT = "https://www.naukri.com/blog/naukri-jobspeak-white-collar-hiring-grows-14-in-october-manufacturing-roles-lead/";
 const JOBSPEAK_SEP = "https://www.naukri.com/blog/naukri-jobspeak-october-2026-white-collar-hiring-ai-ml-growth/";
 const FOUNDIT = "https://www.storyboard18.com/how-it-works/ai-roles-cross-2-9-lakh-in-2025-hiring-seen-up-32-in-2026-87532.htm";
@@ -367,7 +367,7 @@ export const article = {
     title: "AI Engineer Salary in India 2027: Freshers to Senior",
     description: "AI engineer salary in India is typically ₹14.7-16.2 LPA on AmbitionBox. See AI ML engineer pay by experience, city and employer, plus premium skills.",
     canonical: URL,
-    ogImage: `${ASSET}/images/blog/ai-hiring-trends-thumb-1200.webp`,
+    ogImage: `${ASSET}/images/blog/ai-jobs-in-india-thumb-1200.webp`,
     keywords: "ai engineer salary in india, ai ml engineer salary, ai engineer salary, ai engineer salary for freshers, ai engineer salary per month, ai ml engineer salary in india, generative ai engineer salary india, ai engineer salary bangalore",
     h1: "AI Engineer Salary in India 2027: By Experience, City, Employer and Skill",
     h1Highlight: "AI Engineer Salary in India",
@@ -382,12 +382,12 @@ export const article = {
     ],
     author: AUTHOR,
     reviewer: REVIEWER,
-    published: "2026-12-16T00:00:00+05:30",
-    modified: "2026-12-16T00:00:00+05:30",
+    published: "2026-12-17T00:00:00+05:30",
+    modified: "2026-12-17T00:00:00+05:30",
     readTime: readTime(body),
     cover: {
-        src: `${ASSET}/images/blog/ai-hiring-trends-thumb-1200.webp`,
-        alt: "AI Hiring Trends banner with a professional on rising steps, the cover of the AI engineer salary in India guide",
+        src: `${ASSET}/images/blog/ai-jobs-in-india-thumb-1200.webp`,
+        alt: "AI jobs in India banner with a professional on rising steps, the cover of the AI engineer salary in India guide",
         width: 1200,
         height: 400,
     },

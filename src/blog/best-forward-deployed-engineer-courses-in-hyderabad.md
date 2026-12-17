@@ -3,8 +3,8 @@
 # data in src/v3/content/articles/pilot/fde-hyderabad-blog.js. This frontmatter only feeds the blog index, author
 # pages and related-post cards; title, meta and JSON-LD come from the article data, so edit the copy there.
 layout: v3
-title: '12 Best Forward Deployed Engineer (FDE) Courses in Hyderabad 2027'
-Stitle: '12 Best Forward Deployed Engineer (FDE) Courses in Hyderabad 2027'
+title: '12 Best FDE Courses in Hyderabad 2027: Fees and Placement'
+Stitle: '12 Best FDE Courses in Hyderabad 2027: Fees and Placement'
 description:
   Ranking the 12 best forward deployed engineer (FDE) courses in Hyderabad by syllabus, client projects, fees,
   placement and local campus access.

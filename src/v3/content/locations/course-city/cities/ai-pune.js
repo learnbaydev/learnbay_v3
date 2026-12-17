@@ -84,7 +84,7 @@ const TAGGD = "https://taggd.in/blogs/ai-engineer-salary/";
 // Indeed India: title "700 Artificial Intelligence Job Vacancies in Pune"; first page: Atlas Copco (Agentic AI Engineer),
 // BMC Software (AI Engineer), SIMULIA (AI/ML Forward Deployed Engineer), Techknomatic (GenAI developer, Python and
 // LangGraph), Accenture (AI/ML Computational Science Associate), Aera Technology (Associate Data Scientist), internships
-const INDEED_PUNE = "https://in.indeed.com/Artificial-Intelligence-jobs-in-Pune,-Maharashtra";
+const INDEED_PUNE = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Autocar Professional, Oct 2026: Hyundai Talegaon plant inaugurated 14 Oct 2026, up to ₹11,000 crore in phases,
 // 1,70,000 vehicles a year installed, AI-based quality inspection and predictive maintenance
 const AP_HYUNDAI = "https://www.autocarpro.in/news/hyundai-motor-india-opens-pune-plant-marking-expansion-beyond-chennai-base-135235";
@@ -1034,7 +1034,7 @@ const COPY = {
         `${HYRING} | Hyring India Salary Model 2026, AI engineer, Pune: median ₹17.9 LPA, fresher ₹7.5-12.2 LPA, senior ₹30.4-46.5 LPA (updated 27 Nov 2026) | read 9 Dec 2026`,
         `${TAGGD} | Taggd role-wise pay bands, shown in the shared course table | via the Bangalore AI page, 2 Dec 2026`,
         "seo-plan/data/serp-google.json | People Also Ask for \"ai course in pune\": fees, which AI course, is AI a high paid job | 4 Dec 2026",
-        `${INDEED_PUNE} | Indeed India: about 700 AI vacancies in Pune (live count); Atlas Copco, BMC Software, SIMULIA, Techknomatic, Accenture, Aera Technology on page one | read 9 Dec 2026`,
+        `in.indeed.com/Artificial-Intelligence-jobs-in-Pune,-Maharashtra | Indeed India: about 700 AI vacancies in Pune (live count); Atlas Copco, BMC Software, SIMULIA, Techknomatic, Accenture, Aera Technology on page one | read 9 Dec 2026`,
         `${AP_HYUNDAI} | Hyundai Talegaon plant opened 14 Oct 2026; AI-based quality inspection and predictive maintenance | read 9 Dec 2026`,
         `${AP_JSW} | JSW Motors and Tata Elxsi Pune technology centre: ML analytics for diagnostics and predictive maintenance (24 Apr 2026) | read 9 Dec 2026`,
         `${TRAK_L3} | Metro Line 3, Maan-Hinjewadi to Shivajinagar, 23 km, opened 4 Nov 2026 with 17 of 23 stations; District Court interchange (1 Nov 2026) | read 9 Dec 2026`,

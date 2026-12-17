@@ -65,9 +65,9 @@ const AIM_NOIDA = "https://analyticsindiamag.com/ai-features/will-uttar-pradeshs
 const FOUNDIT = "https://www.businesstoday.in/amp/jobs/story/at-5-1-lakh-jobs-indias-global-capability-centre-hiring-boom-scales-new-peak-540328-2026-07-01";
 // Indeed India, live counts on 9 Dec 2026: "400" AI vacancies in Gurugram (Genpact, KPMG, Citi among employers), "400" in
 // Noida (Siemens, EXL among employers), "100" in Delhi (Wipro, KPMG, Data Security Council of India among employers)
-const INDEED_GGN = "https://in.indeed.com/Artificial-Intelligence-jobs-in-Gurgaon,-Haryana";
-const INDEED_NOIDA = "https://in.indeed.com/Artificial-Intelligence-jobs-in-Noida,-Uttar-Pradesh";
-const INDEED_DEL = "https://in.indeed.com/Artificial-Intelligence-jobs-in-Delhi,-Delhi";
+const INDEED_GGN = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
+const INDEED_NOIDA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
+const INDEED_DEL = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Hyring India Salary Model 2026, AI engineer, Delhi (updated 27 Nov 2026, read 9 Dec 2026): median ₹17.9 LPA; 10th-25th
 // ₹7.5-12.2 LPA; 25th-75th ₹12.2-30.4 LPA; 75th-90th ₹30.4-46.5 LPA; a model estimate (job family, seniority, city multiplier)
 const HYRING_DEL = "https://hyring.com/jobseeker-toolkit/salary/ai-engineer-salary-in-delhi";
@@ -112,7 +112,7 @@ const KPMG_JOB = "/images/job-posts/apna-job-gurgaon-assistant-manager-gen-ai.we
 // Digital India Corporation careers, Software/IT page 1: MyGov "AI Expert" (Delhi office, 26 Nov 2026); NeGD AI/ML Lead (4),
 // MLOps Engineer, MLOps Lead, AI Safety Researcher, Principal Architect - AI (27 Oct 2026); AI/ML Engineer (6) and Data
 // Scientist (4) (23 Oct 2026)
-const DIC_JOBS = "https://dic.gov.in/job-category/software-it/page/1/";
+const DIC_JOBS = "/images/job-posts/dic-mygov-ai-expert-delhi.webp"; // our own screenshot, no job-board link (client, 17 Dec 2026)
 const DELHI_BLOG = "/blogs/best-ai-courses-in-delhi";
 export const AI_DELHI_CITY = {
     course: "ai",
@@ -1020,7 +1020,7 @@ const COPY = {
         `${HANS_IXIGO} | ixigo AI-native app, Gurugram dateline 13 May 2026: TARA handles cancellations and refunds; background agents monitor flights, alert delays, help with refunds; English, Hindi, Hinglish | 10 Dec 2026`,
         `${SB18_IXIGO} | ixigo: AI handled about 150,000 calls on 1-9 Dec 2025 during the IndiGo disruption; close to 90% of December voice calls; 3.81 million queries in Q3 FY26 (company figures; Storyboard18, 23 Jan 2026) | 10 Dec 2026`,
         `${KPMG_JOB} | KPMG India Services LLP, Gurugram, Assistant Manager - Gen AI: LLMs, RAG pipelines, embeddings, vector DBs, NLP tasks, AI microservices, MLOps, Azure ML / SageMaker / Vertex AI; min 5 years (no posting date shown) | 10 Dec 2026`,
-        `${DIC_JOBS} | Digital India Corporation careers: MyGov AI Expert, Delhi office (26 Nov 2026); NeGD AI/ML Lead x4, MLOps Engineer, MLOps Lead, AI Safety Researcher, Principal Architect - AI (27 Oct 2026); AI/ML Engineer x6, Data Scientist x4 (23 Oct 2026) | 10 Dec 2026`,
+        `dic.gov.in/job-category/software-it/page/1/ | Digital India Corporation careers: MyGov AI Expert, Delhi office (26 Nov 2026); NeGD AI/ML Lead x4, MLOps Engineer, MLOps Lead, AI Safety Researcher, Principal Architect - AI (27 Oct 2026); AI/ML Engineer x6, Data Scientist x4 (23 Oct 2026) | 10 Dec 2026`,
         `${AIM_NOIDA} | re-read: Noida about 200-250 GCCs; Adobe, Oracle, Samsung, HCL, Tech Mahindra, Wipro, Coforge, Genpact (8 Jul 2026) | 10 Dec 2026`,
     ],
 };

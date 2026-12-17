@@ -49,12 +49,12 @@ const NT = "https://www.nagpurtoday.in/mihan-it-sez-expansion-to-create-150-jobs
 const PM = "https://www.peoplematters.in/news/economy-policy/maharashtra-approves-gcc-policy-to-set-up-400-centres-create-4-lakh-jobs-46662";
 // Indeed India, live page on 9 Dec 2026: header "25 Data Scientist Job Vacancies in Nagpur"; Accenture, HCLTech,
 // i4Systems Services, Tantransh Solutions among employers
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Nagpur,-Maharashtra";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India, live page on 9 Dec 2026: header "25 Data Analyst Job Vacancies in Nagpur"; HCLTech, Vithoba Healthcare
 // and Research (MIS: Python for cleaning and automation, pivot tables), Karan Communications (demand forecasting,
 // predictive modelling), Prestige Track (data analyst / AI engineer: preparing datasets, analysing model outputs),
 // Walbrosoft (business analyst)
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Nagpur,-Maharashtra";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, "Data Science Jobs in India 2026" (Nov 2025): the national salary bands in DS_COURSE.salary
 const TAGGD = "https://taggd.in/blogs/data-science-jobs/";
 // Second round, each read on 9 Dec 2026

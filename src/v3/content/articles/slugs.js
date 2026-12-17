@@ -68,6 +68,8 @@ export const COURSE_BLOG_SLUGS = [
     "ai-projects",
     "ai-vs-machine-learning",
     "how-to-become-an-ai-engineer",
+    // 17 Dec 2026: set new-genai-guides
+    "agentic-ai-vs-generative-ai",
 ];
 
 export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS];

@@ -270,7 +270,6 @@ Research each program individually to understand its curriculum, mentorship opti
 ### Skills & Roadmaps
 [Generative AI Learning Path](https://www.learnbay.co/blogs/step-by-step-generative-ai-learning-path): A step-by-step GenAI learning path with skills, tools, and projects for freshers and professionals
 [Top Generative AI Skills to Get Hired](https://www.learnbay.co/blogs/top-generative-ai-skills-to-get-hired): Job-ready GenAI skills including LLMs, prompt engineering, RAG, and AI agents
-[Top Generative AI Skills for GenAI Practitioners](https://www.learnbay.co/blogs/top-generative-ai-skills-for-genai-practitioners): A technical guide to prompt engineering, LLMs, fine-tuning, and RAG for tech professionals
 [Data Science Roadmap: Beginner to Specialist](https://www.learnbay.co/blogs/data-science-roadmap-beginner-to-specialist): A step-by-step roadmap covering Python, SQL, ML, GenAI, MLOps, and cloud with real projects
 [8 Most Demanded Data Science Tools](https://www.learnbay.co/blogs/8-most-demanded-data-science-tools): The top 8 data science tools, including Spark, TensorFlow, and Tableau, and how they help careers
 [Latest Data Science Trends](https://www.learnbay.co/blogs/latest-data-science-trends): Data science trends including GenAI, explainable AI, and quantum computing

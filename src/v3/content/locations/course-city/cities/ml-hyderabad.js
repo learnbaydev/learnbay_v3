@@ -60,7 +60,7 @@ const FOUNDIT = "https://www.businesstoday.in/jobs/story/at-5-1-lakh-jobs-indias
 // Zinnov, 16 Jun 2026: 333 BFSI GCC units in India; Hyderabad 51
 const ZINNOV_BFSI = "https://zinnov.com/centers-of-excellence/5-steps-for-bfsi-gccs-to-lead-the-ai-shift-in-india-blog/";
 // Indeed India, live count read 9 Dec 2026: about 1,000 ML vacancies in Hyderabad; Lloyds Technology Centre, Zensar listed
-const INDEED = "https://in.indeed.com/Machine-Learning-jobs-in-Hyderabad,-Telangana";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, 21 Apr 2026: city table, Hyderabad mid-level AI engineers ₹12-28 LPA
 const TAGGD = "https://taggd.in/blogs/ai-engineer-salary/";
 // Audit fix (10 Dec 2026): sources for the "projects in demand" table and the employer section, each read 10 Dec 2026
@@ -977,7 +977,7 @@ const COPY = {
         `${FICCI} | FICCI-Anarock: ~515 GCCs, 3 lakh+ staff, ~20% of India, 50-70 more within a year (People Matters, 14 Sep 2026) | read 9 Dec 2026`,
         `${FOUNDIT} | foundit: Hyderabad ~15% of GCC hiring in 2026 (Business Today, 1 Jul 2026) | read 9 Dec 2026`,
         `${ZINNOV_BFSI} | 333 BFSI GCC units in India; Hyderabad 51, third (Zinnov, 16 Jun 2026) | read 9 Dec 2026`,
-        `${INDEED} | about 1,000 ML vacancies in Hyderabad; Lloyds Technology Centre, Zensar in listings (live count) | read 9 Dec 2026`,
+        `in.indeed.com/Machine-Learning-jobs-in-Hyderabad,-Telangana | about 1,000 ML vacancies in Hyderabad; Lloyds Technology Centre, Zensar in listings (live count) | read 9 Dec 2026`,
         `${TAGGD} | Hyderabad mid-level AI engineers ₹12-28 LPA (city table); national bands (Taggd, 21 Apr 2026) | read 9 Dec 2026`,
         `${ZINNOV_RETAIL} | Costco announced its first GCC in Hyderabad (Zinnov, 30 Jul 2026) | read 10 Dec 2026`,
         `${JPM} | JPMorgan ~1,000 India GCC tech hires (cloud, cybersecurity, AI data pipelines); Hyderabad a key hub (Outlook Business, 23 Jul 2026) | read 10 Dec 2026`,

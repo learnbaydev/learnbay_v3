@@ -58,7 +58,7 @@ import { COURSE_PAGES } from "../links";
 // Sources, each read on 9 Dec 2026
 // Indeed India: "200 Data Scientist Job Vacancies in Kolkata, West Bengal"; employers on the page include UST, Accenture,
 // PwC, Genpact, Nihilent and Ericsson (live count, changes daily)
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Kolkata,-West-Bengal";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // EY India, 16 Jan 2026, "How Eastern India can lead the next GCC wave": over 20 GCCs in Eastern India, over half
 // headquartered in the US and Europe; Kolkata centres range from lean teams to several hundred professionals
 const EY = "https://www.ey.com/en_in/insights/consulting/global-capability-centers/how-eastern-india-can-lead-the-next-gcc-wave";
@@ -75,7 +75,7 @@ const GREEN = "https://en.wikipedia.org/wiki/Green_Line_(Kolkata_Metro)";
 // 32 government and 60+ private IT parks; TCS 54,000-55,000 staff in the state; software exports Rs 8,000 cr to Rs 40,000+ cr
 const YS_BSV = "https://yourstory.com/2026/01/west-bengal-silicon-valley-project-to-attract-rs-30000-cr-investment";
 // Indeed India: "100 Data Analyst Job Vacancies in Kolkata, West Bengal"; Genpact, Accenture, PwC, Mendine Pharmaceuticals
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Kolkata,-West-Bengal";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, "Data Science Jobs in India 2026" (25 Nov 2025): the national salary table in course-ds.ts
 const TAGGD = "https://taggd.in/blogs/data-science-jobs/";
 // Projects-in-demand table, each read on 10 Dec 2026
@@ -709,14 +709,14 @@ const COPY = {
     },
     areasLede: "Learners from across Kolkata and Howrah join the live classes online, with optional project labs in Salt Lake Sector V.",
     sources: [
-        `${INDEED} | 200 data scientist vacancies in Kolkata; UST, Accenture, PwC, Genpact, Nihilent, Ericsson among employers | read 9 Dec 2026`,
+        `in.indeed.com/Data-Scientist-jobs-in-Kolkata,-West-Bengal | 200 data scientist vacancies in Kolkata; UST, Accenture, PwC, Genpact, Nihilent, Ericsson among employers | read 9 Dec 2026`,
         `${EY} | over 20 GCCs in Eastern India, over half US/Europe HQ; Kolkata centres from lean teams to several hundred (16 Jan 2026) | read 9 Dec 2026`,
         `${FOUNDIT} | foundit: 64% of new GCC roles in 2026 need AI, data science or automation skills (1 Jul 2026) | read 9 Dec 2026`,
         `${METRO} | Salt Lake Sector-V station: Green Line terminus; near Wipro, TCS Gitobitan, PS Srijan Techpark | read 9 Dec 2026`,
         "https://www.office-hub.com/in/properties/ambuja-neotia-ecocentre-em-4-em-block-sector-v-kolkata-west-bengal-a0vQg00000GPAEHIA5 | EcoCentre about 7 minutes' walk from Salt Lake Sector V station (search result text; page fetch rate-limited) | 9 Dec 2026",
         `${GREEN} | Green Line: Salt Lake Sector-V to Howrah Maidan, under the Hooghly | read 9 Dec 2026`,
         `${YS_BSV} | Bengal Silicon Valley: 250 acres, 41 companies, Rs 30,000 cr expected, 7,500+ jobs, AI/data centres/GCCs; WB 2,800+ IT/ITES firms, 2 lakh+ staff, 32 govt + 60+ private IT parks; TCS 54-55k staff; exports Rs 8,000 cr to Rs 40,000+ cr (16 Jan 2026) | read 9 Dec 2026`,
-        `${INDEED_DA} | 100 data analyst vacancies in Kolkata; Genpact, Accenture, PwC, Mendine Pharmaceuticals | read 9 Dec 2026`,
+        `in.indeed.com/Data-Analyst-jobs-in-Kolkata,-West-Bengal | 100 data analyst vacancies in Kolkata; Genpact, Accenture, PwC, Mendine Pharmaceuticals | read 9 Dec 2026`,
         `${TAGGD} | national data science salary bands by role (course-ds.ts table, 25 Nov 2025) | read 9 Dec 2026 (course file)`,
         `${WEEK} | Infosys New Town campus; CM names Wipro, TCS, Tech Mahindra in Kolkata (18 Dec 2024) | read 10 Dec 2026`,
         `${UCO} | UCO Bank HO Kolkata; Data Analyst, Data Scientist, AI/ML Engineer posts (13 Jan 2026) | read 10 Dec 2026`,

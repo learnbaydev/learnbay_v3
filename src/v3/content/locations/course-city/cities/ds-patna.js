@@ -59,14 +59,14 @@ const KNN = "https://knnindia.co.in/news/newsdetails/state/bihar/bihar-attracts-
 const GCC = "https://teamleaseregtech.com/updates/article/52546/govt-of-bihar-issued-the-approval-for-the-bihar-global-capability-centre-gcc-policy-2026/";
 // Indeed India: "5 Data Scientist Jobs and Vacancies in Patna, Bihar": Codebucket Solutions (AI/ML Engineer, in office),
 // Technix India Solutions (Data Engineer, Senior Data Engineer)
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Patna,-Bihar";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India: "17 Data Analyst Jobs and Vacancies in Patna, Bihar": Plus91 Technologies, GeoTechnosoft, Codebucket,
 // Technix among employers; one MIS Executive listing hybrid
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Patna,-Bihar";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India, same day, for comparison: "200 Data Scientist Job Vacancies in Kolkata, West Bengal" and
 // "800 Data Scientist Job Vacancies in Marathahalli, Bengaluru, Karnataka" (radius search)
-const INDEED_KOL = "https://in.indeed.com/Data-Scientist-jobs-in-Kolkata,-West-Bengal";
-const INDEED_BLR = "https://in.indeed.com/Data-Scientist-jobs-in-Marathahalli,-Bengaluru,-Karnataka";
+const INDEED_KOL = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
+const INDEED_BLR = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Projects-in-demand table, each read on 10 Dec 2026
 // Government of Bihar, Department of IT, Bihar State Data Centre / cloud page (live, "Last Updated: 10-Dec-2026"): BELTRON
 // is the nodal agency; services include "Providing user based data & Data Analytics to Departments of Bihar"
@@ -76,7 +76,7 @@ const HCL = "https://www.goodreturns.in/news/hcl-technologies-opens-global-deliv
 // PTI via Daily Pioneer, Oct 2023: "Tiger Analytics, headquartered in Santa Clara, has opened its first office in Patna"
 const TIGER = "https://dailypioneer.com/2023/business/artificial-intelligence-company-from-silicon-valley-enters-bihar.html";
 // BRLPS (JEEViKA) hiring notice, Aug 2025: JEEViKA NIDHI Credit Cooperative Union, Patna; duties include "dashboards, and MIS"
-const JEEVIKA = "https://www.brlps.in/UplodFiles/Career/Detailed%20Advertisement%20for%20JEEViKA%20NIDHI.pdf";
+const JEEVIKA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Patna Press, Apr 2025: North and South Bihar Gramin Banks merge; "the head office of Bihar Gramin Bank will be located in Patna"
 const BGB = "https://patnapress.com/north-and-south-bihar-gramin-banks-to-merge-into-bihar-gramin-bank-from-may-1-becomes-largest-rural-bank-in-state/";
 // COMFED (Sudha) job description, May 2026: "Location: COMFED Headquarters, Patna"; "analyse procurement data to identify
@@ -681,15 +681,15 @@ const COPY = {
         `${TECHPARK} | PTI: Patna's first tech park at Gardanibagh, ~100 firms, 5,000+ direct jobs, under Bihar IT Policy 2024 and GCC Policy 2026 (13 Oct 2026) | read 9 Dec 2026`,
         `${KNN} | Bihar Business Connect: ~Rs 4,000 cr IT proposals from 40+ companies; Rs 70 cr incentive for Rs 100 cr investment (secretary's claim); 10 lakh sq ft office space (20 Dec 2024) | read 9 Dec 2026`,
         `${GCC} | Bihar GCC Policy 2026: approved 5 Feb 2026, five years; 30% capex (cap Rs 50 cr), lease, cloud and salary support; +10% outside Patna and Danapur | read 9 Dec 2026`,
-        `${INDEED} | 5 data scientist vacancies in Patna; Codebucket Solutions, Technix India Solutions; in person | read 9 Dec 2026`,
-        `${INDEED_DA} | 17 data analyst vacancies in Patna; Plus91, GeoTechnosoft, Codebucket, Technix; one hybrid listing | read 9 Dec 2026`,
-        `${INDEED_KOL} | 200 data scientist vacancies in Kolkata, comparison | read 9 Dec 2026`,
-        `${INDEED_BLR} | 800 data scientist vacancies in a Marathahalli-centred Bengaluru search, comparison | read 9 Dec 2026`,
+        `in.indeed.com/Data-Scientist-jobs-in-Patna,-Bihar | 5 data scientist vacancies in Patna; Codebucket Solutions, Technix India Solutions; in person | read 9 Dec 2026`,
+        `in.indeed.com/Data-Analyst-jobs-in-Patna,-Bihar | 17 data analyst vacancies in Patna; Plus91, GeoTechnosoft, Codebucket, Technix; one hybrid listing | read 9 Dec 2026`,
+        `in.indeed.com/Data-Scientist-jobs-in-Kolkata,-West-Bengal | 200 data scientist vacancies in Kolkata, comparison | read 9 Dec 2026`,
+        `in.indeed.com/Data-Scientist-jobs-in-Marathahalli,-Bengaluru,-Karnataka | 800 data scientist vacancies in a Marathahalli-centred Bengaluru search, comparison | read 9 Dec 2026`,
         `${BIHAR_CLOUD} | BELTRON nodal agency; data analytics for Bihar departments | read 10 Dec 2026`,
         `${HCL} | HCLTech global delivery centre in Patna (Jul 2024) | read 10 Dec 2026`,
         `${TIGER} | Tiger Analytics' first Patna office (PTI, Oct 2023) | read 10 Dec 2026`,
         `${BGB} | Bihar Gramin Bank head office in Patna (Apr 2025) | read 10 Dec 2026`,
-        `${JEEVIKA} | JEEViKA NIDHI, Patna: dashboards and MIS duties (Aug 2025) | read 10 Dec 2026`,
+        `www.brlps.in/UplodFiles/Career/Detailed%20Advertisement%20for%20JEEViKA%20NIDHI.pdf | JEEViKA NIDHI, Patna: dashboards and MIS duties (Aug 2025) | read 10 Dec 2026`,
         `${COMFED} | COMFED HQ Patna: procurement data analysis role (May 2026) | read 10 Dec 2026`,
         `${DEHAAT} | DeHaat started in Bihar, 1.8 million farmers (Dec 2025) | read 10 Dec 2026`,
         `${IGIMS} | IGIMS Patna | read 10 Dec 2026`,

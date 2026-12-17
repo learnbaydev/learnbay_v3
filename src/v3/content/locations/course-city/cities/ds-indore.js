@@ -52,11 +52,11 @@ const INFOSYS = "https://www.intelligentcio.com/apac/2026/09/22/infosys-strength
 const AIM = "https://analyticsindiamag.com/gcc/madhya-pradesh-joins-the-gcc-race-but-isnt-playing-the-same-game";
 // Indeed India, live page on 9 Dec 2026: header "75 Data Scientist Job Vacancies in Indore"; Intellicus Technologies,
 // BestPeers, Golden Eagle IT Technologies among employers
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Indore,-Madhya-Pradesh";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India, live page on 9 Dec 2026: header "50 Data Analyst Job Vacancies in Indore"; BestPeers (data cleaning,
 // databases, data models), Vyrian (technical data analyst, supply chain), North West Carrying Company (MIS: advanced
 // Excel, Power Query, Power BI or Tableau), Cozmotec (business analyst, Irish and UK business hours), Intellicus
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Indore,-Madhya-Pradesh";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, "Data Science Jobs in India 2026" (Nov 2025): the national salary bands in DS_COURSE.salary
 const TAGGD = "https://taggd.in/blogs/data-science-jobs/";
 // Second round, each read on 9 Dec 2026

@@ -193,6 +193,35 @@ export default function Home() {
           content="https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp"
         />
 
+        {/* WebSite states the site name for search results; the Organization it points to is in _document.js */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: `{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.learnbay.co/#website",
+      "name": "Learnbay",
+      "url": "https://www.learnbay.co/",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://www.learnbay.co/#organization" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.learnbay.co/#webpage",
+      "url": "https://www.learnbay.co/",
+      "name": "Learnbay | AI-First Learning - Built for Professionals",
+      "description": "Achieve your professional goals with Learnbay's IBM, Microsoft, and IIT-certified Data Science, Gen AI & Agentic AI courses. Enroll now.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://www.learnbay.co/#website" },
+      "about": { "@id": "https://www.learnbay.co/#organization" }
+    }
+  ]
+}`,
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

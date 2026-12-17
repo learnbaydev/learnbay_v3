@@ -53,7 +53,7 @@ import { COURSE_PAGES } from "../links";
 // Sources, each read on 9 Dec 2026 unless marked
 // Indeed India, live count on 9 Dec 2026: "400" data scientist vacancies in Noida; page one: Moody's (two), Optum (two),
 // myKaarma, Amity University, Gujarat Fluorochemicals, Webkype; Greater Noida also listed
-const INDEED_NOIDA = "https://in.indeed.com/Data-Scientist-jobs-in-Noida,-Uttar-Pradesh";
+const INDEED_NOIDA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Analytics India Magazine, 8 Jul 2026: Noida about 200-250 GCC companies (technology, finance, enterprise services);
 // Adobe, Oracle, Samsung, HCL, Tech Mahindra, Wipro, Coforge, Genpact named; UP GCC Policy target 500 GCCs by 2031;
 // incentives: 100% stamp duty and registration exemption, 50% off land allotment, capital subsidy up to ₹25 crore;
