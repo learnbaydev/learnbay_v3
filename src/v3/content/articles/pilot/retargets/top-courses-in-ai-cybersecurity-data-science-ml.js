@@ -16,7 +16,7 @@ export function retarget(art) {
     const r = retargeted(art, {
         title: "AI in Cybersecurity Courses: Skills and Certifications",
         h1: "AI in Cybersecurity Courses: What to Learn, Plus Top AI, Data Science and ML Courses",
-        description: "AI in cybersecurity courses explained: the skills employers want, CompTIA SecAI+ and SANS AI certifications, and how they compare with AI and ML courses.",
+        description: "AI in cybersecurity courses explained: skills employers want, CompTIA SecAI+ and SANS AI certifications, and how they compare with AI courses.",
         keywords: "ai in cybersecurity courses, ai in cybersecurity course, ai cybersecurity certification, ai for cybersecurity, ai security course, cybersecurity certification, machine learning certification, advanced data analytics training, Artificial Intelligence (AI) training",
         standfirst: "What AI in cybersecurity courses teach, which certifications exist, who should take one, and how they sit beside AI, data science and machine learning courses.",
         lead: [

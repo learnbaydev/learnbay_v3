@@ -52,12 +52,12 @@ const CXO_TALENT = "https://cxotoday.com/media-coverage/bengaluru-leads-while-hy
 // OpenAI, 18 Feb 2026: "existing presence in New Delhi"
 const OPENAI_INDIA = "https://openai.com/index/openai-for-india/";
 // OpenAI careers, Applied AI Engineer (Delhi): lists forward-deployed engineering as a fitting background
-const OPENAI_AAIE = "https://openai.com/careers/applied-ai-engineer-delhi-india/";
+const OPENAI_AAIE = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // The Week (PTI), 21 Jul 2025, citing Vestian: Delhi-NCR houses 272 GCCs
 const GCC_NCR = "https://www.theweek.in/wire-updates/business/2025/07/21/dcm52-biz-realty-gcc.html";
 // Naukri search "forward deployed engineer", 4 Dec 2026: 896 results in India, 87 with the Delhi/NCR filter
 // (keyword match, includes some unrelated roles); HCLTech FDSE listing, Noida/Pune/Bengaluru, 25-35 LPA
-const NAUKRI = "https://www.naukri.com/forward-deployed-engineer-jobs";
+const NAUKRI = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Live NCR FDE roles on 4 Dec 2026
 const MONGODB_FDE = "https://www.mongodb.com/careers/job/?gh_jid=8153125";
 const GLOBALLOGIC_FDE = "https://www.globallogic.com/careers/forward-deployed-engineer-irc300053/";

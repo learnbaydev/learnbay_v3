@@ -15,12 +15,13 @@ const EY_CBE = "https://www.ey.com/en_in/newsroom/2026/09/coimbatore-could-host-
 const QUESS = "https://cxotoday.com/cybersecurity/the-specialized-talent-surge-3-in-10-gcc-tech-mandates-focus-on-ai-data-analytics-and-cybersecurity/";
 const CAM_SCHEME = "https://corporate.cyrilamarchandblogs.com/2025/11/tamil-nadu-2030-the-gcc-revolution-powering-the-usd-1-trillion-economy-dream/";
 // Chennai job listings read on 7 Dec 2026 (cited as a group; no listing text copied)
-const JOB_ROCKETLANE = "https://careers.kula.ai/rocketlane/33698-forward-deployed-engineer";
-const JOB_HCLTECH = "https://freehire.me/jobs/forward-deployed-engineer-hcltech-eb63f7mt";
-const JOB_TCS = "https://freehire.me/jobs/forward-deployed-engineer-tata-consultancy-services-s6xmso7h";
+const JOB_ROCKETLANE = "/images/job-posts/rocketlane-forward-deployed-engineer-chennai.webp";
+const JOB_HCLTECH = "/images/job-posts/hcltech-forward-deployed-engineer.webp";
+// no job-post links (client, 17 Dec 2026): the TCS post closed on 11 Dec 2026, so it is named in the text without a screenshot
+const JOB_TCS = "freehire.me listing (closed 11 Dec 2026)";
 const JOB_SENIOR = "/images/job-posts/dreamworkhq-job.webp";
 const JOB_SENIOR_2 = "/images/job-posts/dreamworkhq-job.webp";
-const JOB_BLACKSTRAW = "https://vibehackers.io/jobs/forward-deployed-engineers-blackstrawai-blackstraw-technologies";
+const JOB_BLACKSTRAW = "/images/job-posts/blackstraw-forward-deployed-engineers-chennai.webp";
 const JOB_APPLIED = "/images/job-posts/niyukjobs-jobs-detail.webp";
 const FDE_PROGRAM = "/artificial-intelligence/forward-deployed-engineer-course";
 export const LOCAL = {
@@ -102,8 +103,8 @@ export const LOCAL = {
                 "Between September and December 2026 we read six Chennai listings for forward deployed and applied AI roles: a Chennai SaaS company's own careers page (",
                 src("Rocketlane careers, read Dec 2026", JOB_ROCKETLANE),
                 "), two large IT services firms (",
-                src("HCLTech and TCS listings, Nov-Dec 2026", JOB_HCLTECH),
-                "), a senior FDE opening posted on two boards (",
+                src("HCLTech listing, Dec 2026", JOB_HCLTECH),
+                "; TCS, Nov 2026), a senior FDE opening posted on two boards (",
                 src("Dreamwork, Dec 2026", JOB_SENIOR),
                 "), an AI services company (",
                 src("Vibehackers, Sep 2026", JOB_BLACKSTRAW),

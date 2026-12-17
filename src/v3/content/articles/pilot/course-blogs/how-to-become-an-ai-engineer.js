@@ -25,7 +25,7 @@ const PROGRAM = "/genai-and-agentic-ai-master-program";
 const AI_INDIA = "/datascience/india/artificial-intelligence-ai-course-training-india";
 const B = (s) => `/blogs/${s}`;
 // sources (read 9 Dec 2026)
-const LI_AI = "https://in.linkedin.com/jobs/ai-engineer-jobs";
+const LI_AI = "/images/job-posts/linkedin-ai-engineer-jobs-india.webp"; // our own screenshot, no job-board link (client, 17 Dec 2026)
 // job post, no longer linked (client, 11 Dec 2026: no job-post links; the post is gone and no copy could be captured): LinkedIn, WonderBotz Junior AI Engineer
 const JOB_DIGITALS = "/images/job-posts/in-jobs-view-generative-ai-engineer-freshers-2026-27-computer-science-or.webp";
 const JOB_TARK = "/images/job-posts/in-jobs-view-ai-ml-engineer-at-tark-innovation-private-limited.webp";
@@ -55,7 +55,7 @@ const H_DEGREE = "Do You Need a Degree or Advanced Maths for AI Engineering?";
 const H_CERTS = "Which AI Certifications Are Worth Your Money?";
 const H_90 = "Your 90-Day Plan to Start the AI Roadmap";
 const H_PROGRAM = "Should You Learn Alone or Join a Program?";
-const COVER = `${ASSET}/images/blog/ai-hiring-trends-thumb-1200.webp`;
+const COVER = `${ASSET}/images/blog/ai-jobs-in-india-thumb-1200.webp`;
 const COVER_ALT = "AI engineer roadmap for 2027: five stages from Python and machine learning to RAG, AI agents and LLMOps";
 /* ---------- intro ---------- */
 const intro = [
@@ -503,8 +503,8 @@ export const article = {
     ],
     author: AUTHOR,
     reviewer: REVIEWER,
-    published: "2026-12-16T00:00:00+05:30",
-    modified: "2026-12-16T00:00:00+05:30",
+    published: "2026-12-17T00:00:00+05:30",
+    modified: "2026-12-17T00:00:00+05:30",
     readTime: readTime(blocks),
     cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 400 },
     program: {

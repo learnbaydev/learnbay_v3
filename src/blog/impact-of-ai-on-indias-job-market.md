@@ -10,8 +10,8 @@ keywords: 'impact of ai, impact of ai on jobs, impact of ai on india, impact of 
 date: '17/07/2026'
 author: 'Sonalisha Mohanty'
 readTime: '9 min'
-image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Labour+Market+Impact+of+AI+in+India_+2026+Update+on+Jobs%2C+Skills%2C+and+Your+Career.webp'
-imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Labour+Market+Impact+of+AI+in+India_+2026+Update+on+Jobs%2C+Skills%2C+and+Your+Career.webp'
+image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/impact-of-ai-indian-job-market-2027.webp'
+imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/impact-of-ai-indian-job-market-2027.webp'
 alt: 'A humanoid robot and a man discussing the Impact of AI on India’s Job Market'
 publishedDate: '2026-07-17T00:00:00+05:30'
 

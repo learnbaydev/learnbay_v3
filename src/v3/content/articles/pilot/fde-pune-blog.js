@@ -49,9 +49,9 @@ const KPMG_PUNE = "https://kpmg.com/in/en/insights/2026/06/pune-a-strong-growth-
 // CXOToday, 4 Nov 2026, citing FDE Academy's talent study: Pune 12% of India's FDE talent pool
 const CXO_TALENT = "https://cxotoday.com/media-coverage/bengaluru-leads-while-hyderabad-emerges-as-a-growing-fde-hub-study-by-fde-academy/";
 // Naukri: 110 Pune listings (Accenture 17 of them); HCLTech FDSE 8-12 yrs, 25-35 LPA; Blitzy (Magarpatta), EPAM, Opus
-const NAUKRI_PUNE = "https://www.naukri.com/forward-deployed-engineer-jobs-in-pune";
+const NAUKRI_PUNE = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Glassdoor: 89 Pune listings (Persistent, Qualys, Dassault Systemes, IFS, Google Cloud, EPAM, Wipro, Accenture)
-const GD_PUNE_JOBS = "https://www.glassdoor.co.in/Job/pune-forward-deployed-engineer-jobs-SRCH_IL.0,4_IC2856202_KO5,30.htm";
+const GD_PUNE_JOBS = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Glassdoor Pune pay: average INR 8,10,000 on 3 salaries, "44% lower than the national average"
 const GD_PUNE_PAY = "https://www.glassdoor.co.in/Salaries/pune-forward-deployed-engineer-salary-SRCH_IL.0,4_IM1072_KO5,30.htm";
 // Glassdoor India pay: average base INR 12.6L, range INR 9L-18L, 50 salaries

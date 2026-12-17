@@ -11,9 +11,9 @@ date: '05/09/2026'
 author: 'Sonalisha Mohanty'
 readTime: '10 min'
 canonicalUrl: 'https://www.learnbay.co/blogs/ai-jobs-in-india'
-image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/AIHiringTrends2026_+6High-ValueTechRolesDrivingCorporateIndia_s+Growth.webp'
-imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/AIHiringTrends2026_+6High-ValueTechRolesDrivingCorporateIndia_s+Growth.webp'
-alt: 'AI Hiring Trends 2026: Six high-value tech roles driving corporate India`s growth.'
+image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/ai-jobs-in-india-6-high-value-roles.webp'
+imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/ai-jobs-in-india-6-high-value-roles.webp'
+alt: 'AI Jobs in India: 6 High-Value Roles'
 publishedDate: '2026-09-05T00:00:00+05:30'
 
 faqs:

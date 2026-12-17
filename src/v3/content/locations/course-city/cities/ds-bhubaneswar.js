@@ -57,12 +57,12 @@ const IT_POLICY = "https://sambadenglish.com/latest-news/odisha-approves-it-poli
 const GCC = "https://odishabytes.com/odisha-to-have-gcc-policy-2025-to-attract-rs-1000-cr-investments-create-50000-jobs/";
 // Indeed India: "25 Data Scientist Job Vacancies in Bhubaneswar, Odisha"; Tata Insights and Quants, Mindfire Solutions,
 // Tatwa Technologies, Accenture among employers
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Bhubaneswar,-Odisha";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India: "25 Data Analyst Job Vacancies in Bhubaneswar, Odisha"; Inbow Labs, Tata Insights and Quants, Tatwa
 // Technologies, InstaSafe among employers; some listings titled MIS Executive or Business Analyst
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Bhubaneswar,-Odisha";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India, same day: "800 Data Scientist Job Vacancies in Marathahalli, Bengaluru" (radius search), for comparison
-const INDEED_BLR = "https://in.indeed.com/Data-Scientist-jobs-in-Marathahalli,-Bengaluru,-Karnataka";
+const INDEED_BLR = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // foundit via Business Today, 1 Jul 2026: 64% of new GCC roles in 2026 need AI, data science or automation skills
 const FOUNDIT = "https://www.businesstoday.in/amp/jobs/story/at-5-1-lakh-jobs-indias-global-capability-centre-hiring-boom-scales-new-peak-540328-2026-07-01";
 // Taggd, 25 Nov 2025: the national data science salary table in course-ds.ts
@@ -705,9 +705,9 @@ const COPY = {
         `${SAMBAD} | Odisha E&IT Dept: 300+ IT companies in Bhubaneswar, Jatni, Khordha; ~35,000 professionals; 27,000+ jobs 2018-2024, ~80% Odia; 70+ new companies in 7 years; Infocity-SEZ, Infovalley; Accenture and Cognizant at Odisha Technology Centre (9 Oct 2025) | read 9 Dec 2026`,
         `${IT_POLICY} | Odisha IT Policy 2025: jobs for 1 million in IT/ITeS; capital and interest subsidies, land and rental support, GST reimbursement (25 Aug 2025) | read 9 Dec 2026`,
         `${GCC} | Odisha GCC Policy 2025: Rs 1,000 cr+, 5+ GCC hubs, 50,000+ jobs (21 Nov 2025) | read 9 Dec 2026`,
-        `${INDEED} | 25 data scientist vacancies; Tata Insights and Quants, Mindfire, Tatwa, Accenture | read 9 Dec 2026`,
-        `${INDEED_DA} | 25 data analyst vacancies; Inbow Labs, Tata Insights and Quants, Tatwa, InstaSafe; MIS Executive and Business Analyst titles | read 9 Dec 2026`,
-        `${INDEED_BLR} | 800 data scientist vacancies in a Marathahalli-centred Bengaluru search, used as a hub comparison | read 9 Dec 2026`,
+        `in.indeed.com/Data-Scientist-jobs-in-Bhubaneswar,-Odisha | 25 data scientist vacancies; Tata Insights and Quants, Mindfire, Tatwa, Accenture | read 9 Dec 2026`,
+        `in.indeed.com/Data-Analyst-jobs-in-Bhubaneswar,-Odisha | 25 data analyst vacancies; Inbow Labs, Tata Insights and Quants, Tatwa, InstaSafe; MIS Executive and Business Analyst titles | read 9 Dec 2026`,
+        `in.indeed.com/Data-Scientist-jobs-in-Marathahalli,-Bengaluru,-Karnataka | 800 data scientist vacancies in a Marathahalli-centred Bengaluru search, used as a hub comparison | read 9 Dec 2026`,
         `${FOUNDIT} | 64% of new GCC roles in 2026 need AI, data science or automation skills (1 Jul 2026) | read 9 Dec 2026`,
         `${TAGGD} | national data science salary bands (course-ds.ts table, 25 Nov 2025) | course file`,
         `${INVEST} | Invest Odisha: TCS, Infosys, Wipro present in Odisha | read 10 Dec 2026`,

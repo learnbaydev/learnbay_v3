@@ -64,9 +64,9 @@ const COLLIERS = "https://www.nbmcw.com/news/reports-insights/gcc-demand-to-expa
 const ZINNOV = "https://zinnov.com/centers-of-excellence/5-reasons-why-bengaluru-is-top-choice-for-your-next-gcc-setup-blog/";
 // Indeed India: "800 Data Scientist Job Vacancies in Marathahalli, Bengaluru, Karnataka" (radius search); Siemens
 // Healthineers, Bosch, Shell, Optum, Airbus, Societe Generale, Deloitte among employers
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Marathahalli,-Bengaluru,-Karnataka";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India: "2,000 Data Analyst job vacancies in Marathahalli, Bengaluru"; Myntra, Capgemini, PhonePe, HSBC, BlackRock
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Marathahalli,-Bengaluru,-Karnataka";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, 20 Nov 2025: Data Scientists in Bangalore earn INR 11.8-15 lakh a year; 27,000+ open Data Scientist positions
 // in Bangalore (LinkedIn talent data, as Taggd cites it)
 const TAGGD_BLR = "https://taggd.in/blogs/jobs-in-bangalore-top-roles-industries-hiring/";
@@ -704,8 +704,8 @@ const COPY = {
         `${BT} | ORRCA 500+ companies; Rs 450 cr revamp of 17 km Silk Board-KR Puram stretch; Blue Line expected ~June 2027 (18 Aug 2026) | read 9 Dec 2026`,
         `${COLLIERS} | ORR among the most prominent GCC micro markets; Whitefield among other key GCC hubs (24 Jul 2026) | read 9 Dec 2026`,
         `${ZINNOV} | Bengaluru 1,080 of 3,728 GCC units, 34% of 2.36 Mn GCC professionals (13 Jul 2026) | read 9 Dec 2026`,
-        `${INDEED} | 800 data scientist vacancies near Marathahalli; Siemens Healthineers, Bosch, Shell, Optum, Airbus, Societe Generale, Deloitte | read 9 Dec 2026`,
-        `${INDEED_DA} | 2,000 data analyst vacancies near Marathahalli; Myntra, Capgemini, PhonePe, HSBC, BlackRock | read 9 Dec 2026`,
+        `in.indeed.com/Data-Scientist-jobs-in-Marathahalli,-Bengaluru,-Karnataka | 800 data scientist vacancies near Marathahalli; Siemens Healthineers, Bosch, Shell, Optum, Airbus, Societe Generale, Deloitte | read 9 Dec 2026`,
+        `in.indeed.com/Data-Analyst-jobs-in-Marathahalli,-Bengaluru,-Karnataka | 2,000 data analyst vacancies near Marathahalli; Myntra, Capgemini, PhonePe, HSBC, BlackRock | read 9 Dec 2026`,
         `${TAGGD_BLR} | Bangalore data scientists INR 11.8-15 lakh; 27,000+ open DS positions (LinkedIn, per Taggd) (20 Nov 2025) | read 9 Dec 2026`,
         `${ROME2RIO} | Marathahalli Bridge to BTM Layout ~13.2 km, ~15 min drive; BMTC ~38 min | read 9 Dec 2026`,
         `${TAGGD} | national data science salary bands (course-ds.ts table, 25 Nov 2025) | course file`,

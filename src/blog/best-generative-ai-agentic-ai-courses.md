@@ -10,8 +10,8 @@ keywords: 'Best Generative AI courses 2026, Agentic AI courses for professionals
 date: '10/06/2026'
 author: 'Sonalisha Mohanty'
 readTime: '11 min'
-image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Best+Generative+AI+%26+Agentic+AI+Courses+in+2026.webp'
-imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Best+Generative+AI+%26+Agentic+AI+Courses+in+2026.webp'
+image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/best-generative-ai-agentic-ai-courses-2027.webp'
+imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/best-generative-ai-agentic-ai-courses-2027.webp'
 alt: 'An image a professional revieweing Best Generative AI & Agentic AI Courses in 2026'
 publishedDate: '2026-06-10T00:00:00+05:30'
 

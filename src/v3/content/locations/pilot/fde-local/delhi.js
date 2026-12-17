@@ -18,7 +18,8 @@ const FOUNDIT_GCC = "https://www.businesstoday.in/amp/jobs/story/at-5-1-lakh-job
 // All India Radio News, 30 Jan 2026: India AI Impact Summit at Bharat Mandapam, New Delhi, 16-20 Feb 2026
 const AIR_SUMMIT = "https://www.newsonair.gov.in/india-ai-impact-summit-2026-to-be-held-at-bharat-mandapam";
 // Indeed India, AI jobs in Gurugram: "400" vacancies on 7 Dec 2026 (a live count that changes daily)
-const INDEED_GGN = "https://in.indeed.com/Artificial-Intelligence-jobs-in-Gurgaon,-Haryana";
+// no job-post links (client, 17 Dec 2026): Indeed search, read 9 Dec 2026; named in the text without a link
+const INDEED_GGN = "";
 // NCR FDE and applied AI deployment listings read on 7 Dec 2026 (requirements summarised, never copied)
 const L_SPYNE = "/images/job-posts/jobs-companies-spyne-2-jobs-manager-forward-deployed-engineer.webp";
 const L_CREDGENICS = "/images/job-posts/jobs-companies-credgenics-2-jobs-forward-deployed-engineer.webp";

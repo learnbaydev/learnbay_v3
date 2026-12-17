@@ -23,7 +23,8 @@ const AIM_SARVAM = "https://analyticsindiamag.com/ai-news/sarvam-ai-opens-hiring
 // job listings located in Bengaluru, read 7 Dec 2026 (several already closed)
 const JOB_WEEKDAY = "/images/job-posts/apply-weekday-1-jobs-view-md.webp";
 const JOB_SARVAM = "/images/job-posts/jobs-companies-sarvam-ai-2-jobs-forward-deployed-engineer.webp";
-const JOB_HANDSHAKE = "/images/job-posts/jobs-companies-joinhandshake-com-jobs-forward-deployed-engineer-i.webp";
+// no job-post links (client, 17 Dec 2026): the Handshake post can no longer be opened for a screenshot; named in the text without a link
+const JOB_HANDSHAKE = "";
 const JOB_GOOGLE_GENAI = "/images/job-posts/jobs-companies-google-24698-jobs-forward-deployed-engineer-genai-google-clo.webp";
 const JOB_GOOGLE_CAAI = "/images/job-posts/jobs-companies-google-24698-jobs-forward-deployed-engineer-cloud-applied-ai.webp";
 const JOB_NEURON7 = "/images/job-posts/jobs-neuron7.webp";

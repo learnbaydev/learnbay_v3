@@ -5,13 +5,13 @@
 layout: v3
 title: 'AI in Cybersecurity Courses: Skills and Certifications'
 Stitle: 'AI in Cybersecurity Courses: Skills and Certifications'
-description: 'AI in cybersecurity courses explained: the skills employers want, CompTIA SecAI+ and SANS AI certifications, and how they compare with AI and ML courses.'
+description: 'AI in cybersecurity courses explained: skills employers want, CompTIA SecAI+ and SANS AI certifications, and how they compare with AI courses.'
 keywords: 'machine learning certification, cybersecurity certification, advanced data analytics training, Artificial Intelligence (AI) training'
 date: '01/04/2026'
 author: 'Sonalisha Mohanty'
 readTime: '8 min'
-image: 'https://learnbay-wb.s3.ap-south-1.amazonaws.com/main-blog/blog/top-course-banner.png'
-imagephone: 'https://learnbay-wb.s3.ap-south-1.amazonaws.com/main-blog/blog/top-course-banner.png'
+image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/top-courses/top-course-banner.webp'
+imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/top-courses/top-course-banner.webp'
 alt: 'Learnbay blog banner of top courses to master data science and AI.'
 publishedDate: '2026-04-01T00:00:00+05:30'
 

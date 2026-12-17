@@ -65,7 +65,7 @@ const FOUNDIT = "https://www.businesstoday.in/jobs/story/at-5-1-lakh-jobs-indias
 // Analytics India Magazine, 19 Nov 2024 (updated 29 Dec 2024): Karnataka GCC policy, 500 new GCCs, 3.5 lakh jobs by 2029
 const POLICY = "https://analyticsindiamag.com/ai-news-updates/karnataka-brings-gcc-policy-aims-to-create-3-5-lakh-jobs-by-2029";
 // Indeed India, live count read 9 Dec 2026: about 5,000 machine learning vacancies in Bengaluru; Apple, Infineon, Harman listed
-const INDEED = "https://in.indeed.com/Machine-Learning-jobs-in-Bengaluru,-Karnataka";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, 21 Apr 2026: city table, Bengaluru mid-level AI engineers ₹15-40 LPA; national ML and MLOps bands
 const TAGGD = "https://taggd.in/blogs/ai-engineer-salary/";
 // Audit fix (10 Dec 2026): sources for the "projects in demand" table and the corridor section, each read 10 Dec 2026
@@ -868,7 +868,7 @@ const COPY = {
         `${AIM_KDEM} | Zinnov-KDEM: 120+ AI/ML CoEs across 100+ GCCs, one in three on GenAI/agentic, CoE sectors, 111,000 of 259,000, 13% vs 11%, LangChain 7.8x, prompt engineering 8.1x, Vertex AI 6x, 69% vs 53% role-specific AI training (Analytics India Magazine, 19 Nov 2026) | read 9 Dec 2026`,
         `${FOUNDIT} | foundit: 5.1 lakh GCC jobs in 2026, 64% of new roles need AI/data science/automation, Bengaluru 30% of GCC hiring (Business Today, 1 Jul 2026) | read 9 Dec 2026`,
         `${POLICY} | Karnataka GCC policy: 500 new GCCs, 3.5 lakh jobs by 2029 (Analytics India Magazine, 19 Nov 2024, updated 29 Dec 2024) | read 9 Dec 2026`,
-        `${INDEED} | about 5,000 machine learning vacancies in Bengaluru; Apple, Infineon, Harman in listings (live count) | read 9 Dec 2026`,
+        `in.indeed.com/Machine-Learning-jobs-in-Bengaluru,-Karnataka | about 5,000 machine learning vacancies in Bengaluru; Apple, Infineon, Harman in listings (live count) | read 9 Dec 2026`,
         `${TAGGD} | Bengaluru mid-level AI engineers ₹15-40 LPA (city table); national ML and MLOps bands (Taggd, 21 Apr 2026) | read 9 Dec 2026`,
         `${ZINNOV_RETAIL} | Tesco: AI models for pricing, personalisation and demand forecasting developed in Bengaluru (Zinnov, 30 Jul 2026) | read 10 Dec 2026`,
         `${FESTO} | Festo GCC near Electronics City, about 600 staff by 2030, data scientists and embedded AI specialists, predictive analytics (CIOL, 18 Feb 2026) | read 10 Dec 2026`,

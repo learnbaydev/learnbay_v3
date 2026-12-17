@@ -16,7 +16,6 @@ const R = {
     upgrad: "4-upgrad--iiit-bangalore-executive-diploma-in-machine-learning-and-ai",
     bia: "5-boston-institute-of-analytics-data-science-and-ai-genai-and-agentic-ai-integrated",
     simplilearn: "6-simplilearn--eict-academy-iit-kanpur-professional-certificate-course-in-genai-and-ml",
-    iiitd: "7-iiit-delhi--great-learning-pg-diploma-in-computer-science-and-ai",
     imarticus: "8-imarticus-learning--kpmg-in-india--nsdc-pg-program-in-data-science-and-analytics-with-genai",
     datamites: "9-datamites--iabac-artificial-intelligence-engineer-course",
     nielit: "10-nielit-delhi-certified-ai-associate-ai-300",
@@ -55,7 +54,7 @@ const H = {
 const id = (x) => `#${x}`;
 export const COMPARE_AI_DELHI = {
     slug: "best-ai-courses-in-delhi",
-    leads: LEADS.ai(10),
+    leads: LEADS.ai(9),
     // the overview below carries the quick answer's picks (Learnbay, AnalytixLabs, IIT Delhi CEP)
     remove: [{ text: "For working professionals in Delhi NCR who want Generative AI", type: "note" }],
     inserts: [
@@ -65,7 +64,7 @@ export const COMPARE_AI_DELHI = {
                 {
                     type: "overview",
                     title: "Honest Overview",
-                    sub: "Ten Delhi NCR syllabi, read module by module. Here is the short version.",
+                    sub: "Nine Delhi NCR syllabi, read module by module. Here is the short version.",
                     featured: {
                         need: "Best fit for working professionals",
                         name: "Learnbay GenAI and Agentic AI Master Program",
@@ -81,7 +80,7 @@ export const COMPARE_AI_DELHI = {
                     ],
                     found: [
                         "Only Learnbay and AnalytixLabs name RAG, fine-tuning, AI agents and LLMOps together in their module lists.",
-                        "IIIT-Delhi, NIELIT and DataMites teach ML and deep learning, but no RAG, agents or GenAI applications.",
+                        "NIELIT and DataMites teach ML and deep learning, but no RAG, agents or GenAI applications.",
                         "IIT Delhi CEP states that it gives no placement assistance, and no course here guarantees a job.",
                     ],
                     foot: `Live in Delhi, Noida or Gurugram? Fees, EMI and batch dates are on the page for the ${ln(CITY, "AI course in Delhi")}.`,
@@ -129,10 +128,9 @@ export const COMPARE_AI_DELHI = {
                         ["4. upGrad + IIIT Bangalore", R.upgrad],
                         ["5. Boston Institute", R.bia],
                         ["6. Simplilearn + IIT Kanpur", R.simplilearn],
-                        ["7. IIIT-Delhi", R.iiitd],
-                        ["8. Imarticus", R.imarticus],
-                        ["9. DataMites", R.datamites],
-                        ["10. NIELIT Delhi", R.nielit],
+                        ["7. Imarticus", R.imarticus],
+                        ["8. DataMites", R.datamites],
+                        ["9. NIELIT Delhi", R.nielit],
                     ].map(([label, h]) => ({ label, href: id(h) })),
                 },
             ],
@@ -180,11 +178,11 @@ export const COMPARE_AI_DELHI = {
             ],
         },
         {
-            at: { before: { heading: R.iiitd } },
+            at: { before: { heading: R.imarticus } },
             blocks: [
                 {
                     type: "skillGapCta",
-                    title: "Which of these ten suits your current skills?",
+                    title: "Which of these nine suits your current skills?",
                     text: "Take a short online test and see how your skills measure up to these Delhi NCR syllabi, in about 10 minutes.",
                     cta: "Check Your Skill Gap",
                     formLocation: "blog_review_skillgap",
@@ -219,12 +217,12 @@ export const COMPARE_AI_DELHI = {
     topPick: { secondary: { label: "See Delhi Fees & Batches", href: CITY }, rating: "4.53 on Course Report · 161 reviews" },
     retitle: {
         [H.good]: "What Separates a Strong Delhi NCR AI Program From a Weak One?",
-        [H.syllabus]: "Syllabus Depth: Which of the 10 Delhi NCR Programs Teaches the 2027 Stack?",
+        [H.syllabus]: "Syllabus Depth: Which of the 9 Delhi NCR Programs Teaches the 2027 Stack?",
         [H.fees]: "AI Course Fees in Delhi NCR, Compared (2027)",
-        [H.placement]: "Placement Support Compared Across the 10 Delhi NCR Programs",
+        [H.placement]: "Placement Support Compared Across the 9 Delhi NCR Programs",
         [H.nonTech]: "Which Delhi NCR AI Programs Suit Non-Tech Professionals?",
         [H.budget]: "Budget AI Programs in Delhi NCR Compared: What Under ₹50,000 Buys",
-        [H.reviews]: "What Do Learner Reviews Say About These 10 Delhi NCR Programs?",
+        [H.reviews]: "What Do Learner Reviews Say About These 9 Delhi NCR Programs?",
         [H.choose]: "How to Compare Your Delhi NCR Shortlist: 10 Checks",
         [H.bottom]: "Bottom Line: Which Delhi NCR Program on This List Fits You?",
     },
@@ -233,9 +231,9 @@ export const COMPARE_AI_DELHI = {
         [H.market]: "Delhi NCR jobs",
         [H.trends]: "AI trends",
         [H.good]: "7 checks",
-        [H.top10]: "Top 10 compared",
+        [H.top10]: "Top 9 compared",
         [H.syllabus]: "Syllabus depth",
-        [R.section]: "The 10 reviews",
+        [R.section]: "The 9 reviews",
         [H.fees]: "Fees",
         [H.placement]: "Placement support",
         [H.genai]: "GenAI vs Agentic AI",
@@ -258,7 +256,7 @@ export const COMPARE_AI_DELHI = {
         [H.bottom]: "Bottom line",
     },
     faqQuestions: {
-        "What is the fee for AI courses in Delhi?": "How do fees compare across the 10 Delhi NCR AI programs?",
+        "What is the fee for AI courses in Delhi?": "How do fees compare across the 9 Delhi NCR AI programs?",
         "Which AI course in Delhi offers placement support?": "Which of these Delhi NCR programs offer placement support?",
         "Is there an AI course in Delhi with a job guarantee?": "Do any of the compared Delhi NCR programs guarantee a job?",
         "Which AI course in Delhi is best for software developers in Gurugram or Noida?": "Which of these programs is best for software developers in Gurugram or Noida?",

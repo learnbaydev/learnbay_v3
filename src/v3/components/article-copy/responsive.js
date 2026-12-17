@@ -22,10 +22,10 @@ const COPIES = {
  */
 const THUMBS = {
     "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/Best+AI+Course+in+India+With+Placement+Support+_++After+Comparing+50%2B%2C+Here+Are+The+9+That+Stand+Out).webp": "best-ai-course-india-thumb",
-    "https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Best+Generative+AI+%26+Agentic+AI+Courses+in+2026.webp": "best-genai-agentic-courses-thumb",
+    "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/best-generative-ai-agentic-ai-courses-2027.webp": "best-genai-agentic-courses-2027-thumb",
     "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/How+to+Choose+an+AI+Course+in+India+The+5-Learning-Models+Framework.webp": "choose-ai-course-india-thumb",
     "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/FdeHero191026.webp": "fde-hero-thumb",
-    "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/AIHiringTrends2026_+6High-ValueTechRolesDrivingCorporateIndia_s+Growth.webp": "ai-hiring-trends-thumb",
+    "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/ai-jobs-in-india-6-high-value-roles.webp": "ai-jobs-in-india-thumb",
     "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/BestAiCourseinBangaloreImage1.webp": "best-ai-courses-bangalore-cover",
 };
 

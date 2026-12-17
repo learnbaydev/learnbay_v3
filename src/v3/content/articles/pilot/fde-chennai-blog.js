@@ -44,7 +44,7 @@ const READ = "4 December 2026 (the Chennai programs re-checked on 8 December 202
 // Analytics India Magazine, 30 Sep 2026: "more than 400 GCCs", "over 2.1 lakh professionals"; OMR, Porur, Airport Corridor, Pallikaranai
 const AIM_GCC_CHN = "https://analyticsindiamag.com/gcc/chennais-gcc-boom-is-getting-bigger-but-is-there-room-for-smaller-occupiers";
 // Naukri: 72 Chennai listings for the keyword (59 office, 12 hybrid, 1 remote; Accenture 9, Wipro 4, Infosys 2, HCLTech 2)
-const NAUKRI_CHN = "https://www.naukri.com/forward-deployed-engineer-jobs-in-chennai";
+const NAUKRI_CHN = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // DT Next, 7 Sep 2026: three GCC corridors; GCCs were 55% of Chennai office leasing in Q1 2026 (Cushman & Wakefield)
 const DTNEXT_CORRIDORS = "https://www.dtnext.in/news/business/tns-3-corridor-formula-to-make-chennai-gcc-hub";
 // DT Next, 21 Sep 2026: Starbucks' first India GCC in Chennai, about 800 tech professionals

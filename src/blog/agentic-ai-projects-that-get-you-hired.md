@@ -10,8 +10,8 @@ keywords: 'agentic ai projects, agentic ai courses, agentic ai use cases, agenti
 date: '29/06/2026'
 author: 'Sonalisha Mohanty'
 readTime: '8 min'
-image: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/How_to_Build_an_Agentic_AI_Portfolio_That_Gets_You_Hired_in_2026.webp'
-imagephone: 'https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/How_to_Build_an_Agentic_AI_Portfolio_That_Gets_You_Hired_in_2026.webp'
+image: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/agentic-ai-portfolio-2027.webp'
+imagephone: 'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blogs/banners/agentic-ai-portfolio-2027.webp'
 alt: 'Professional building an Agentic AI portfolio on a laptop with AI workflow icons, illustrating how to create an Agentic AI portfolio that helps secure AI jobs in 2026.'
 publishedDate: '2026-06-29T00:00:00+05:30'
 

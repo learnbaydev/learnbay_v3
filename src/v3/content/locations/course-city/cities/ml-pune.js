@@ -52,7 +52,7 @@ const JSW = "https://www.autocarpro.in/news/jsw-motors-and-tata-elxsi-establish-
 // KPMG in India, 3 Jun 2026: Maharashtra GCC Policy 2025, 400 new GCCs and 4 lakh high-skilled jobs; ~90,000 STEM graduates a year in Pune
 const KPMG = "https://kpmg.com/in/en/insights/2026/06/pune-a-strong-growth-frontier-for-global-capability-centers-in-india.html";
 // Indeed India, live count read 9 Dec 2026: about 1,000 machine learning vacancies in Pune; Deutsche Bank, Accenture listed
-const INDEED = "https://in.indeed.com/Machine-Learning-jobs-in-Pune,-Maharashtra";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, 21 Apr 2026: city table, Pune mid-level AI engineers ₹10-22 LPA
 const TAGGD = "https://taggd.in/blogs/ai-engineer-salary/";
 // JLL, 17 Feb 2026: Pune 15-20% of national GCC activity over four years; BFSI, automotive, IT/ITeS, manufacturing, engineering services
@@ -923,7 +923,7 @@ const COPY = {
         `${ZINNOV} | Zinnov via AIM: ~306,800 Pune GCC professionals (~13% of India), 20,000+ automotive professionals, named employers (19 Jun 2026) | read 9 Dec 2026`,
         `${JSW} | JSW Motors and Tata Elxsi Pune technology centre: ML analytics for diagnostics, performance optimisation, predictive maintenance (24 Apr 2026) | read 9 Dec 2026`,
         `${KPMG} | Maharashtra GCC Policy 2025: 400 new GCCs, 4 lakh jobs; ~90,000 STEM graduates a year in Pune (3 Jun 2026) | read 9 Dec 2026`,
-        `${INDEED} | about 1,000 machine learning vacancies in Pune; Deutsche Bank, Accenture in listings (live count) | read 9 Dec 2026`,
+        `in.indeed.com/Machine-Learning-jobs-in-Pune,-Maharashtra | about 1,000 machine learning vacancies in Pune; Deutsche Bank, Accenture in listings (live count) | read 9 Dec 2026`,
         `${JLL} | Pune 15-20% of national GCC activity over four years; BFSI, automotive, IT/ITeS, manufacturing, engineering services (JLL, 17 Feb 2026) | read 9 Dec 2026`,
         `${FOUNDIT} | foundit: Pune ~12% of GCC hiring in 2026 (Business Today, 1 Jul 2026) | read 9 Dec 2026`,
         `${ACN} | Accenture Baner GCC: Phoenix Millennium Towers, 6 lakh+ sq ft, 15+ yrs, ~₹325 crore, AI and data science hiring (People Matters, 1 May 2026) | read 9 Dec 2026`,

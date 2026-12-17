@@ -37,7 +37,7 @@ export const PUNE = {
     centre: FDE_CENTRES.pune,
     lab: FDE_LABS.pune,
     title: "Forward Deployed Engineer Course in Pune, Online | Learnbay",
-    description: "Join Learnbay's FDE course in Pune: 12-month live online training for IT professionals to deploy AI in client systems. See fees, syllabus and placement help.",
+    description: "Learnbay's FDE course in Pune: 12 months of live online training for IT professionals to deploy AI in client systems. Fees, syllabus, placement help.",
     ogDescription: "Forward deployed engineer training, taught live online for IT professionals in Pune. Learn to scope, build and ship AI in client systems. Certificates from IIT Patna, IBM and Microsoft; placement support included.",
     ogImage: OWN("/images/blog/fde-course-pune-og.webp"),
     keywords: [
@@ -68,9 +68,9 @@ const KPMG_PUNE = "https://kpmg.com/in/en/insights/2026/06/pune-a-strong-growth-
 // CXOToday, 4 Nov 2026, citing FDE Academy's talent study: Pune 12% of India's FDE talent pool
 const CXO_TALENT = "https://cxotoday.com/media-coverage/bengaluru-leads-while-hyderabad-emerges-as-a-growing-fde-hub-study-by-fde-academy/";
 // Naukri: 110 Pune listings; HCLTech FDSE 8-12 yrs, 25-35 LPA
-const NAUKRI_PUNE = "https://www.naukri.com/forward-deployed-engineer-jobs-in-pune";
+const NAUKRI_PUNE = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Glassdoor: 89 Pune listings (Google Cloud, Persistent, Qualys, EPAM, IFS, Dassault, Wipro, Accenture)
-const GD_PUNE_JOBS = "https://www.glassdoor.co.in/Job/pune-forward-deployed-engineer-jobs-SRCH_IL.0,4_IC2856202_KO5,30.htm";
+const GD_PUNE_JOBS = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 
 /* ---------- sections ---------- */
 

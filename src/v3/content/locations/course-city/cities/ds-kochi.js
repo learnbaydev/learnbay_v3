@@ -55,11 +55,11 @@ const TECHNOPARK = "https://hdfcsky.com/news/technopark-software-exports-rise-17
 const ONM = "https://www.onmanorama.com/news/kerala/2026/07/29/i-by-infopark-gains-traction-40-space-leased-in-nine-months.html";
 // Indeed India, live page on 9 Dec 2026: header "100 Data Scientist Job Vacancies in Kochi"; IQVIA and Cyncly among
 // employers listed
-const INDEED = "https://in.indeed.com/Data-Scientist-jobs-in-Kochi,-Kerala";
+const INDEED = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Indeed India, live page on 9 Dec 2026: header "100 Data Analyst Job Vacancies in Kochi"; IQVIA (global data analyst:
 // competitor research, benchmarking, dashboards), UST (reporting analyst; data management on security master, index and
 // pricing feeds), Accenture, Vandalay Business Solutions (report writing, advanced Excel and Google Sheets)
-const INDEED_DA = "https://in.indeed.com/Data-Analyst-jobs-in-Kochi,-Kerala";
+const INDEED_DA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // (TECHNOPARK above): also 768.63 acres, 13.147 million sq ft IT space, more than 2 lakh indirect jobs
 // (ONM above): I by Infopark is nine storeys, 580 workstations, direct access from the Ernakulam South metro platform
 // Taggd, "Data Science Jobs in India 2026" (Nov 2025): the national salary bands in DS_COURSE.salary

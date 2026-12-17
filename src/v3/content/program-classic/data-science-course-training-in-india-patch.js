@@ -423,8 +423,13 @@ function patch(d) {
             sections.push(s);
     }
     // final audit (10 Dec 2026): the description leads with the page's keyword, "data science course in India"; same facts
-    const meta = { ...d.meta, description: "Data science course in India by Learnbay: Python, statistics, machine learning and GenAI in live classes, with IBM certification and job support." };
-    const out = { ...d, meta, hero: { ...d.hero, counselLabel: "Career Counselling at No Cost" }, sections };
+    // SEO check, 17 Dec 2026: the live share image is empty or broken, so the site's 1200x630 share card is used
+    const meta = { ...d.meta, ogImage: "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp", description: "Data science course in India by Learnbay: Python, statistics, machine learning and GenAI in live classes, with IBM certification and job support." };
+    // SEO check: the second breadcrumb level opens the course listing, not a homepage anchor; Course schema from the
+    // facts shown in the hero (name, fee)
+    const breadcrumb = d.breadcrumb.map((b) => (b.href === "/#programs" ? { ...b, href: "/data-science-courses" } : b));
+    const jsonLd = { ...d.jsonLd, name: d.hero.h1, description: meta.description, types: ["Course"] };
+    const out = { ...d, meta, breadcrumb, jsonLd, hero: { ...d.hero, counselLabel: "Career Counselling at No Cost" }, sections };
     // house rules: fail the build, not the page, if a long dash or "free" slips back in
     const text = JSON.stringify(out.sections) + JSON.stringify(out.hero) + JSON.stringify(out.meta);
     if (/[–—]/.test(text))

@@ -53,7 +53,7 @@ const GCC_BFSI = "https://www.deccanchronicle.com/amp/southern-states/telangana/
 // Analytics India Magazine, 4 Nov 2026, citing FDE Academy's talent study: Hyderabad 14%, second after Bengaluru 34%
 const AIM_TALENT = "https://analyticsindiamag.com/ai-news/bengaluru-accounts-for-34-of-indias-fde-talent-report";
 // Naukri: 151 Hyderabad listings for the keyword
-const NAUKRI_HYD = "https://www.naukri.com/forward-deployed-engineer-jobs-in-hyderabad";
+const NAUKRI_HYD = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Johnson & Johnson, two Manager FDE roles in Hyderabad posted 20 Nov 2026 (R-112263, R-112265)
 const JNJ_FDE = "https://www.careers.jnj.com/en/jobs/r-112263/manager-forward-deployed-engineer-data-intelligence/";
 // Workato release, Hyderabad, 30 Jul 2026: AI Collaboration Hub in HITEC City, co-building enterprise AI with customers

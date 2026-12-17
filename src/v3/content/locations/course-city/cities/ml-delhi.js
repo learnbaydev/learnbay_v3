@@ -51,8 +51,8 @@ const AIM_NOIDA = "https://analyticsindiamag.com/ai-features/will-uttar-pradeshs
 const AIM_HARYANA = "https://analyticsindiamag.com/ai-features/can-haryana-build-gccs-outside-gurugram-it-all-comes-down-to-execution";
 // Indeed India, live counts read 9 Dec 2026: about 700 ML vacancies in Gurugram (NatWest, Genpact, EXL, Cars24 listed)
 // and about 700 in Noida
-const INDEED_GGN = "https://in.indeed.com/Machine-Learning-jobs-in-Gurgaon,-Haryana";
-const INDEED_NOIDA = "https://in.indeed.com/Machine-Learning-jobs-in-Noida,-Uttar-Pradesh";
+const INDEED_GGN = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
+const INDEED_NOIDA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Taggd, 21 Apr 2026: city table, Delhi / NCR mid-level AI engineers ₹12-25 LPA
 const TAGGD = "https://taggd.in/blogs/ai-engineer-salary/";
 // JLL, 17 Feb 2026: Delhi NCR a corporate services hub; IT, BFSI, e-commerce and retail, healthcare, consulting, education
@@ -961,8 +961,8 @@ const COPY = {
     sources: [
         `${AIM_NOIDA} | Noida ~200-250 GCCs; Adobe, Oracle, Samsung, HCL, Genpact named; UP target 500 GCCs by 2031 (Analytics India Magazine, 8 Jul 2026) | read 9 Dec 2026`,
         `${AIM_HARYANA} | Haryana GCC Policy 2026: 100+ new GCCs, 30,000+ jobs in five years (Analytics India Magazine, 26 Jun 2026) | read 9 Dec 2026`,
-        `${INDEED_GGN} | about 700 machine learning vacancies in Gurugram; NatWest, Genpact, EXL, Cars24 in listings (live count) | read 9 Dec 2026`,
-        `${INDEED_NOIDA} | about 700 machine learning vacancies in Noida (live count) | read 9 Dec 2026`,
+        `in.indeed.com/Machine-Learning-jobs-in-Gurgaon,-Haryana | about 700 machine learning vacancies in Gurugram; NatWest, Genpact, EXL, Cars24 in listings (live count) | read 9 Dec 2026`,
+        `in.indeed.com/Machine-Learning-jobs-in-Noida,-Uttar-Pradesh | about 700 machine learning vacancies in Noida (live count) | read 9 Dec 2026`,
         `${JLL} | Delhi NCR corporate services hub: IT, BFSI, e-commerce and retail, healthcare, consulting, education (JLL, 17 Feb 2026) | read 9 Dec 2026`,
         `${ZINNOV_BFSI} | 333 BFSI GCC units in India, Gurugram 31; AI uses in BFSI GCCs: documents, risk, fraud, claims, KYC (Zinnov, 16 Jun 2026) | read 9 Dec 2026`,
         `${FOUNDIT} | foundit: 64% of new GCC roles need AI/data science/automation; Delhi NCR ~8% of GCC hiring (Business Today, 1 Jul 2026) | read 9 Dec 2026`,

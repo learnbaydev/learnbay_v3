@@ -1,7 +1,7 @@
 /**
  * Learnbay organisation facts as published on the live site (footer + the live Organization JSON-LD).
- * Used by the company, legal and hub pages. numberOfEmployees from the live markup is left out: it is not
- * shown anywhere on the pages.
+ * Used by the company, legal and hub pages, and (as ORG_NODE) by every blog and city page. numberOfEmployees comes
+ * from the live markup, so this one block can replace the second, unnamed Organization block (SEO check, Dec 2026).
  */
 export const SITE = "https://www.learnbay.co";
 export const CDN = "https://d32and0ii3b8oy.cloudfront.net";
@@ -37,6 +37,7 @@ export const organizationLd = {
         postalCode: "560068",
         addressCountry: "IN",
     },
+    numberOfEmployees: { "@type": "QuantitativeValue", value: 265 },
     contactPoint: { "@type": "ContactPoint", email: "contacts@learnbay.co", telephone: "(+91) 77956 87988" },
 };
 /** Serialises JSON-LD safely (no closing script tags inside the payload). */
