@@ -36,7 +36,6 @@ export const UNSHIPPED = new Set([
     B("machine-learning-interview-questions"),
     B("machine-learning-roadmap"),
     B("data-science-vs-data-analytics"),
-    B("agentic-ai-vs-generative-ai"),
 ]);
 const shipped = (href) => !UNSHIPPED.has(href);
 /** new URLs (not on the live site) built so far */
