@@ -255,7 +255,7 @@ export function retarget(art) {
         ...out,
         blocks,
         modified: "2026-12-10T00:00:00+05:30",
-        cover: { ...out.cover, alt: "AI Hiring Trends 2026 banner: six high-value tech roles driving corporate India's growth" },
+        cover: { ...out.cover, alt: "AI Jobs in India: 6 High-Value Roles" },
         leads: { ...LEADS.ai(1), heroTitle: "Want to know which AI role fits your background?" },
     };
 }

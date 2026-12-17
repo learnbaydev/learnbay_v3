@@ -70,7 +70,7 @@ const AIM_TALENT = "https://analyticsindiamag.com/ai-news/bengaluru-accounts-for
 // Naukri: 151 Hyderabad listings for the keyword
 const NAUKRI_HYD = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Johnson & Johnson, two Manager FDE roles in Hyderabad posted 20 Nov 2026 (R-112263, R-112265)
-const JNJ_FDE = "https://www.careers.jnj.com/en/jobs/r-112263/manager-forward-deployed-engineer-data-intelligence/";
+// the job post is gone (404, SEO check 17 Dec 2026), so the source is named without a link
 // The Hans India, 30 Nov 2026: FDE Summit at IIT Hyderabad on 28 Nov 2026, 170+ attendees
 const HANS_SUMMIT = "https://www.thehansindia.com/hans/young-hans/iit-hyderabad-focuses-on-practical-ai-skills-through-fde-summit-practitioner-programme-1147280";
 
@@ -266,7 +266,7 @@ const placement = [
         k: "p",
         r: [
             "Two Manager, Forward Deployed Engineer jobs in Hyderabad went up on Johnson & Johnson's careers site on 20 November 2026 (",
-            src("Johnson & Johnson careers", JNJ_FDE),
+            "Johnson & Johnson careers",
             "), and on 4 December 2026 Naukri carried live FDE openings from TCS, Wipro and EPAM that accept Hyderabad applicants (",
             src("Naukri", NAUKRI_HYD),
             "). There are more roles in ",

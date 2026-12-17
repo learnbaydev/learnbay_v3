@@ -932,8 +932,8 @@ const body = [
 ];
 export const fdeChennaiBlog = buildFdeBlog({
     slug: FDE_CHENNAI_BLOG_SLUG,
-    title: `${N} Best Forward Deployed Engineer (FDE) Courses in Chennai 2027`,
-    description: `Comparing the best forward deployed engineer courses in Chennai: ${N} FDE programs weighed on syllabus, client projects, fees, placement support and Chennai access.`,
+    title: `${N} Best FDE Courses in Chennai 2027: Fees and Placement`,
+    description: `Comparing the ${N} best forward deployed engineer courses in Chennai on syllabus, client projects, fees, placement support and Chennai access.`,
     canonical: URL,
     ogImage: OWN("/images/blog/best-fde-courses-chennai-og.webp"),
     keywords: "best forward deployed engineer courses in chennai, best fde course in chennai, top fde courses in chennai, fde course comparison chennai, forward deployed engineer institutes in chennai, fde courses in chennai with placement, iit madras fde course",

@@ -6,6 +6,12 @@ import Button from "@/components/Global/Button/Button";
 import Form from "@/components/Global/Form/Form";
 import Popup from "@/components/Global/Popup/Popup";
 
+// the reviewer's name, taken from the photo's file name (".../komal-img.webp" -> "Komal, Learnbay learner")
+const reviewerAlt = (src) => {
+  const name = src.match(/\/([a-z]+)-img\.\w+$/i)?.[1];
+  return name ? `${name[0].toUpperCase()}${name.slice(1)}, Learnbay learner` : "Learnbay learner";
+};
+
 const testimonials = [
   {
     id: 1,
@@ -334,7 +340,7 @@ function MobileTestimonial({dataScienceGeneric, dataScienceCounselling, radio, i
                       width="100"
                       height="100"
                       src={testimonial.UserImage}
-                      alt={`User ${testimonial.UserImage}`}
+                      alt={reviewerAlt(testimonial.UserImage)}
                       className={Styles.imgBorder}
                       loading="lazy"
                     />
@@ -362,7 +368,7 @@ function MobileTestimonial({dataScienceGeneric, dataScienceCounselling, radio, i
             height="500"
             style={{width:"100%"}}
             src={testimonials[activeIndex].MobileReviewImage}
-            alt={`User ${testimonials[activeIndex].UserImage}`}
+            alt={`Chat with ${reviewerAlt(testimonials[activeIndex].UserImage)}`}
           />
         </div>
       </section>

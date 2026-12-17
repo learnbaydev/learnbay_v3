@@ -3,11 +3,9 @@
 # data in src/v3/content/articles/pilot/fde-chennai-blog.js. This frontmatter only feeds the blog index, author pages
 # and related-post cards; title, meta and JSON-LD come from the article data, so edit the copy there.
 layout: v3
-title: '5 Best Forward Deployed Engineer (FDE) Courses in Chennai 2027'
-Stitle: '5 Best Forward Deployed Engineer (FDE) Courses in Chennai 2027'
-description: >-
-  Comparing the best forward deployed engineer courses in Chennai: 5 FDE programs weighed on syllabus,
-  client projects, fees, placement support and Chennai access.
+title: '5 Best FDE Courses in Chennai 2027: Fees and Placement'
+Stitle: '5 Best FDE Courses in Chennai 2027: Fees and Placement'
+description: 'Comparing the 5 best forward deployed engineer courses in Chennai on syllabus, client projects, fees, placement support and Chennai access.'
 keywords:
   best forward deployed engineer courses in chennai, best fde course in chennai, top fde courses in chennai,
   fde course comparison chennai

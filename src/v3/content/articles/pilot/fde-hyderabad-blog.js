@@ -55,7 +55,7 @@ const AIM_TALENT = "https://analyticsindiamag.com/ai-news/bengaluru-accounts-for
 // Naukri: 151 Hyderabad listings for the keyword
 const NAUKRI_HYD = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Johnson & Johnson, two Manager FDE roles in Hyderabad posted 20 Nov 2026 (R-112263, R-112265)
-const JNJ_FDE = "https://www.careers.jnj.com/en/jobs/r-112263/manager-forward-deployed-engineer-data-intelligence/";
+// the job post is gone (404, SEO check 17 Dec 2026), so the source is named without a link
 // Workato release, Hyderabad, 30 Jul 2026: AI Collaboration Hub in HITEC City, co-building enterprise AI with customers
 const WORKATO = "https://workato2024tf.q4web.com/news/news-details/2026/Workato-Opens-Hyderabad-AI-Collaboration-Hub-to-Co-Build-the-Future-of-Enterprise-AI-with-Customers-and-Partners/default.aspx";
 // The Hans India, 30 Nov 2026: FDE Summit at IIT Hyderabad on 28 Nov 2026, 170+ attendees
@@ -919,7 +919,7 @@ const market = [
             },
         ],
     },
-    p(`The demand now has job titles attached. Johnson & Johnson posted a pair of Manager, Forward Deployed Engineer openings in Hyderabad on 20 November 2026 (${ext(JNJ_FDE, "J&J careers")}). Workato's AI Collaboration Hub opened in HITEC City in July 2026, set up to co-create enterprise AI with customers and partners (${ext(WORKATO, "Workato")}). IIT Hyderabad then hosted an FDE Summit on 28 November that drew 170+ practitioners, students and engineers (${ext(HANS_SUMMIT, "The Hans India")}).`),
+    p(`The demand now has job titles attached. Johnson & Johnson posted a pair of Manager, Forward Deployed Engineer openings in Hyderabad on 20 November 2026 (J&J careers). Workato's AI Collaboration Hub opened in HITEC City in July 2026, set up to co-create enterprise AI with customers and partners (${ext(WORKATO, "Workato")}). IIT Hyderabad then hosted an FDE Summit on 28 November that drew 170+ practitioners, students and engineers (${ext(HANS_SUMMIT, "The Hans India")}).`),
     p(`Post-training roles, from Forward Deployed Engineer through AI Solutions Architect, are on our page of ${a(`${CITY}#Job`, "FDE roles hiring in Hyderabad")}.`),
     h3("Scope, Build, Deploy, Hand Over: An FDE Engagement in Four Steps"),
     p("Picture the FDE as the engineer who goes to the client and gets an AI system running in that client's reality: its data, its security reviews, its users. The work tends to follow four stages:"),
@@ -1282,8 +1282,7 @@ if (CLIENT !== 8)
 
 const built = buildFdeBlog({
     slug: FDE_HYDERABAD_BLOG_SLUG,
-    // 61 characters (12 programs)
-    title: `${N} Best Forward Deployed Engineer (FDE) Courses in Hyderabad 2027`,
+    title: `${N} Best FDE Courses in Hyderabad 2027: Fees and Placement`,
     description: `Ranking the ${N} best forward deployed engineer (FDE) courses in Hyderabad by syllabus, client projects, fees, placement and local campus access.`,
     canonical: URL,
     ogImage: OWN("/images/blog/best-fde-courses-hyderabad-og.webp"),
