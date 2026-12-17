@@ -508,7 +508,7 @@ const placement = [
         k: "p",
         r: [
             "Before you apply, first check the ",
-            link("generative AI skills practitioners need", "/blogs/top-generative-ai-skills-for-genai-practitioners"),
+            link("generative AI skills practitioners need", "/blogs/top-generative-ai-skills-to-get-hired"),
             ". Coming from data science? Then read whether ",
             link("AI agents are replacing data scientist jobs", "/blogs/will-ai-replace-data-scientists"),
             ".",

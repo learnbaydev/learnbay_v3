@@ -274,7 +274,7 @@ const placement = [
             ".",
         ],
     },
-    { k: "p", r: ["It helps to review ", link("which generative AI skills practitioners need", "/blogs/top-generative-ai-skills-for-genai-practitioners"), " before sending applications."] },
+    { k: "p", r: ["It helps to review ", link("which generative AI skills practitioners need", "/blogs/top-generative-ai-skills-to-get-hired"), " before sending applications."] },
     ...salary("The figure depends on the source. Salaries people report themselves on platforms run lower, and staffing firms put higher numbers on engineers who have done client deployments:"),
 ];
 

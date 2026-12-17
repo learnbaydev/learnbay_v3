@@ -49,7 +49,7 @@ export const FDE_HYD_BLOG_PANEL = {
             items: [
                 { label: "AI Courses in India: A Comparison", href: B("best-ai-courses-in-india-compared") },
                 { label: "Picking an AI Course with Placement", href: B("how-to-choose-best-ai-course-in-india-with-placement") },
-                { label: "Skills Every GenAI Practitioner Needs", href: B("top-generative-ai-skills-for-genai-practitioners") },
+                { label: "Skills Every GenAI Practitioner Needs", href: B("top-generative-ai-skills-to-get-hired") },
                 { label: "A Step-by-Step Path into Generative AI", href: B("step-by-step-generative-ai-learning-path") },
                 { label: "Generative AI, Explained", href: B("generative-ai-complete-guide") },
                 { label: "Data Science Courses in Hyderabad, Compared", href: B("best-data-science-course-in-hyderabad") },

@@ -56,7 +56,7 @@ export const FDE_INDIA_BLOG_PANEL = {
             items: [
                 { label: "Generative AI, Explained", href: B("generative-ai-complete-guide") },
                 { label: "A Step-by-Step GenAI Learning Path", href: B("step-by-step-generative-ai-learning-path") },
-                { label: "GenAI Skills Practitioners Need", href: B("top-generative-ai-skills-for-genai-practitioners") },
+                { label: "GenAI Skills Practitioners Need", href: B("top-generative-ai-skills-to-get-hired") },
                 { label: "Picking an AI Course with Placement", href: B("how-to-choose-best-ai-course-in-india-with-placement") },
                 { label: "India's AI Courses, Side by Side", href: B("best-ai-courses-in-india-compared") },
                 { label: "AI Trends Worth Watching", href: B("top-ai-trends") },

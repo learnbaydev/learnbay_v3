@@ -59,10 +59,10 @@ const GCC_NCR = "https://www.theweek.in/wire-updates/business/2025/07/21/dcm52-b
 // (keyword match, includes some unrelated roles); HCLTech FDSE listing, Noida/Pune/Bengaluru, 25-35 LPA
 const NAUKRI = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 // Live NCR FDE roles on 4 Dec 2026
-const MONGODB_FDE = "https://www.mongodb.com/careers/job/?gh_jid=8153125";
-const GLOBALLOGIC_FDE = "https://www.globallogic.com/careers/forward-deployed-engineer-irc300053/";
-const SQUADSTACK_FDE = "https://squadrun.keka.com/careers/jobdetails/33348";
-const SPYNE_FDE = "https://jobs.accel.com/companies/spyne-2/jobs/83263560-manager-forward-deployed-engineer";
+const MONGODB_FDE = "/images/job-posts/mongodb-careers-job-gh-jid.webp";
+const GLOBALLOGIC_FDE = "/images/job-posts/globallogic-careers-forward-deployed-engineer-irc300053.webp";
+const SQUADSTACK_FDE = "/images/job-posts/squadrun-careers-jobdetails-33348.webp";
+const SPYNE_FDE = "/images/job-posts/jobs-companies-spyne-2-jobs-manager-forward-deployed-engineer.webp";
 // Salary sources
 const SALARYCOM_DEL = "https://www.salary.com/research/in/forward-deployed-engineer-salary/new-delhi";
 const GLASSDOOR_IN = "https://www.glassdoor.co.in/Salaries/forward-deployed-engineer-salary-SRCH_KO0,25.htm";

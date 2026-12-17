@@ -275,7 +275,7 @@ const placement = [
             ".",
         ],
     },
-    { k: "p", r: ["It also helps to review the ", link("GenAI skills employers look for in practitioners", "/blogs/top-generative-ai-skills-for-genai-practitioners"), " before you apply."] },
+    { k: "p", r: ["It also helps to review the ", link("GenAI skills employers look for in practitioners", "/blogs/top-generative-ai-skills-to-get-hired"), " before you apply."] },
     ...salary("Which number you see depends on who published it. Self-reported pay on salary platforms runs low; staffing firms put it higher for engineers who have delivered client deployments:"),
 ];
 

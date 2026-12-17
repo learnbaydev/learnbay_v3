@@ -576,7 +576,7 @@ const placement = [
             ".",
         ],
     },
-    { k: "p", r: ["Before you apply, check the ", link("generative AI skills practitioners need", "/blogs/top-generative-ai-skills-for-genai-practitioners"), "."] },
+    { k: "p", r: ["Before you apply, check the ", link("generative AI skills practitioners need", "/blogs/top-generative-ai-skills-to-get-hired"), "."] },
     { k: "h3", t: "Forward Deployed Engineer Salary in India" },
     { k: "p", r: ["Pay depends on who is reporting it. Self-reported platform data sits lower; staffing firms quote more for engineers with client deployments behind them:"] },
     {

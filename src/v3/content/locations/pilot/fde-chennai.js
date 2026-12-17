@@ -254,7 +254,7 @@ const placement = [
             " covers more roles.",
         ],
     },
-    { k: "p", r: ["Then measure yourself against ", link("the GenAI skills working practitioners rely on", "/blogs/top-generative-ai-skills-for-genai-practitioners"), "."] },
+    { k: "p", r: ["Then measure yourself against ", link("the GenAI skills working practitioners rely on", "/blogs/top-generative-ai-skills-to-get-hired"), "."] },
     ...salary("Which number you see depends on who collected it. Salary platforms built on self-reports show less; staffing firms quote higher for engineers with client deployments on their record:"),
 ];
 /* ---------- FAQ ---------- */

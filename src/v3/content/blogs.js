@@ -261,18 +261,6 @@ export const blogPosts = [
         "author": "Sonalisha Mohanty"
     },
     {
-        "slug": "top-generative-ai-skills-for-genai-practitioners",
-        "title": "Top generative AI skills every practitioner should master",
-        "excerpt": "A guide to Master generative AI skills using prompt engineering, LLMs, fine-tuning, RAG, and hands-on AI insights for tech professionals.",
-        "image": "https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Top+Generative+AI+Skills+Every+GenAI+Practitioner+Should+Master.webp",
-        "alt": "An image shows a person searching \"Python for Generative AI skills\".",
-        "category": "GenAI & agentic AI",
-        "filter": "genai",
-        "read": "8 min",
-        "date": "2026-05-27",
-        "author": "Abhishek Gupta"
-    },
-    {
         "slug": "data-analyst-course-fee-guide",
         "title": "Data analyst course fee: a complete cost guide for 2026",
         "excerpt": "Explore Data Analyst course fees, compare costs, certifications, EMI options, and key factors affecting data analytics program pricing in detail today.",
