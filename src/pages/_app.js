@@ -95,6 +95,8 @@ const V3_PAGES = new Set([
   "/datascience/usa/masters-degree-in-data-science-in-usa",
   "/datascience/germany/master-degree-in-data-science-in-germany",
   "/datascience/data-science-course-training-in-india",
+  // Cloud & DevOps Masters V3 (reference release-2026-12-18/cloudmaster-program), the final page on its own URL
+  "/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
 ]);
 // every v3 blog counts too (slug list only, no article data), so a new blog needs no line above
 const isV3Page = (asPath = "") => {

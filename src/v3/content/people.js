@@ -124,6 +124,15 @@ export const mentorsPack = [
     { name: "Swetha Pattar", company: "Learnvista", photo: `${ASSET}/images/mentors/swetha-pattar-320.webp`, tile: "yellow" },
     { name: "Afreen Fathima", company: "Landmark Group", photo: `${ASSET}/images/mentors/afreen-fathima-320.webp`, tile: "mint" },
 ];
+/** one learner from the real alumni pack as a polaroid (their 4:5 portrait), by slug; for a page that leads its strip
+ *  with its own field, e.g. the DevOps alumni on the Cloud & DevOps Masters page (18 Dec 2026) */
+export function packPolaroid(slug) {
+    const a = realAlumni.find((r) => r.slug === slug);
+    if (!a || !a.complete || !a.now || !a.previous)
+        return undefined;
+    const employer = a.company ?? undefined;
+    return { name: a.name, caption: `${a.previous} → ${a.now}${employer ? ` · ${employer}` : ""}`, src: a.portrait, crop: "photo", href: a.linkedin ?? "/reviews", company: employer, logo: companyLogo(employer) };
+}
 export const polaroids = [
     ...alumni.map((a) => ({ name: a.name, caption: `${a.from} → ${a.to}${a.employer ? ` · ${a.employer}` : ""}`, src: a.photo.replace(/\.webp$/, "-440.webp"), crop: "photo", href: a.linkedin ?? "/reviews", company: a.employer, logo: companyLogo(a.employer) })),
     ...featuredAlumni.map((a) => ({

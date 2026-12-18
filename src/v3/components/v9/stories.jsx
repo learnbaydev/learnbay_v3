@@ -7,7 +7,7 @@ import { HIKE_NOTE } from "@/v3/content/figma-home";
 import { hikeReviews, ratingLine } from "@/v3/content/home-v9";
 import { realReviews } from "@/v3/content/reviews-real";
 import { ReviewSourcesLine } from "@/v3/components/v9/review-sources";
-import { polaroids } from "@/v3/content/people";
+import { packPolaroid, polaroids } from "@/v3/content/people";
 import { ReviewCard } from "@/v3/components/v9/review-card";
 import { SkillGapPolaroid } from "@/v3/components/location/skill-gap-cta";
 import { HikeCard, RatingBoard } from "@/v3/components/v9/rating-proof";
@@ -49,10 +49,13 @@ function PolaroidCard({ p, i, copy }) {
  * Real learners as polaroids hanging on a string, drifting slowly; shared by every program layout.
  * `exclude`: names shown elsewhere on the same page, so no face repeats.
  */
-export function PolaroidStrip({ className, exclude, cta, photosOnly }) {
+export function PolaroidStrip({ className, exclude, cta, photosOnly, lead }) {
     // `photosOnly`: real photos only, no video-testimonial thumbnails (their play icon is printed into the image
     // and there is no video to open), so no "Watch" or play marks (city page, client 3 Dec 2026)
-    const list = polaroids.filter((p) => !exclude?.includes(p.name) && !(photosOnly && p.video));
+    // `lead`: real alumni-pack slugs shown first, e.g. the DevOps learners on the Cloud page (Cloud & DevOps Masters V3,
+    // 18 Dec 2026); left out, the strip is as before
+    const first = (lead ?? []).map(packPolaroid).filter((p) => !!p);
+    const list = [...first, ...polaroids.filter((p) => !first.some((f) => f.name === p.name))].filter((p) => !exclude?.includes(p.name) && !(photosOnly && p.video));
     return (<div className={`relative ${className ?? ""}`}>
       <span aria-hidden className="absolute inset-x-0 top-[1.375rem] h-px bg-[#d6d6d1]"/>
       <div className="v9-pol-row v9-fade-x relative">
@@ -77,7 +80,9 @@ export function PolaroidStrip({ className, exclude, cta, photosOnly }) {
 /** `ratingAs`: the "Courses Top Rated in:" line's tag (default h3, as live); "p" keeps it out of the heading outline
  *  (FDE V4 on-page SEO, client 8 Dec 2026) */
 /** `sub`: a page's own line under the heading (FDE V7, 9 Dec 2026); default the shared line */
-export function Stories({ plain, ratingAs, sub } = {}) {
+/** `photosOnly`, `reviews` (this page's own written reviews) and `lead` (alumni shown first in the photo strip): set only
+ *  by the Cloud & DevOps Masters page (18 Dec 2026); left out, the section is as before */
+export function Stories({ plain, ratingAs, sub, photosOnly, reviews = realReviews, lead } = {}) {
     return (<section aria-labelledby="stories-title" className={`v9-panel overflow-hidden ${plain ? "v9-panel--plain" : ""}`}>
       <div className="v9-pad">
         <BlurFade inView className="v9-wrap flex flex-col items-center text-center">
@@ -89,7 +94,7 @@ export function Stories({ plain, ratingAs, sub } = {}) {
         </BlurFade>
 
         {/* polaroids on a string */}
-        <PolaroidStrip className="mt-12"/>
+        <PolaroidStrip className="mt-12" photosOnly={photosOnly} lead={lead}/>
 
         {/* written reviews: full-width slow loop with faded edges, so no card ends in a hard cut */}
         <div className="v9-fade-x relative mt-8">
@@ -97,7 +102,7 @@ export function Stories({ plain, ratingAs, sub } = {}) {
             <ul className="flex items-stretch gap-4" aria-label="Learner reviews from Google, Course Report, Trustpilot and MouthShut">
             {/* real 4-5 star reviews from Google, Course Report, Trustpilot and MouthShut (content/reviews-real.ts);
             they replace the Figma review cards, which could not be found on any review platform */}
-            {realReviews.map((r) => (<li key={r.source + r.name} className="w-[min(82vw,21rem)] shrink-0">
+            {reviews.map((r) => (<li key={r.source + r.name} className="w-[min(82vw,21rem)] shrink-0">
                 <ReviewCard quote={r.quote} name={r.name} role={r.role} source={r.source} stars={r.stars} initials={r.initials}/>
               </li>))}
             </ul>
