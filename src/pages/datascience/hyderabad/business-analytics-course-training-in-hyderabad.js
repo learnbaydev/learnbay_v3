@@ -79,12 +79,12 @@ export default function Home() {
     <div className={styles.container}>
       <Head>
         <title>
-          Business Analyst Course in Hyderabad [2026] | IBM Certification
+          Business Analyst Course in Hyderabad [2027] | IBM Certification
         </title>
         <meta name="robots" content="index, follow" />
         <meta
           name="description"
-          content="Best Business Analytics Training in Hyderabad in 2026 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance. "
+          content="Best Business Analytics Training in Hyderabad in 2027 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance. "
         />
         <meta
           name="keywords"
@@ -97,11 +97,11 @@ export default function Home() {
         <meta property="og:type" content="website" />
         <meta
           property="og:title"
-          content="Business Analyst Course in Hyderabad [2026] | IBM Certification"
+          content="Business Analyst Course in Hyderabad [2027] | IBM Certification"
         />
         <meta
           property="og:description"
-          content="Best Business Analytics Training in Hyderabad in 2026 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance."
+          content="Best Business Analytics Training in Hyderabad in 2027 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance."
         />
         <meta
           property="og:image"
@@ -117,11 +117,11 @@ export default function Home() {
         />
         <meta
           name="twitter:title"
-          content="Business Analyst Course in Hyderabad [2026] | IBM Certification"
+          content="Business Analyst Course in Hyderabad [2027] | IBM Certification"
         />
         <meta
           name="twitter:description"
-          content="Best Business Analytics Training in Hyderabad in 2026 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance."
+          content="Best Business Analytics Training in Hyderabad in 2027 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance."
         />
         <meta
           name="twitter:image"
@@ -147,7 +147,7 @@ export default function Home() {
             __html: `{  
               "@context": "https://schema.org",
   "@type": "Product",
-  "name": "Business Analyst Course in Hyderabad [2026] | IBM Certification",
+  "name": "Business Analyst Course in Hyderabad [2027] | IBM Certification",
   "image": "https://learnbay-wb.s3.ap-south-1.amazonaws.com/main/learnbayMain/learnbay-logo.png",
   "brand": {
     "@type": "Brand",
@@ -170,8 +170,8 @@ export default function Home() {
             __html: `{
              "@context": "https://schema.org",
   "@type": "Course",
-  "name": "Business Analyst Course in Hyderabad [2026] | IBM Certification",
-  "description": "Best Business Analytics Training in Hyderabad in 2026 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance.",
+  "name": "Business Analyst Course in Hyderabad [2027] | IBM Certification",
+  "description": "Best Business Analytics Training in Hyderabad in 2027 by Learnbay. Learn GenAI, earn IBM & IIT Patna dual certification, and assured placement assistance.",
   "url": "https://www.learnbay.co/datascience/hyderabad/business-analytics-course-training-in-hyderabad",
   "provider": {
     "@type": "Organization",

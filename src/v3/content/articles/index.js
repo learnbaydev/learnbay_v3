@@ -86,6 +86,12 @@ import { article as guide_how_to_become_an_ai_engineer } from "./pilot/course-bl
 // 17 Dec 2026, set new-genai-guides
 import { article as guide_agentic_ai_vs_generative_ai } from "./pilot/course-blogs/agentic-ai-vs-generative-ai";
 
+// 18 Dec 2026, set new-chennai
+import { article as guide_best_ai_courses_in_chennai } from "./pilot/course-blogs/best-ai-courses-in-chennai";
+import { article as guide_best_data_science_course_in_chennai } from "./pilot/course-blogs/best-data-science-course-in-chennai";
+
+import { applyYear2027 } from "./year-2027";
+
 export * from "./slugs";
 
 const sources = {
@@ -134,6 +140,9 @@ const sources = {
     "how-to-become-an-ai-engineer": guide_how_to_become_an_ai_engineer,
     // ---- 17 Dec 2026: set new-genai-guides ----
     "agentic-ai-vs-generative-ai": guide_agentic_ai_vs_generative_ai,
+    // ---- 18 Dec 2026: set new-chennai ----
+    "best-ai-courses-in-chennai": guide_best_ai_courses_in_chennai,
+    "best-data-science-course-in-chennai": guide_best_data_science_course_in_chennai,
 };
 
 /** release 2026-12-11: the comparison blogs' configs (pilot/comparison-blog-kit.js upgrades the live article) */
@@ -181,10 +190,11 @@ export function getArticle(slug) {
         return null;
     const a = structuredClone(sources[slug]);
     if (slug === BLOG_SLUG)
-        return applyBlogCopy(a);
+        return applyYear2027(slug, applyBlogCopy(a));
     const config = COMPARE_CONFIGS[slug];
     const base = config ? upgradeComparisonBlog(a, config) : a;
     const retarget = RETARGETS[slug];
     // learnbay_v3: links to sets not shipped yet are taken out (course-city/unshipped.js)
-    return unshipped(retarget ? retarget(base) : base);
+    // 18 Dec 2026: edition-year wording moves to 2027 (year-2027.js)
+    return applyYear2027(slug, unshipped(retarget ? retarget(base) : base));
 }

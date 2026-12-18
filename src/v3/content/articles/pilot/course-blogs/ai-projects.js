@@ -15,8 +15,8 @@ const SLUG = "ai-projects";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
 const PROGRAM = "/genai-and-agentic-ai-master-program";
 const AI_HUB = "/datascience/india/artificial-intelligence-ai-course-training-india";
-const COVER = `${ASSET}/images/blog/best-genai-agentic-courses-2027-thumb-1200.webp`;
-const COVER_ALT = "A professional working with floating generative and agentic AI panels, illustrating the AI projects in this guide";
+const COVER = `${ASSET}/images/blog/ai-projects-cover-1200.webp`;
+const COVER_ALT = "AI projects for 2027: GenAI, RAG, agent, computer vision, NLP and deployment builds";
 // GitHub Octoverse 2025 (published 28 Oct 2025, updated 28 Feb 2026), read 9 Dec 2026
 const OCTOVERSE = "https://github.blog/news-insights/octoverse/octoverse-a-new-developer-joins-github-every-second-as-ai-leads-typescript-to-1/";
 // Stack Overflow Developer Survey 2025, AI section (results published 29 Jul 2025), read 10 Dec 2026

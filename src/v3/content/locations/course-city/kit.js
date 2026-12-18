@@ -418,6 +418,13 @@ function schema(co, c, faq, courseDescription, crumbs) {
         const org = `https://www.learnbay.co/#${co.key}-${c.key}`;
         const course = `${URL}#course`;
         const hours = co.liveHours ? `PT${co.liveHours.replace(/\D/g, "")}H` : undefined;
+        // Google needs courseSchedule or courseWorkload on every CourseInstance (Semrush, 18 Dec 2026: 35 DS and ML
+        // pages had neither). The schedule is the batch timing the page shows: weekdays Monday to Thursday, 8:00 to
+        // 10:30 PM IST; weekends Saturday and Sunday, 8:00 AM to 12:00 PM IST, repeated over the course length.
+        const weeks = Math.round(parseInt(co.durationIso.replace(/\D/g, ""), 10) * 4.345);
+        const days = (d) => d.map((x) => `https://schema.org/${x}`);
+        const weekday = { "@type": "Schedule", duration: "PT10H", repeatFrequency: "Weekly", repeatCount: weeks, byDay: days(["Monday", "Tuesday", "Wednesday", "Thursday"]), startTime: "20:00", endTime: "22:30", scheduleTimezone: "Asia/Kolkata" };
+        const weekend = { "@type": "Schedule", duration: "PT8H", repeatFrequency: "Weekly", repeatCount: weeks, byDay: days(["Saturday", "Sunday"]), startTime: "08:00", endTime: "12:00", scheduleTimezone: "Asia/Kolkata" };
         const centre = c.centre;
         return [
             {
@@ -458,10 +465,10 @@ function schema(co, c, faq, courseDescription, crumbs) {
                             ...(m.duration && isoDuration(m.duration) ? { timeRequired: isoDuration(m.duration) } : {}),
                         })),
                         hasCourseInstance: [
-                            { "@type": "CourseInstance", name: "Live online, weekday batch", courseMode: "Online", ...(hours ? { courseWorkload: hours } : {}), ...(next.online ? { startDate: next.online } : {}) },
-                            { "@type": "CourseInstance", name: "Live online, weekend batch", courseMode: "Online", ...(hours ? { courseWorkload: hours } : {}) },
+                            { "@type": "CourseInstance", name: "Live online, weekday batch", courseMode: "Online", ...(hours ? { courseWorkload: hours } : {}), courseSchedule: weekday, ...(next.online ? { startDate: next.online } : {}) },
+                            { "@type": "CourseInstance", name: "Live online, weekend batch", courseMode: "Online", ...(hours ? { courseWorkload: hours } : {}), courseSchedule: weekend },
                             ...(centre
-                                ? [{ "@type": "CourseInstance", name: `Live online with optional classroom labs at ${centre.area}`, courseMode: "Blended", ...(hours ? { courseWorkload: hours } : {}), location: { "@id": org } }]
+                                ? [{ "@type": "CourseInstance", name: `Live online with optional classroom labs at ${centre.area}`, courseMode: "Blended", ...(hours ? { courseWorkload: hours } : {}), courseSchedule: [weekday, weekend], location: { "@id": org } }]
                                 : []),
                         ],
                     },

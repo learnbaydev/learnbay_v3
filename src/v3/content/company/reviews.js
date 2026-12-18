@@ -10,7 +10,7 @@
 import { realAlumni } from "@/v3/content/alumni-real";
 import { CDN } from "./org";
 export const reviewsMeta = {
-    title: "Learnbay Reviews 2026: The Real Stories of Success",
+    title: "Learnbay Reviews 2027: The Real Stories of Success",
     description: "Explore 1000+ Learnbay reviews from working professionals. Learn about our Data Science and Gen AI course outcomes, salary hikes, and placement success. Apply today!",
     canonical: "https://www.learnbay.co/reviews",
 };
