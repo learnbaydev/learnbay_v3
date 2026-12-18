@@ -19,8 +19,8 @@ const SLUG = "ai-vs-machine-learning";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
 const PROGRAM = "/datascience/artificial-intelligence-certification-course";
 const AI_HUB = "/datascience/india/artificial-intelligence-ai-course-training-india";
-const COVER = `${ASSET}/images/blog/ai-course-decision-flowchart-1200.webp`;
-const COVER_ALT = "AI vs machine learning: a decision flowchart for choosing what to learn first, by background";
+const COVER = `${ASSET}/images/blog/ai-vs-machine-learning-cover-1200.webp`;
+const COVER_ALT = "AI vs machine learning: machine learning sits inside artificial intelligence, and deep learning sits inside machine learning";
 /* sources (read 9 Dec 2026) */
 const GCLOUD = "https://cloud.google.com/learn/artificial-intelligence-vs-machine-learning";
 const IBM_NEST = "https://www.ibm.com/think/topics/ai-vs-machine-learning-vs-deep-learning-vs-neural-networks";
@@ -353,7 +353,7 @@ export const article = {
     published: "2026-12-17T00:00:00+05:30",
     modified: "2026-12-17T00:00:00+05:30",
     readTime: readTime(blocks),
-    cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 470 },
+    cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 400 },
     program: {
         source: "live-card",
         label: "LEARNBAY PROGRAM",

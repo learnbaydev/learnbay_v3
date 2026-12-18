@@ -3,6 +3,7 @@
 # article data in src/v3/content/articles/pilot/course-blogs/best-data-science-course-in-chennai.js. This frontmatter only
 # feeds the blog index, author pages and related-post cards; edit the copy there.
 layout: v3
+topic: comparisons
 title: 'Best Data Science Course in Chennai (2027): 10 Programs Ranked'
 Stitle: 'Best Data Science Course in Chennai 2027: 10 Ranked'
 description: 'The best data science course in Chennai for 2027? We ranked 10 programs, from CMI and IIT Madras to city institutes, on GenAI, projects, fees and access.'
@@ -14,7 +15,7 @@ author: Sonalisha Mohanty
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
 readTime: 23 min
 canonicalUrl: https://www.learnbay.co/blogs/best-data-science-course-in-chennai
-image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/syllabus-depth-table-1200.webp
-imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/syllabus-depth-table-1200.webp
-alt: 'Syllabus depth compared across data science programs in Chennai, with Learnbay highlighted'
+image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/best-data-science-course-in-chennai-cover-1200.webp
+imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/best-data-science-course-in-chennai-cover-1200.webp
+alt: 'Best data science course in Chennai for 2027: 10 programs ranked on GenAI, projects, live teaching and fees'
 ---

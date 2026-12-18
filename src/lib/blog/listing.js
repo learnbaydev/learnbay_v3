@@ -39,33 +39,33 @@ const CARD_META = {
     topic: 'careers',
     cardLabel: 'Hiring data',
     cardTitle:
-      "AI hiring trends 2026: six high-value tech roles driving corporate India's growth",
+      "AI hiring trends 2027: six high-value tech roles driving corporate India's growth",
     excerpt:
       "Naukri's JobSpeak index puts AI and ML roles up 33% year on year. These are the six titles absorbing that demand, and what each one actually asks for.",
     evidence: '6 roles mapped',
   },
   'best-ai-courses-in-bangalore-with-placement-assistance': {
     topic: 'comparisons',
-    cardTitle: 'Best AI courses in Bangalore 2026: a side-by-side comparison',
+    cardTitle: 'Best AI courses in Bangalore 2027: a side-by-side comparison',
     excerpt: 'IISc, Learnbay, Coursera and the rest, on the same axes.',
     evidence: 'Scored on 6 axes',
   },
   'impact-of-ai-on-indias-job-market': {
     topic: 'careers',
     cardLabel: 'AI careers',
-    cardTitle: "Impact of AI on India's job market: the 2026 update",
+    cardTitle: "Impact of AI on India's job market: the 2027 update",
   },
   'agentic-ai-projects-that-get-you-hired': {
     topic: 'genai',
-    cardTitle: 'Real-world agentic AI projects that crack interviews in 2026',
+    cardTitle: 'Real-world agentic AI projects that crack interviews in 2027',
   },
   'data-science-roadmap-beginner-to-specialist': {
     topic: 'skills',
-    cardTitle: 'Data science roadmap 2026: beginner to specialist, in order',
+    cardTitle: 'Data science roadmap 2027: beginner to specialist, in order',
   },
   'top-generative-ai-skills-to-get-hired': {
     topic: 'skills',
-    cardTitle: 'Top generative AI skills to master in 2026 to get hired',
+    cardTitle: 'Top generative AI skills to master in 2027 to get hired',
     excerpt: 'The stack that appears in real 2026 job ads, ranked.',
     evidence: 'From live job ads',
   },
@@ -79,7 +79,7 @@ const CARD_META = {
   },
   'data-analyst-course-fee-guide': {
     topic: 'comparisons',
-    cardTitle: 'Data analyst course fee: a complete cost guide for 2026',
+    cardTitle: 'Data analyst course fee: a complete cost guide for 2027',
   },
   'agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics': {
     topic: 'genai',
@@ -97,7 +97,7 @@ const CARD_META = {
   },
   'best-domains-for-data-science-and-ai': {
     topic: 'skills',
-    cardTitle: 'Eight best domains for data science and AI in India, 2026',
+    cardTitle: 'Eight best domains for data science and AI in India, 2027',
     excerpt: 'BFSI, healthcare, manufacturing and five more, ranked on demand.',
     evidence: '8 domains ranked',
   },
@@ -107,7 +107,7 @@ const CARD_META = {
   },
   'latest-data-science-trends': {
     topic: 'skills',
-    cardTitle: "Latest trends in data science you can't miss in 2026",
+    cardTitle: "Latest trends in data science you can't miss in 2027",
   },
   'top-indian-women-in-ai-global-impact': {
     topic: 'careers',
@@ -121,7 +121,7 @@ const CARD_META = {
   },
   '8-most-demanded-data-science-tools': {
     topic: 'skills',
-    cardTitle: 'Eight most demanded data science tools in 2026',
+    cardTitle: 'Eight most demanded data science tools in 2027',
   },
   'top-generative-ai-skills-for-genai-practitioners': {
     topic: 'genai',

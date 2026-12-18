@@ -53,7 +53,7 @@ const DS_CITY = "/datascience/chennai/data-science-course-training-in-chennai";
 const FDE_CITY = "/artificial-intelligence/forward-deployed-engineer-course-in-chennai";
 const FDE_BLOG = "/blogs/best-forward-deployed-engineer-courses-in-chennai";
 const INDIA_BLOG = "/blogs/best-ai-courses-in-india-compared";
-const COVER = `${ASSET}/images/blog/choose-ai-course-india-thumb-1200.webp`;
+const COVER = `${ASSET}/images/blog/best-ai-courses-in-chennai-cover-1200.webp`;
 const READ = "9 December 2026";
 
 /* ---------- sources ---------- */

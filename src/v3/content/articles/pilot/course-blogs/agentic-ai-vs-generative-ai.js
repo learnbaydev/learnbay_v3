@@ -28,8 +28,8 @@ const PROGRAM = "/genai-agentic-ai-program";
 const MASTER = "/genai-and-agentic-ai-master-program";
 const WHAT_GENAI = "/blogs/generative-ai-complete-guide";
 const WHAT_AGENTIC = "/blogs/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics";
-const COVER = `${ASSET}/images/blog/best-genai-agentic-courses-2027-thumb-1200.webp`;
-const COVER_ALT = "Agentic AI vs generative AI: a professional comparing AI systems that create content with systems that act";
+const COVER = `${ASSET}/images/blog/agentic-ai-vs-generative-ai-cover-1200.webp`;
+const COVER_ALT = "Agentic AI vs generative AI: generative AI turns a prompt into content, while agentic AI sets a goal, plans, uses tools and acts";
 
 /* sources (read 9 Dec 2026) */
 const IBM = "https://www.ibm.com/think/topics/agentic-ai-vs-generative-ai";

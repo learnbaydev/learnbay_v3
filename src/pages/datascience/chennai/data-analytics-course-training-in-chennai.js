@@ -82,7 +82,7 @@ export default function Home() {
         <meta name="robots" content="index, follow" />
         <meta
           name="description"
-          content="Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2026 batch now!"
+          content="Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2027 batch now!"
         />
         <meta
           name="keywords"
@@ -99,7 +99,7 @@ export default function Home() {
         />
         <meta
           property="og:description"
-          content="Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2026 batch now!"
+          content="Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2027 batch now!"
         />
         <meta
           property="og:image"
@@ -119,7 +119,7 @@ export default function Home() {
         />
         <meta
           name="twitter:description"
-          content="Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2026 batch now!"
+          content="Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2027 batch now!"
         />
         <meta
           name="twitter:image"
@@ -163,7 +163,7 @@ export default function Home() {
               "@context": "https://schema.org",
   "@type": "Course",
   "name": "Data Analytics Course Training in Chennai | Learnbay",
-  "description": "Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2026 batch now!",
+  "description": "Join the Best Data Analytics in Chennai. Learn Power BI, SQL, Python & GenAI with IBM certification. Avail dedicated Job Assist.  Enroll for the 2027 batch now!",
   "url": "https://www.learnbay.co/datascience/chennai/data-analytics-course-training-in-chennai",
   "provider": {
     "@type": "Organization",

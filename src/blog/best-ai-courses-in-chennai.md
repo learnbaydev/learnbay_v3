@@ -3,6 +3,7 @@
 # article data in src/v3/content/articles/pilot/course-blogs/best-ai-courses-in-chennai.js. This frontmatter only
 # feeds the blog index, author pages and related-post cards; edit the copy there.
 layout: v3
+topic: comparisons
 title: 'Best AI Courses in Chennai (2027): 11 Programs Compared'
 Stitle: 'Best AI Courses in Chennai 2027: 11 Programs Compared'
 description: 'Best AI courses in Chennai for 2027: 11 programs compared on GenAI and agent syllabus, live hours, fees, Chennai classrooms, certificates and placement.'
@@ -14,7 +15,7 @@ author: Sonalisha Mohanty
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
 readTime: 21 min
 canonicalUrl: https://www.learnbay.co/blogs/best-ai-courses-in-chennai
-image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/choose-ai-course-india-thumb-1200.webp
-imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/choose-ai-course-india-thumb-1200.webp
+image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/best-ai-courses-in-chennai-cover-1200.webp
+imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/best-ai-courses-in-chennai-cover-1200.webp
 alt: 'Best AI courses in Chennai for 2027: 11 programs compared on syllabus, fees and placement'
 ---

@@ -34,7 +34,7 @@ export default function Home() {
   return (
     <div>
       <Head>
-        <title> Learnbay Reviews 2026: The Real Stories of Success</title>
+        <title> Learnbay Reviews 2027: The Real Stories of Success</title>
         <meta name="robots" content="index, follow" />
         <meta
           name="description"

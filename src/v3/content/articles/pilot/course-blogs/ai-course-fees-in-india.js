@@ -55,8 +55,8 @@ const MASAI = "https://www.masaischool.com/program/iit-patna/ai-ml-advance";
 const GUVI = "https://www.guvi.in/zen-class/artificial-intelligence-and-machine-learning-course/";
 const TAGGD = "https://www.taggd.in/blogs/ai-engineer-salary/";
 const JOBSPEAK = "https://www.tribuneindia.com/news/ai-roles/ai-ml-hiring-rises-31-pc-yoy-in-august-gcc-recruitment-grows-10-pc-naukri-jobspeak";
-const COVER = `${ASSET}/images/blog/ai-course-decision-flowchart-1200.webp`;
-const COVER_ALT = "Flowchart routing engineers, freshers, professionals and non-technical learners to the right kind of AI course";
+const COVER = `${ASSET}/images/blog/ai-course-fees-in-india-cover-1200.webp`;
+const COVER_ALT = "AI course fees in India for 2027: GenAI, agentic AI and AI/ML courses compared on fee, GST, EMI and live hours";
 /* headings */
 const H_SHORT = "AI Course Fees in India: The Short Version";
 const H_TYPE = "AI Course Fees by Course Type: 25 Published Fees";
@@ -547,7 +547,7 @@ export const article = {
     published: "2026-12-17T00:00:00+05:30",
     modified: "2026-12-17T00:00:00+05:30",
     readTime: readTime(body),
-    cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 470 },
+    cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 400 },
     program: {
         source: "live-card",
         label: "LEARNBAY PROGRAM",

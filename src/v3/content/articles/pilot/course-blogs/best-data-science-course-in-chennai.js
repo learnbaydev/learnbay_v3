@@ -89,7 +89,7 @@ const INGRAM = "https://www.dtnext.in/amp/story/news/business/back-office-boys-t
 // DT Next, 22 Nov 2025: Lloyd's List Intelligence Chennai centre, over one billion maritime data points a day
 const LLI = "https://www.dtnext.in/news/chennai/lloyds-list-intelligence-sets-up-gcc-in-chennai-854047";
 
-const COVER = `${ASSET}/images/blog/syllabus-depth-table-1200.webp`;
+const COVER = `${ASSET}/images/blog/best-data-science-course-in-chennai-cover-1200.webp`;
 
 const LEARNBAY = {
     title: "Learnbay + IBM: Data Science and GenAI Program",
@@ -1255,7 +1255,7 @@ const body = [
     quickFacts,
     ...intro,
     overview,
-    { type: "mobileCover", src: COVER, alt: "Syllabus depth compared across data science programs in Chennai, with Learnbay highlighted", width: 1200, height: 744 },
+    { type: "mobileCover", src: COVER, alt: "Best data science course in Chennai for 2027: 10 programs ranked on GenAI, projects, live teaching and fees", width: 1200, height: 400 },
     roi,
     ...sideBySide,
     ...scorecard,
@@ -1298,7 +1298,7 @@ export const article = {
     published: "2026-12-18T00:00:00+05:30",
     modified: "2026-12-18T00:00:00+05:30",
     readTime: readTime(body),
-    cover: { src: COVER, alt: "Syllabus depth compared across data science programs in Chennai, with Learnbay highlighted", width: 1200, height: 744 },
+    cover: { src: COVER, alt: "Best data science course in Chennai for 2027: 10 programs ranked on GenAI, projects, live teaching and fees", width: 1200, height: 400 },
     program: {
         source: "live-card",
         label: "LEARNBAY PROGRAM",

@@ -26,6 +26,14 @@ const metadata = {
   twitter: { ...base.twitter, images: [{ url: image.url, alt: image.alt }] },
   other: { 'twitter:domain': 'learnbay.co', 'twitter:url': data.meta.canonical },
 };
+const SCHEDULE = (duration, repeatCount, byDay) => ({
+  '@type': 'Schedule',
+  duration,
+  repeatFrequency: 'Weekly',
+  repeatCount,
+  byDay: byDay.map((d) => `https://schema.org/${d}`),
+  scheduleTimezone: 'Asia/Kolkata',
+});
 /** Course names Learnbay by @id (the Organization below) and its online instance. */
 const course = (o) =>
   o['@type'] === 'Course'
@@ -33,7 +41,13 @@ const course = (o) =>
         ...o,
         inLanguage: 'en-IN',
         provider: { '@id': ORG_NODE['@id'] },
-        hasCourseInstance: [{ '@type': 'CourseInstance', courseMode: 'Online' }],
+        // courseSchedule from the page's study-week section (Semrush, 18 Dec 2026: a CourseInstance needs a schedule or
+        // workload): weekdays 2 hours a day Monday to Friday, weekends 3.5 hours a day; the length is the entry
+        // program's (Foundational, 6 months on weekdays, 8 on weekends)
+        hasCourseInstance: [
+          { '@type': 'CourseInstance', name: 'Live online, weekday batch', courseMode: 'Online', courseSchedule: SCHEDULE('PT10H', 26, ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday']) },
+          { '@type': 'CourseInstance', name: 'Live online, weekend batch', courseMode: 'Online', courseSchedule: SCHEDULE('PT7H', 35, ['Saturday', 'Sunday']) },
+        ],
       }
     : o;
 const ld = (o) => ({ __html: JSON.stringify(o).replace(/</g, '\\u003c') });

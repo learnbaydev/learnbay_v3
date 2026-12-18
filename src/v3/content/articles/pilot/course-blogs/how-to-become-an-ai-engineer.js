@@ -55,8 +55,8 @@ const H_DEGREE = "Do You Need a Degree or Advanced Maths for AI Engineering?";
 const H_CERTS = "Which AI Certifications Are Worth Your Money?";
 const H_90 = "Your 90-Day Plan to Start the AI Roadmap";
 const H_PROGRAM = "Should You Learn Alone or Join a Program?";
-const COVER = `${ASSET}/images/blog/ai-jobs-in-india-thumb-1200.webp`;
-const COVER_ALT = "AI engineer roadmap for 2027: five stages from Python and machine learning to RAG, AI agents and LLMOps";
+const COVER = `${ASSET}/images/blog/how-to-become-an-ai-engineer-cover-1200.webp`;
+const COVER_ALT = "AI engineer roadmap for 2027 in five stages: Python, machine learning, deep learning, RAG and agents, then LLMOps";
 /* ---------- intro ---------- */
 const intro = [
     quick("To become an AI engineer, learn Python and software basics, then core machine learning, then build LLM applications with RAG and evaluation, then AI agents, and finally deploy and monitor them in the cloud (LLMOps). From zero, plan on about 12 months of steady study; working developers often need 4 to 6."),
