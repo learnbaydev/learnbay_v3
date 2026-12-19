@@ -18,6 +18,10 @@ import { FDE_PROJECTS } from '@/v3/content/programs/fde-accelerator/projects';
 import { FDE_LEAD_KIT, fdeProjectSlides } from '@/v3/content/programs/fde-lead-kit';
 import { fdeLinkLive } from '@/v3/content/fde-release';
 import styles from '@/v3/styles/fde.module.css';
+import flush from '@/v3/styles/flush-top.module.css';
+
+// the hero sits right under the Navbar (no strip of page colour above it)
+const rootStyles = { ...styles, root: `${styles.root} ${flush.flush}` };
 
 /*
  * The FDE course page: the Forward Deployed AI Engineer Accelerator (the 2027 brochure), from the reference's
@@ -80,7 +84,7 @@ export default function ForwardDeployedEngineerCoursePage() {
         />
       </MetaHead>
       <Navbar popup={true} dataScienceCounselling={true} interstedInHide={true} />
-      <V3Root styles={styles}>
+      <V3Root styles={rootStyles}>
         {/* fv4-page: the button fixes reach the footer's buttons too (fv4.css) */}
         <div className="v9 fv4-page">
           {programJsonLd(data).map((o, i) => (

@@ -13,6 +13,10 @@ import { INDEXABLE, WHATSAPP_LAUNCHER } from '@/v3/components/location/route';
 import { programJsonLd, programMetadata } from '@/v3/content/programs/json-ld';
 import { aiPoweredCloudDevopsMastersCertification } from '@/v3/content/programs/ai-powered-cloud-devops-masters-certification';
 import styles from '@/v3/styles/cloud.module.css';
+import flush from '@/v3/styles/flush-top.module.css';
+
+// the hero sits right under the Navbar (no strip of page colour above it)
+const rootStyles = { ...styles, root: `${styles.root} ${flush.flush}` };
 
 /*
  * AI-Powered Cloud & DevOps Masters (CloudMaster): the reference's V3 page (release-2026-12-18/cloudmaster-program,
@@ -42,7 +46,7 @@ export default function AiPoweredCloudDevopsMastersCertificationPage() {
         />
       </MetaHead>
       <Navbar popup={true} interstedInHide={true} />
-      <V3Root styles={styles}>
+      <V3Root styles={rootStyles}>
         <div className="v9 fv4-page">
           {programJsonLd(data).map((o, i) => (
             <script key={i} type="application/ld+json" dangerouslySetInnerHTML={ld(o)} />
