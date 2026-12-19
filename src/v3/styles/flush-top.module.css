@@ -1,0 +1,6 @@
+/* Course pages whose hero is a full-bleed dark band (Cloud & DevOps Masters, FDE course): the hero starts right under
+   the site's Navbar, as it starts right under the header in the reference. The shared root rule
+   (scope-css.js: padding-top: nav height + 1.5rem) leaves a strip of the page colour above the hero otherwise. */
+.flush.flush.flush {
+  padding-top: var(--nav-h);
+}

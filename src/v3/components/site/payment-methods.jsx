@@ -45,7 +45,9 @@ function Upi() {
 const badge = "inline-flex h-10 min-w-[3.75rem] items-center justify-center rounded-xl bg-white px-3 shadow-[var(--shadow-v9-chip)]";
 
 /** Logo row + the live wording, for a fee card. `loan`: an optional extra line (the interest-free loan note). */
-export function PaymentMethods({ className, emi = true, loan, india = true }) {
+/** `noCost`: false where the course's page offers instalments but does not call them no-cost (Cloud & DevOps Masters,
+ *  18 Dec 2026); left out, the wording is as before */
+export function PaymentMethods({ className, emi = true, loan, india = true, noCost = true }) {
     return (<div className={cn("rounded-[1.125rem] bg-white/70 p-4 backdrop-blur-sm sm:p-5", className)}>
       <p className="text-[0.8125rem] font-semibold text-smoke">Pay securely with</p>
       <ul aria-label="Accepted payment methods" className="mt-3 flex flex-wrap gap-2">
@@ -68,7 +70,7 @@ export function PaymentMethods({ className, emi = true, loan, india = true }) {
         </li>
       </ul>
       <p className="mt-3 text-[0.8125rem] leading-snug text-smoke">
-        Pay in one go by internet banking or credit/debit card{emi ? (india ? ", or in instalments by UPI or credit card with no-cost EMI" : ", or in instalments on a credit card") : ""}.
+        Pay in one go by internet banking or credit/debit card{emi ? (india ? `, or in instalments by UPI or credit card${noCost ? " with no-cost EMI" : ""}` : ", or in instalments on a credit card") : ""}.
         {loan ? <span className="mt-1 block font-medium text-char">{loan}</span> : null}
       </p>
     </div>);

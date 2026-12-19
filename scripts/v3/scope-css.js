@@ -58,10 +58,11 @@ flat.walkRules((r) => {
   const sels = [];
   const raw = [];
   let docRoot = false;
+  const docHas = []; // the :has() conditions of html/body/:root selectors (":root:has(.cv2)": only on that design's pages)
   for (let s of r.selectors) {
     s = s.trim();
     if (/^body\s*>\s*footer/.test(s)) continue; // the source's own footer (not used here)
-    if (isDocRoot(s)) { docRoot = true; continue; }
+    if (isDocRoot(s)) { docRoot = true; docHas.push(...(s.match(/:has\([^)]*\)/g) ?? [])); continue; }
     if (/(^|[\s>+~(,])(html|body|:root|:host)\b/.test(s)) warn("unhandled root selector", s);
     raw.push(mainEl(s));
   }
@@ -85,7 +86,12 @@ flat.walkRules((r) => {
     }
     // keep the source's specificity order: ":root:has(.v9) body" out-ranks plain "body"
     const hi = r.selectors.some((x) => /:has\(/.test(x) && isDocRoot(x));
-    sels.unshift(hi ? `${ROOT}${ROOT}` : ROOT);
+    // and keep the condition itself: ":root:has(.cv2)" and ":root:has(.dsv)" set the same variables for different
+    // designs, so dropping it let the last one win (Cloud & DevOps Masters V3, 18 Dec 2026)
+    const cond = [...new Set(docHas)].filter((h) => !/^:has\(\.v9\)$/.test(h));
+    // (the condition's own classes are the page's, so :global: a CSS module would rename them)
+    if (hi && cond.length) cond.forEach((h) => sels.unshift(`${ROOT}${ROOT}:has(:global(${h.slice(5, -1)}))`));
+    else sels.unshift(hi ? `${ROOT}${ROOT}` : ROOT);
     // the <html> font-size is the fluid root size itself
     r.walkDecls("font-size", (d) => { if (/^clamp\(\.9375rem/.test(d.value)) d.value = "var(--lb3-rem)"; });
     r.walkDecls("scroll-padding-top", (d) => d.remove());
