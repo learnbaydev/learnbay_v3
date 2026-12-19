@@ -200,7 +200,7 @@ export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScr
     ];
     // the Live Online / Hybrid table: beside the fee card, or full width under it when a page passes `feeSide` (then the
     // tick sits beside its text and the rows are tighter, so the wide table stays short)
-    // `feeSwipe` (copy V2 pages, 18 Dec 2026: "Make them mobile friendly"): the same table and words, in three columns
+    // `feeSwipe` (18 Dec 2026: "Make them mobile friendly"): the same table and words, in three columns
     // on every screen; phones swipe it sideways with the row labels pinned, so it is about half as tall
     const compareCard = feeSwipe ? (<div className="v9-card overflow-hidden">
         <div className="overflow-x-auto overscroll-x-contain" role="region" aria-label="Live Online and Hybrid compared" tabIndex={0}>

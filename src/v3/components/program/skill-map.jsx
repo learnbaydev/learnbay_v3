@@ -60,9 +60,13 @@ export function SkillMap({ modules, moduleAs: ModuleH = "h2", fullRail = false, 
     const blue = plain && tone === "blue";
     const num = (i) => {
         const own = plain ? modules[i].title.match(/^(?:Module|Elective) (\d+|[A-Z])\b/)?.[1] : undefined;
-        // an optional add-on module ("Optional Module - ...", Cloud masters V3, 18 Dec 2026) is not counted: it shows "+"
+        // an optional add-on module ("Optional Module - ...", Cloud masters page, 18 Dec 2026) is not counted: it shows "+"
         if (plain && !own && /^Optional\b/.test(modules[i].title))
             return "+";
+        // a term's own block after the modules ("Term 5 - Client Delivery", FDE course page, 19 Dec 2026) is not a module: "T5"
+        const term = modules[i].title.match(/^Term (\d+)\b/)?.[1];
+        if (term)
+            return `T${term}`;
         return own ? (/\d/.test(own) ? own.padStart(2, "0") : own) : String(i + numberFrom).padStart(2, "0");
     };
     const rail = useRef(null);
@@ -160,7 +164,7 @@ export function SkillMap({ modules, moduleAs: ModuleH = "h2", fullRail = false, 
                 <div className="flex flex-wrap items-end justify-between gap-4">
                   <div>
                     <p className="text-sm font-semibold text-brand">
-                      Module {num(i)} · {m.duration}
+                      {/^Term \d/.test(m.title) ? m.duration : `Module ${num(i)} · ${m.duration}`}
                     </p>
                     <ModuleH id={`${idPrefix}-title-${i}`} className="mt-2 text-[clamp(1.5rem,1.2rem+1.1vw,2.25rem)] leading-tight font-bold tracking-[-0.03em] text-ink">
                       {m.title}

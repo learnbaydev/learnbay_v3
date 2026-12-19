@@ -20,7 +20,8 @@ export function programJsonLd(d) {
         "@context": "https://schema.org",
         "@type": "Course",
         name: d.jsonLd.name ?? d.meta.title,
-        description: d.meta.description,
+        ...(d.jsonLd.alternateName ? { alternateName: d.jsonLd.alternateName } : {}),
+        description: d.jsonLd.description ?? d.meta.description,
         url: d.meta.canonical,
         coursePrerequisites: d.jsonLd.prerequisites,
         ...(d.jsonLd.teaches ? { teaches: d.jsonLd.teaches } : {}),
@@ -28,10 +29,15 @@ export function programJsonLd(d) {
         ...(d.jsonLd.language ? { inLanguage: d.jsonLd.language } : {}),
         provider: { "@type": "Organization", name: "Learnbay", url: `${SITE}/`, sameAs: organizationJsonLd.sameAs },
         offers: { "@type": "Offer", price: d.jsonLd.price, priceCurrency: "INR", category: d.jsonLd.category ?? "Educational" },
-        hasCourseInstance: [
-            { "@type": "CourseInstance", courseMode: "Online", courseWorkload: d.jsonLd.workload },
-            { "@type": "CourseInstance", courseMode: "Blended", courseWorkload: d.jsonLd.workload },
-        ],
+        ...(d.jsonLd.syllabus
+            ? { syllabusSections: d.jsonLd.syllabus.map((s) => ({ "@type": "Syllabus", name: s.name, description: s.description, ...(s.timeRequired ? { timeRequired: s.timeRequired } : {}) })) }
+            : {}),
+        hasCourseInstance: ["Online", "Blended"].map((courseMode) => ({
+            "@type": "CourseInstance",
+            courseMode,
+            courseWorkload: d.jsonLd.workload,
+            ...(d.jsonLd.schedule ? { courseSchedule: { "@type": "Schedule", ...d.jsonLd.schedule } } : {}),
+        })),
     };
     const breadcrumb = {
         "@context": "https://schema.org",

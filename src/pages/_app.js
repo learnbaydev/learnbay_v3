@@ -97,6 +97,8 @@ const V3_PAGES = new Set([
   "/datascience/data-science-course-training-in-india",
   // Cloud & DevOps Masters V3 (reference release-2026-12-18/cloudmaster-program), the final page on its own URL
   "/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
+  // FDE course page: the Forward Deployed AI Engineer Accelerator (reference FDEAccelerator branch, 19 Dec 2026)
+  "/artificial-intelligence/forward-deployed-engineer-course",
 ]);
 // every v3 blog counts too (slug list only, no article data), so a new blog needs no line above
 const isV3Page = (asPath = "") => {

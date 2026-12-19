@@ -21,8 +21,8 @@ const STEP_ICONS = [
     [Database, BrainCircuit, LineChart, Zap, Cloud, LockKeyhole], // data, train, evaluate, optimize, serve, govern
     [Video, Search, CircleAlert, Zap, MessageSquareText, TrendingUp], // capture, detect, unknown, act, explain, improve
 ];
-/* Icons for projects that are not the FDE file's six, keyed by `short` (18 Dec 2026: the FDE copy-V2 draft capstones
-   and the Cloud & DevOps V3 capstones). A project not listed here keeps the icon of its position, as before. */
+/* Icons for projects that are not the FDE file's six, keyed by `short` (18 Dec 2026: the FDE capstones
+   and the Cloud & DevOps masters capstones). A project not listed here keeps the icon of its position, as before. */
 const TAB_BY_SHORT = {
     "Knowledge AI": BookOpen,
     "Data Agent": Database,
@@ -33,6 +33,13 @@ const TAB_BY_SHORT = {
     AIOps: LineChart,
     FinOps: Wallet,
     "LLM infra": Cpu,
+    // FDE course page (19 Dec 2026, the FDE Accelerator brochure): VaaniOS for a bank, then the five elective capstones
+    "Voice agent": AudioLines,
+    "BFSI capstone": Shield,
+    "Retail capstone": BarChart3,
+    "SaaS capstone": Layers,
+    "Healthcare capstone": FileText,
+    "Manufacturing capstone": Wrench,
 };
 const STEPS_BY_SHORT = {
     "Knowledge AI": [CloudUpload, Layers, Search, MessageSquareText, Shield, LineChart], // connect, index, retrieve, answer, guard, evaluate
@@ -44,6 +51,12 @@ const STEPS_BY_SHORT = {
     AIOps: [Radio, CircleAlert, Network, BrainCircuit, Wrench], // instrument, detect, correlate, diagnose, act
     FinOps: [Wallet, Search, Zap, GitPullRequest, LineChart], // allocate, find waste, optimise, propose, track
     "LLM infra": [Cpu, TrendingUp, BarChart3, LineChart, Rocket], // serve, scale, meter, observe, release
+    "Voice agent": [Radio, MessageSquareText, LockKeyhole, Search, AudioLines, Users], // speak, transcribe, verify, answer, reply, hand off
+    "BFSI capstone": [Mail, ScanText, Route, BadgeCheck, LockKeyhole, BarChart3], // ingest, extract, route, approve, protect, report
+    "Retail capstone": [Search, Database, Target, MessageSquareText, FlaskConical, Rocket], // search, stock, suggest, talk, evaluate, roll out
+    "SaaS capstone": [Layers, MonitorPlay, Wrench, Wallet, Shield, FlaskConical], // isolate, copilot, act, meter, cap, evaluate
+    "Healthcare capstone": [Cpu, FileText, Users, LockKeyhole, ScanEye, LineChart], // serve, draft, review, protect, check, monitor
+    "Manufacturing capstone": [BookOpen, Radio, BrainCircuit, FileText, Shield, BarChart3], // manuals, alarms, diagnose, work order, safety, report
 };
 const PROOF_ICONS = [Code2, Globe2, BarChart3, Users];
 /** the file's step and sprint lines follow a "Label:" and start lower case; on their own line they start with a capital */
@@ -55,10 +68,10 @@ function youTubeId(url) {
 }
 
 /** `lede`: a page's own line under the heading (FDE V7, 9 Dec 2026); default V4's */
-/* `projects`, `title`, `tag`, `proofs`: another course's own six flagship projects and words (copy V2 of the Cloud &
+/* `projects`, `title`, `tag`, `proofs`: another course's own six flagship projects and words (the Cloud &
    DevOps masters page, 18 Dec 2026); left out, the FDE projects and words stay, so the FDE page is unchanged */
-/* `imageOnly`: each project shows its thumbnail as a plain image, with no video, play button or player bar (FDE copy V2
-   and Cloud masters V3, client 18 Dec 2026: "remove videos from both pages keep just the thumbnail as image and no play
+/* `imageOnly`: each project shows its thumbnail as a plain image, with no video, play button or player bar (FDE course page
+   and Cloud masters page, client 18 Dec 2026: "remove videos from both pages keep just the thumbnail as image and no play
    button - simple image"); the teasers stay in public/videos */
 export function FdeV4Flagship({ program, programTitle, lede, projects, title, tag, proofs, imageOnly }) {
     const list = projects ?? FLAGSHIP_PROJECTS;
@@ -371,7 +384,7 @@ function Flow({ p, k }) {
 function Journey({ p }) {
     const [open, setOpen] = useState(0);
     return (<div className="rounded-[1.5rem] bg-[#fff] p-6">
-      <CardHead title="Build journey" aside={`${p.journey.length} sprints, scoping to go-live`}/>
+      <CardHead title="Build journey" aside={p.journeyAside ?? `${p.journey.length} sprints, scoping to go-live`}/>
       <ol className="mt-4 grid gap-0.5">
         {p.journey.map((j, i) => {
             const on = i === open;

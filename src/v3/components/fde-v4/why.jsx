@@ -56,7 +56,8 @@ function Tile({ Icon, title, body, tone, i }) {
             <Icon strokeWidth={1.8} className="size-5 sm:size-6"/>
           </span>
           <div className="min-w-0">
-            <h4 className="text-[1.1875rem] leading-tight font-extrabold tracking-[-0.025em] text-[#1d1d1f] sm:mt-6 sm:text-2xl sm:tracking-[-0.03em]">{title}</h4>
+            {/* h3 under the section's H2 (SEO pass, 19 Dec 2026: was an h4, a skipped level); v9.css styles h3 and h4 alike */}
+            <h3 className="text-[1.1875rem] leading-tight font-extrabold tracking-[-0.025em] text-[#1d1d1f] sm:mt-6 sm:text-2xl sm:tracking-[-0.03em]">{title}</h3>
             <p className="mt-1.5 text-[0.9375rem] leading-relaxed text-[#6e6e73] sm:mt-3 sm:text-base">{body}</p>
           </div>
         </div>}/>);
@@ -102,7 +103,7 @@ function Proof({ collab, highlights }) {
 }
 
 /** `whoBody`: a page's own body for a "Who" card, by title; `yesAdd`: extra "for you if" points (FDE V7, 9 Dec 2026) */
-/** `fold`: on phones the fit lists wait behind one tap row (copy V2 pages, 18 Dec 2026; ./phone-fold.tsx) */
+/** `fold`: on phones the fit lists wait behind one tap row (18 Dec 2026; ./phone-fold.tsx) */
 export function FdeV4Why({ collab, highlights, whoBody, yesAdd, copy, fold } = {}) {
     const whyList = copy?.why ?? WHY;
     const who = (copy?.who ?? WHO).map((w) => (whoBody?.[w.title] ? { ...w, body: whoBody[w.title] } : w));

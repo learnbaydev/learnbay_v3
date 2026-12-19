@@ -24,7 +24,8 @@ const ICONS = [Code2, Sparkles, Database, BrainCircuit, Cloud, Briefcase];
  *  clears "Enterprise RAG" on the same side at 1280 to 2560 (even spacing left them 3px apart at 1280) */
 const AT = [0.13, 0.27, 0.41, 0.55, 0.715, 0.86];
 
-export function FdeV4Roadmap({ skills = SKILLS, icons = ICONS, from = "Software Developer", goal = "Forward Deployed Engineer", duration = "12 months" } = {}) {
+export function FdeV4Roadmap({ skills = SKILLS, icons = ICONS, from = "Software Developer", goal = "Forward Deployed Engineer", duration = "12 months", terms, heading } = {}) {
+    const Head = heading ? "h2" : "p";
     const n = skills.length;
     const ref = useRef(null);
 
@@ -43,9 +44,9 @@ export function FdeV4Roadmap({ skills = SKILLS, icons = ICONS, from = "Software 
 
     return (<figure ref={ref} className="fv4r" aria-labelledby="fv4r-title">
       <div className="fv4r-board">
-        <p id="fv4r-title" className="fv4r-head">
-          Skills you&apos;ll build
-        </p>
+        <Head id="fv4r-title" className="fv4r-head">
+          {heading ?? "Skills you'll build"}
+        </Head>
 
         <div className="fv4r-card fv4r-from">
           <div className="fv4r-top">
@@ -79,7 +80,10 @@ export function FdeV4Roadmap({ skills = SKILLS, icons = ICONS, from = "Software 
                     <span className="fv4r-ico" aria-hidden>
                       <Icon strokeWidth={2}/>
                     </span>
-                    <span>{s}</span>
+                    {terms?.[i] ? (<span className="fv4r-txt">
+                        <span>{s}</span>
+                        <span className="fv4r-term">{terms[i]}</span>
+                      </span>) : (<span>{s}</span>)}
                     <span className="fv4r-chk" aria-hidden>
                       <Check strokeWidth={3}/>
                     </span>

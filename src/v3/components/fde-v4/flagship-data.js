@@ -142,7 +142,7 @@ export const FLAGSHIP_PROJECTS = [
 ];
 
 /** The projects a page passes to its flagship section; with imageOnly the video links are dropped too, so the page's
- *  HTML names no video (FDE copy V2 and Cloud masters V3, client 18 Dec 2026: "remove videos from both pages keep just
+ *  HTML names no video (the FDE and Cloud masters pages, client 18 Dec 2026: "remove videos from both pages keep just
  *  the thumbnail as image"). No projects: undefined, so the section keeps FDE's own six. */
 export function stillsOnly(f) {
     if (!f?.projects)
