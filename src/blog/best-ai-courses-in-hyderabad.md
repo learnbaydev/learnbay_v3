@@ -9,8 +9,8 @@ Stitle: '11 Best AI Courses in Hyderabad (2027): Fees & Syllabus'
 description: 'Best AI courses in Hyderabad for 2027: 11 programs compared on GenAI and agent depth, live hours, fee per hour, placement terms and classrooms.'
 keywords: 'best ai courses in hyderabad, top ai courses in hyderabad, best ai course in hyderabad, ai programs hyderabad comparison, iiit hyderabad ai program, iit hyderabad ai program'
 category: 'Course comparison'
-date: 21/12/2026
-publishedDate: '2026-12-21T00:00:00+05:30'
+date: 19/12/2026
+publishedDate: '2026-12-19T00:00:00+05:30'
 author: Sonalisha Mohanty
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
 readTime: 24 min
