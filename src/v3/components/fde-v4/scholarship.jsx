@@ -14,7 +14,7 @@ import { DemoForm } from "@/v3/components/location/demo-form";
 const TITLE = "Scholarship"; // client, 9 Dec 2026: "Change the heading of the form from Scholarship Details to just Scholarship"
 const BODY = "Get up to 25% off the fee, based on a quick profile review.";
 
-export function FdeV4Scholarship({ form }) {
+export function FdeV4Scholarship({ form, source = "program:/artificial-intelligence/forward-deployed-engineer-course" }) {
     return (<div className="flex flex-col rounded-[1.75rem] bg-t-mint p-7 sm:p-9">
       <span aria-hidden className="inline-flex size-12 items-center justify-center rounded-2xl bg-white/80">
         <Award strokeWidth={1.8} className="size-6"/>
@@ -22,6 +22,6 @@ export function FdeV4Scholarship({ form }) {
       <h3 className="mt-6 text-2xl font-bold tracking-[-0.025em]">{TITLE}</h3>
       <p className="mt-3 max-w-[44ch] text-[1.0625rem] leading-relaxed text-char/85">{BODY}</p>
       {/* inline: the visitor applies here instead of in a popup */}
-      <DemoForm f={{ ...form, noMode: 1 }} note={[]} source="program:/artificial-intelligence/forward-deployed-engineer-course" onTint className="mt-6"/>
+      <DemoForm f={{ ...form, noMode: 1 }} note={[]} source={source} onTint className="mt-6"/>
     </div>);
 }
