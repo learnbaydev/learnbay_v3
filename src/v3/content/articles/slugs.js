@@ -73,6 +73,8 @@ export const COURSE_BLOG_SLUGS = [
     // 18 Dec 2026: set new-chennai
     "best-ai-courses-in-chennai",
     "best-data-science-course-in-chennai",
+    // 21 Dec 2026: set new-hyderabad
+    "best-ai-courses-in-hyderabad",
 ];
 
 export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS];

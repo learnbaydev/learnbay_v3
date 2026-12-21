@@ -20,7 +20,6 @@ export const UNSHIPPED = new Set([
     "/datascience/india/data-science-course-training-in-ahmedabad",
     "/datascience/india/data-science-course-training-in-lucknow",
     "/datascience/india/data-science-course-training-in-dehradun",
-    B("best-ai-courses-in-hyderabad"),
     B("best-ai-courses-in-mumbai"),
     B("best-data-science-course-in-delhi"),
     B("best-data-science-course-in-mumbai"),
