@@ -35,7 +35,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 [Applied AI Practitioner Program](https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program): Designed for non-programmers to gain hands-on applied AI skills without deep coding | IIT Patna certification.
  
 ## Forward Deployed Engineer (FDE) Programs
-[Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): 32-week live FDE course for software engineers with 3+ years of experience, covering LLMs, RAG, voice AI, AI agents and MCP, and LLMOps, with 320+ live hours, 10+ projects (4 for real clients), Microsoft and IIT Patna certificates, and placement support
+[Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): 32-week live FDE course for software engineers with 3+ years of experience, covering LLMs, RAG, voice AI, AI agents and MCP, MLOps and LLMOps, with 320+ live hours, 10+ projects (4 for real clients), Microsoft and IIT Patna certificates, and placement support
 [Forward Deployed Engineer Course in India](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india): 12-month live online FDE course for IT professionals across India, with 400+ live hours, IIT Patna, IBM, and Microsoft certifications, and placement assistance
  
 ## Data Science and Generative AI Programs

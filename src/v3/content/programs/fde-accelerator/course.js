@@ -59,7 +59,7 @@ const TOOL_GROUPS = [
     { label: "Voice & multimodal", items: [T("Whisper", "openai"), T("LiveKit", "livekit"), T("Sarvam AI", "", "Sa"), T("ElevenLabs", "", "11")] },
     { label: "Agents & integration", items: [T("LangGraph", "langgraph"), T("CrewAI", "crewai"), T("OpenAI Agents SDK", "openai"), T("MCP", "mcp"), T("n8n", "n8n"), T("Copilot Studio", MS), T("Bedrock Agents", "bedrock")] },
     { label: "Evals & reliability", items: [T("LangSmith", "langsmith"), T("Langfuse", "langfuse"), T("DeepEval", "", "DE"), T("Promptfoo", "", "Pf")] },
-    { label: "Cloud & LLMOps", items: [T("AWS Bedrock", "bedrock"), T("Azure AI Foundry", "azure"), T("Google Vertex AI", "googlecloud"), T("Kubernetes", "kubernetes"), T("Helm", "helm"), T("Terraform", "terraform"), T("GitHub Actions", "githubactions")] },
+    { label: "Cloud, MLOps & LLMOps", items: [T("AWS Bedrock", "bedrock"), T("Azure AI Foundry", "azure"), T("Google Vertex AI", "googlecloud"), T("Kubernetes", "kubernetes"), T("Helm", "helm"), T("Terraform", "terraform"), T("GitHub Actions", "githubactions")] },
     { label: "Observability & governance", items: [T("OpenTelemetry", "opentelemetry"), T("Prometheus", "prometheus"), T("Grafana", "grafana"), T("Presidio", MS), T("Guardrails AI", "", "GA"), T("NeMo Guardrails", "nvidia")] },
     { label: "Architecture", items: [T("C4 model", "", "C4"), T("Structurizr", "", "St"), T("draw.io", "diagramsdotnet")] },
 ];
@@ -537,7 +537,7 @@ const FAQ = [
         items: [
             {
                 q: "What is the Forward Deployed AI Engineer Accelerator?",
-                a: "It is Learnbay's AI forward deployed engineer course: a 32-week, 100% live, mentor-led program that trains software engineers with 3+ years of experience to build, deploy and hand over AI for clients. It covers 16 modules over 5 terms, from Python and backend for AI to RAG, voice AI, agents, cloud LLMOps and client engineering, with 4 client projects and placement support.",
+                a: "It is Learnbay's AI forward deployed engineer course: a 32-week, 100% live, mentor-led program that trains software engineers with 3+ years of experience to build, deploy and hand over AI for clients. It covers 16 modules over 5 terms, from Python and backend for AI to RAG, voice AI, agents, cloud, MLOps, LLMOps and client engineering, with 4 client projects and placement support.",
             },
             {
                 q: "Which is the best FDE course in India?",
@@ -561,11 +561,11 @@ const FAQ = [
             },
             {
                 q: "What is the FDE course syllabus?",
-                a: "16 modules over 5 terms: FDE Essentials (Python, backend, frontend, AI foundations), Generative AI (LLM engineering, RAG, voice AI, fine-tuning), Agentic AI (agents, MCP, agent reliability), Deploy and Enterprise AI (cloud LLMOps, AIOps, governance, system design, client engineering), then Client Delivery with an industry elective and a capstone. The full forward deployed engineer course syllabus is on this page.",
+                a: "16 modules over 5 terms: FDE Essentials (Python, backend, frontend, AI foundations), Generative AI (LLM engineering, RAG, voice AI, fine-tuning), Agentic AI (agents, MCP, agent reliability), Deploy and Enterprise AI (cloud, MLOps and LLMOps, AIOps, governance, system design, client engineering), then Client Delivery with an industry elective and a capstone. The full forward deployed engineer course syllabus is on this page.",
             },
             {
                 q: "What skills will I gain by the end?",
-                a: "The six FDE skills: Python for AI, LLM engineering, enterprise RAG, agentic AI, deployment and LLMOps, and client solutions. You will be able to build a full-stack app with AI features, build AI that answers from a company's documents, voice bots and agents that act in other software, train your own model on a cloud GPU, run AI in a client's own cloud with evals and monitoring, and scope, present and hand over the work like an FDE.",
+                a: "The six FDE skills: Python for AI, LLM engineering, enterprise RAG, agentic AI, deployment with MLOps and LLMOps, and client solutions. You will be able to build a full-stack app with AI features, build AI that answers from a company's documents, voice bots and agents that act in other software, train your own model on a cloud GPU, run AI in a client's own cloud with evals and monitoring, and scope, present and hand over the work like an FDE.",
             },
             {
                 q: "What tools and technologies will I learn?",
