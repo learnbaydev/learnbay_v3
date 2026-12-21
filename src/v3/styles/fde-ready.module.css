@@ -1,0 +1,167 @@
+/* FDE course page: the skills board and the skill-gap test as one compact card (client's image, 21 Dec 2026).
+   The board is lower and its words larger; under it a "10 minutes" dial with the question, and the form in two columns.
+   `card` goes on .fv4g-card, so the Cloud page, which shares the component, keeps its own look.
+   The ids only outweigh the scoped sheet (fde.module.css). */
+.card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+  padding: clamp(0.75rem, 1.2vw, 1.125rem);
+}
+
+/* ---------- the ask: dial, question, one line ---------- */
+.ask {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+.dial {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 6.25rem;
+  aspect-ratio: 1;
+}
+.dial svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.time {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  color: #111114;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.time strong {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.title:is(.title, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+  margin: 0;
+  color: #111114;
+  font-size: clamp(1.5rem, 7vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.word {
+  white-space: nowrap;
+}
+.lede:is(.lede, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+  grid-column: 1 / -1;
+  max-width: 34ch;
+  margin: 0;
+  color: #4a4a52;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* ---------- the form: two columns from 640px ---------- */
+.card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4g-panel-lede) {
+  display: none;
+}
+.card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4g-panel-title) {
+  margin-bottom: 1.125rem;
+}
+@media (min-width: 640px) {
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4g-form > div > div) {
+    grid-column: auto;
+  }
+  .ask {
+    gap: 0.5rem 1.75rem;
+  }
+  .dial {
+    grid-row: 1 / 3;
+    width: 9rem;
+  }
+  .time {
+    font-size: 0.875rem;
+  }
+  .time strong {
+    font-size: 3rem;
+  }
+  .title:is(.title, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+    align-self: end;
+  }
+  .lede:is(.lede, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+    grid-column: 2;
+    align-self: start;
+  }
+}
+@media (min-width: 1024px) {
+  /* three lines, as in the image: How / FDE-ready / are you? */
+  .title:is(.title, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+    width: min-content;
+  }
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4g) {
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: clamp(1.25rem, 2.5vw, 2.5rem);
+    padding: 1.125rem 0 0 clamp(0.25rem, 1.8vw, 1.75rem);
+  }
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4g-panel) {
+    padding: 1.25rem;
+  }
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4r-board) {
+    grid-template-rows: auto 8.5rem auto;
+    row-gap: 0.625rem;
+    padding-block: 1.25rem;
+  }
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4r-card) {
+    gap: 0.75rem;
+    min-height: 11.5rem;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  /* narrower end cards, so the last skill's tick clears the goal card */
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4r-board) {
+    grid-template-columns: 10.75rem minmax(0, 1fr) 10.75rem;
+    padding-inline: 1rem;
+  }
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4r-step:last-child .fv4r-pill) {
+    max-width: 7.25rem;
+  }
+  .ask {
+    column-gap: 1.25rem;
+  }
+  .dial {
+    width: 7.5rem;
+  }
+  .time strong {
+    font-size: 2.5rem;
+  }
+}
+@media (min-width: 1280px) {
+  .dial {
+    width: 10.75rem;
+  }
+  .time strong {
+    font-size: 3.75rem;
+  }
+  .title:is(.title, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+    font-size: 2.75rem;
+  }
+  .lede:is(.lede, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+    margin-top: 0.5rem;
+    font-size: 1.0625rem;
+  }
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4r-pill) {
+    font-size: 0.875rem;
+  }
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4r-role) {
+    font-size: 1.125rem;
+  }
+}
+/* smallest phones: the button's words stay on one line */
+@media (max-width: 359.98px) {
+  .card:is(.card, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.lf-submit) {
+    padding-inline: 0.5rem;
+    font-size: 0.9375rem;
+  }
+}

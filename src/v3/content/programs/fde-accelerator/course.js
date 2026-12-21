@@ -79,12 +79,10 @@ export const FDE_ACCELERATOR_COPY = {
         duration: "32 weeks",
         heading: "FDE skills you'll build",
     },
+    // the dial and the question (client's image, 21 Dec 2026)
     skillCheck: {
-        title: "See exactly what stands between you and an FDE role.",
-        lede: "A 10-minute test that scores you on the 6 FDE skills above.",
-        points: ["Takes 10 minutes, online", "Scores you on all 6 FDE skills", "Your result opens right after you submit"],
+        readyAsk: { minutes: 10, title: "How FDE-ready are you?", lede: "An online test that scores you on all 6 skills above. It opens right after you submit." },
         panelTitle: "Check Your FDE Skill Gap",
-        panelLede: "A 10-minute online test that shows where you stand on the 6 FDE skills, based on your background.",
     },
     why: {
         title: "Why Learn FDE With Learnbay?",
