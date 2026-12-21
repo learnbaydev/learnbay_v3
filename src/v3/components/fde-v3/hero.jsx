@@ -1,3 +1,4 @@
+import heroH1 from "@/v3/styles/hero-h1.module.css";
 import { BadgeCheck, ChevronDown, ChevronRight, Clock, Download, TrendingUp, Users } from "@/v3/components/icons";
 import { Dot } from "@/v3/components/v9/cta";
 import { HIKE_NOTE } from "@/v3/content/figma-home";
@@ -147,7 +148,7 @@ export function FdeV3Hero({ data: d, kit, title, phrased = false, lineApart = fa
           <div className="my-auto py-[clamp(1.5rem,5svh,3.5rem)] text-center">
             {/* `!` because fv3.css zeroes heading margins (unlayered), which left the centred name's box on the left edge
                 (client, 9 Dec 2026: "why heading ... not center align here") */}
-            <h1 id="program-title" className="fv3-hero-title fv3-anim-rise !mx-auto max-w-[16ch] text-balance">
+            <h1 id="program-title" className={`${heroH1.heroH1} fv3-hero-title fv3-anim-rise !mx-auto max-w-[16ch] text-balance`}>
               {/* phones (client, 9 Dec 2026: "it should be in like 3 lines. Forward deployed in 1 line, engineer in 1
                 line, and then FDE course in 1 line"): the name in three set lines (fde-v4/fv4.css); from 768px the
                 spans run inline and the name wraps as before. The text itself is unchanged */}
@@ -165,12 +166,12 @@ export function FdeV3Hero({ data: d, kit, title, phrased = false, lineApart = fa
             // breadcrumb, the name, the line under it, CTAs, proof bar, partners and highlights
             <>
                 {crumbs()}
-                <h1 id="program-title" className="fv3-hero-title fv3-anim-rise mt-4 max-w-[16ch] text-balance sm:mt-6">
+                <h1 id="program-title" className={`${heroH1.heroH1} fv3-hero-title fv3-anim-rise mt-4 max-w-[16ch] text-balance sm:mt-6`}>
                   {name}
                 </h1>
                 {extras}
               </>) : (<>
-                <h1 id="program-title" className="fv3-hero-title fv3-anim-rise max-w-[16ch] text-balance">
+                <h1 id="program-title" className={`${heroH1.heroH1} fv3-hero-title fv3-anim-rise max-w-[16ch] text-balance`}>
                   {name}
                 </h1>
                 {extras}
