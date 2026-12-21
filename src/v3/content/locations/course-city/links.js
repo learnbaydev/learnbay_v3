@@ -14,13 +14,11 @@ const B = (slug) => `/blogs/${slug}`;
  * of the link rows, and unshipped() (./unshipped.js) unlinks them in the copy. Remove each line as its set ships.
  */
 export const UNSHIPPED = new Set([
-    "/datascience/india/artificial-intelligence-ai-course-training-india",
     "/datascience/india/artificial-intelligence-ai-course-training-kolkata",
     "/datascience/india/data-science-course-training-in-chandigarh",
     "/datascience/india/data-science-course-training-in-ahmedabad",
     "/datascience/india/data-science-course-training-in-lucknow",
     "/datascience/india/data-science-course-training-in-dehradun",
-    B("best-ai-courses-in-hyderabad"),
     B("best-ai-courses-in-mumbai"),
     B("best-data-science-course-in-delhi"),
     B("best-data-science-course-in-mumbai"),
