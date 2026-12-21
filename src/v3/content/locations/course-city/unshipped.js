@@ -3,12 +3,11 @@ import { UNSHIPPED } from "./links";
 /**
  * learnbay_v3, release 2026-12-11: the reference copy links some pages and blogs from sets that have not shipped here
  * (UNSHIPPED in ./links.js). unshipped(data) returns the page or article data with those links taken out: an inline
- * link keeps its words as plain text, a link in a list or a link row is dropped, and the AI India hub points at the
- * live AI course hub until its own page ships. Everything else is returned unchanged.
+ * link keeps its words as plain text, a link in a list or a link row is dropped (or points at its
+ * FALLBACK, if one is set). Everything else is returned unchanged.
  */
 const SITE = "https://www.learnbay.co";
 const FALLBACK = {
-    "/datascience/india/artificial-intelligence-ai-course-training-india": "/datascience/artificial-intelligence-certification-course",
 };
 const DROP = Symbol("drop");
 const pathOf = (href) => href.replace(SITE, "").split("#")[0].replace(/\/$/, "");
