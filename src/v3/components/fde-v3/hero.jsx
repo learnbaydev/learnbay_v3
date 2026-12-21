@@ -1,5 +1,6 @@
+import heroBadge from "@/v3/styles/hero-badge.module.css";
 import heroH1 from "@/v3/styles/hero-h1.module.css";
-import { BadgeCheck, ChevronDown, ChevronRight, Clock, Download, TrendingUp, Users } from "@/v3/components/icons";
+import { BadgeCheck, ChevronDown, ChevronRight, Clock, Download, TrendingUp, Users, Zap } from "@/v3/components/icons";
 import { Dot } from "@/v3/components/v9/cta";
 import { HIKE_NOTE } from "@/v3/content/figma-home";
 import { ASCI_LINE } from "@/v3/content/home";
@@ -146,6 +147,10 @@ export function FdeV3Hero({ data: d, kit, title, phrased = false, lineApart = fa
       {phrased && lineApart ? (<div className="fv3-wide flex flex-1 flex-col">
           {crumbs()}
           <div className="my-auto py-[clamp(1.5rem,5svh,3.5rem)] text-center">
+            {d.hero.badge ? (<p className={`${heroBadge.badge} fv3-anim-rise`}>
+                <Zap aria-hidden strokeWidth={1.5}/>
+                {d.hero.badge}
+              </p>) : null}
             {/* `!` because fv3.css zeroes heading margins (unlayered), which left the centred name's box on the left edge
                 (client, 9 Dec 2026: "why heading ... not center align here") */}
             <h1 id="program-title" className={`${heroH1.heroH1} fv3-hero-title fv3-anim-rise !mx-auto max-w-[16ch] text-balance`}>

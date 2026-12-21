@@ -319,6 +319,8 @@ export function fdeAcceleratorData(d) {
         meta: { ...d.meta, ...FDE_ACCELERATOR_META },
         hero: {
             ...d.hero,
+            // the pill above the name, as on the brochure cover (client, 21 Dec 2026)
+            badge: "Career Accelerator Program",
             // Microsoft first: the brochure's certification ("Get certified with Microsoft"); IIT Patna stays (client, 19 Dec 2026), IBM removed (client, 21 Dec 2026)
             certLogos: d.hero.certLogos.filter((l) => l.alt !== "IBM").sort((a, b) => Number(/microsoft/i.test(b.alt)) - Number(/microsoft/i.test(a.alt))),
             facts: [

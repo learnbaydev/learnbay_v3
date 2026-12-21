@@ -1,0 +1,33 @@
+/* The brochure cover's program pill above the hero H1 (FDE course page, 21 Dec 2026): white, green bolt, dark capitals. */
+.badge:is(.badge, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 auto 1.25rem;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: #fff;
+  color: #04180f;
+  font-size: clamp(0.6875rem, 3.2vw, 0.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.badge svg {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  color: #12b76a;
+  fill: currentColor;
+}
+@media (min-width: 768px) {
+  .badge:is(.badge, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+    margin-bottom: 1.5rem;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+    letter-spacing: 0.12em;
+  }
+}
