@@ -923,7 +923,7 @@ const routes = [
     p("The degree routes buy credibility and depth, at the cost of time. A CMI graduate leaves with a rigorous M.Sc., while an IIT Madras BS graduate leaves with an IIT degree earned around a job."),
     p("Yet neither puts the 2027 stack first: RAG, agents, LLMOps and BI dashboards built for a business audience. So a degree holder may still need a short applied course on top."),
     p("A live certificate program reverses the trade. It is shorter and more applied, but its value depends on depth and projects. That is why this comparison reads every syllabus rather than the course title."),
-    p(`Unsure whether you want data science at all, or analytics? Our guide to ${a(B("data-science-vs-data-analytics"), "data science vs data analytics")} sets out the difference in work and pay.`),
+    p(`Unsure whether you want data science at all, or analytics? Our guide to ${a(`${B("best-data-analytics-course-in-india")}#data-science-vs-data-analytics-which-should-you-start-with`, "data science vs data analytics")} sets out the difference in work and pay.`),
 ];
 
 /* ---------- career help ---------- */
@@ -998,7 +998,7 @@ const market = [
     p(`Data volumes can be large. Lloyd's List Intelligence runs a Chennai centre that cleans and delivers over one billion maritime data points a day, as ${ext(LLI, "DT Next reported in Nov 2025")}.`),
     p("That is why the data platform column in our grid matters here. For example, a learner who has only used Pandas on a laptop will struggle to talk about Spark, SQL performance or monitoring a feed in an interview."),
     p("It also explains the GenAI column. Capability centres such as Ingram Micro's build AI models in-house, so their data roles now include LLM work alongside classic ML."),
-    p(`These are market figures for the whole city, not outcomes from any course. For national pay by role and experience, see our guide to the ${a(B("data-scientist-salary-in-india"), "data scientist salary in India")}.`),
+    p(`These are market figures for the whole city, not outcomes from any course. For national pay by role and experience, see our guide to the ${a(`${B("best-data-science-course-in-india")}#how-much-can-a-data-scientist-earn-in-india-in-2027`, "data scientist salary in India")}.`),
 ];
 
 /* ---------- format ---------- */
@@ -1277,7 +1277,7 @@ export const article = {
     slug: SLUG,
     layout: "v2",
     title: "Best Data Science Course in Chennai 2027: 10 Ranked",
-    description: "The best data science course in Chennai for 2027? We ranked 10 programs, from CMI and IIT Madras to city institutes, on GenAI, projects, fees and access.",
+    description: "Best data science courses in Chennai 2027: Compare 10 programs, including CMI, IIT Madras and local institutes, by GenAI, projects, fees and access.",
     canonical: URL,
     ogImage: COVER,
     keywords: "best data science course in chennai, top data science courses in chennai, best data science institute comparison chennai, iit madras data science, cmi msc data science",

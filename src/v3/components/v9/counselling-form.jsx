@@ -44,7 +44,7 @@ function FieldError({ id, msg }) {
     </p>);
 }
 
-export function CounsellingForm({ defaultProgram, title = contactSection.formTitle, lead, headingLevel = "h3", className, source = "home", submitLabel = contactSection.submit, showEmail = true, contactOnly = false, }) {
+export function CounsellingForm({ defaultProgram, title = contactSection.formTitle, lead, headingLevel = "h3", className, source = "home", submitLabel = contactSection.submit, showEmail = true, contactOnly = false, download, }) {
     const uid = useId();
     const id = (k) => `${uid}-${k}`;
     const [status, setStatus] = useState("idle");
@@ -72,6 +72,14 @@ export function CounsellingForm({ defaultProgram, title = contactSection.formTit
         try {
             const res = await submitLead({ ...values, program: values.programs?.[0], phone: `+${dial}${values.phone}`, country: iso, source });
             setStatus(res.ok ? "success" : "error");
+            // `download`: the page's brochure PDF, served as an attachment, so the page stays open
+            if (res.ok && download) {
+                const link = document.createElement("a");
+                link.href = download;
+                document.body.appendChild(link);
+                link.click();
+                link.remove();
+            }
         }
         catch {
             setStatus("error");
@@ -84,7 +92,13 @@ export function CounsellingForm({ defaultProgram, title = contactSection.formTit
     if (status === "success") {
         return (<div className={cn("flex flex-col gap-3", className)} role="status">
         <CircleCheck aria-hidden strokeWidth={1.5} className="size-9 text-[#15803d]"/>
-        <Heading className="text-2xl font-bold tracking-[-0.025em]">{contactOnly ? "Your request is in" : "Your callback is booked"}</Heading>
+        <Heading className="text-2xl font-bold tracking-[-0.025em]">{download ? "Your syllabus is downloading" : contactOnly ? "Your request is in" : "Your callback is booked"}</Heading>
+        {download ? (<p className="text-smoke">
+          Didn&apos;t start?{" "}
+          <a href={download} className="font-medium text-char underline underline-offset-2 hover:text-sapphire">
+            Download the syllabus
+          </a>
+        </p>) : null}
         <p className="text-smoke">
           {contactOnly ? "Our admissions team" : "An academic counsellor"} will call +{dial} {getValues("phone")} shortly{contactOnly ? " with your EMI options" : ""}. Keep your phone close.
         </p>

@@ -1084,7 +1084,7 @@ export const article = {
     slug: SLUG,
     layout: "v2",
     title: `Best AI Courses in Chennai 2027: ${N} Programs Compared`,
-    description: `Best AI courses in Chennai for 2027: ${N} programs compared on GenAI and agent syllabus, live hours, fees, Chennai classrooms, certificates and placement.`,
+    description: `Best AI courses in Chennai 2027: Compare ${N} programs by GenAI syllabus, live hours, fees, classrooms, certificates and placement support.`,
     canonical: URL,
     ogImage: COVER,
     keywords: "best ai courses in chennai, top ai courses in chennai, best ai course in chennai 2027, ai course comparison chennai, generative ai and agentic ai courses chennai compared",

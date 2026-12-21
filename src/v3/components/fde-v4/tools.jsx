@@ -63,7 +63,7 @@ export function FdeV4Tools({ title, lede, fold, groups } = {}) {
                     <span aria-hidden className={cn("inline-flex size-8 shrink-0 items-center justify-center overflow-hidden rounded-[0.5625rem]", logo ? cn("bg-white", !t.fill && "shadow-[inset_0_0_0_1px_#ececf0]") : "bg-[#dfe8ff] text-[0.75rem] font-extrabold tracking-[-0.02em] text-[#1f4fe0]")}>
                       {logo ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={logo} alt="" width={24} height={24} loading="lazy" decoding="async" className={t.fill ? "size-full object-cover" : "size-5 object-contain"}/>) : ((t.mono ?? t.name[0]))}
+                    <img src={logo} alt={`${t.name} logo`} width={24} height={24} loading="lazy" decoding="async" className={t.fill ? "size-full object-cover" : "size-5 object-contain"}/>) : ((t.mono ?? t.name[0]))}
                     </span>
                     {t.name}
                   </li>);

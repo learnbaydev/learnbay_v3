@@ -6,7 +6,7 @@ layout: v3
 topic: comparisons
 title: 'Best AI Courses in Chennai (2027): 11 Programs Compared'
 Stitle: 'Best AI Courses in Chennai 2027: 11 Programs Compared'
-description: 'Best AI courses in Chennai for 2027: 11 programs compared on GenAI and agent syllabus, live hours, fees, Chennai classrooms, certificates and placement.'
+description: 'Best AI courses in Chennai 2027: Compare 11 programs by GenAI syllabus, live hours, fees, classrooms, certificates and placement support.'
 keywords: 'best ai courses in chennai, top ai courses in chennai, best ai course in chennai 2027, ai course comparison chennai, generative ai and agentic ai courses chennai compared'
 category: 'Course comparison'
 date: 18/12/2026
