@@ -42,13 +42,17 @@ precision mediump float;
 uniform vec2 uRes, uSeed, uCam;
 uniform float uTime, uAngle, uFlip, uWarm, uReach, uSoft, uSmall;
 uniform vec4 uWords[3];
+uniform sampler2D uNoise;
 uniform vec3 uBase, uDeep, uMid, uSide, uHigh, uSun;
 
 float hash(vec2 p){ p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
 float noise(vec2 p){
   vec2 i = floor(p), f = fract(p);
   f = f * f * f * (f * (f * 6. - 15.) + 10.);
-  return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), f.x), f.y);
+  /* the cell's four corner values from one table (./hero-shader.jsx), not worked out here: phone GPUs round the sum
+     differently from one cell to the next, which drew hard creases across the light (21 Dec 2026) */
+  vec4 v = texture2D(uNoise, (mod(i, 256.) + .5) / 256.);
+  return mix(mix(v.r, v.g, f.x), mix(v.b, v.a, f.x), f.y);
 }
 mat2 rot(float a){ float c = cos(a), s = sin(a); return mat2(c, -s, s, c); }
 float fine(vec2 p){ float v = 0., a = .5; for (int i = 0; i < 5; i++) { v += a * noise(p); p = rot(.5) * p * 2.03 + 17.; a *= .5; } return v; }

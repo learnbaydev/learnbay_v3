@@ -19,9 +19,10 @@ import { FDE_LEAD_KIT, fdeProjectSlides } from '@/v3/content/programs/fde-lead-k
 import { fdeLinkLive } from '@/v3/content/fde-release';
 import styles from '@/v3/styles/fde.module.css';
 import flush from '@/v3/styles/flush-top.module.css';
+import speed from '@/v3/styles/fde-roadmap-speed.module.css';
 
 // the hero sits right under the Navbar (no strip of page colour above it)
-const rootStyles = { ...styles, root: `${styles.root} ${flush.flush}` };
+const rootStyles = { ...styles, root: `${styles.root} ${flush.flush} ${speed.fast}` };
 
 /*
  * The FDE course page: the Forward Deployed AI Engineer Accelerator (the 2027 brochure), from the reference's

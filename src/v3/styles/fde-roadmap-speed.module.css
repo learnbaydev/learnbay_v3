@@ -1,0 +1,6 @@
+/* FDE course page only: the "Software Engineer to Forward Deployed Engineer" roadmap plays faster (21 Dec 2026).
+   The loop is 7s instead of the reference's 11s (fde.module.css, fv4r-loop); its steps keep their proportions.
+   The ids only outweigh the scoped rule. */
+.fast:is(.fast, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.fv4r[data-run]) {
+  animation-duration: 7s;
+}

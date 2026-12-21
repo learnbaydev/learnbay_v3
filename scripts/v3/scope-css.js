@@ -15,6 +15,10 @@ const inAtRule = (n, re) => { for (let p = n.parent; p; p = p.parent) if (p.type
 root.walkAtRules("font-face", (a) => a.remove());
 root.walkRules((r) => { if (/plus_jakarta_sans|instrument_serif/.test(r.selector)) r.remove(); });
 
+// 1b. pictures live on the CDN here; the site itself serves no /images/ from the reference's public folder
+const ASSET = "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3";
+root.walkDecls((d) => { if (d.value.includes("/images/")) d.value = d.value.replace(/url\((["']?)\/images\//g, `url($1${ASSET}/images/`); });
+
 // 2. inline theme vars that carry keyframe names (CSS modules hash keyframes; names hidden in vars would not follow)
 const themeVars = {};
 root.walkDecls(/^--animate-/, (d) => { themeVars[d.prop] = d.value; });

@@ -6,6 +6,38 @@ const VERTEX = "attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}";
 /** what a wide screen draws: about 900 x 600 */
 const PIXELS = 540_000;
 
+/** the noise's random values, the same on every device: a 256 x 256 table that repeats, each point holding its cell's four
+    corners (r: this one, g: right, b: below, a: both). Neighbouring cells share their corners exactly, so the light has no
+    seams, and it costs one read where the shader used to work out four values. */
+const CELLS = 256;
+let table = null;
+function noiseTable() {
+    if (table)
+        return table;
+    const fract = (v) => v - Math.floor(v);
+    const value = (x, y) => {
+        // the second half of the table is the negative side
+        let a = fract((x < CELLS / 2 ? x : x - CELLS) * 123.34);
+        let b = fract((y < CELLS / 2 ? y : y - CELLS) * 456.21);
+        const d = a * (a + 45.32) + b * (b + 45.32);
+        a += d;
+        b += d;
+        return Math.min(255, Math.round(fract(a * b) * 255));
+    };
+    const one = new Uint8Array(CELLS * CELLS);
+    for (let y = 0; y < CELLS; y++)
+        for (let x = 0; x < CELLS; x++)
+            one[y * CELLS + x] = value(x, y);
+    table = new Uint8Array(CELLS * CELLS * 4);
+    for (let y = 0; y < CELLS; y++)
+        for (let x = 0; x < CELLS; x++) {
+            const right = (x + 1) % CELLS;
+            const below = ((y + 1) % CELLS) * CELLS;
+            table.set([one[y * CELLS + x], one[y * CELLS + right], one[below + x], one[below + right]], (y * CELLS + x) * 4);
+        }
+    return table;
+}
+
 function program(gl, fragment) {
     const p = gl.createProgram();
     for (const [type, source] of [
@@ -71,6 +103,12 @@ export function HeroShader({ fragment, uniforms }) {
             gl.enableVertexAttribArray(a);
             gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
             const u = (name) => gl.getUniformLocation(prog, name);
+            gl.activeTexture(gl.TEXTURE0);
+            gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, CELLS, CELLS, 0, gl.RGBA, gl.UNSIGNED_BYTE, noiseTable());
+            for (const filter of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER])
+                gl.texParameteri(gl.TEXTURE_2D, filter, gl.NEAREST);
+            gl.uniform1i(u("uNoise"), 0);
             for (const [name, v] of Object.entries(uniforms))
                 gl[`uniform${v.length}fv`](u(name), v);
             at = { uRes: u("uRes"), uTime: u("uTime"), uCam: u("uCam"), uWords: u("uWords"), uSoft: u("uSoft"), uSmall: u("uSmall") };
@@ -92,6 +130,8 @@ export function HeroShader({ fragment, uniforms }) {
         let before = 0;
         let settled = false;
         let words = wordBoxes(hero, canvas);
+        // where the words are now; `words` glides there, so the light does not jump when they are measured again
+        let wordsAt = words;
         // the camera's lean from the finger and the scroll, easing to its target
         const lean = { x: 0, y: 0, tx: 0, ty: 0 };
 
@@ -122,13 +162,16 @@ export function HeroShader({ fragment, uniforms }) {
         const frame = (now) => {
             raf = requestAnimationFrame(frame);
             const gap = now - last;
-            if (gap < 15)
+            // 60 frames a second or the nearest the screen divides into
+            if (gap < 12)
                 return;
             // a pause (another tab, the hero off screen) does not make the light jump
             const dt = last ? Math.min(0.1, gap / 1000) : 0;
             last = now;
             time += dt;
-            const ease = 1 - Math.exp(-dt / 0.22);
+            // slow enough that a tap or a flick of the page moves the light smoothly
+            const ease = 1 - Math.exp(-dt / 0.6);
+            words = words.map((v, i) => v + (wordsAt[i] - v) * ease);
             lean.x += (lean.tx - lean.x) * ease;
             lean.y += (lean.ty - lean.y) * ease;
             if (dt && gap < 200 && !settled) {
@@ -155,7 +198,9 @@ export function HeroShader({ fragment, uniforms }) {
 
         /** the name and points rise in, and the fonts arrive, after the first frame */
         const measure = () => {
-            words = wordBoxes(hero, canvas);
+            wordsAt = wordBoxes(hero, canvas);
+            if (still)
+                words = wordsAt;
             draw();
         };
         const later = [400, 1300].map((ms) => window.setTimeout(measure, ms));
