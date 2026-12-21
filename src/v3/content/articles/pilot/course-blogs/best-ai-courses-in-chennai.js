@@ -12,7 +12,7 @@ import { AUTHOR, REVIEWER, a, ext, h2, h3, note, p, quick, readTime, slug } from
  * Chennai" belongs to the ML Chennai page and is not targeted here (one navigation link in the panel only).
  *
  * Learnbay facts: src/content/locations/course-city/course-ai.ts (GenAI and Agentic AI Master Program: 9 months, 400+
- * live hours, ₹1,59,000 + GST, no-cost EMI from ₹7,999/month, 25 seats, 3-year Flexi Pass, IBM, Microsoft, IIT Patna
+ * live hours, ₹1,59,000 + GST, no-cost EMI from ₹7,999/month, 25 seats, 3-year Flexi Pass, Microsoft, IIT Patna
  * and capstone certificates, assured AI job interviews, 350+ hiring partners). Chennai centre: Apeejay Business Centre,
  * Haddows Road, Nungambakkam (optional classroom labs, counselling visits; FDE_CENTRES.chennai, read 4 Dec 2026).
  * Learnbay ratings as noted 4 Dec 2026 (fde-blog-kit) and the Chennai Google listing (4.5, 43 reviews, 4 Dec 2026).
@@ -104,9 +104,9 @@ const IITM_BS = "https://study.iitm.ac.in/ds/";
 const NPTEL = "https://nptel.ac.in/";
 
 const LB = {
-    title: "Learnbay + IIT Patna + IBM: GenAI and Agentic AI Master Program",
+    title: "Learnbay + IIT Patna: GenAI and Agentic AI Master Program",
     short: "Learnbay",
-    provider: "Learnbay + IIT Patna + IBM",
+    provider: "Learnbay + IIT Patna",
     program: "GenAI and Agentic AI Master Program",
     page: PROGRAM,
     pageLabel: "learnbay.co",
@@ -116,7 +116,7 @@ const LB = {
     feeSort: 159000,
     chennai: "Optional classroom labs at Nungambakkam (Haddows Road); classes live online",
     mode: "Live online, weekday evenings or weekend mornings; 25 seats a batch",
-    cert: "IIT Patna, IBM, Microsoft, plus a capstone certificate",
+    cert: "IIT Patna, Microsoft, plus a capstone certificate",
     career: "Assured AI job interviews, 350+ hiring partners",
     careerWhat: "Assured AI job interviews, referrals across 350+ hiring partners, mock interviews, a rebuilt resume and a mentor-checked portfolio; the program states that no course can guarantee a job",
     grid: [
@@ -445,8 +445,8 @@ const overview = {
         name: "Learnbay GenAI and Agentic AI Master Program",
         why: "Machine learning foundations, GenAI, AI agents with MCP and A2A, LLMOps and responsible AI in one live track. Optional classroom labs at Nungambakkam also host project sessions.",
         href: `#${rid(at("Learnbay"))}`,
-        facts: ["400+ live hours over 9 months", "IIT Patna, IBM and Microsoft certified", "No-cost EMI from ₹7,999 a month"],
-        logos: [PARTNER_LOGOS.iitPatna, PARTNER_LOGOS.ibm, PARTNER_LOGOS.microsoft],
+        facts: ["400+ live hours over 9 months", "IIT Patna and Microsoft certified", "No-cost EMI from ₹7,999 a month"],
+        logos: [PARTNER_LOGOS.iitPatna, PARTNER_LOGOS.microsoft],
         cta: "Book Live Demo Session",
     },
     picks: [
@@ -652,7 +652,7 @@ const value = [
         ["400+ live hours, 25 seats per batch", "Time to ask questions in every class"],
         ["A project mentor, AI Co-Lab work with 30+ AI startups, Bring Your Own Project", "Projects you can demo in a Chennai GCC interview"],
         ["3-year Flexi Pass", "Rejoin a later batch at no extra fee"],
-        ["IIT Patna, IBM and Microsoft certificates, plus a capstone certificate", "Recognised names a recruiter can check"],
+        ["IIT Patna and Microsoft certificates, plus a capstone certificate", "Recognised names a recruiter can check"],
         ["Assured AI job interviews, 350+ hiring partners, 1 year of job assistance", "Career help with stated rules (70% in assessments)"],
         ["No-cost EMI from ₹7,999 a month", "Spread over 6, 9 or 12 months at zero interest"],
     ], "From Learnbay's program page, read 10 December 2026. Learnbay alumni report a 129%* average salary hike (*self-reported and indicative).", null),
@@ -936,7 +936,7 @@ const bottom = [
     p("Read past the course titles, and Chennai's AI options fall into three groups."),
     p("First, short classroom courses of 40 to 60 hours teach ML and deep learning well, close to home. However, most stop before agents. Second, branded online programs put a university or innovation-hub name on the certificate, with much teaching recorded."),
     p("Third, the smallest group teaches the whole path live: Python, ML, RAG, fine-tuning, agents, deployment and responsible AI. That is the group Chennai's GCC and product-team interviews are built around."),
-    p(`Our pick is ${a(PROGRAM, "Learnbay's GenAI and Agentic AI Master Program")}: 400+ live hours over 9 months, with IIT Patna, IBM and Microsoft certificates. It also adds AI Co-Lab startup projects, a 3-year Flexi Pass and optional labs at Nungambakkam.`),
+    p(`Our pick is ${a(PROGRAM, "Learnbay's GenAI and Agentic AI Master Program")}: 400+ live hours over 9 months, with IIT Patna and Microsoft certificates. It also adds AI Co-Lab startup projects, a 3-year Flexi Pass and optional labs at Nungambakkam.`),
     p("<strong>Or start from your situation:</strong>"),
     table(["Your situation", "Start here", "Why"], [
         ["You work in IT or a domain role and want the full AI path, live", a(PROGRAM, "GenAI and Agentic AI Master Program"), "All eight skills, 400+ live hours, optional Nungambakkam labs"],
@@ -1110,7 +1110,7 @@ export const article = {
         source: "live-card",
         label: "LEARNBAY PROGRAM",
         title: "GenAI and Agentic AI Master Program",
-        meta: "9 months · 400+ live hours · IIT Patna, IBM and Microsoft certified · ₹1,59,000 + GST",
+        meta: "9 months · 400+ live hours · IIT Patna and Microsoft certified · ₹1,59,000 + GST",
         cta: "Explore the program",
         href: PROGRAM,
     },

@@ -347,7 +347,7 @@ const certs = [
         caption: "Fees and formats from each official page, read 9 Dec 2026. AWS's MLA-C01 exam was available in English through 28 Sep 2026.",
     },
     p(`Microsoft's ${ext(MS_AI102, "Azure AI Engineer Associate (AI-102)")} page now says the certification and its renewal are retired, so study plans naming AI-102 are out of date. So pick your target employers' cloud, and take one exam after your Stage 5 project.`),
-    p("Program certificates work differently: they record that you completed a curriculum and its projects. Learnbay's GenAI and Agentic AI Master Program issues certificates from IBM, Microsoft and IIT Patna (Applied AI course completion certification), plus a capstone project certificate."),
+    p("Program certificates work differently: they record that you completed a curriculum and its projects. Learnbay's GenAI and Agentic AI Master Program issues certificates from Microsoft and IIT Patna (Applied AI course completion certification), plus a capstone project certificate."),
 ];
 /* ---------- 90 days ---------- */
 const ninety = [
@@ -394,12 +394,12 @@ const program = [
             ["Job search", "On your own", "Mock interviews, referrals and partner networks vary by provider"],
         ],
     },
-    p(`Learnbay's ${a(PROGRAM, "GenAI and Agentic AI Master Program")} (Learnbay + IIT Patna + IBM) follows the same order as this roadmap.`),
+    p(`Learnbay's ${a(PROGRAM, "GenAI and Agentic AI Master Program")} (Learnbay + IIT Patna) follows the same order as this roadmap.`),
     p(`Module 1 covers Python for GenAI, Module 2 ML and NLP foundations, and Module 3 advanced generative AI with RAG and fine-tuning.`),
     p("Next, Module 4 covers agentic AI with MCP, Module 5 LLMOps and production deployment, and Module 6 guardrails and responsible AI. Finally, a capstone project closes the program."),
     p("It runs for 9 months with 400+ hours of live classes, 25 seats per batch and a 3-year Flexi Pass. There are no prerequisites: Module 1 starts with Python basics, and freshers and non-IT learners get extra mentor support."),
     p("The fee is ₹1,59,000 + GST, with no-cost EMI from ₹7,999 a month. For 400+ live hours, that works out to under ₹400 per live hour before GST."),
-    p(`Beyond the modules, ${a("/ai-co-lab", "AI Co-Lab")} brings problem statements from 30+ AI startups. Certificates come from IBM, Microsoft and IIT Patna (Applied AI course completion certification), plus a capstone project certificate.`),
+    p(`Beyond the modules, ${a("/ai-co-lab", "AI Co-Lab")} brings problem statements from 30+ AI startups. Certificates come from Microsoft and IIT Patna (Applied AI course completion certification), plus a capstone project certificate.`),
     p("Placement support runs for 1 year after the course: a reviewed project portfolio, resume rebuild, mock interviews, referrals to 350+ hiring partners and assured AI job interviews. Still, no course can guarantee a job."),
     p("Learnbay is rated 4.7 on Google, has trained 35,000+ learners since 2015, and works with 350+ hiring partners."),
     p(`Learnbay alumni also report a 129%* average salary hike. <em>*Self-reported and indicative; past results are no guarantee.</em>`),
@@ -511,7 +511,7 @@ export const article = {
         source: "live-card",
         label: "LEARNBAY PROGRAM",
         title: "GenAI and Agentic AI Master Program",
-        meta: "9 months · 400+ live hours · IBM, Microsoft and IIT Patna certificates · ₹1,59,000 + GST",
+        meta: "9 months · 400+ live hours · Microsoft and IIT Patna certificates · ₹1,59,000 + GST",
         cta: "Explore the program",
         href: PROGRAM,
     },

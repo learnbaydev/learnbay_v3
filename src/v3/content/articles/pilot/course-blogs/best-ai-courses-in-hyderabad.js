@@ -77,9 +77,9 @@ const FOUNDIT = "https://telanganatoday.com/ai-jobs-in-india-see-23-pcsalary-gro
 // Wikipedia, Hyderabad Metro: Red Line Miyapur-LB Nagar, Blue Line Nagole-Raidurg, interchange at Ameerpet
 const METRO = "https://en.wikipedia.org/wiki/Hyderabad_Metro";
 const LEARNBAY = {
-    title: "Learnbay + IIT Patna + IBM: GenAI and Agentic AI Master Program",
+    title: "Learnbay + IIT Patna: GenAI and Agentic AI Master Program",
     short: "Learnbay",
-    provider: "Learnbay + IIT Patna + IBM",
+    provider: "Learnbay + IIT Patna",
     program: "GenAI and Agentic AI Master Program",
     page: { href: PROGRAM, label: "learnbay.co", internal: true },
     length: "9 months",
@@ -89,7 +89,7 @@ const LEARNBAY = {
     total: "₹1,87,620 with GST; no-cost EMI from ₹7,999 a month",
     where: "HITEC City lab (HUDA Techno Enclave) for optional project sessions; KPHB centre (NSL Centrum Mall) for counselling",
     mode: "Live online, weekday nights or weekend mornings, with optional classroom labs",
-    cert: "IBM, Microsoft, IIT Patna (Applied AI course completion), capstone",
+    cert: "Microsoft, IIT Patna (Applied AI course completion), capstone",
     placement: "Assured AI job interviews, mock rounds, referrals across 350+ hiring partners",
     rating: "4.7 on Google (2,599 reviews, read 4 Dec 2026)",
     grid: [
@@ -633,8 +633,8 @@ const overview = {
         name: "Learnbay GenAI and Agentic AI Master Program",
         why: "The only syllabus here that names all seven skills we checked, from LoRA fine-tuning to A2A agents and LLMOps. It is also taught live, and Hyderabad learners can add classroom labs at HITEC City.",
         href: `#${rid(LB)}`,
-        facts: ["9 months, 400+ live hours", "IBM, Microsoft and IIT Patna certified", "No-cost EMI from ₹7,999 a month"],
-        logos: [PARTNER_LOGOS.ibm, PARTNER_LOGOS.microsoft, PARTNER_LOGOS.iitPatna],
+        facts: ["9 months, 400+ live hours", "Microsoft and IIT Patna certified", "No-cost EMI from ₹7,999 a month"],
+        logos: [PARTNER_LOGOS.microsoft, PARTNER_LOGOS.iitPatna],
         cta: "Book Live Demo Session",
     },
     picks: [
@@ -786,7 +786,7 @@ const value = [
             ["25 seats per batch", "Mentor time is shared by fewer learners"],
             ["Project mentor, AI Co-Lab briefs from 30+ AI startups", "Your portfolio shows work built for a real brief"],
             ["3-year Flexi Pass", "A missed module is rejoined, not repaid"],
-            ["IBM, Microsoft and IIT Patna certificates, plus a capstone certificate", "Named issuers on every certificate"],
+            ["Microsoft and IIT Patna certificates, plus a capstone certificate", "Named issuers on every certificate"],
             ["Assured AI job interviews, 350+ hiring partners, 1 year of job assistance", "Written placement terms: 70% in assessments and the projects done"],
             ["No-cost EMI from ₹7,999 a month", "The fee spreads over 6, 9 or 12 months at zero interest"],
         ],
@@ -846,7 +846,7 @@ const reviewBlocks = () => {
                     "All seven skills in our grid are named, from LoRA fine-tuning to MCP, ACP and A2A agents.",
                     "400+ live hours, the most published in this comparison, with 25 seats per batch.",
                     "Capstones with AI Co-Lab startup briefs, and a 3-year Flexi Pass to rejoin any module.",
-                    "IBM, Microsoft and IIT Patna certificates, plus a capstone certificate.",
+                    "Microsoft and IIT Patna certificates, plus a capstone certificate.",
                     "Live online from anywhere in Hyderabad, with optional labs at HITEC City and counselling at KPHB.",
                 ],
             });
@@ -995,7 +995,7 @@ const who = [
             "400+ live hours across 9 months",
             "RAG, LoRA fine-tuning, MCP and A2A agents",
             "LLMOps deployment and responsible AI modules",
-            "IBM, Microsoft and IIT Patna certificates",
+            "Microsoft and IIT Patna certificates",
             "Optional classroom labs at HITEC City",
         ],
         links: [{ label: "GenAI and Agentic AI Master Program details", href: PROGRAM }],
@@ -1088,7 +1088,7 @@ const bottom = [
     quick("For most working professionals, Learnbay's GenAI and Agentic AI Master Program is the strongest of the best AI courses in Hyderabad. It is the only one that teaches all seven skills live, at under ₹400 per live hour."),
     p("Hyderabad's AI programs split three ways. First, Ameerpet and Madhapur institutes offer classrooms and lower fees, with syllabi that range from deep learning only to agents. Second, university programs offer a strong name and deep theory, but little career help."),
     p("A third group teaches the full current stack live, from Python and ML to RAG, fine-tuning, agents, deployment and responsible AI. On our seven criteria, however, only one program here sits fully in it."),
-    p(`That is the ${a(PROGRAM, "Learnbay GenAI and Agentic AI Master Program")}: 9 months, 400+ live hours and assured AI job interviews. It also carries IBM, Microsoft and IIT Patna certificates, at ₹1,59,000 plus GST, with no-cost EMI.`),
+    p(`That is the ${a(PROGRAM, "Learnbay GenAI and Agentic AI Master Program")}: 9 months, 400+ live hours and assured AI job interviews. It also carries Microsoft and IIT Patna certificates, at ₹1,59,000 plus GST, with no-cost EMI.`),
     p("<strong>Or match your situation:</strong>"),
     {
         type: "table",
@@ -1274,7 +1274,7 @@ export const article = {
         source: "live-card",
         label: "LEARNBAY PROGRAM",
         title: "GenAI and Agentic AI Master Program",
-        meta: "9 months · 400+ live hours · IBM, Microsoft & IIT Patna certified · ₹1,59,000 + GST",
+        meta: "9 months · 400+ live hours · Microsoft & IIT Patna certified · ₹1,59,000 + GST",
         cta: "Explore the program",
         href: PROGRAM,
     },

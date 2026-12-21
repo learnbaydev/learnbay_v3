@@ -436,16 +436,16 @@ const recruit = [
 ];
 const learnbay = [
     h2("Building AI Projects With Mentors at Learnbay", "Learn with mentors"),
-    p(`Want structured review while you build? Learnbay's ${a(PROGRAM, "GenAI and Agentic AI Master Program")} (Learnbay + IIT Patna + IBM) is designed around project work in generative AI, RAG and agents. It is built for working professionals.`),
+    p(`Want structured review while you build? Learnbay's ${a(PROGRAM, "GenAI and Agentic AI Master Program")} (Learnbay + IIT Patna) is designed around project work in generative AI, RAG and agents. It is built for working professionals.`),
     p("So what does it add to building alone? The table answers with program facts only, set against self-study with this guide."),
     {
         type: "table",
-        head: ["What you get", "Self-study with this guide", "Learnbay + IIT Patna + IBM: GenAI and Agentic AI Master Program"],
+        head: ["What you get", "Self-study with this guide", "Learnbay + IIT Patna: GenAI and Agentic AI Master Program"],
         rows: [
             ["Duration and teaching", "Your own pace, from docs and videos", "9 months, 400+ live hours of mentor-led classes; 25 seats per batch"],
             ["Projects", "The 25 builds above, reviewed only if you find a reviewer", "Domain projects and a capstone, with mentor code reviews"],
             ["Startup problems", "Rare", "AI Co-Lab problem statements from 30+ AI startups"],
-            ["Certificates", "None, or a platform badge", "IBM, Microsoft, IIT Patna (Applied AI course completion certification) and a capstone project certificate"],
+            ["Certificates", "None, or a platform badge", "Microsoft, IIT Patna (Applied AI course completion certification) and a capstone project certificate"],
             ["Placement support", "Your own applications", "Portfolio review, resume rebuild, mock interviews, referrals to 350+ hiring partners and assured AI job interviews, for 1 year after the course"],
             ["Fee", "API and GPU spend only", "₹1,59,000 + GST, with no-cost EMI from ₹7,999 a month"],
             ["Access", "Open-ended", "3-year Flexi Pass"],
@@ -462,7 +462,7 @@ const learnbay = [
         type: "demoCta",
         title: "Want a project plan built around your current role?",
         text: "In a live demo, a counsellor maps these 25 projects to the program's modules and to the AI roles you are aiming for.",
-        points: ["400+ live hours", "IBM, Microsoft and IIT Patna certification", "No-cost EMI from ₹7,999 a month"],
+        points: ["400+ live hours", "Microsoft and IIT Patna certification", "No-cost EMI from ₹7,999 a month"],
         cta: "Book a Live Demo",
         formLocation: "blog_ai_projects_program",
     },
@@ -600,7 +600,7 @@ export const article = {
         source: "live-card",
         label: "LEARNBAY PROGRAM",
         title: "GenAI and Agentic AI Master Program",
-        meta: "9 months · 400+ live hours · IBM, Microsoft and IIT Patna certification · ₹1,59,000 + GST",
+        meta: "9 months · 400+ live hours · Microsoft and IIT Patna certification · ₹1,59,000 + GST",
         cta: "Explore the program",
         href: PROGRAM,
     },

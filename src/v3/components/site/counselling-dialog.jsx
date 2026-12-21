@@ -1,5 +1,6 @@
 "use client";
 
+import { useRouter } from "next/router";
 import { V3_PORTAL_ID } from "@/v3/lib/portal";
 import { ASSET } from "@/v3/lib/asset";
 import { Dialog as DialogPrimitive } from "@base-ui/react/dialog";
@@ -7,6 +8,7 @@ import { Star, X } from "@/v3/components/icons";
 import { CounsellingForm } from "@/v3/components/v9/counselling-form";
 import { contactSection, ratings } from "@/v3/content/home";
 import { heroV2 } from "@/v3/content/figma-home";
+import { NO_IBM_PAGES } from "@/v3/content/no-ibm-pages";
 
 /** Real figures only: learners from the home stats, ratings from the live "Courses Top Rated in" block. */
 const RATED = ratings.items.filter((r) => /^\d/.test(r.value));
@@ -26,6 +28,9 @@ const ILLUS_BLUE = "#1a53dd";
 export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
     const brochure = opts.intent === "brochure";
     const emi = opts.intent === "emi";
+    // the pages that name no IBM show the other four marks, in one row of four
+    const noIbm = NO_IBM_PAGES.has(useRouter().asPath.split(/[?#]/)[0].replace(/\/$/, ""));
+    const partners = noIbm ? heroV2.partners.filter((p) => p.alt !== "IBM") : heroV2.partners;
     return (<DialogPrimitive.Root open={isOpen} onOpenChange={setOpen}>
       {/* learnbay_v3: portal into the page's scoped root (styles + stacking above the fixed Navbar) */}
       <DialogPrimitive.Portal container={typeof document !== "undefined" ? document.getElementById(V3_PORTAL_ID) : undefined}>
@@ -76,8 +81,8 @@ export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
             <div className="mt-4 md:mt-auto">
               <div className="lb3-dlg-partners rounded-[1rem] bg-white px-3.5 pt-2.5 pb-3.5 shadow-[0_0.75rem_1.5rem_-0.75rem_rgb(8_20_70/0.55)]">
               <p className="lb3-dlg-plabel text-center text-[0.6875rem] font-semibold tracking-[0.08em] text-smoke uppercase">{heroV2.partnersLabel}</p>
-              <ul className="lb3-dlg-plist mt-2.5 grid grid-cols-5 items-center justify-items-center gap-3 max-sm:grid-cols-3 max-sm:gap-y-3.5">
-                {heroV2.partners.map((p) => (<li key={p.alt} className="flex min-w-0 justify-center">
+              <ul className="lb3-dlg-plist mt-2.5 grid grid-cols-5 items-center justify-items-center gap-3 max-sm:grid-cols-3 max-sm:gap-y-3.5" style={noIbm ? { gridTemplateColumns: `repeat(${partners.length}, minmax(0, 1fr))` } : undefined}>
+                {partners.map((p) => (<li key={p.alt} className="flex min-w-0 justify-center">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={p.src} alt={p.alt} width={p.width} height={p.height} decoding="async" className="h-auto max-w-full object-contain" style={{ maxHeight: Math.round(p.h * 0.62) }}/>
                   </li>))}
