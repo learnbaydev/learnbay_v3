@@ -92,9 +92,9 @@ const LLI = "https://www.dtnext.in/news/chennai/lloyds-list-intelligence-sets-up
 const COVER = `${ASSET}/images/blog/best-data-science-course-in-chennai-cover-1200.webp`;
 
 const LEARNBAY = {
-    title: "Learnbay + IBM: Data Science and GenAI Program",
+    title: "Learnbay: Data Science and GenAI Program",
     short: "Learnbay",
-    provider: "Learnbay + IBM",
+    provider: "Learnbay",
     program: "Data Science and GenAI Program",
     page: { href: PROGRAM, label: "learnbay.co", internal: true },
     length: "9 months, 250+ live hours",
@@ -102,7 +102,7 @@ const LEARNBAY = {
     feeSort: 120000,
     where: "Nungambakkam centre: optional classroom labs and counselling",
     format: "Live online on weekday evenings or weekend mornings; hybrid project sessions",
-    cert: "IBM course completion and capstone project certificates",
+    cert: "Course completion and capstone project certificates",
     career: "Placement assistance, interview calls via 350+ hiring partners",
     careerWhat: "Career Services Pro: resume help, 1:1 mock interviews, job referrals and interview calls through 350+ hiring partners. Learners qualify by scoring 70% or more in course tasks and projects",
     rating: "4.7 on Google; the Chennai listing shows 4.5 from 43 reviews",
@@ -645,7 +645,7 @@ const overview = {
         why: "Statistics, ML, BI tools, big data, GenAI and MCP-based agents in one live program, with 8 to 15 industry projects, a dedicated project mentor and optional lab sessions at the Nungambakkam centre.",
         href: `#${rid(LB)}`,
         facts: ["9 months, 250+ live hours", "25 seats per batch", "No-cost EMI over 6, 9 or 12 months"],
-        logos: [{ src: `${ASSET}/images/figma/partner-ibm.webp`, alt: "IBM", width: 181, height: 68 }],
+        logos: [],
         cta: "Book Live Demo Session",
     },
     picks: [
@@ -700,7 +700,7 @@ const sideBySide = [
             "Python, statistics, ML, NLP, Power BI, Tableau, SQL, Hadoop and Spark",
             "GenAI with RAG and fine-tuning; agents with MCP",
             "8 to 15 live industry projects and 2 to 3 capstones",
-            "IBM course completion and capstone certificates",
+            "Course completion and capstone certificates",
             "Optional classroom labs in Nungambakkam",
         ],
         primary: "Book Live Demo Session",
@@ -819,7 +819,7 @@ const fees = [
             { title: "A dedicated project mentor.", html: "8 to 15 live industry projects and 2 to 3 capstones, reviewed in small groups.", cross: false },
             { title: "Domain electives and AI Co-Lab.", html: "BFSI, healthcare, supply chain and more, plus project work with AI startups.", cross: false },
             { title: "3-year Flexi Pass.", html: "Retake missed modules in a later batch if work gets heavy.", cross: false },
-            { title: "IBM and capstone certificates.", html: "An IBM course completion certificate and a capstone project certificate.", cross: false },
+            { title: "Completion and capstone certificates.", html: "A course completion certificate and a capstone project certificate.", cross: false },
             { title: "Career services.", html: "Mock interviews, referrals and interview calls through 350+ hiring partners, after a 70% course score.", cross: false },
             { title: "No-cost EMI.", html: "Over 6, 9 or 12 months, on ₹1,20,000 + 18% GST.", cross: false },
         ],
@@ -860,7 +860,7 @@ const reviewBlocks = (() => {
                     "Statistics, ML, NLP, Power BI, Tableau, SQL, Hadoop and Spark in one syllabus, plus GenAI and agents.",
                     "The only syllabus on the list that names MCP, alongside AutoGen, CrewAI and LangGraph.",
                     "8 to 15 live industry projects, 2 to 3 capstones, a dedicated project mentor and domain electives.",
-                    "IBM course completion and capstone certificates, and a 4.7 rating on Google.",
+                    "Course completion and capstone certificates, and a 4.7 rating on Google.",
                     "Live online classes, with optional labs and counselling at the Nungambakkam centre.",
                 ],
             });
@@ -923,7 +923,7 @@ const routes = [
     p("The degree routes buy credibility and depth, at the cost of time. A CMI graduate leaves with a rigorous M.Sc., while an IIT Madras BS graduate leaves with an IIT degree earned around a job."),
     p("Yet neither puts the 2027 stack first: RAG, agents, LLMOps and BI dashboards built for a business audience. So a degree holder may still need a short applied course on top."),
     p("A live certificate program reverses the trade. It is shorter and more applied, but its value depends on depth and projects. That is why this comparison reads every syllabus rather than the course title."),
-    p(`Unsure whether you want data science at all, or analytics? Our guide to ${a(B("data-science-vs-data-analytics"), "data science vs data analytics")} sets out the difference in work and pay.`),
+    p(`Unsure whether you want data science at all, or analytics? Our guide to ${a(`${B("best-data-analytics-course-in-india")}#data-science-vs-data-analytics-which-should-you-start-with`, "data science vs data analytics")} sets out the difference in work and pay.`),
 ];
 
 /* ---------- career help ---------- */
@@ -998,7 +998,7 @@ const market = [
     p(`Data volumes can be large. Lloyd's List Intelligence runs a Chennai centre that cleans and delivers over one billion maritime data points a day, as ${ext(LLI, "DT Next reported in Nov 2025")}.`),
     p("That is why the data platform column in our grid matters here. For example, a learner who has only used Pandas on a laptop will struggle to talk about Spark, SQL performance or monitoring a feed in an interview."),
     p("It also explains the GenAI column. Capability centres such as Ingram Micro's build AI models in-house, so their data roles now include LLM work alongside classic ML."),
-    p(`These are market figures for the whole city, not outcomes from any course. For national pay by role and experience, see our guide to the ${a(B("data-scientist-salary-in-india"), "data scientist salary in India")}.`),
+    p(`These are market figures for the whole city, not outcomes from any course. For national pay by role and experience, see our guide to the ${a(`${B("best-data-science-course-in-india")}#how-much-can-a-data-scientist-earn-in-india-in-2027`, "data scientist salary in India")}.`),
 ];
 
 /* ---------- format ---------- */
@@ -1049,7 +1049,7 @@ const background = [
             "Python, statistics, ML, NLP, Power BI, Tableau, SQL, Spark",
             "RAG, fine-tuning, LLMOps and agents with MCP",
             "8 to 15 live industry projects and 2 to 3 capstones",
-            "IBM course completion and capstone certificates",
+            "Course completion and capstone certificates",
         ],
         links: [{ label: "See the Data Science and GenAI Program", href: PROGRAM }],
         buttons: ["Book Live Demo Session"],
@@ -1134,7 +1134,7 @@ const verdict = [
     p("The first is the degree group: CMI and IIT Madras. They are rigorous and respected, but they ask for years. Neither puts generative AI and agents at the centre of its syllabus."),
     p("The second is the branch group: institutes with centres across the city. They win on convenience, yet several publish no fee, no hours and no project list."),
     p("The third is the live program group. Its value depends on depth, which is why we read every module. In the end, Learnbay's is the only syllabus here that meets all seven of our tests."),
-    p("Learnbay's program joins statistics, ML, NLP, BI, SQL and Spark to RAG, fine-tuning and MCP-based agents. It also adds 250+ live hours, 8 to 15 industry projects, domain electives and IBM and capstone certificates."),
+    p("Learnbay's program joins statistics, ML, NLP, BI, SQL and Spark to RAG, fine-tuning and MCP-based agents. It also adds 250+ live hours, 8 to 15 industry projects, domain electives, and course completion and capstone certificates."),
     p("At about ₹566 per live hour with GST, it also costs less per hour of live teaching than any other program here that publishes both figures."),
     p("<strong>Or start from your situation:</strong>"),
     table(["Your situation", "Start here", "Why"], [
@@ -1277,7 +1277,7 @@ export const article = {
     slug: SLUG,
     layout: "v2",
     title: "Best Data Science Course in Chennai 2027: 10 Ranked",
-    description: "The best data science course in Chennai for 2027? We ranked 10 programs, from CMI and IIT Madras to city institutes, on GenAI, projects, fees and access.",
+    description: "Best data science courses in Chennai 2027: Compare 10 programs, including CMI, IIT Madras and local institutes, by GenAI, projects, fees and access.",
     canonical: URL,
     ogImage: COVER,
     keywords: "best data science course in chennai, top data science courses in chennai, best data science institute comparison chennai, iit madras data science, cmi msc data science",
@@ -1303,7 +1303,7 @@ export const article = {
         source: "live-card",
         label: "LEARNBAY PROGRAM",
         title: "Data Science and GenAI Program",
-        meta: "9 months · 250+ live hours · Live online + Nungambakkam labs · IBM certified · ₹1,20,000 + GST",
+        meta: "9 months · 250+ live hours · Live online + Nungambakkam labs · ₹1,20,000 + GST",
         cta: "Explore the program",
         href: PROGRAM,
     },

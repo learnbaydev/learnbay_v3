@@ -968,7 +968,7 @@ export function mastersDataV2(d) {
                "devops with ai course" (position 5) and "devops master course / program" (position 7-9). Title carries "AI DevOps
                Course", "Cloud Engineer" and "Masters Program" in under 60 characters. */
             title: "AI DevOps Course & Cloud Engineer Masters Program | Learnbay",
-            description: "AI DevOps and cloud engineer course for IT professionals: 9 months live, 360+ hours, AWS, Google Cloud, DevSecOps, GenAI and AI platform engineering.",
+            description: "AI DevOps and Cloud Engineer course: 9 months, 360+ live hours, AWS, Google Cloud, DevSecOps, GenAI and AI platform engineering training.",
         },
         hero: {
             ...d.hero,

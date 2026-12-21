@@ -281,7 +281,7 @@ function Stack({ p }) {
                     <span aria-hidden className="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-[#fff] shadow-[inset_0_0_0_1px_rgb(0_0_0/0.06)]">
                       {x.l ? (
                         // eslint-disable-next-line @next/next/no-img-element
-                        <img src={x.l} alt="" width={16} height={16} loading="lazy" decoding="async" className="size-[1.125rem] object-contain"/>) : Icon ? (<Icon aria-hidden strokeWidth={1.8} className="size-3.5 text-[#6e6e73]"/>) : null}
+                        <img src={x.l} alt={`${x.n} logo`} width={16} height={16} loading="lazy" decoding="async" className="size-[1.125rem] object-contain"/>) : Icon ? (<Icon aria-hidden strokeWidth={1.8} className="size-3.5 text-[#6e6e73]"/>) : null}
                     </span>
                     <span className="min-w-0">
                       <span className="font-medium text-[#1d1d1f]">{x.n}</span>

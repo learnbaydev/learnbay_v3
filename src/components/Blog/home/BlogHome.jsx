@@ -24,6 +24,7 @@ import {
   YOUTUBE_URL,
 } from './homeData';
 import styles from './BlogHome.module.css';
+import heroH1 from '@/v3/styles/hero-h1.module.css';
 
 const Footer = dynamic(() => import('@/components/Global/Footer/Footer'));
 const BlogLeadPopup = dynamic(() => import('@/components/Blog/BlogLeadPopup'));
@@ -58,7 +59,7 @@ const Masthead = ({ lead, counters }) => (
         <p className={`${styles.eyebrow} ${styles.onDark}`}>
           The Learnbay Blog · AI, data &amp; tech, explained
         </p>
-        <h1 className={styles.d1}>
+        <h1 className={`${heroH1.heroH1} ${heroH1.compact} ${styles.d1}`}>
           AI career guides, reports and roadmaps, in one place.
         </h1>
         <p className={`${styles.lede} ${styles.onDark}`}>

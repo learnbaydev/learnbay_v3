@@ -95,7 +95,7 @@ export default function ForwardDeployedEngineerCoursePage() {
             <FdeV4Page
               data={data}
               kit={KIT}
-              collab={['microsoft', 'iitPatna', 'ibm', 'nasscom']}
+              collab={['microsoft', 'iitPatna', 'nasscom']}
               copy={FDE_ACCELERATOR_COPY}
             />
           </div>

@@ -79,10 +79,8 @@
 
 .d1 {
   max-width: 700px;
-  font-size: 82px;
   font-weight: 700;
-  line-height: 79px;
-  letter-spacing: -3.28px;
+  letter-spacing: -0.04em;
   color: #fff;
 }
 
@@ -1844,12 +1842,6 @@
     --bh-section: 88px;
   }
 
-  .d1 {
-    font-size: 64px;
-    line-height: 64px;
-    letter-spacing: -2.4px;
-  }
-
   .d2 {
     font-size: 44px;
     line-height: 47px;
@@ -1900,12 +1892,6 @@
 
   .masthead {
     padding: calc(var(--bh-navbar) + 48px) 0 48px;
-  }
-
-  .d1 {
-    font-size: 44px;
-    line-height: 46px;
-    letter-spacing: -1.6px;
   }
 
   .d2 {

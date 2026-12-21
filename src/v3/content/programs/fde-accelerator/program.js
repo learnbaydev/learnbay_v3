@@ -195,7 +195,7 @@ export const FDE_ACCELERATOR = {
             { Icon: Bot, title: "5+ mock interviews in the FDE format" },
             { Icon: CalendarClock, title: "Weekday or weekend batches" },
             { Icon: InfinityIcon, title: "3-Year Flexi Pass to live classes" },
-            { Icon: Award, title: "Certification with Microsoft, IIT Patna and IBM" },
+            { Icon: Award, title: "Certification with Microsoft and IIT Patna" },
             { Icon: Cloud, title: "Live online, or hybrid with classroom labs" },
         ],
     },

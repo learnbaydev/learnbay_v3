@@ -210,7 +210,7 @@ export function CloudV2Tools({ data, groups: all = GROUPS, span, from = "the syl
                     <span aria-hidden className={cn("inline-flex size-8 shrink-0 items-center justify-center overflow-hidden rounded-[0.5625rem]", compact && "max-sm:size-6 max-sm:rounded-[0.4375rem]", t.logo ? "bg-white shadow-[inset_0_0_0_1px_#ececf0]" : "bg-[#dfe8ff] text-[0.6875rem] font-extrabold tracking-[-0.02em] text-[#1f4fe0]")}>
                       {t.logo ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={`${ASSET}/images/tools/${t.logo.includes(".") ? t.logo : `${t.logo}.svg`}`} alt="" width={24} height={24} loading="lazy" decoding="async" className={cn("size-5 object-contain", compact && "max-sm:size-4")}/>) : (t.mono)}
+                <img src={`${ASSET}/images/tools/${t.logo.includes(".") ? t.logo : `${t.logo}.svg`}`} alt={`${t.name} logo`} width={24} height={24} loading="lazy" decoding="async" className={cn("size-5 object-contain", compact && "max-sm:size-4")}/>) : (t.mono)}
                     </span>
                     {t.name}
                   </li>))}

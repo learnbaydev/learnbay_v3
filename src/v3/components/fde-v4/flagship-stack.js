@@ -108,7 +108,7 @@ export const STACK = {
         "OCR and layout": [
             { n: "PaddleOCR", l: L.paddle },
             { n: "Surya", i: "scan" },
-            { n: "Docling", l: L.ibm },
+            { n: "Docling", i: "file" },
             { n: "LayoutLMv3", l: L.microsoft },
             { n: "OpenCV", l: L.opencv },
         ],

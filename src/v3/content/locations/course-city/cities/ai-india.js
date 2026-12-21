@@ -75,7 +75,7 @@ export const AI_INDIA_CITY = {
     title: "AI Course in India, Live Online with Placement | Learnbay",
     // 151 characters, 892px at 13px (audit, 10 Dec 2026)
     description: "Learnbay's AI course in India: a 9-month live online program in GenAI, AI agents and ML, with 400+ live hours and placement support. From ₹7,999/month.",
-    ogDescription: "Live online AI and ML training for learners anywhere in India: GenAI, agentic AI and machine learning projects, IBM, Microsoft and IIT Patna certificates, placement support.",
+    ogDescription: "Live online AI and ML training for learners anywhere in India: GenAI, agentic AI and machine learning projects, Microsoft and IIT Patna certificates, placement support.",
     keywords: [
         "AI course in India",
         "artificial intelligence course in India",
@@ -103,7 +103,7 @@ const COPY = {
             " for working people and graduates in every state. It is taught online, so your city never limits you. You ship GenAI apps, AI agents and ML models on real briefs, then mentors, mock interviews and placement support take you to the job search.",
         ],
     },
-    answer: "Learnbay's AI course in India is a 9-month live online program (the GenAI and Agentic AI Master Program) with 400+ hours of classes on Python, machine learning, generative AI and AI agents. It costs ₹1,59,000 + GST, or from ₹7,999 a month, with IBM, Microsoft and IIT Patna certificates and placement assistance.",
+    answer: "Learnbay's AI course in India is a 9-month live online program (the GenAI and Agentic AI Master Program) with 400+ hours of classes on Python, machine learning, generative AI and AI agents. It costs ₹1,59,000 + GST, or from ₹7,999 a month, with Microsoft and IIT Patna certificates and placement assistance.",
     about: {
         h2: "AI Course in India: The Short Version",
         intro: [
@@ -682,7 +682,7 @@ const COPY = {
             { icon: "users", title: "Live mentors", body: "Mentor-led live classes and 1:1 doubt sessions, not a video library." },
             { icon: "infinity", title: "3-year Flexi Pass", body: "Repeat any topic by joining another live batch within three years." },
             { icon: "briefcase", title: "Assured AI job interviews", body: "Backed by resume rebuilds, mock interviews and referrals." },
-            { icon: "award", title: "IBM, Microsoft, IIT Patna", body: "Three certificates, and a fourth for your capstone project." },
+            { icon: "award", title: "Microsoft and IIT Patna", body: "Two certificates, and a third for your capstone project." },
         ],
         whoH3: "Who Is This AI Course For?",
         who: [
@@ -712,7 +712,7 @@ const COPY = {
             ".",
         ],
     },
-    cert: { h2: "AI Certification: IBM, Microsoft and IIT Patna", lead: "Three issuers that hiring teams across India already know, on a single AI program:" },
+    cert: { h2: "AI Certification: Microsoft and IIT Patna", lead: "Two issuers that hiring teams across India already know, on a single AI program:" },
     syllabus: {
         h2: "Artificial Intelligence Course Syllabus (2027)",
         intro: "Seven modules and 400+ live hours run from your first Python script to AI agents working in production. Expand a module to read every chapter it covers.",
@@ -878,7 +878,7 @@ const COPY = {
     },
     guidesIntro: "Comparing programs or mapping your switch into AI? Then start with these Learnbay guides on course choices, career paths and the skills recruiters test.",
     faq: [
-        { q: "How should a working professional choose an AI course in India?", a: "Pick one taught live by mentors, built on real projects, with placement support and timed around a full-time job. Learnbay's AI course, for example, runs on weekday evenings or weekend mornings. It also caps batches at 25 seats and awards IBM, Microsoft and IIT Patna certificates. Our comparison of AI courses in India sets the options side by side." },
+        { q: "How should a working professional choose an AI course in India?", a: "Pick one taught live by mentors, built on real projects, with placement support and timed around a full-time job. Learnbay's AI course, for example, runs on weekday evenings or weekend mornings. It also caps batches at 25 seats and awards Microsoft and IIT Patna certificates. Our comparison of AI courses in India sets the options side by side." },
         { q: "Can I do the AI course online from anywhere in India?", a: "Yes. Classes, project reviews and mock interviews are all live online, so any city works. Also, if you live near a Learnbay centre, you can book the optional classroom labs." },
         { q: "Where are Learnbay's classroom labs in India?", a: "Bengaluru (BTM Layout), Pune (Viman Nagar), Delhi NCR (Noida Sector 3), Hyderabad (HITEC City), Chennai (Nungambakkam), Mumbai (Churchgate) and Kolkata (Sector V). Still, every lab is optional, so you can finish the course entirely online." },
         { q: "What is the cost of an AI course in India?", a: "A short tool course costs a few thousand rupees. However, programs of 6-12 months with live mentors, projects and job support usually cost ₹1-3 lakh. Learnbay's 9-month AI course is ₹1,59,000 + GST, or from ₹7,999 a month. Scholarships also go up to 25%." },
@@ -891,7 +891,7 @@ const COPY = {
     ],
     faqLabel: "AI Course in India",
     faqSub: "Answers for learners anywhere in India: online classes, labs, fees, eligibility and placement",
-    courseDescription: "Live online AI course for learners in every Indian state: 9 months and 400+ hours of Python, machine learning, generative AI, RAG, agentic AI and LLMOps, learned through real projects, with IBM, Microsoft and IIT Patna certificates, optional classroom labs in seven cities and placement assistance.",
+    courseDescription: "Live online AI course for learners in every Indian state: 9 months and 400+ hours of Python, machine learning, generative AI, RAG, agentic AI and LLMOps, learned through real projects, with Microsoft and IIT Patna certificates, optional classroom labs in seven cities and placement assistance.",
     closing: {
         title: "Still weighing it up? See where your AI skills stand in 10 minutes.",
         body: "A short online test shows how your skills compare with the AI roles hiring across India. Rather speak to someone first? Then WhatsApp or call us.",
@@ -932,4 +932,15 @@ const COPY = {
         `${QUESS} | BioSpectrum (23 Oct 2026), Quess Corp India Healthcare GCC Outlook 2026: 67,000 openings in 2026, ~60% AI capability, Bengaluru + Hyderabad 58.4% of projected demand | 10 Dec 2026`,
     ],
 };
-export const applyAiIndia = (d) => buildCourseCity(d, AI_COURSE, C, COPY, { borrowed: true });
+/** no IBM on this page (client, 21 Dec 2026): the shared AI course facts without its certificate, logo and tool */
+const noIbm = (t) => t.replace("IBM, Microsoft and IIT Patna", "Microsoft and IIT Patna");
+const COURSE = {
+    ...AI_COURSE,
+    certLines: AI_COURSE.certLines.filter((l) => !JSON.stringify(l).includes("IBM")),
+    certs: AI_COURSE.certs.filter((c) => !c.title.includes("IBM")),
+    collab: AI_COURSE.collab.filter((c) => c !== "ibm"),
+    tools: AI_COURSE.tools.map((g) => ({ ...g, items: g.items.filter((t) => !JSON.stringify(t).includes("IBM")) })),
+    credential: noIbm(AI_COURSE.credential),
+    coreFaq: (c) => AI_COURSE.coreFaq(c).map((g) => ({ ...g, items: g.items.map((f) => (typeof f.a === "string" ? { ...f, a: noIbm(f.a) } : f)) })),
+};
+export const applyAiIndia = (d) => buildCourseCity(d, COURSE, C, COPY, { borrowed: true });

@@ -1,0 +1,36 @@
+/* All hero H1s must use --hero-h1-size. Do not set hero heading sizes on individual pages.
+ *
+ * The one size, line height and subtitle gap for hero headings (21 Dec 2026). Put `heroH1` on the <h1>; its next
+ * sibling is the subtitle. A heading that runs past 3 lines from 768px up also takes `compact`; one that runs past
+ * 4 lines on phones also takes `compactPhone`. Both are the same 80%.
+ * The ids only outweigh the scoped v3 sheets (see scripts/v3/scope-css.js), so no !important is needed. */
+.heroH1 {
+  --hero-h1-size: clamp(1.75rem, 9.5vw, 2.35rem);
+  --hero-h1-line: 1.08;
+  --hero-h1-scale: 1;
+}
+.heroH1:is(.heroH1, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) {
+  font-size: calc(var(--hero-h1-size) * var(--hero-h1-scale));
+  line-height: var(--hero-h1-line);
+}
+@media (max-width: 767.98px) {
+  .heroH1.compactPhone {
+    --hero-h1-scale: 0.8;
+  }
+}
+@media (min-width: 768px) {
+  .heroH1 {
+    --hero-h1-size: clamp(3rem, 1.46rem + 3.38vw, 4.5rem);
+  }
+  .heroH1.compact {
+    --hero-h1-scale: 0.8;
+  }
+  .heroH1:is(.heroH1, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) + * {
+    margin-top: 1.625rem;
+  }
+}
+@media (min-width: 1920px) {
+  .heroH1 {
+    --hero-h1-size: 5rem;
+  }
+}

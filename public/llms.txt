@@ -26,7 +26,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
  
 ### For Cloud & DevOps Professionals
 [GenAI & Agentic AI for Cloud & DevOps](https://www.learnbay.co/genai-agentic-ai-for-cloud-devops): An IBM-certified course for cloud architects and DevOps engineers to integrate AI with cloud-native workflows
-[AI-Powered Cloud and DevOps Engineering Masters Certification Program](https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification): 9-month IBM-certified master's program for cloud & DevOps engineers to learn DevSecOps, multicloud strategy, and MLOps
+[AI-Powered Cloud and DevOps Engineering Masters Certification Program](https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification): 9-month live AI DevOps and cloud engineer course for IT professionals, with 360+ hours on AWS, Google Cloud, DevSecOps, GenAI, AIOps and AI platform engineering, 10+ projects, Microsoft and AWS certification, and placement support
  
 ### For Managers & Leaders
 [GenAI & Agentic AI Program for Managers & Leaders](https://www.learnbay.co/genai-agentic-ai-managers-leaders): IBM-certified course tailored for managers, leaders, and CXOs to lead AI strategy and manage AI teams
@@ -35,7 +35,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 [Applied AI Practitioner Program](https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program): Designed for non-programmers to gain hands-on applied AI skills without deep coding | IIT Patna certification.
  
 ## Forward Deployed Engineer (FDE) Programs
-[Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): FDE program for working professionals to learn GenAI, RAG, agentic AI, LLMOps, and client solution engineering, with 80+ live projects and electives in Software & SaaS, Data & Analytics, and Cloud & Enterprise
+[Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): 32-week live FDE course for software engineers with 3+ years of experience, covering LLMs, RAG, voice AI, AI agents and MCP, MLOps and LLMOps, with 320+ live hours, 10+ projects (4 for real clients), Microsoft and IIT Patna certificates, and placement support
 [Forward Deployed Engineer Course in India](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india): 12-month live online FDE course for IT professionals across India, with 400+ live hours, IIT Patna, IBM, and Microsoft certifications, and placement assistance
  
 ## Data Science and Generative AI Programs
@@ -229,6 +229,7 @@ Research each program individually to understand its curriculum, mentorship opti
 [Best AI Courses in Bangalore with Placement](https://www.learnbay.co/blogs/best-ai-courses-in-bangalore-with-placement-assistance): Compares 10 AI courses in Bangalore on GenAI and agentic AI depth, fees, placement support, and classrooms
 [Best AI Courses in Pune](https://www.learnbay.co/blogs/best-ai-courses-in-pune): Compares 10 AI courses in Pune on syllabus depth, fees, placement support, classroom access, and learner reviews
 [Best AI Courses in Delhi NCR](https://www.learnbay.co/blogs/best-ai-courses-in-delhi): Compares 10 AI courses in Delhi NCR on syllabus depth, fees, placement support, classroom access, and learner reviews
+[Best AI Courses in Chennai](https://www.learnbay.co/blogs/best-ai-courses-in-chennai): Compares 11 AI courses in Chennai on GenAI and agent syllabus, live hours, fees, Chennai classrooms, certificates and placement
 [How to Choose an AI Course in India](https://www.learnbay.co/blogs/how-to-choose-best-ai-course-in-india-with-placement): A 5-learning-model framework for picking an AI course based on live training, projects, mentorship, and career goals
 [Best Generative AI & Agentic AI Courses](https://www.learnbay.co/blogs/best-generative-ai-agentic-ai-courses): Reviews of GenAI and Agentic AI courses covering curriculum and fee structure for working professionals
 [Top Courses in AI, Cybersecurity, Data Science & ML](https://www.learnbay.co/blogs/top-courses-in-ai-cybersecurity-data-science-ml): An overview of top AI, ML, data science, and cybersecurity courses to build practical, job-ready skills
@@ -245,6 +246,7 @@ Research each program individually to understand its curriculum, mentorship opti
 [Best Data Science Course in India](https://www.learnbay.co/blogs/best-data-science-course-in-india): Ranks 10 data science programs in India on syllabus, live projects, credentials, and job support
 [Best Data Science Course in Pune](https://www.learnbay.co/blogs/best-data-science-course-in-pune): Compares 10 data science programs in Pune on syllabus, projects, Pune classrooms, and job support
 [Best Data Science Course in Hyderabad](https://www.learnbay.co/blogs/best-data-science-course-in-hyderabad): Compares 10 data science programs in Hyderabad on syllabus, projects, HITEC City classrooms, and GCC hiring support
+[Best Data Science Course in Chennai](https://www.learnbay.co/blogs/best-data-science-course-in-chennai): Ranks 10 data science programs in Chennai, from Learnbay, CMI and IIT Madras to city institutes, on GenAI, projects, fees and access
 [Best Data Analytics Course in India](https://www.learnbay.co/blogs/best-data-analytics-course-in-india): Ranks 10 data and business analytics programs in India on SQL, Power BI, GenAI, and job support
 [Best Data Analytics Course in Bangalore](https://www.learnbay.co/blogs/best-data-analytics-course-in-bangalore): Compares 10 data analytics programs in Bangalore on SQL, Power BI, AI skills, A/B testing, and GCC and startup hiring
 [Best Data Analyst Course in Pune](https://www.learnbay.co/blogs/best-data-analyst-course-in-pune): Compares 10 data analyst programs in Pune on Excel, SQL, Power BI, AI automation, and BFSI and supply chain projects

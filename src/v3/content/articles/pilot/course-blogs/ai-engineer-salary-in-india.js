@@ -284,7 +284,7 @@ const body = [
         ],
     },
     p(`Client-facing AI delivery is a further step up, and the ${a("/blogs/forward-deployed-engineer-salary-in-india", "forward deployed engineer salary guide")} covers its pay. For neighbouring roles, also compare the ${a("/blogs/data-scientist-salary-in-india", "data scientist salary in India")} and the ${a("/blogs/machine-learning-engineer-salary-in-india", "machine learning engineer salary")} guides.`),
-    p(`Learnbay's ${a(PROGRAM, "GenAI and Agentic AI Master Program")} is one structured route: 9 months and 400+ hours of live classes. You earn certificates from IBM, Microsoft and IIT Patna (Applied AI course completion), plus a capstone certificate.`),
+    p(`Learnbay's ${a(PROGRAM, "GenAI and Agentic AI Master Program")} is one structured route: 9 months and 400+ hours of live classes. You earn certificates from Microsoft and IIT Patna (Applied AI course completion), plus a capstone certificate.`),
     p(`The fee is ₹1,59,000 + GST, with no-cost EMI from ₹7,999 a month. Each batch also has 25 seats, a 3-year Flexi Pass and 350+ hiring partners. The ${a("/blogs/ai-course-fees-in-india", "AI course fees guide")} then sets it against other programs.`),
     p(`Learnbay alumni report a 129%* average salary hike (*self-reported and indicative). The AI pay bands above, however, come from hiring data, not from any course. To compare programs city by city, start from the ${a(AI_INDIA, "AI Course in India")} page.`),
     {
@@ -395,7 +395,7 @@ export const article = {
         source: "live-card",
         label: "LEARNBAY PROGRAM",
         title: "GenAI and Agentic AI Master Program",
-        meta: "9 months · 400+ live hours · IBM, Microsoft and IIT Patna certified · ₹1,59,000 + GST",
+        meta: "9 months · 400+ live hours · Microsoft and IIT Patna certified · ₹1,59,000 + GST",
         cta: "Explore the program",
         href: PROGRAM,
     },

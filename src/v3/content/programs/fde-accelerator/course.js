@@ -37,7 +37,7 @@ export const FDE_ACCELERATOR_META = {
     title: "FDE Course | Forward Deployed Engineer Course with Placement",
     description: 
     // under 155 characters, so Google shows it whole (SEO pass, 19 Dec 2026); the longer one is the schema's
-    "Learnbay's FDE course for engineers with 3+ years: 32 weeks, 320+ live hours, 4 client projects, placement support, Microsoft, IIT Patna, IBM certificates.",
+    "Learnbay's FDE course for engineers with 3+ years: 32 weeks, 320+ live hours, 4 client projects, placement support, Microsoft and IIT Patna certificates.",
 };
 
 /** what the program costs and how it can be paid (the brochure, p. 57) */
@@ -59,7 +59,7 @@ const TOOL_GROUPS = [
     { label: "Voice & multimodal", items: [T("Whisper", "openai"), T("LiveKit", "livekit"), T("Sarvam AI", "", "Sa"), T("ElevenLabs", "", "11")] },
     { label: "Agents & integration", items: [T("LangGraph", "langgraph"), T("CrewAI", "crewai"), T("OpenAI Agents SDK", "openai"), T("MCP", "mcp"), T("n8n", "n8n"), T("Copilot Studio", MS), T("Bedrock Agents", "bedrock")] },
     { label: "Evals & reliability", items: [T("LangSmith", "langsmith"), T("Langfuse", "langfuse"), T("DeepEval", "", "DE"), T("Promptfoo", "", "Pf")] },
-    { label: "Cloud & LLMOps", items: [T("AWS Bedrock", "bedrock"), T("Azure AI Foundry", "azure"), T("Google Vertex AI", "googlecloud"), T("Kubernetes", "kubernetes"), T("Helm", "helm"), T("Terraform", "terraform"), T("GitHub Actions", "githubactions")] },
+    { label: "Cloud, MLOps & LLMOps", items: [T("AWS Bedrock", "bedrock"), T("Azure AI Foundry", "azure"), T("Google Vertex AI", "googlecloud"), T("Kubernetes", "kubernetes"), T("Helm", "helm"), T("Terraform", "terraform"), T("GitHub Actions", "githubactions")] },
     { label: "Observability & governance", items: [T("OpenTelemetry", "opentelemetry"), T("Prometheus", "prometheus"), T("Grafana", "grafana"), T("Presidio", MS), T("Guardrails AI", "", "GA"), T("NeMo Guardrails", "nvidia")] },
     { label: "Architecture", items: [T("C4 model", "", "C4"), T("Structurizr", "", "St"), T("draw.io", "diagramsdotnet")] },
 ];
@@ -79,12 +79,10 @@ export const FDE_ACCELERATOR_COPY = {
         duration: "32 weeks",
         heading: "FDE skills you'll build",
     },
+    // the dial and the question (client's image, 21 Dec 2026)
     skillCheck: {
-        title: "See exactly what stands between you and an FDE role.",
-        lede: "A 10-minute test that scores you on the 6 FDE skills above.",
-        points: ["Takes 10 minutes, online", "Scores you on all 6 FDE skills", "Your result opens right after you submit"],
+        readyAsk: { minutes: 10, title: "How FDE-ready are you?", lede: "An online test that scores you on all 6 skills above. It opens right after you submit." },
         panelTitle: "Check Your FDE Skill Gap",
-        panelLede: "A 10-minute online test that shows where you stand on the 6 FDE skills, based on your background.",
     },
     why: {
         title: "Why Learn FDE With Learnbay?",
@@ -319,15 +317,17 @@ export function fdeAcceleratorData(d) {
         meta: { ...d.meta, ...FDE_ACCELERATOR_META },
         hero: {
             ...d.hero,
-            // Microsoft first: the brochure's certification ("Get certified with Microsoft"); IIT Patna and IBM stay (client, 19 Dec 2026)
-            certLogos: [...d.hero.certLogos].sort((a, b) => Number(/microsoft/i.test(b.alt)) - Number(/microsoft/i.test(a.alt))),
+            // the pill above the name, as on the brochure cover (client, 21 Dec 2026)
+            badge: "Career Accelerator Program",
+            // Microsoft first: the brochure's certification ("Get certified with Microsoft"); IIT Patna stays (client, 19 Dec 2026), IBM removed (client, 21 Dec 2026)
+            certLogos: d.hero.certLogos.filter((l) => l.alt !== "IBM").sort((a, b) => Number(/microsoft/i.test(b.alt)) - Number(/microsoft/i.test(a.alt))),
             facts: [
                 { label: "Duration", value: "32 weeks (6 months + 6 weeks)" },
                 { label: "Training format", value: "Live Online / Hybrid" },
                 { label: "Eligibility", value: "3+ years as a software engineer" },
                 { label: "Program fee", value: "₹ 1,20,000 + 18% GST" },
                 { label: "Payment", value: `No-cost EMI as low as ${EMI_FROM}/month` },
-                { label: "Certification", value: "Microsoft, IIT Patna and IBM" },
+                { label: "Certification", value: "Microsoft and IIT Patna" },
             ],
         },
         overview: {
@@ -381,7 +381,7 @@ export function fdeAcceleratorData(d) {
         syllabus: SYLLABUS,
         certification: {
             ...d.certification,
-            h2: "Forward Deployed Engineer Certification with Microsoft, IIT Patna and IBM",
+            h2: "Forward Deployed Engineer Certification with Microsoft and IIT Patna",
             points: [
                 "Program certification in collaboration with Microsoft, when you complete the program",
                 "Earn a certification in collaboration with Vishlesan I-Hub Foundation, IIT Patna",
@@ -398,14 +398,12 @@ export function fdeAcceleratorData(d) {
                     ],
                 },
                 {
-                    title: "Certification from IBM in Generative AI",
-                    points: [
-                        "Globally recognised certification directly from IBM.",
-                        "Expertise in IBM watsonx and GenAI frameworks.",
-                        "Enhance your AI profile for leading tech employers worldwide.",
-                    ],
+                    title: "AI Co-Lab Dual Certificate",
+                    points: ["Endorsed by the AI startup you build for in the AI Co-Lab.", "Proof of work on a live brief, not a classroom exercise."],
                 },
             ],
+            // no IBM certificate (client, 21 Dec 2026); on screen: Microsoft, capstone, then IIT Patna large in front
+            deck: ["IIT Patna", "capstone", "Microsoft"].map((k) => d.certification.deck.find((c) => c.alt.includes(k))),
         },
         fee: {
             ...d.fee,
@@ -414,7 +412,7 @@ export function fdeAcceleratorData(d) {
             gst: "+ 18% GST",
             emi: "No Cost EMI Available",
             emiDetail: `No-cost EMI as low as ${EMI_FROM}/month, with 3, 6 and 12-month plans. Live online, weekday or weekend batches.`,
-            // the brochure's "The fee covers" (p. 57), with the 3-Year Flexi Pass and IIT Patna and IBM kept
+            // the brochure's "The fee covers" (p. 57), with the 3-Year Flexi Pass and IIT Patna kept
             included: [
                 "Live interactive classes",
                 "1:1 doubt clearing",
@@ -422,7 +420,7 @@ export function fdeAcceleratorData(d) {
                 "10+ end-to-end projects",
                 "AI Co-Lab and the Client Room",
                 "5+ mock interviews",
-                "Certification with Microsoft, IIT Patna and IBM",
+                "Certification with Microsoft and IIT Patna",
                 "3-Year Flexi Pass",
             ],
             emiTiles: ["3-month no-cost EMI", "6-month no-cost EMI", "12-month no-cost EMI"],
@@ -446,7 +444,7 @@ export function fdeAcceleratorData(d) {
             // SEO/AIO pass (19 Dec 2026): the names people search, a fuller description than the 155-character meta, the live
             // rhythm (10 hours a week for 32 weeks) and the five terms, so search and answer engines read the course whole
             alternateName: ["Forward Deployed Engineer Course", "FDE Course", "Forward Deployed AI Engineer Course"],
-            description: "Forward Deployed AI Engineer Accelerator: a 32-week live FDE course for software engineers with 3+ years of experience. 16 modules over 5 terms, 320+ live hours, 10+ end-to-end projects with 4 for clients, the Client Room, AI Co-Lab, Microsoft, IIT Patna and IBM certificates, and placement support.",
+            description: "Forward Deployed AI Engineer Accelerator: a 32-week live FDE course for software engineers with 3+ years of experience. 16 modules over 5 terms, 320+ live hours, 10+ end-to-end projects with 4 for clients, the Client Room, AI Co-Lab, Microsoft and IIT Patna certificates, and placement support.",
             schedule: { duration: "PT10H", repeatFrequency: "Weekly", repeatCount: 32 },
             syllabus: [
                 { name: "Term 1: FDE Essentials", description: "Python and backend for AI, frontend, AI foundations. Client project: DeskPilot.", timeRequired: "P6W" },
@@ -471,7 +469,7 @@ export function fdeAcceleratorData(d) {
                 "AI system design",
                 "FDE client engineering",
             ],
-            credential: "Program certification in collaboration with Microsoft, certificates from IIT Patna (with Vishlesan I-Hub Foundation) and IBM, project certificates and the AI Co-Lab dual certificate",
+            credential: "Program certification in collaboration with Microsoft, certificates from IIT Patna (with Vishlesan I-Hub Foundation), project certificates and the AI Co-Lab dual certificate",
             language: "en",
         },
     };
@@ -537,11 +535,11 @@ const FAQ = [
         items: [
             {
                 q: "What is the Forward Deployed AI Engineer Accelerator?",
-                a: "It is Learnbay's AI forward deployed engineer course: a 32-week, 100% live, mentor-led program that trains software engineers with 3+ years of experience to build, deploy and hand over AI for clients. It covers 16 modules over 5 terms, from Python and backend for AI to RAG, voice AI, agents, cloud LLMOps and client engineering, with 4 client projects and placement support.",
+                a: "It is Learnbay's AI forward deployed engineer course: a 32-week, 100% live, mentor-led program that trains software engineers with 3+ years of experience to build, deploy and hand over AI for clients. It covers 16 modules over 5 terms, from Python and backend for AI to RAG, voice AI, agents, cloud, MLOps, LLMOps and client engineering, with 4 client projects and placement support.",
             },
             {
                 q: "Which is the best FDE course in India?",
-                a: "Compare live hours, projects, client practice and placement support. This course gives 320+ live hours over 32 weeks, 10+ end-to-end projects with 4 for clients, a capstone defended in the Client Room, Microsoft, IIT Patna and IBM certificates, a 3-year Flexi Pass and placement support, at ₹1,20,000 + 18% GST.",
+                a: "Compare live hours, projects, client practice and placement support. This course gives 320+ live hours over 32 weeks, 10+ end-to-end projects with 4 for clients, a capstone defended in the Client Room, Microsoft and IIT Patna certificates, a 3-year Flexi Pass and placement support, at ₹1,20,000 + 18% GST.",
             },
             {
                 q: "How many live hours are in the FDE course?",
@@ -561,11 +559,11 @@ const FAQ = [
             },
             {
                 q: "What is the FDE course syllabus?",
-                a: "16 modules over 5 terms: FDE Essentials (Python, backend, frontend, AI foundations), Generative AI (LLM engineering, RAG, voice AI, fine-tuning), Agentic AI (agents, MCP, agent reliability), Deploy and Enterprise AI (cloud LLMOps, AIOps, governance, system design, client engineering), then Client Delivery with an industry elective and a capstone. The full forward deployed engineer course syllabus is on this page.",
+                a: "16 modules over 5 terms: FDE Essentials (Python, backend, frontend, AI foundations), Generative AI (LLM engineering, RAG, voice AI, fine-tuning), Agentic AI (agents, MCP, agent reliability), Deploy and Enterprise AI (cloud, MLOps and LLMOps, AIOps, governance, system design, client engineering), then Client Delivery with an industry elective and a capstone. The full forward deployed engineer course syllabus is on this page.",
             },
             {
                 q: "What skills will I gain by the end?",
-                a: "The six FDE skills: Python for AI, LLM engineering, enterprise RAG, agentic AI, deployment and LLMOps, and client solutions. You will be able to build a full-stack app with AI features, build AI that answers from a company's documents, voice bots and agents that act in other software, train your own model on a cloud GPU, run AI in a client's own cloud with evals and monitoring, and scope, present and hand over the work like an FDE.",
+                a: "The six FDE skills: Python for AI, LLM engineering, enterprise RAG, agentic AI, deployment with MLOps and LLMOps, and client solutions. You will be able to build a full-stack app with AI features, build AI that answers from a company's documents, voice bots and agents that act in other software, train your own model on a cloud GPU, run AI in a client's own cloud with evals and monitoring, and scope, present and hand over the work like an FDE.",
             },
             {
                 q: "What tools and technologies will I learn?",
@@ -648,7 +646,7 @@ const FAQ = [
                     "A 3-year Flexi Pass to keep upgrading your skills",
                     "AI Co-Lab experience on a live brief from an AI startup",
                     "BYOP and mentorship to build your own AI product",
-                    "Microsoft, IIT Patna and IBM credentials to validate your AI skills",
+                    "Microsoft and IIT Patna credentials to validate your AI skills",
                 ],
             },
             {
@@ -703,7 +701,7 @@ const FAQ = [
         items: [
             {
                 q: "Is there an official FDE certification?",
-                a: "There is no single industry forward deployed engineer certification or licence; employers hire on what you have deployed. That is why this course pairs a program certification in collaboration with Microsoft, and certificates from IIT Patna (with Vishlesan I-Hub Foundation) and IBM, with 10+ projects and a live deployment.",
+                a: "There is no single industry forward deployed engineer certification or licence; employers hire on what you have deployed. That is why this course pairs a program certification in collaboration with Microsoft, and certificates from IIT Patna (with Vishlesan I-Hub Foundation), with 10+ projects and a live deployment.",
             },
             {
                 q: "Is certification essential for becoming a certified forward deployed AI engineer?",
@@ -715,7 +713,6 @@ const FAQ = [
                 list: [
                     "Program certification in collaboration with Microsoft, when you complete the program",
                     "IIT Patna certification, in collaboration with Vishlesan I-Hub Foundation",
-                    "IBM GenAI certification",
                     "Project certificates for the projects you complete each term",
                     "The AI Co-Lab dual certificate, endorsed by the startup you build for",
                 ],

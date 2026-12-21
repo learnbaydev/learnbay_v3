@@ -315,7 +315,7 @@ function BlockView({ b, ctx, first }) {
                   {f}
                 </li>))}
             </ul>
-            <div className="arc-ov-logos">
+            {b.featured.logos.length ? (<div className="arc-ov-logos">
               <span>In collaboration with</span>
               <ul>
                 {b.featured.logos.map((l) => (<li key={l.src}>
@@ -323,7 +323,7 @@ function BlockView({ b, ctx, first }) {
                     <img src={l.src} alt={l.alt} width={l.width} height={l.height} loading="lazy" decoding="async"/>
                   </li>))}
               </ul>
-            </div>
+            </div>) : null}
             <div className="arc-ov-feat-cta">
               <DemoDialogButton label={b.featured.cta} form={{ ...forProgram(DEMO_FORM, ctx), title: "Book a Live Demo Session", perks: undefined, lead: "A counsellor calls you with the fees, batch dates and a demo slot.", formLocation: "blog_overview" }} className="arc-btn"/>
               <a href={b.featured.href} className="arc-ov-more">
