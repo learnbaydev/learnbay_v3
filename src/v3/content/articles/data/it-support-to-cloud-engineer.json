@@ -1,0 +1,453 @@
+{
+ "slug": "it-support-to-cloud-engineer",
+ "layout": "v2",
+ "title": "IT Support to Cloud Engineer: A Step-by-Step Guide (2027)",
+ "description": "Move from IT support to cloud support or cloud engineer: skills to add, a 5-step roadmap, AWS and Azure certifications in order and the roles to target.",
+ "canonical": "https://www.learnbay.co/blogs/it-support-to-cloud-engineer",
+ "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+ "keywords": "it support to cloud engineer, how to become a cloud support engineer, cloud support engineer skills, cloud operations engineer, cloud certification for it professionals, it support to devops",
+ "h1": "IT Support to Cloud Engineer: How to Make the Move, Step by Step",
+ "h1Highlight": "IT Support to Cloud Engineer",
+ "eyebrow": null,
+ "category": "Skills & roadmaps",
+ "standfirst": "What you already do in support, what to add for cloud operations, a five-step roadmap, the certifications to aim for in order, and the roles to apply for.",
+ "caption": null,
+ "facts": [
+  {
+   "value": "5",
+   "label": "steps, from Linux basics to cloud operations projects"
+  },
+  {
+   "value": "6",
+   "label": "support tasks mapped to the cloud skill that extends them"
+  },
+  {
+   "value": "4",
+   "label": "portfolio projects that prove you can run cloud systems"
+  }
+ ],
+ "author": {
+  "name": "Sonalisha Mohanty",
+  "url": "/blogs/author/sonalisha-mohanty",
+  "initials": "SM",
+  "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+  "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+ },
+ "published": "2026-12-22T00:00:00+05:30",
+ "modified": "2026-12-22T00:00:00+05:30",
+ "readTime": "8 min",
+ "cover": {
+  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+  "alt": "Cloud infrastructure illustration for a guide on moving from IT support to a cloud engineer role",
+  "width": 1280,
+  "height": 853
+ },
+ "program": {
+  "source": "live-card",
+  "label": "LEARNBAY PROGRAM",
+  "title": "Cloud & DevOps for IT Support and IT Operations",
+  "meta": "5 months · 150+ live hours · Microsoft-verified certification · ₹1,20,000 + GST",
+  "cta": "Explore the program",
+  "href": "/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations"
+ },
+ "bodyProgramLinks": [
+  {
+   "href": "/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations",
+   "count": 3
+  }
+ ],
+ "finalCta": {
+  "title": "Not sure where your support experience fits?",
+  "text": "Tell a counsellor what you handle today: tickets, escalations, servers or change requests. You will get a straight answer on which skills you already have and which to add first.",
+  "primaryCta": "Talk to a counsellor"
+ },
+ "breadcrumbName": "IT Support to Cloud Engineer",
+ "itemList": null,
+ "liveLdTypes": [],
+ "related": [
+  "network-engineer-to-cloud-engineer",
+  "qa-to-devops-engineer",
+  "dba-to-cloud-engineer",
+  "sysadmin-to-devops-engineer"
+ ],
+ "next": null,
+ "blocks": [
+  {
+   "type": "p",
+   "html": "To move from <strong>IT support to cloud engineer</strong>, learn Linux and basic Python first, then one cloud platform in depth (usually AWS), then DevOps tools such as Git, CI/CD, Docker and Terraform, and finally cloud operations skills: monitoring, incident management, automation and SRE practices. Prove each step with a project you can show, and work towards a recognised cloud certification along the way. Your support experience counts, because cloud operations is still about keeping systems running for the people who use them."
+  },
+  {
+   "type": "p",
+   "html": "This guide is for working IT support and IT operations engineers who want to know <strong>how to become a cloud support engineer</strong>, a cloud operations engineer or, later, a DevOps or SRE engineer. It maps what you do today to what you add, gives a step-by-step roadmap, sets out the certifications in order, and ends with the mistakes that slow people down."
+  },
+  {
+   "type": "h2",
+   "id": "why-move-from-it-support-to-cloud",
+   "text": "Why Move From IT Support to Cloud?",
+   "live": "Why Move From IT Support to Cloud?",
+   "toc": "Why make the move"
+  },
+  {
+   "type": "p",
+   "html": "Support work is changing. Many problems that once arrived as tickets are now caught by monitoring, handled by an on-call engineer and, where possible, fixed by a script before a user notices. IT support roles are evolving into cloud operations and DevOps roles, and the work is shifting from closing tickets to running operations."
+  },
+  {
+   "type": "p",
+   "html": "You already have the habits this work needs. You troubleshoot under pressure, you know how escalations work, you write up what went wrong, and you think about the user on the other end. What you add is the cloud platform itself, code that automates the fixes you repeat, and the reliability practices teams use to judge whether a service is healthy."
+  },
+  {
+   "type": "h2",
+   "id": "what-does-a-cloud-support-engineer-do",
+   "text": "What Does a Cloud Support Engineer Do?",
+   "live": "What Does a Cloud Support Engineer Do?",
+   "toc": "What the role involves"
+  },
+  {
+   "type": "p",
+   "html": "A cloud support engineer keeps cloud-hosted systems healthy and steps in when they are not. A typical day includes watching dashboards and alerts, investigating issues on virtual servers, storage and networks, handling incidents by severity, finding the root cause, and writing runbooks so the next fix is faster."
+  },
+  {
+   "type": "p",
+   "html": "A <strong>cloud operations engineer</strong> does similar work with more weight on automation, change management and reliability reporting. Both are natural next steps from IT support, and both can lead on to DevOps or Site Reliability Engineering (SRE) roles."
+  },
+  {
+   "type": "h2",
+   "id": "cloud-support-engineer-skills-what-you-do-today-and-what-you-add",
+   "text": "Cloud Support Engineer Skills: What You Do Today and What You Add",
+   "live": "Cloud Support Engineer Skills: What You Do Today and What You Add",
+   "toc": "Skills map"
+  },
+  {
+   "type": "p",
+   "html": "The table takes six tasks most support engineers already handle and shows the cloud skill that extends each one. These are the core <strong>cloud support engineer skills</strong>, built on work you know."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you do today",
+    "What you add for cloud",
+    "Where it shows up"
+   ],
+   "rows": [
+    [
+     "Ticket handling",
+     "Alert handling workflows and incident severity",
+     "Monitoring and alerting with Amazon CloudWatch"
+    ],
+    [
+     "Troubleshooting",
+     "Root cause analysis and event correlation",
+     "RCA reports after each incident"
+    ],
+    [
+     "Escalations",
+     "On-call readiness and escalation policies",
+     "On-call rotations and notifications with Amazon SNS"
+    ],
+    [
+     "Change requests",
+     "ITIL-aligned change workflows and rollbacks",
+     "Production releases and maintenance windows"
+    ],
+    [
+     "Repeated fixes",
+     "Python and AWS Lambda automation",
+     "Self-healing scripts and automated remediation"
+    ],
+    [
+     "Uptime reports",
+     "SLIs, SLOs and error budgets",
+     "Reliability dashboards in Grafana"
+    ]
+   ],
+   "caption": "The first two columns follow the task map on Learnbay's course page for IT support and IT operations."
+  },
+  {
+   "type": "h2",
+   "id": "how-to-become-a-cloud-support-engineer-a-5-step-roadmap",
+   "text": "How to Become a Cloud Support Engineer: A 5-Step Roadmap",
+   "live": "How to Become a Cloud Support Engineer: A 5-Step Roadmap",
+   "toc": "The 5-step roadmap"
+  },
+  {
+   "type": "p",
+   "html": "The five steps, in order: Linux and Python basics; one cloud platform in depth; DevOps tools; cloud operations and SRE practices; and projects that prove it. Each one builds on the last, and each ends with something you can show in an interview."
+  },
+  {
+   "type": "h3",
+   "id": "step-1-linux-and-python-basics",
+   "text": "Step 1: Linux and Python Basics",
+   "live": "Step 1: Linux and Python Basics",
+   "toc": "Step 1: Linux and Python"
+  },
+  {
+   "type": "p",
+   "html": "Most cloud servers you will support run Linux, so start there. Once you can work on a server directly, you can resolve more issues yourself instead of escalating them."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Linux administration.</strong> The kernel and shell, key commands, file permissions, users and groups, sudo access.",
+    "<strong>Monitoring and networking.</strong> Checking load with top and disk space with df, static IPs and interfaces, SSH keys.",
+    "<strong>Shell scripting.</strong> Scripts and loops that save you typing the same commands every day.",
+    "<strong>Python.</strong> Variables, loops, functions, files and error handling, building up to small scripts that automate a cloud task."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "<strong>Proof:</strong> a shell script and a Python script that automate a task you do by hand at work today."
+  },
+  {
+   "type": "h3",
+   "id": "step-2-one-cloud-platform-in-depth",
+   "text": "Step 2: One Cloud Platform in Depth",
+   "live": "Step 2: One Cloud Platform in Depth",
+   "toc": "Step 2: AWS"
+  },
+  {
+   "type": "p",
+   "html": "Pick one cloud and learn it properly before touching a second. AWS is a common first choice, and it is the one this roadmap uses."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Core services.</strong> EC2 for servers, S3 for storage, RDS for databases and Lambda for serverless code.",
+    "<strong>Identity and security.</strong> The root account and MFA, IAM users, roles and policies, security groups.",
+    "<strong>Monitoring and cost.</strong> CloudWatch metrics and logs, billing alerts and cost optimisation.",
+    "<strong>Architecture.</strong> VPC design, load balancing, Auto Scaling, Multi-AZ databases, backups, and how recovery targets (RPO and RTO) shape a design. Knowing how a resilient system is built helps you find what failed when one goes down."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "<strong>Proof:</strong> a static website on S3 behind CloudFront, and an application on EC2 with CloudWatch alarms and a dashboard."
+  },
+  {
+   "type": "h3",
+   "id": "step-3-devops-tools",
+   "text": "Step 3: DevOps Tools",
+   "live": "Step 3: DevOps Tools",
+   "toc": "Step 3: DevOps tools"
+  },
+  {
+   "type": "p",
+   "html": "This is where the move from <strong>IT support to DevOps</strong> really starts. You go from fixing an issue to automating the fix, and the release that caused it."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Version control.</strong> Git branching, merging and pull requests on GitHub or GitLab.",
+    "<strong>CI/CD.</strong> Pipelines in Jenkins, GitLab CI or GitHub Actions that lint, test and package code on every change.",
+    "<strong>Containers.</strong> Docker images and registries, then Kubernetes pods, services and Helm charts.",
+    "<strong>Infrastructure as code.</strong> Terraform to create cloud resources and Ansible playbooks to configure them.",
+    "<strong>Monitoring.</strong> Prometheus, Grafana dashboards and the ELK Stack for logs."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "<strong>Proof:</strong> a CI pipeline with pull-request checks, and a small service in Docker pushed to a registry and deployed."
+  },
+  {
+   "type": "h3",
+   "id": "step-4-cloud-operations-and-sre-practices",
+   "text": "Step 4: Cloud Operations and SRE Practices",
+   "live": "Step 4: Cloud Operations and SRE Practices",
+   "toc": "Step 4: cloud operations"
+  },
+  {
+   "type": "p",
+   "html": "This step turns general cloud skills into the specialisation that matches your background. It is what makes you a strong candidate for cloud support and cloud operations roles."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Operations fundamentals.</strong> The shared responsibility model, SLAs, incident severity classification and runbooks.",
+    "<strong>Incident management.</strong> Alert handling, on-call readiness, escalation policies, RCA templates and event correlation.",
+    "<strong>AIOps.</strong> AI-assisted log analysis, anomaly detection and cutting down alert noise.",
+    "<strong>Change management.</strong> Production-readiness checks, configuration baselines, rollback plans and drift detection.",
+    "<strong>Automation.</strong> Python and Lambda scripts that fix known problems on their own, on a schedule or when an alert fires.",
+    "<strong>Observability and SRE.</strong> Golden signals, SLIs, SLOs and error budgets, and the basics of distributed tracing."
+   ]
+  },
+  {
+   "type": "h3",
+   "id": "step-5-projects-that-prove-it",
+   "text": "Step 5: Projects That Prove It",
+   "live": "Step 5: Projects That Prove It",
+   "toc": "Step 5: projects"
+  },
+  {
+   "type": "p",
+   "html": "Hiring managers want to see that you can run cloud systems, not only that you passed an exam. Four projects cover the job well:"
+  },
+  {
+   "type": "checklist",
+   "twoCol": true,
+   "items": [
+    {
+     "title": "A monitoring and alerting system.",
+     "html": "Dashboards for infrastructure health, layered alert rules and alarms on logs and metrics, so you see a problem before a ticket is raised.",
+     "cross": false
+    },
+    {
+     "title": "An automated incident response workflow.",
+     "html": "Playbooks for failed health checks, automatic service restarts and post-incident reports, built with Python, Lambda and CloudWatch.",
+     "cross": false
+    },
+    {
+     "title": "An on-call simulation with RCA.",
+     "html": "Simulated incidents handled end to end, with root cause analysis, escalation paths and an improvement plan.",
+     "cross": false
+    },
+    {
+     "title": "An SRE-style observability dashboard.",
+     "html": "Golden signals, latency analysis, error budget tracking and reliability KPIs in Grafana and CloudWatch Logs Insights.",
+     "cross": false
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "html": "If your employer allows it, the strongest project often comes from your own job: a recurring ticket you automate, an alerting setup for your systems, or a runbook you turn into a script."
+  },
+  {
+   "type": "h2",
+   "id": "which-cloud-certification-should-it-professionals-take-first",
+   "text": "Which Cloud Certification Should IT Professionals Take First?",
+   "live": "Which Cloud Certification Should IT Professionals Take First?",
+   "toc": "Certifications in order"
+  },
+  {
+   "type": "p",
+   "html": "Certifications help you get shortlisted, but they work best next to projects. For most people looking for a <strong>cloud certification for IT professionals</strong>, this order makes sense:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "<strong>AWS Certified Cloud Practitioner (CLF-C02).</strong> The entry-level AWS exam. It checks that you know the core services, security basics, pricing and the shared responsibility model.",
+    "<strong>AWS Certified Solutions Architect - Associate (SAA-C03).</strong> The associate-level exam. It tests how to design secure, highly available and cost-aware systems on AWS, which is exactly what you need to troubleshoot them.",
+    "<strong>Azure Administrator Associate (AZ-104).</strong> Worth adding if your company or the employers you target run on Microsoft Azure. It covers identity, governance, storage, compute and networking on Azure.",
+    "<strong>Azure Solutions Architect Expert (AZ-305).</strong> The expert-level step, earned by passing AZ-305 on top of AZ-104. Take it once you have hands-on design experience."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "<strong>AWS or Azure first?</strong> If you have no strong reason either way, start with AWS and add Azure later. If your workplace already runs on Microsoft, starting with Azure can make more sense, because you will practise on systems you see every day. Check the current exam details on the <a href=\"https://aws.amazon.com/certification/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AWS Certification</a> and <a href=\"https://learn.microsoft.com/en-us/credentials/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Microsoft Learn credentials</a> pages before you book."
+  },
+  {
+   "type": "h2",
+   "id": "which-jobs-can-you-apply-for-with-cloud-support-skills",
+   "text": "Which Jobs Can You Apply For With Cloud Support Skills?",
+   "live": "Which Jobs Can You Apply For With Cloud Support Skills?",
+   "toc": "Roles to target"
+  },
+  {
+   "type": "p",
+   "html": "Roles learners aim for after this path include:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Cloud Support Engineer.</strong> Investigates and resolves issues on cloud systems, handles incidents and writes runbooks. The closest match to support work.",
+    "<strong>Cloud Operations Engineer.</strong> Runs monitoring, change management and automated remediation for cloud workloads.",
+    "<strong>Site Reliability Engineer (SRE).</strong> Owns reliability targets, error budgets, on-call and the automation that keeps services up.",
+    "<strong>DevOps Engineer.</strong> Builds and runs CI/CD pipelines, containers and infrastructure as code."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Many people start in a cloud support or operations role and move into DevOps or SRE after time on the job. Titles vary by company, so read the responsibilities in a listing, not just the title."
+  },
+  {
+   "type": "h2",
+   "id": "how-long-does-it-take-to-move-from-it-support-to-cloud",
+   "text": "How Long Does It Take to Move From IT Support to Cloud?",
+   "live": "How Long Does It Take to Move From IT Support to Cloud?",
+   "toc": "How long it takes"
+  },
+  {
+   "type": "p",
+   "html": "It depends on how much Linux and scripting you already do, how many hours a week you can give, and whether you build projects or only watch videos. There is no reliable average for self-study, so be wary of anyone who promises a fixed number of weeks."
+  },
+  {
+   "type": "p",
+   "html": "A structured program sets the pace for you. Learnbay's <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations\">Cloud & DevOps course for IT support and operations</a> takes 5 months of live classes alongside a full-time job, in weekday or weekend batches, with the option to pause and resume if work gets busy."
+  },
+  {
+   "type": "h2",
+   "id": "common-mistakes-when-moving-from-it-support-to-cloud",
+   "text": "Common Mistakes When Moving From IT Support to Cloud",
+   "live": "Common Mistakes When Moving From IT Support to Cloud",
+   "toc": "Mistakes to avoid"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Collecting certificates without projects.</strong> A certificate says you learned it. A project shows you can do it.",
+    "<strong>Skipping Linux.</strong> Much cloud troubleshooting ends on a Linux server. Without it, you will escalate what you could fix.",
+    "<strong>Avoiding Python.</strong> You do not need to become a developer, but the automation that replaces repeated fixes is written in code.",
+    "<strong>Learning three clouds at once.</strong> Go deep on one, then add a second.",
+    "<strong>Hiding your support background.</strong> Incident handling, escalations and clear communication with users are what cloud operations and SRE teams need. Put them on your resume next to your new skills.",
+    "<strong>Ignoring reliability.</strong> SLOs and error budgets are how cloud teams talk about uptime. Learn the language before your interviews."
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "how-the-learnbay-course-fits-this-roadmap",
+   "text": "How the Learnbay Course Fits This Roadmap",
+   "live": "How the Learnbay Course Fits This Roadmap",
+   "toc": "How the course fits"
+  },
+  {
+   "type": "p",
+   "html": "Learnbay's <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations\">Cloud & DevOps program for IT support and IT operations</a> follows the five steps above over 5 months and 150+ hours of live classes. Term 1 covers Linux and Python, Term 2 takes AWS from Cloud Practitioner (CLF-C02) to Solutions Architect - Associate (SAA-C03) level, Term 3 covers DevOps tools, and Term 4 adds MLOps and an optional Azure module with Azure Solutions Architect Expert readiness (AZ-104 and AZ-305). Term 5 is a six-week specialisation in cloud operations: incident management, AIOps, change management, automation, and observability and SRE."
+  },
+  {
+   "type": "p",
+   "html": "You build 10+ guided projects, including four capstones drawn from support and operations work, and you can bring a project of your own. The program includes a Microsoft-verified certification, Microsoft and AWS exam vouchers, 5 mock interviews, dedicated placement support and interview calls from partner companies. It is for working professionals with 1+ years of experience, not freshers. The fee is ₹1,20,000 + GST, with No Cost EMI. The <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations\">course page lists the full syllabus and capstones</a>."
+  },
+  {
+   "type": "p",
+   "html": "For a longer, deeper program across cloud and DevOps engineering, see the <a href=\"/cloud-and-devops/ai-powered-cloud-devops-masters-certification\">AI-powered Cloud & DevOps masters certification</a>."
+  }
+ ],
+ "faq": {
+  "heading": "FAQs",
+  "live": null,
+  "id": "faqs",
+  "items": [
+   {
+    "q": "What does a cloud support engineer do?",
+    "a": "A cloud support engineer keeps cloud-hosted systems running. The work includes watching dashboards and alerts, investigating issues on servers, storage and networks, handling incidents by severity, finding root causes and writing runbooks so problems are fixed faster next time."
+   },
+   {
+    "q": "Can IT support professionals move into DevOps or cloud?",
+    "a": "Yes. Troubleshooting, escalations, change requests and uptime reporting all carry over. You add Linux, Python, a cloud platform such as AWS, DevOps tools such as Git, CI/CD, Docker and Terraform, and cloud operations practices such as incident management and SRE."
+   },
+   {
+    "q": "Which skills should IT support people learn first?",
+    "a": "Start with Linux administration and shell scripting, then basic Python. After that, learn one cloud platform in depth, usually AWS, before moving on to DevOps tools and cloud operations practices."
+   },
+   {
+    "q": "Is programming needed to move from IT support to cloud?",
+    "a": "Some, yes. You do not need to become a software developer, but you will write shell and Python scripts to automate repeated fixes, run health checks and build self-healing workflows. Basic Python is enough to start, and it grows with practice."
+   },
+   {
+    "q": "Which cloud certification should IT professionals take first: AWS or Azure?",
+    "a": "If you have no strong reason either way, start with AWS Certified Cloud Practitioner (CLF-C02), then AWS Certified Solutions Architect - Associate (SAA-C03). If your workplace runs on Microsoft, Azure Administrator Associate (AZ-104) can come first, leading to Azure Solutions Architect Expert with AZ-305. Pair any certificate with projects you can show."
+   },
+   {
+    "q": "What jobs can I get with cloud support skills?",
+    "a": "Roles you can apply for include Cloud Support Engineer, Cloud Operations Engineer, Site Reliability Engineer (SRE) and DevOps Engineer. Many people start in cloud support or operations and move into DevOps or SRE with experience."
+   },
+   {
+    "q": "How long does it take to move from IT support to a cloud engineer role?",
+    "a": "It depends on your starting skills, the time you can give each week and how many projects you build. Self-study timelines vary widely. Learnbay's Cloud & DevOps course for IT support and IT operations runs for 5 months of live classes alongside a full-time job."
+   },
+   {
+    "q": "Can a fresher follow this path?",
+    "a": "A fresher can learn the same skills, but this roadmap assumes support or operations experience. Learnbay's course for IT support and IT operations asks for at least 1 year of work experience and is not meant for freshers, fresh graduates or students."
+   }
+  ],
+  "source": "written for this article, 22 Dec 2026"
+ }
+}

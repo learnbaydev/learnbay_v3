@@ -13,7 +13,8 @@ import { SectionHead } from "@/v3/components/v9/cta";
  * tick then the red cross; each then draws itself (the site's animated icons, which also replay on hover and on a
  * slow loop). Reduced motion: the marks are simply there.
  */
-export function FdeV4Compare({ data }) {
+/** `neutral`: two programs side by side, both good choices (10-month program, 22 Dec 2026): no ticks or crosses */
+export function FdeV4Compare({ data, neutral, tag = "Compare" }) {
     const still = useReducedMotion();
     const pop = (delay) => still
         ? {}
@@ -28,7 +29,7 @@ export function FdeV4Compare({ data }) {
 
     return (<section aria-labelledby="compare-title" className="v9-panel">
       <div className="v9-wrap v9-pad">
-        <SectionHead id="compare-title" tag="Compare" title={data.h2} center/>
+        <SectionHead id="compare-title" tag={tag} title={data.h2} center/>
         <div className="relative mx-auto mt-10 max-w-[65rem] overflow-hidden rounded-[1.75rem] bg-[#0b0b0d] shadow-[0_0_0_1px_rgb(255_255_255/0.1)]">
           {/* the Learnbay column, one continuous band from the header to the last row */}
           <div aria-hidden className="pointer-events-none absolute inset-y-0 right-1/2 left-0 bg-[rgb(31_79_224/0.13)] shadow-[inset_1px_0_0_rgb(110_139_255/0.28),inset_-1px_0_0_rgb(110_139_255/0.28)] md:right-[calc(100%*1/3)] md:left-[calc(100%*0.82/3)]"/>
@@ -46,15 +47,15 @@ export function FdeV4Compare({ data }) {
                   {r.feature}
                 </dt>
                 <dd className="flex items-center gap-3 px-5 py-4 text-[0.9375rem] leading-snug font-medium text-[#f5f5f7] sm:px-6 md:py-5">
-                  <motion.span aria-hidden {...pop(i * 0.09)} className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-[#1f4fe0] text-[#fff] shadow-[0_0.25rem_0.75rem_-0.25rem_rgb(31_79_224/0.8)]">
+                  {neutral ? null : (<motion.span aria-hidden {...pop(i * 0.09)} className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-[#1f4fe0] text-[#fff] shadow-[0_0.25rem_0.75rem_-0.25rem_rgb(31_79_224/0.8)]">
                     <Check strokeWidth={3} className="size-3.5"/>
-                  </motion.span>
+                  </motion.span>)}
                   {r.ours}
                 </dd>
                 <dd className="flex items-center gap-3 px-5 py-4 text-[0.9375rem] leading-snug text-[#a1a1a6] sm:px-6 md:py-5">
-                  <motion.span aria-hidden {...pop(i * 0.09 + 0.05)} className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-[rgb(255_69_58/0.14)] text-[#ff5a4f] shadow-[inset_0_0_0_1px_rgb(255_69_58/0.4)]">
+                  {neutral ? null : (<motion.span aria-hidden {...pop(i * 0.09 + 0.05)} className="inline-flex size-6 shrink-0 items-center justify-center rounded-full bg-[rgb(255_69_58/0.14)] text-[#ff5a4f] shadow-[inset_0_0_0_1px_rgb(255_69_58/0.4)]">
                     <XMark strokeWidth={3} className="size-3.5"/>
-                  </motion.span>
+                  </motion.span>)}
                   {r.others}
                 </dd>
               </div>))}

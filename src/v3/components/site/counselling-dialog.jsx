@@ -4,6 +4,7 @@ import { useRouter } from "next/router";
 import { V3_PORTAL_ID } from "@/v3/lib/portal";
 import { ASSET } from "@/v3/lib/asset";
 import { Dialog as DialogPrimitive } from "@base-ui/react/dialog";
+import { usePathname } from "next/navigation";
 import { Star, X } from "@/v3/components/icons";
 import { CounsellingForm } from "@/v3/components/v9/counselling-form";
 import { contactSection, ratings } from "@/v3/content/home";
@@ -16,7 +17,10 @@ const RATED = ratings.items.filter((r) => /^\d/.test(r.value));
 // the panel's photos (AI-generated, see public/images/generated/MANIFEST.md): a café form-filling
 // shot for counselling, a printed brochure on a desk for syllabus downloads; the blue is the fallback
 const ILLUS_BLUE = "#1a53dd";
-
+/** the five role-based Cloud & DevOps pages say 40,000+, as their 2027 brochures and the Cloud masters page do (client,
+    22 Dec 2026: "Make it consistent to 40K"); the rest of the site keeps 35,000+ */
+// and their five career-switch guides, which say 40,000+ in the text (22 Dec 2026)
+const FORTY_K = /^\/(?:cloud-and-devops\/cloud-computing-and-devops-for-(network-professionals|qa-and-software-test-engineers|database-administrators|system-administrators|it-support-and-it-operations)(-v2)?|blogs\/(network-engineer-to-cloud-engineer|qa-to-devops-engineer|dba-to-cloud-engineer|sysadmin-to-devops-engineer|it-support-to-cloud-engineer))\/?$/;
 /**
  * learnbay_v3: the lb3-dlg-* classes are hooks for the phone layout in scripts/v3/scope-css.js (the popup fits one
  * phone screen: a slim trust strip, a tighter form). Desktop is unchanged.
@@ -27,6 +31,7 @@ const ILLUS_BLUE = "#1a53dd";
  * Loaded on demand (next/dynamic) the first time it opens, so Base UI stays out of the initial bundle.
  */
 export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
+    const fortyK = FORTY_K.test(usePathname() ?? "");
     const brochure = opts.intent === "brochure";
     const emi = opts.intent === "emi";
     // the pages that name no IBM show the other four marks, in one row of four
@@ -66,7 +71,7 @@ export default function CounsellingDialog({ isOpen, setOpen, opts, version, }) {
               </>)}
             <p className="inline-flex items-center gap-2 self-start rounded-full bg-white/15 px-3 py-1.5 text-[0.75rem] font-semibold text-white ring-1 ring-white/25 backdrop-blur">
               <span className="size-1.5 animate-pulse rounded-full bg-[#4ade80]"/>
-              35,000+ learners upskilled since 2015
+              {fortyK ? "40,000+ professionals upskilled since 2015" : "35,000+ learners upskilled since 2015"}
             </p>
             <p className="mt-4 max-w-[13ch] text-[1.625rem] leading-[1.1] font-extrabold tracking-[-0.03em] max-md:hidden">
               Launch your career with <span className="text-t-yellow">certified skills</span>

@@ -3,7 +3,7 @@ import { ASSET } from "@/v3/lib/asset";
 
 import { AnimatePresence, motion, useInView, useReducedMotion } from "motion/react";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowRight, BadgeCheck, BarChart3, Briefcase, Building2, Check, Clock, Cloud, Code2, FileText, Globe2, Hammer, Headset, HeartPulse, Route, Search, Shield, Sparkles, TrendingUp, Users, Wallet, Wrench, Zap, } from "@/v3/components/icons";
+import { ArrowRight, AudioLines, BadgeCheck, BarChart3, BookOpen, Bot, BrainCircuit, Briefcase, Building2, Check, Clock, Cloud, Code2, Cpu, Database, FileText, FlaskConical, Globe2, Hammer, Headset, HeartPulse, Layers, LineChart, MessagesSquare, MonitorPlay, Network, Rocket, Route, Search, Shield, Sparkles, TrendingUp, Users, Wallet, Wrench, Zap, } from "@/v3/components/icons";
 import { CtaCounsel, SectionHead } from "@/v3/components/v9/cta";
 import { cn } from "@/v3/lib/utils";
 
@@ -213,7 +213,37 @@ const BY_INDUSTRY = [
     [/public/i, Globe2],
     [/energy|utilit/i, Zap],
 ];
+/** a project's own icon, where its content names one (10-month FDE program, 22 Dec 2026) */
+const ICONS = {
+    voice: AudioLines,
+    book: BookOpen,
+    agent: Bot,
+    brain: BrainCircuit,
+    chart: BarChart3,
+    code: Code2,
+    chip: Cpu,
+    data: Database,
+    doc: FileText,
+    test: FlaskConical,
+    layers: Layers,
+    monitor: LineChart,
+    chat: MessagesSquare,
+    screen: MonitorPlay,
+    network: Network,
+    launch: Rocket,
+    search: Search,
+    shield: Shield,
+    money: Wallet,
+    brief: Briefcase,
+    cloud: Cloud,
+    store: Building2,
+    health: HeartPulse,
+    client: Users,
+    build: Hammer,
+};
 function iconOf(p) {
+    if (p.icon && ICONS[p.icon])
+        return ICONS[p.icon];
     return BY_TITLE.find(([re]) => re.test(p.title))?.[1] ?? BY_INDUSTRY.find(([re]) => re.test(p.industry))?.[1] ?? Sparkles;
 }
 
@@ -454,7 +484,8 @@ export function FdeV4Projects({ projects, note, guided, counts, program, program
     const extras = [
         /AI Co-Lab/.test(projects.footnote) && { Icon: Sparkles, top: "AI Co-Lab", sub: "Live startup briefs" },
         /BYOP/.test(projects.footnote) && { Icon: Hammer, top: "BYOP", sub: "Your own idea" },
-        { Icon: Users, top: "1:1 mentor", sub: "For your projects" },
+        // the 10-month program's brochure says "a project mentor" (22 Dec 2026)
+        /\bwith your project mentor\b/.test(projects.footnote) ? { Icon: Users, top: "Project mentor", sub: "All the way" } : { Icon: Users, top: "1:1 mentor", sub: "For your projects" },
         hours && { Icon: Clock, top: `${hours} hours`, sub: "Of project work" },
     ].filter(Boolean);
 
@@ -634,7 +665,7 @@ function Mark({ p, on }) {
 }
 
 /** Types the lines character by character (fast), fills the bar, then fades the status in. Remounted per brief. */
-function ConsoleBody({ lines, status, run, instant }) {
+export function ConsoleBody({ lines, status, run, instant }) {
     const total = useMemo(() => lines.reduce((n, l) => n + l.length, 0), [lines]);
     const [count, setCount] = useState(0);
     useEffect(() => {

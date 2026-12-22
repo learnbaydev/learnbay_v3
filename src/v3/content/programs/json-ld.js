@@ -25,17 +25,19 @@ export function programJsonLd(d) {
         url: d.meta.canonical,
         coursePrerequisites: d.jsonLd.prerequisites,
         ...(d.jsonLd.teaches ? { teaches: d.jsonLd.teaches } : {}),
+        ...(d.jsonLd.audience ? { audience: { "@type": "EducationalAudience", audienceType: d.jsonLd.audience } } : {}),
         ...(d.jsonLd.credential ? { educationalCredentialAwarded: d.jsonLd.credential } : {}),
         ...(d.jsonLd.language ? { inLanguage: d.jsonLd.language } : {}),
         provider: { "@type": "Organization", name: "Learnbay", url: `${SITE}/`, sameAs: organizationJsonLd.sameAs },
-        offers: { "@type": "Offer", price: d.jsonLd.price, priceCurrency: "INR", category: d.jsonLd.category ?? "Educational" },
+        // a page with no published fee leaves the price out (10-month FDE program, 22 Dec 2026)
+        offers: { "@type": "Offer", ...(d.jsonLd.price ? { price: d.jsonLd.price, priceCurrency: "INR" } : {}), category: d.jsonLd.category ?? "Educational" },
         ...(d.jsonLd.syllabus
             ? { syllabusSections: d.jsonLd.syllabus.map((s) => ({ "@type": "Syllabus", name: s.name, description: s.description, ...(s.timeRequired ? { timeRequired: s.timeRequired } : {}) })) }
             : {}),
-        hasCourseInstance: ["Online", "Blended"].map((courseMode) => ({
+        hasCourseInstance: (d.jsonLd.modes ?? ["Online", "Blended"]).map((courseMode) => ({
             "@type": "CourseInstance",
             courseMode,
-            courseWorkload: d.jsonLd.workload,
+            ...(d.jsonLd.workload ? { courseWorkload: d.jsonLd.workload } : {}),
             ...(d.jsonLd.schedule ? { courseSchedule: { "@type": "Schedule", ...d.jsonLd.schedule } } : {}),
         })),
     };

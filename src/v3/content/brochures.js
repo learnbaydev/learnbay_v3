@@ -12,4 +12,18 @@ export const BROCHURES = {
     "/datascience/india/artificial-intelligence-ai-course-training-india": AI_MASTER,
     "/datascience/india/artificial-intelligence-ai-course-training-kolkata": AI_MASTER,
     "/blogs/best-ai-courses-in-hyderabad": AI_MASTER,
+    // the Cloud & DevOps role pages (22 Dec 2026): each role's 2027 brochure, uploaded 22 Dec under the same names; each
+    // career guide offers its own role's brochure
+    "/cloud-and-devops/cloud-computing-and-devops-for-network-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_Network_Professionals.pdf",
+    "/blogs/network-engineer-to-cloud-engineer": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_Network_Professionals.pdf",
+    "/cloud-and-devops/cloud-computing-and-devops-for-qa-and-software-test-engineers": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_QA.pdf",
+    "/blogs/qa-to-devops-engineer": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_QA.pdf",
+    "/cloud-and-devops/cloud-computing-and-devops-for-database-administrators": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_DBA_Professionals.pdf",
+    "/blogs/dba-to-cloud-engineer": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_DBA_Professionals.pdf",
+    "/cloud-and-devops/cloud-computing-and-devops-for-system-administrators": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_System_Admin_Professionals.pdf",
+    "/blogs/sysadmin-to-devops-engineer": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_System_Admin_Professionals.pdf",
+    "/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_ITS_and_ITOps_Professionals.pdf",
+    "/blogs/it-support-to-cloud-engineer": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_ITS_and_ITOps_Professionals.pdf",
+    // the Advanced program: the bucket's copy is from 19 Oct 2026, older than the 2027 brochure the page now follows
+    "/cloud-and-devops/advanced-cloud-computing-and-devops-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Advanced_Cloud_and_Devops_Program.pdf",
 };

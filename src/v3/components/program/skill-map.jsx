@@ -58,7 +58,18 @@ export function SkillMap({ modules, moduleAs: ModuleH = "h2", fullRail = false, 
     const listBtns = useRef([]);
     const n = modules.length;
     const blue = plain && tone === "blue";
+    // a syllabus with foundation modules F1, F2 ... before Module 01 (10-month FDE program, 22 Dec 2026) keeps its own numbers:
+    // they go in the circles, and the names stand without them
+    const lettered = modules.some((m) => /^Module F\d/.test(m.title));
+    const nameOf = (m) => (lettered ? m.title.replace(/^(?:Module F?\d+|Optional) - /, "") : m.title);
     const num = (i) => {
+        if (lettered) {
+            const code = modules[i].title.match(/^Module (F?\d+)\b/)?.[1];
+            if (code)
+                return code;
+            if (/^Optional\b/.test(modules[i].title))
+                return "+";
+        }
         const own = plain ? modules[i].title.match(/^(?:Module|Elective) (\d+|[A-Z])\b/)?.[1] : undefined;
         // an optional add-on module ("Optional Module - ...", Cloud masters page, 18 Dec 2026) is not counted: it shows "+"
         if (plain && !own && /^Optional\b/.test(modules[i].title))
@@ -136,7 +147,7 @@ export function SkillMap({ modules, moduleAs: ModuleH = "h2", fullRail = false, 
           {num(i)}
         </span>
         <span className="flex min-w-0 flex-col pt-1">
-          <span className={cn("text-[0.9875rem] leading-snug font-semibold", on ? "text-ink" : "text-ink-soft")}>{short(m.title)}</span>
+          <span className={cn("text-[0.9875rem] leading-snug font-semibold", on ? "text-ink" : "text-ink-soft")}>{short(nameOf(m))}</span>
           <span className="mt-0.5 text-sm text-body">{m.duration}</span>
         </span>
       </button>);
@@ -164,15 +175,15 @@ export function SkillMap({ modules, moduleAs: ModuleH = "h2", fullRail = false, 
                 <div className="flex flex-wrap items-end justify-between gap-4">
                   <div>
                     <p className="text-sm font-semibold text-brand">
-                      {/^Term \d/.test(m.title) ? m.duration : `Module ${num(i)} · ${m.duration}`}
+                      {/^Term \d/.test(m.title) ? m.duration : lettered && num(i) === "+" ? `Optional module · ${m.duration}` : `Module ${num(i)} · ${m.duration}`}
                     </p>
                     <ModuleH id={`${idPrefix}-title-${i}`} className="mt-2 text-[clamp(1.5rem,1.2rem+1.1vw,2.25rem)] leading-tight font-bold tracking-[-0.03em] text-ink">
-                      {m.title}
+                      {nameOf(m)}
                     </ModuleH>
                     <p className="mt-2 text-base text-body">{m.subtitle}</p>
                   </div>
                   <p className="text-sm text-body">
-                    {m.chapters.length} {m.chapters.length === 1 ? "unit" : "units"} · {m.chapters.reduce((a, c) => a + c.topics.length, 0)} topics
+                    {m.count ?? `${m.chapters.length} ${m.chapters.length === 1 ? "unit" : "units"} · ${m.chapters.reduce((a, c) => a + c.topics.length, 0)} topics`}
                   </p>
                 </div>
                 <div className="mt-8 grid gap-x-10 gap-y-8 md:grid-cols-2">

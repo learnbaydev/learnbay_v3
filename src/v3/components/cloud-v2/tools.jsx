@@ -193,12 +193,12 @@ const CLOUD_LEDE = "tools and platforms from Learnbay's Cloud & DevOps curriculu
 /** `groups` and `span` (the end of "tools and platforms from the syllabus and projects, ..."): set by the GenAI courses (components/genai-course-v2) */
 /** `title`: the H2 with the page's own search terms (Cloud masters V3, 18 Dec 2026); left out, "Tools You Will Use" */
 /** `fold`: on phones the first 3 groups show and the rest wait behind a "Show all" row (Cloud masters V3, 18 Dec 2026) */
-export function CloudV2Tools({ data, groups: all = GROUPS, span, from = "the syllabus and projects", title = "Tools You Will Use", fold }) {
+export function CloudV2Tools({ data, groups: all = GROUPS, span, from = "the syllabus and projects", title = "Tools You Will Use", fold, compact: small }) {
     const text = JSON.stringify([data.syllabus, data.projects]);
     const groups = all.map((g) => ({ ...g, items: g.items.filter((t) => !t.match || t.match.test(text)) })).filter((g) => g.items.length);
     const count = groups.reduce((n, g) => n + g.items.length, 0);
     // the cloud list runs past 100 tools: smaller chips on phones keep the section short (the GenAI tables stay as they were)
-    const compact = !span;
+    const compact = small ?? !span;
     return (<section aria-labelledby="tools-title" className="v9-panel">
       <div className="v9-wrap v9-pad">
         <SectionHead id="tools-title" tag="Stack you'll use" title={title} lede={`${count} ${span ? `tools and platforms from ${from}, ${span}.` : CLOUD_LEDE}`}/>

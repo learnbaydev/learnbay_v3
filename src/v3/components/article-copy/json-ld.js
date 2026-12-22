@@ -100,6 +100,9 @@ export function articleJsonLd(a) {
             inLanguage: "en-IN",
             ...(a.category ? { articleSection: a.category } : {}),
             ...(a.keywords ? { keywords: a.keywords } : {}),
+            // what the article is about and what it names (AEO/GEO, 22 Dec 2026): only where the article sets them
+            ...(a.about?.length ? { about: a.about } : {}),
+            ...(a.mentions?.length ? { mentions: a.mentions } : {}),
         },
         // the page, with its expert reviewer (schema.org puts reviewedBy on WebPage)
         {

@@ -26,6 +26,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 [AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program): A master’s program for tech professionals to learn LLMOps and Agentic AI, automation & AI system architecture
  
 ### For Cloud & DevOps Professionals
+[Advanced Cloud & DevOps Program](https://www.learnbay.co/cloud-and-devops/advanced-cloud-computing-and-devops-program): 5-month live online cloud and DevOps course for working professionals in tech and non-tech roles with 1+ years of experience (not for freshers): 190+ hours across 7 modules, from Linux and Python to AWS Cloud Practitioner and Solutions Architect level, an optional Microsoft Azure module, DevOps with CI/CD, Docker, Kubernetes, Terraform and Ansible, and multicloud architecture across AWS, Azure and GCP. 50+ hours of industrial projects, 12+ hours of capstones, Microsoft-verified certification, 5 mock interviews and job referrals; ₹70,000 + GST with No Cost EMI.
 [GenAI & Agentic AI for Cloud & DevOps](https://www.learnbay.co/genai-agentic-ai-for-cloud-devops): An IBM-certified course for cloud architects and DevOps engineers to integrate AI with cloud-native workflows
 [AI-Powered Cloud and DevOps Engineering Masters Certification Program](https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification): 9-month live AI DevOps and cloud engineer course for IT professionals, with 360+ hours on AWS, Google Cloud, DevSecOps, GenAI, AIOps and AI platform engineering, 10+ projects, Microsoft and AWS certification, and placement support
  
@@ -38,6 +39,13 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 ## Forward Deployed Engineer (FDE) Programs
 [Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): 32-week live FDE course for software engineers with 3+ years of experience, covering LLMs, RAG, voice AI, AI agents and MCP, MLOps and LLMOps, with 320+ live hours, 10+ projects (4 for real clients), Microsoft and IIT Patna certificates, and placement support
 [Forward Deployed Engineer Course in India](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india): 12-month live online FDE course for IT professionals across India, with 400+ live hours, IIT Patna, IBM, and Microsoft certifications, and placement assistance
+ 
+## Cloud & DevOps Programs by IT Role
+[Cloud & DevOps for Network Professionals](https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-network-professionals): Live online Cloud & DevOps course for network engineers and network professionals with 1+ years of experience: cloud networking on AWS, VPC design and CIDR planning, Azure Virtual Network (VNet) design, network automation with Terraform and CI/CD, device automation with Python and Ansible, network security, service mesh and zero trust, Docker and Kubernetes. 5 months, 150+ live hours, 10+ guided projects and 4 capstones, Microsoft-verified certification, AWS exam preparation, 5 mock interviews and dedicated placement support; ₹1,20,000 + GST with No Cost EMI.
+[Cloud & DevOps for QA and Test Engineers](https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-qa-and-software-test-engineers): Live online Cloud & DevOps course for QA engineers, software testers and SDETs with 1+ years of experience: continuous testing, CI/CD quality gates with Jenkins and GitLab CI, test environments with Terraform, Selenium Grid on Kubernetes, cloud testing on AWS, Docker and Kubernetes. 5 months, 150+ live hours, 10+ guided projects and 4 capstones, Microsoft-verified certification, AWS exam preparation, 5 mock interviews and dedicated placement support; ₹1,20,000 + GST with No Cost EMI.
+[Cloud & DevOps for Database Administrators](https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-database-administrators): Live online Cloud & DevOps course for database administrators with 1+ years of experience (a cloud DBA course): Amazon RDS for MySQL, PostgreSQL, Oracle and SQL Server, Aurora and DynamoDB, AWS DMS migrations, backup, recovery and high availability, database DevOps with Terraform, Liquibase and Flyway. 5 months, 150+ live hours, 10+ guided projects and 4 capstones, Microsoft-verified certification, AWS exam preparation, 5 mock interviews and dedicated placement support; ₹1,20,000 + GST with No Cost EMI.
+[Cloud & DevOps for System Administrators](https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-system-administrators): Live online Cloud & DevOps course for system and Linux administrators with 1+ years of experience: Linux and shell scripting, Python for automation, AWS infrastructure, Terraform, Ansible, patching pipelines and auto-remediation, Docker and Kubernetes. 5 months, 150+ live hours, 10+ guided projects and 4 capstones, Microsoft-verified certification, AWS exam preparation, 5 mock interviews and dedicated placement support; ₹1,20,000 + GST with No Cost EMI.
+[Cloud & DevOps for IT Support and IT Operations](https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations): Live online Cloud & DevOps course for IT support and IT operations professionals with 1+ years of experience (a cloud support and cloud operations course): alert handling and incident management, root cause analysis, AIOps and automated remediation, SLOs, error budgets and SRE runbooks, AWS and DevOps. 5 months, 150+ live hours, 10+ guided projects and 4 capstones, Microsoft-verified certification, AWS exam preparation, 5 mock interviews and dedicated placement support; ₹1,20,000 + GST with No Cost EMI.
  
 ## Data Science and Generative AI Programs
 [Master's in Data Science and AI](https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs): Woolf University degree & IBM-certified program to step into high-value careers globally as data scientists
@@ -122,6 +130,13 @@ For learners in full-time employment, just getting started, or seeking to change
 
 ### Cloud & DevOps Programs
 - AI-Powered Cloud and DevOps Engineering Masters Certification Program — Duration: 9 Months
+- Cloud & DevOps for Network Professionals — Duration: 5 Months (150+ hours of live classes)
+- Cloud & DevOps for QA and Test Engineers — Duration: 5 Months (150+ hours of live classes)
+- Cloud & DevOps for Database Administrators — Duration: 5 Months (150+ hours of live classes)
+- Cloud & DevOps for System Administrators — Duration: 5 Months (150+ hours of live classes)
+- Cloud & DevOps for IT Support and IT Operations — Duration: 5 Months (150+ hours of live classes)
+- Advanced Cloud & DevOps Program — Duration: 5 Months (190+ hours of live classes)
+
 
 
 ## Learning Features
@@ -279,6 +294,13 @@ Research each program individually to understand its curriculum, mentorship opti
 [Data Science Roadmap: Beginner to Specialist](https://www.learnbay.co/blogs/data-science-roadmap-beginner-to-specialist): A step-by-step roadmap covering Python, SQL, ML, GenAI, MLOps, and cloud with real projects
 [8 Most Demanded Data Science Tools](https://www.learnbay.co/blogs/8-most-demanded-data-science-tools): The top 8 data science tools, including Spark, TensorFlow, and Tableau, and how they help careers
 [Latest Data Science Trends](https://www.learnbay.co/blogs/latest-data-science-trends): Data science trends including GenAI, explainable AI, and quantum computing
+
+### Career Guides: Cloud & DevOps
+[Network Engineer to Cloud Engineer](https://www.learnbay.co/blogs/network-engineer-to-cloud-engineer): A 5-step roadmap from network engineer to cloud engineer: skills map, NetDevOps, AWS and Azure certifications in order (CLF-C02, SAA-C03, AZ-104, AZ-305, AZ-700) and cloud network job titles
+[QA to DevOps Engineer](https://www.learnbay.co/blogs/qa-to-devops-engineer): How testers and SDETs move from QA to DevOps: continuous testing, a 5-step roadmap, certifications in order and the roles to target
+[DBA to Cloud Engineer](https://www.learnbay.co/blogs/dba-to-cloud-engineer): How a DBA becomes a cloud DBA or cloud database engineer: AWS for DBAs, database DevOps, certifications in order and job titles
+[Sysadmin to DevOps Engineer](https://www.learnbay.co/blogs/sysadmin-to-devops-engineer): A step-by-step sysadmin to DevOps roadmap: skills that carry over, the DevOps toolchain, certifications in order, SRE and cloud job titles
+[IT Support to Cloud Engineer](https://www.learnbay.co/blogs/it-support-to-cloud-engineer): How to move from IT support to cloud support or cloud operations engineer: skills, a 5-step roadmap, AWS and Azure certifications and roles
 
 ## Legal & Policies
 [Terms and Conditions](https://www.learnbay.co/terms-conditions): Regulations for visitors to adhere to before connecting with Learnbay or enrolling in a course

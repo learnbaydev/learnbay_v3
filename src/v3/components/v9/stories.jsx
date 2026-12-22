@@ -1,6 +1,6 @@
+import { Play } from "@/v3/components/icons";
 import { Fragment } from "react";
 import { BlurFade } from "@/v3/components/ui/blur-fade";
-import { Play } from "@/v3/components/icons";
 import { Marquee } from "@/v3/components/ui/marquee";
 import { ASCI_LINE, stories } from "@/v3/content/home";
 import { HIKE_NOTE } from "@/v3/content/figma-home";
@@ -83,8 +83,9 @@ export function PolaroidStrip({ className, exclude, cta, photosOnly, lead }) {
  *  (FDE V4 on-page SEO, client 8 Dec 2026) */
 /** `sub`: a page's own line under the heading (FDE V7, 9 Dec 2026); default the shared line */
 /** `photosOnly`, `reviews` (this page's own written reviews) and `lead` (alumni shown first in the photo strip): set only
- *  by the Cloud & DevOps Masters page (18 Dec 2026); left out, the section is as before */
-export function Stories({ plain, ratingAs, sub, photosOnly, reviews = realReviews, lead } = {}) {
+ *  by the Cloud & DevOps Masters page (18 Dec 2026); left out, the section is as before. `exclude`, `cta`: the strip's
+ *  own options, passed through (Cloud & DevOps role pages, 22 Dec 2026) */
+export function Stories({ plain, ratingAs, sub, photosOnly, reviews = realReviews, lead, exclude, cta } = {}) {
     return (<section aria-labelledby="stories-title" className={`v9-panel overflow-hidden ${plain ? "v9-panel--plain" : ""}`}>
       <div className="v9-pad">
         <BlurFade inView className="v9-wrap flex flex-col items-center text-center">
@@ -96,7 +97,7 @@ export function Stories({ plain, ratingAs, sub, photosOnly, reviews = realReview
         </BlurFade>
 
         {/* polaroids on a string */}
-        <PolaroidStrip className="mt-12" photosOnly={photosOnly} lead={lead}/>
+        <PolaroidStrip className="mt-12" photosOnly={photosOnly} lead={lead} exclude={exclude} cta={cta}/>
 
         {/* written reviews: full-width slow loop with faded edges, so no card ends in a hard cut */}
         <div className="v9-fade-x relative mt-8">
