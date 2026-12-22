@@ -794,6 +794,12 @@ export const CourseData = [
         url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india',
       },
       {
+        // AI India release, 21 Dec 2026: footer link to the India AI page
+        id: 79,
+        name: 'AI Course in India',
+        url: 'https://www.learnbay.co/datascience/india/artificial-intelligence-ai-course-training-india',
+      },
+      {
         id: 8,
         name: 'Gen AI and Agentic AI Certification Program',
         url: 'https://www.learnbay.co/genai-agentic-ai-program',

@@ -1276,7 +1276,7 @@ const body = [
 export const article = {
     slug: SLUG,
     layout: "v2",
-    title: "Best Data Science Course in Chennai 2027: 10 Ranked",
+    title: "Best Data Science Course in Chennai 2027: Top 10 Programs Ranked",
     description: "Best data science courses in Chennai 2027: Compare 10 programs, including CMI, IIT Madras and local institutes, by GenAI, projects, fees and access.",
     canonical: URL,
     ogImage: COVER,

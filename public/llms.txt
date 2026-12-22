@@ -18,6 +18,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 ## Generative AI & Agentic AI Programs
 ### For Working Professionals
 [GenAI & Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program): 9-month flagship master’s program for working professionals with IBM certification
+[AI Course in India](https://www.learnbay.co/datascience/india/artificial-intelligence-ai-course-training-india): 9-month live online AI course for working professionals and graduates across India, covering Python, ML, GenAI, AI agents, and LLMOps, with projects and placement assistance
  
 ### For Software Developers & Tech Professionals
 [GenAI & Agentic AI for Software Developers](https://www.learnbay.co/artificial-intelligence/genai-software-developers): Designed for software engineers — build LLM-powered applications, autonomous AI agents, RAG pipelines, and production-grade AI systems
@@ -232,6 +233,7 @@ Research each program individually to understand its curriculum, mentorship opti
 [Best AI Courses in Pune](https://www.learnbay.co/blogs/best-ai-courses-in-pune): Compares 10 AI courses in Pune on syllabus depth, fees, placement support, classroom access, and learner reviews
 [Best AI Courses in Delhi NCR](https://www.learnbay.co/blogs/best-ai-courses-in-delhi): Compares 10 AI courses in Delhi NCR on syllabus depth, fees, placement support, classroom access, and learner reviews
 [Best AI Courses in Chennai](https://www.learnbay.co/blogs/best-ai-courses-in-chennai): Compares 11 AI courses in Chennai on GenAI and agent syllabus, live hours, fees, Chennai classrooms, certificates and placement
+[Best AI Courses in Hyderabad](https://www.learnbay.co/blogs/best-ai-courses-in-hyderabad): Compares 11 AI courses in Hyderabad on GenAI and agentic AI depth, live teaching, Hyderabad classrooms, fees, and placement support
 [How to Choose an AI Course in India](https://www.learnbay.co/blogs/how-to-choose-best-ai-course-in-india-with-placement): A 5-learning-model framework for picking an AI course based on live training, projects, mentorship, and career goals
 [Best Generative AI & Agentic AI Courses](https://www.learnbay.co/blogs/best-generative-ai-agentic-ai-courses): Reviews of GenAI and Agentic AI courses covering curriculum and fee structure for working professionals
 [Top Courses in AI, Cybersecurity, Data Science & ML](https://www.learnbay.co/blogs/top-courses-in-ai-cybersecurity-data-science-ml): An overview of top AI, ML, data science, and cybersecurity courses to build practical, job-ready skills

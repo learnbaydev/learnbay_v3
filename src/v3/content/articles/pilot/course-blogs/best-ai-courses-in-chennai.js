@@ -1083,7 +1083,7 @@ const programLinks = JSON.stringify(body).split(`href=\\"${PROGRAM}\\"`).length 
 export const article = {
     slug: SLUG,
     layout: "v2",
-    title: `Best AI Courses in Chennai 2027: ${N} Programs Compared`,
+    title: `Best AI Courses in Chennai 2027: Top ${N} Programs Compared`,
     description: `Best AI courses in Chennai 2027: Compare ${N} programs by GenAI syllabus, live hours, fees, classrooms, certificates and placement support.`,
     canonical: URL,
     ogImage: COVER,
