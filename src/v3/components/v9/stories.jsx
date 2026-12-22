@@ -1,4 +1,3 @@
-import { Play } from "@/v3/components/icons";
 import { Fragment } from "react";
 import { BlurFade } from "@/v3/components/ui/blur-fade";
 import { Marquee } from "@/v3/components/ui/marquee";
@@ -27,9 +26,6 @@ function PolaroidCard({ p, i, copy }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               {/* resized for the card (about 180px wide, 200px from sm): the CDN file is 440-480px (mobile speed, 22 Dec 2026) */}
               <img src={p.src} srcSet={resizedSrcSet(p.src)} sizes="(min-width: 640px) 200px, 180px" alt={copy ? "" : `${p.name}, ${p.caption}`} width={440} height={418} loading="lazy" decoding="async" className="size-full object-cover object-top"/>
-              {p.video ? (<span className="absolute top-2 right-2 inline-flex items-center gap-1 rounded-full bg-white/95 px-2 py-0.5 text-[0.6875rem] font-semibold text-char">
-                  <Play aria-hidden className="size-3 fill-current"/> Watch
-                </span>) : null}
             </span>
             {/* current employer's logo (client, 3 Dec 2026): a round badge sitting on the photo's bottom edge near the
                 right corner, half over the photo and half over the details (client's wireframe). The card's size, tilt
@@ -52,8 +48,8 @@ function PolaroidCard({ p, i, copy }) {
  * `exclude`: names shown elsewhere on the same page, so no face repeats.
  */
 export function PolaroidStrip({ className, exclude, cta, photosOnly, lead }) {
-    // `photosOnly`: real photos only, no video-testimonial thumbnails (their play icon is printed into the image
-    // and there is no video to open), so no "Watch" or play marks (city page, client 3 Dec 2026)
+    // `photosOnly`: real photos only, without the seven older "Real Stories" cards (city page, client 3 Dec 2026).
+    // Those cards no longer carry a Watch tag or a printed play mark (client, 21 Dec 2026)
     // `lead`: real alumni-pack slugs shown first, e.g. the DevOps learners on the Cloud page (Cloud & DevOps Masters V3,
     // 18 Dec 2026); left out, the strip is as before
     const first = (lead ?? []).map(packPolaroid).filter((p) => !!p);

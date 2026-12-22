@@ -445,14 +445,15 @@ export const whyChoose = {
 export const stories = {
     h2: "Real Stories, Real Success",
     sub: "Discover what our learners say about us",
+    // own copies of the live photos with the printed play mark taken off (client, 21 Dec 2026: "just remove the play button and watch tag")
     cards: [
-        { src: cdn("/web/s3_main/Course-home/real_one.webp"), alt: "Rijul Gaur, Data Analyst, JPMorgan Chase & Co." },
-        { src: cdn("/web/s3_main/Course-home/real_2.webp"), alt: "Jaya Sinha, Data Scientist, Amazon" },
-        { src: cdn("/web/s3_main/Course-home/real_3.webp"), alt: "Arvind K., Sr. Data Scientist, TheMathCompany" },
-        { src: cdn("/web/s3_main/Course-home/real_4.webp"), alt: "Shubham Kumar, Data Scientist, Cendrol" },
-        { src: cdn("/web/s3_main/Course-home/real_6.webp"), alt: "Mahasweta Sarkar, Data Analytics Consultant, Capgemini" },
-        { src: cdn("/web/s3_main/Course-home/real_7.webp"), alt: "Manoj Ishar, Data Analyst Engineer, General Motors" },
-        { src: cdn("/web/s3_main/Course-home/real_8.webp"), alt: "Nandhini Devi, Data Analyst" },
+        { src: `${ASSET}/images/learners/real-one.webp`, alt: "Rijul Gaur, Data Analyst, JPMorgan Chase & Co." },
+        { src: `${ASSET}/images/learners/real-2.webp`, alt: "Jaya Sinha, Data Scientist, Amazon" },
+        { src: `${ASSET}/images/learners/real-3.webp`, alt: "Arvind K., Sr. Data Scientist, TheMathCompany" },
+        { src: `${ASSET}/images/learners/real-4.webp`, alt: "Shubham Kumar, Data Scientist, Cendrol" },
+        { src: `${ASSET}/images/learners/real-6.webp`, alt: "Mahasweta Sarkar, Data Analytics Consultant, Capgemini" },
+        { src: `${ASSET}/images/learners/real-7.webp`, alt: "Manoj Ishar, Data Analyst Engineer, General Motors" },
+        { src: `${ASSET}/images/learners/real-8.webp`, alt: "Nandhini Devi, Data Analyst" },
     ],
     cardSize: { width: 241, height: 425 },
     testimonial: {

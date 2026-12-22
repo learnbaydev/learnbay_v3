@@ -144,7 +144,7 @@ const UNIFORMS = Object.fromEntries(Object.entries(LOOKS).map(([course, look]) =
 ]));
 /** the five role-based Cloud & DevOps pages, in the hero light's speed mode (./hero-shader.tsx, 22 Dec 2026) */
 // and the Advanced Cloud & DevOps Program (client, 22 Dec 2026: "Check all we did for other cloud pages and implement")
-const LIGHT = ["network", "qa", "dba", "sysadmin", "itops", "advanced"];
+const LIGHT = ["network", "qa", "dba", "sysadmin", "itops", "advanced", "masters"];
 /** `still`: on phones, the picture shown in place of the light (./daylight-stills.ts) */
 export function Daylight({ course, still }) {
     return <HeroShader fragment={FRAGMENT} uniforms={UNIFORMS[course]} light={LIGHT.includes(course)} still={still}/>;

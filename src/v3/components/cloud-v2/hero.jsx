@@ -50,7 +50,7 @@ export function CloudV2Hero({ data: d, titleLines, light, sky, scene, intro, fit
     const preset = { program: d.interest, programTitle: d.breadcrumb[d.breadcrumb.length - 1].label };
     return (<section id="top" aria-labelledby="program-title" className="gv2-hero fv3 [--fv3-top:4.5rem] scroll-mt-32 overflow-x-clip pt-6 pb-10 sm:pb-14">
       <FdeV4HeroCamera />
-      {light ? <Daylight course={light} still={fit ? DAYLIGHT_STILLS[light] : undefined}/> : sky}
+      {light ? <Daylight course={light} still={DAYLIGHT_STILLS[light]}/> : sky}
       {scene ? (<>
           <span aria-hidden className="cv2-scene">
             {scene}
