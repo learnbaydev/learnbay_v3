@@ -1,0 +1,18 @@
+/* City pages (LocationView): sections 2-5 also skip rendering until they come near the viewport (mobile speed,
+   22 Dec 2026). The shared root rule (scope-css.js, "end of page" in the reference's location.css) only covers the 6th
+   section on, so the learner stories (about 760 elements), the program summary (about 810) and the next two sections
+   were styled and laid out on load although the hero alone fills the first phone screen (about 1,500px tall at 412px).
+   The HTML is unchanged, so crawlers and find-in-page still see every word. Placeholder heights are the measured ones
+   (AI India page, 412px and 1280px wide); `auto` keeps the real height once a section has rendered. */
+.main.main.main > section:nth-of-type(n + 2):nth-of-type(-n + 5) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto calc(75 * var(--lb3-rem, 1rem));
+}
+/* learner stories: 1,044-1,179px */
+.main.main.main > section:nth-of-type(2) {
+  contain-intrinsic-size: auto calc(70 * var(--lb3-rem, 1rem));
+}
+/* program summary: 820-836px */
+.main.main.main > section:nth-of-type(3) {
+  contain-intrinsic-size: auto calc(52 * var(--lb3-rem, 1rem));
+}
