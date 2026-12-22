@@ -97,6 +97,8 @@ const V3_PAGES = new Set([
   "/datascience/data-science-course-training-in-india",
   // 21 Dec 2026, set new-india: the AI India hub
   "/datascience/india/artificial-intelligence-ai-course-training-india",
+  // 22 Dec 2026, set new-kolkata: the AI Kolkata page
+  "/datascience/india/artificial-intelligence-ai-course-training-kolkata",
   // Cloud & DevOps Masters V3 (reference release-2026-12-18/cloudmaster-program), the final page on its own URL
   "/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
   // FDE course page: the Forward Deployed AI Engineer Accelerator (reference FDEAccelerator branch, 19 Dec 2026)
