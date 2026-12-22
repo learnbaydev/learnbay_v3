@@ -721,7 +721,13 @@ export const locations = [
             { label: "Full stack software developer course in Delhi", href: "/fullstack/delhi/full-stack-software-developer-course-in-delhi" },
         ],
     },
-    { city: "Kolkata", links: [ds("india", "data-science-course-training-in-kolkata", "Data Science Course Training in Kolkata")] },
+    {
+        city: "Kolkata",
+        links: [
+            ds("india", "data-science-course-training-in-kolkata", "Data Science Course Training in Kolkata"),
+            ds("india", "artificial-intelligence-ai-course-training-kolkata", "artificial intelligence AI course training in Kolkata"),
+        ],
+    },
     { city: "Bhubaneswar", links: [ds("india", "data-science-course-training-in-bhubaneswar", "Data Science Course Training in Bhubaneswar")] },
     { city: "Nagpur", links: [ds("india", "data-science-course-training-in-nagpur", "Data Science Course Training in Nagpur")] },
     { city: "jaipur", links: [ds("india", "data-science-course-training-in-jaipur", "Data Science Course Training in Jaipur")] },
