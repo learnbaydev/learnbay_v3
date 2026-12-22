@@ -45,6 +45,66 @@ export const blogPosts = [
         "author": "Sonalisha Mohanty"
     },
     {
+        "slug": "network-engineer-to-cloud-engineer",
+        "title": "Network Engineer to Cloud Engineer: 2027 Career Roadmap",
+        "excerpt": "Your routing, firewall and VPN skills carry over. Here is what to add, in what order, which exams to take and which roles to apply for.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+        "alt": "Network engineer to cloud engineer: moving routing, firewall and VPN skills to cloud networks on AWS and Azure",
+        "category": "Skills & roadmaps",
+        "filter": "skills",
+        "read": "9 min",
+        "date": "2026-12-22",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "qa-to-devops-engineer",
+        "title": "QA to DevOps Engineer: A Step-by-Step Career Guide (2027)",
+        "excerpt": "What you already do in testing, what you add from the cloud, and the order to learn it in, from Linux and Python to quality gates and parallel tests on Kubernetes.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+        "alt": "QA to DevOps engineer: moving from test automation to CI/CD pipelines and cloud test infrastructure",
+        "category": "Skills & roadmaps",
+        "filter": "skills",
+        "read": "9 min",
+        "date": "2026-12-22",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "dba-to-cloud-engineer",
+        "title": "DBA to Cloud Engineer: How to Become a Cloud DBA (2027)",
+        "excerpt": "What a cloud DBA does, the skills you add to the ones you already have, the AWS services to learn first, how database DevOps works, and the roles to apply for.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+        "alt": "DBA to cloud engineer: taking database skills to managed cloud databases and DevOps",
+        "category": "Skills & roadmaps",
+        "filter": "skills",
+        "read": "8 min",
+        "date": "2026-12-22",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "sysadmin-to-devops-engineer",
+        "title": "Sysadmin to DevOps Engineer: A Step-by-Step Roadmap (2027)",
+        "excerpt": "What a system administrator already brings, what to add for cloud and DevOps, which certifications to aim for in which order, and the roles to apply for.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+        "alt": "Cloud and DevOps infrastructure, the next step for a system administrator moving from sysadmin to DevOps",
+        "category": "Skills & roadmaps",
+        "filter": "skills",
+        "read": "9 min",
+        "date": "2026-12-22",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "it-support-to-cloud-engineer",
+        "title": "IT Support to Cloud Engineer: A Step-by-Step Guide (2027)",
+        "excerpt": "What you already do in support, what to add for cloud operations, a five-step roadmap, the certifications to aim for in order, and the roles to apply for.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+        "alt": "Cloud infrastructure illustration for a guide on moving from IT support to a cloud engineer role",
+        "category": "Skills & roadmaps",
+        "filter": "skills",
+        "read": "8 min",
+        "date": "2026-12-22",
+        "author": "Sonalisha Mohanty"
+    },
+    {
         "slug": "best-ai-courses-in-india-compared",
         "title": "After comparing 50+ AI courses in India, here are the 9 that stand out.",
         "excerpt": "Fees, curriculum, certification, projects and placement support compared across the nine programs that actually held up and an honest note on who each one is not for.",
