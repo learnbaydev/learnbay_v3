@@ -45,8 +45,13 @@ import { CloudV2Way } from "./way";
 export function CloudV2Page({ data: raw, copy, source, syllabusPlain }) {
     // V1's live text has en dashes (e.g. in syllabus titles); V2 shows a normal hyphen, the client's no-long-dash rule
     const data = noLongDash(raw);
-    const kit = FDE_LEAD_KIT;
     const title = data.breadcrumb[data.breadcrumb.length - 1].label;
+    // the FDE forms, but the lead names this page's own program
+    const kit = {
+        ...FDE_LEAD_KIT,
+        skillGapForm: { ...FDE_LEAD_KIT.skillGapForm, program: title },
+        scholarshipForm: { ...FDE_LEAD_KIT.scholarshipForm, program: title },
+    };
     const line = copy.promise ?? data.hero.points[1];
     const promise = line ? `${line.replace(/\.$/, "")}.` : null;
     const comparison = courseComparison(data);
@@ -72,6 +77,6 @@ export function CloudV2Page({ data: raw, copy, source, syllabusPlain }) {
             <FdeV4Roadmap {...copy.roadmap}/>
           </FdeV4SkillCheck>} skillJumpOwnCta afterSkillJump={promise ? <FdeV4PromiseLine line={promise} phrases={phrasesOf(promise)}/> : null} outline syllabusFull syllabusPhoneFold syllabusPlain={syllabusPlain} 
     // the two classic courses' FAQ calls the monthly figure an installment, not a no-cost EMI
-    monthlyLabel="Installments of" feeSide={<FdeV4Scholarship form={kit.scholarshipForm}/>} admissionSteps={<FdeV4Admission steps={data.admission.steps}/>}/>
+    monthlyLabel="Installments of" feeSide={<FdeV4Scholarship form={kit.scholarshipForm} source={source}/>} admissionSteps={<FdeV4Admission steps={data.admission.steps}/>}/>
     </div>);
 }

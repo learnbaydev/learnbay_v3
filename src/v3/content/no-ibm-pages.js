@@ -1,6 +1,7 @@
 /** Pages that name no IBM anywhere (client, 21 Dec 2026): the shared counselling popup leaves its IBM mark out on these. */
 export const NO_IBM_PAGES = new Set([
     "/datascience/india/artificial-intelligence-ai-course-training-india",
+    "/datascience/india/artificial-intelligence-ai-course-training-kolkata",
     "/artificial-intelligence/forward-deployed-engineer-course",
     "/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
     "/blogs/best-ai-courses-in-hyderabad",

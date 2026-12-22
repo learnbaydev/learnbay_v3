@@ -350,7 +350,11 @@ export const CityFooterData = [
             name: 'Data Science Course Training in Kolkata',
             url: '/datascience/india/data-science-course-training-in-kolkata',
           },
-          ,
+          {
+            id: 2,
+            name: 'artificial intelligence AI course training in Kolkata',
+            url: '/datascience/india/artificial-intelligence-ai-course-training-kolkata',
+          },
         ],
       },
       {

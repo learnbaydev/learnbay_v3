@@ -13,7 +13,8 @@ import { mastersCopy } from "./ai-powered-cloud-devops-masters-certification";
  *
  * Final brochure (Cloud_DevOps_Masters_Brochure_2027_v16, client 18 Dec 2026: "This is our final brochure ... Make changes
  * accordingly on the web page (AI Platform Engineer is not optional in term 5 ... rest all is correct)"): 9 months, 5 terms,
- * 11 modules plus an optional Azure module (brochure v17, client 18 Dec 2026: "Yes, use 11 modules"), 360+ live hours (AI Platform Engineering counted in Term 5), 10+ projects, 40k+ professionals upskilled,
+ * 12 modules plus an optional Google Cloud module (2027 brochure, 22 Dec 2026: Azure core in Term 2, MLOps Engineering added in
+ * Term 5, Google Cloud optional; was 11 modules plus optional Azure, brochure v17, 18 Dec 2026), 360+ live hours (AI Platform Engineering counted in Term 5), 10+ projects, 40k+ professionals upskilled,
  * Microsoft and AWS exam vouchers (no IBM, client's answer the same day), 3+ years of live class access. The six flagship
  * capstone drafts stay as they are (client: "Keep the 6 drafts"); only their syllabus labels name the new modules.
  * Market facts carry their source (research-cloud.md, 18 Dec 2026).
@@ -444,7 +445,7 @@ const ELECTIVE_MOD = (letter, name, duration, who, weeks, capstones) => ({
 
 const SYLLABUS = {
     h2: "Explore our Syllabus",
-    sub: "5 terms, 11 modules and 360+ live hours, plus an optional Azure module, from Linux basics to deploying AI on cloud.",
+    sub: "5 terms, 12 modules and 360+ live hours, plus an optional Google Cloud module, from Linux basics to deploying AI on cloud.",
     prerequisite: "",
     modules: [
         MOD(1, "Linux Fundamentals", "25 Hours · Term 1", [
@@ -475,13 +476,16 @@ const SYLLABUS = {
             head: "Industry project",
             items: ["Serverless application deployment: build and deploy a serverless application using cloud functions, with the whole process following a DevOps workflow (AWS Lambda, GitHub Actions, Serverless Framework)"],
         }),
-        MOD(4, "Google Cloud Platform Fundamentals", "40 Hours · Term 2", [
-            "GCP basics and core services: accounts, projects, IAM roles, VMs, GKE clusters, buckets, Firestore, Bigtable",
-            "Advanced architecting and networking: VPCs, subnets and peering, HTTP(S) load balancing, multi-region and hybrid cloud design",
-            "Database management and big data: BigQuery, Dataproc, data migration tools, Cloud Monitoring and Cloud Logging",
-        ], ["Create projects and IAM roles", "Manage VMs and GKE clusters", "Create VPCs, subnets and peering", "Set up HTTP(S) load balancing", "Set up alerts and Cloud Logging"], {
-            head: "Project: real use case",
-            items: ["Multi-region setup on Google Cloud: design a multi-region solution with VPCs, load balancing and monitoring, the way a production application is set up"],
+        // brochure 2027 (22 Dec 2026): Azure is a core module in Term 2, in place of Google Cloud
+        MOD(4, "Microsoft Azure Proficiency", "40 Hours · Term 2", [
+            "The second major cloud: with AWS and Microsoft Azure you are ready to work in a multi-cloud setup, with preparation for Azure certification",
+            "Azure administration and identity: portal and CLI, resource groups, billing alerts, role-based access, Active Directory",
+            "Architecting solutions on Azure: load balancing, VPN, ExpressRoute, Azure SQL, Cosmos DB, microservices, serverless",
+            "Advanced Azure specializations: Azure DevOps CI/CD pipelines, application modernization, governance, Blob tiers, Data Lake",
+            "Azure certification preparation: Solutions Architect Expert exam readiness, core domains, study resources",
+        ], ["Use the portal and basic CLI commands", "Set up resource groups and billing alerts", "Configure role-based access control", "Set up load balancing and VPN", "Build a CI/CD pipeline in Azure DevOps"], {
+            head: "Case studies: real use case",
+            items: ["Real-world cloud scenarios on Azure: work through real-world cloud scenarios and best practices as part of your Solutions Architect exam preparation"],
         }),
         MOD(5, "Server and Application Virtualization", "30 Hours · Term 3", [
             "Fundamentals of virtualization: Type 1 and Type 2 hypervisors, full and para-virtualization, VMware, KVM, Hyper-V",
@@ -538,7 +542,18 @@ const SYLLABUS = {
                 "Disaster recovery automation with AI: design, test and automate recovery plans",
             ],
         }),
-        MOD(10, "AI Platform Engineering", "20 Hours · Term 5", [
+        // new in the 2027 brochure (22 Dec 2026): MLOps Engineering, 20 hours in Term 5
+        MOD(10, "MLOps Engineering", "20 Hours · Term 5", [
+            "ML systems fail in production without engineering around them: you learn to deploy and monitor them, not to build algorithms",
+            "Foundations of MLOps and production ML systems: ML lifecycle, the role of DevOps in ML systems, model packaging, inference services",
+            "Cloud and Kubernetes-based ML deployment: ML inference on cloud, Kubernetes-based model deployment, CPU vs GPU",
+            "Monitoring, observability and reliability: latency and error tracking, data drift and model drift, logging for AI services",
+            "Model governance, CI/CD and production MLOps: model versioning, CI/CD for ML models, rollback strategies, securing AI APIs",
+        ], [], {
+            head: "In your work: cloud and DevOps",
+            items: ["Operating ML in production: monitoring, versioning and CI/CD apply to ML models the way they apply to the applications you run"],
+        }),
+        MOD(11, "AI Platform Engineering", "20 Hours · Term 5", [
             "From Cloud and DevOps Engineer to AI Platform Engineer: run, serve and monitor LLMs in production",
             "Running LLMs on Kubernetes: tokens and context windows, Bedrock and self-hosted models, vLLM on EKS, KEDA",
             "LLM gateway and shared AI services: LiteLLM gateway, fallback and caching, RAG primer, pgvector, MCP",
@@ -551,22 +566,21 @@ const SYLLABUS = {
                 "Self-hosted model serving on Kubernetes (AWS EKS, vLLM, KEDA, Prometheus)",
             ],
         }),
-        // the optional add-on, outside the 11 modules and the 360+ hours (brochure v17: "5 terms. 11 modules."); the
-        // syllabus marks it "+" in place of a module number (components/program/skill-map.tsx)
+        // the optional add-on, outside the 12 modules and the 360+ hours (brochure 2027, 22 Dec 2026: Google Cloud moves
+        // here from Term 2 as the optional module); the syllabus marks it "+" in place of a module number
         {
-            ...MOD(0, "Microsoft Azure Proficiency (Optional)", "40 Hours · Term 5 · Optional", [
-                "This optional module takes your cloud skills to Microsoft Azure, with preparation for Azure certification",
-                "Azure administration and identity: portal and CLI, resource groups, billing alerts, role-based access, Active Directory",
-                "Architecting solutions on Azure: load balancing, VPN, ExpressRoute, Azure SQL, Cosmos DB, microservices, serverless",
-                "Advanced Azure specializations: Azure DevOps CI/CD pipelines, application modernization, governance, Blob tiers, Data Lake",
-                "Azure certification preparation: Solutions Architect Expert exam readiness, core domains, study resources",
-            ], ["Use the portal and basic CLI commands", "Set up resource groups and billing alerts", "Configure role-based access control", "Set up load balancing and VPN", "Build a CI/CD pipeline in Azure DevOps"], {
-                head: "Case studies: real use case",
-                items: ["Real-world cloud scenarios on Azure: work through real-world cloud scenarios and best practices as part of your Solutions Architect exam preparation"],
+            ...MOD(0, "Google Cloud Platform (Optional)", "40 Hours · Term 5 · Optional", [
+                "This optional module takes your cloud skills to Google Cloud, for work in a multi-cloud setup",
+                "GCP basics and core services: accounts, projects, IAM roles, VMs, GKE clusters, buckets, Firestore, Bigtable",
+                "Advanced architecting and networking: VPCs, subnets and peering, HTTP(S) load balancing, multi-region and hybrid cloud design",
+                "Database management and big data: BigQuery, Dataproc, data migration tools, Cloud Monitoring and Cloud Logging",
+            ], ["Create projects and IAM roles", "Manage VMs and GKE clusters", "Create VPCs, subnets and peering", "Set up HTTP(S) load balancing", "Set up alerts and Cloud Logging"], {
+                head: "Project: real use case",
+                items: ["Multi-region setup on Google Cloud: design a multi-region solution with VPCs, load balancing and monitoring, the way a production application is set up"],
             }),
-            title: "Optional Module - Microsoft Azure Proficiency",
+            title: "Optional Module - Google Cloud Platform",
         },
-        MOD(11, "Electives and Specialized Cloud Projects", "20 Hours · Term 5", [
+        MOD(12, "Electives and Specialized Cloud Projects", "20 Hours · Term 5", [
             "Big data integration for cloud: big data services on AWS, Azure and GCP, real-time analytics, data lakes",
             "Advanced networking in multi-cloud: network design, load balancing, VPN, Direct Connect, peering, secure architectures",
             "Project-based learning and case studies: healthcare, e-commerce and finance scenarios, multi-cloud deployment projects",
@@ -811,7 +825,7 @@ export const mastersCopyV2 = {
     // the final brochure's figures (18 Dec 2026): 40k+ professionals upskilled, 360+ live hours, 10+ projects
     highlights: ["40,000+ professionals upskilled since 2015", "129%* average salary hike", "360+ hours of live classes", "10+ projects"],
     roadmap: {
-        skills: ["Linux & Python", "AWS & Google Cloud", "Virtualization & Migration", "DevOps & DevSecOps", "GenAI for DevOps", "AI Platform Engineering"],
+        skills: ["Linux & Python", "AWS & Azure", "Virtualization & Migration", "DevOps & DevSecOps", "GenAI & MLOps", "AI Platform Engineering"],
         icons: [Code2, Cloud, Layers, Wrench, Sparkles, Cpu],
         from: "IT Professional",
         goal: "Cloud & DevOps Professional",
@@ -831,9 +845,9 @@ export const mastersCopyV2 = {
         h2: "What Is AI DevOps and Cloud Engineering?",
         // 40-60 words, definition first, so answer engines can lift it whole
         // tightened for phones (client, 18 Dec 2026: "looks too much verbose"); still a whole answer engines can lift
-        lead: "AI DevOps is cloud and DevOps engineering with AI built into operations. Engineers build and run software on AWS, Google Cloud and Azure, automate delivery with CI/CD and infrastructure as code, and use GenAI and AI platforms to catch incidents, find root causes, serve LLMs and control cost.",
+        lead: "AI DevOps is cloud and DevOps engineering with AI built into operations. Engineers build and run software on AWS, Azure and Google Cloud, automate delivery with CI/CD and infrastructure as code, and use GenAI and AI platforms to catch incidents, find root causes, serve LLMs and control cost.",
         points: [
-            { title: "Build on AWS and Google Cloud", body: "Linux, Python, AWS, Google Cloud, virtualization and data migration, with Azure as an option." },
+            { title: "Build on AWS and Azure", body: "Linux, Python, AWS, Microsoft Azure, virtualization and data migration, with Google Cloud as an option." },
             { title: "Automate and secure delivery", body: "CI/CD, Terraform, Ansible, Kubernetes, GitOps, DevSecOps and SRE." },
             { title: "Bring AI into operations", body: "GenAI for incidents, scaling, cost and recovery, and LLMs served on Kubernetes." },
         ],
@@ -968,7 +982,7 @@ export function mastersDataV2(d) {
                "devops with ai course" (position 5) and "devops master course / program" (position 7-9). Title carries "AI DevOps
                Course", "Cloud Engineer" and "Masters Program" in under 60 characters. */
             title: "AI DevOps Course & Cloud Engineer Masters Program | Learnbay",
-            description: "AI DevOps and Cloud Engineer course: 9 months, 360+ live hours, AWS, Google Cloud, DevSecOps, GenAI and AI platform engineering training.",
+            description: "AI DevOps and Cloud Engineer course: 9 months, 360+ live hours, AWS, Azure, DevSecOps, GenAI, MLOps and AI platform engineering training.",
         },
         hero: {
             ...d.hero,
@@ -1011,7 +1025,7 @@ export function mastersDataV2(d) {
                 { feature: "Role-based electives", ours: "Network, system admin, IT support and ops, database, QA", others: "One track for everyone" },
                 { feature: "Your own track", ours: "Customise your track, or bring your own project (BYOP)", others: "A fixed syllabus" },
                 { feature: "AI in the syllabus", ours: "GenAI and AI Platform Engineering as full modules", others: "An AI add-on, if any" },
-                { feature: "Clouds", ours: "AWS, Google Cloud and Azure", others: "Usually one cloud" },
+                { feature: "Clouds", ours: "AWS, Azure and Google Cloud", others: "Usually one cloud" },
                 { feature: "Project Certificates", ours: "AI Co-Lab live startup project certificate", others: "No project certificate" },
                 { feature: "Learning Mode", ours: "Live Online / Hybrid", others: "Primarily online, large batches" },
             ],
@@ -1046,7 +1060,7 @@ export function mastersDataV2(d) {
                 { title: "Block your seat", line: "Pay in one go or in installments, and get your onboarding plan." },
             ],
         },
-        // the final brochure's 5 terms and 11 modules (plus optional Azure), then Electives A-E (V3 no longer adds the old Elective A)
+        // the 2027 brochure's 5 terms and 12 modules (plus optional Google Cloud), then Electives A-E (V3 no longer adds the old Elective A)
         syllabus: SYLLABUS,
         faq: { ...d.faq, h2: "AI DevOps and Cloud Engineer Course FAQs", groups: FAQ_V2 },
         /* Course schema (18 Dec 2026): the course's own name in place of the title tag, the live hours as the workload (was
@@ -1056,7 +1070,7 @@ export function mastersDataV2(d) {
             name: "AI Powered Cloud and DevOps Engineering Masters Certification Program",
             workload: "PT360H",
             category: "Paid",
-            teaches: ["Linux and Python", "AWS and Google Cloud", "Virtualization and data migration", "DevOps and DevSecOps", "GenAI for cloud and DevOps", "AI platform engineering", "Microsoft Azure (optional)"],
+            teaches: ["Linux and Python", "AWS and Microsoft Azure", "Virtualization and data migration", "DevOps and DevSecOps", "GenAI for cloud and DevOps", "MLOps engineering", "AI platform engineering", "Google Cloud (optional)"],
             credential: "Microsoft and AWS certification exam vouchers, a Learnbay course completion certificate and an AI Co-Lab startup project certificate",
             language: "en",
         },
@@ -1092,7 +1106,7 @@ const FAQ_V2 = [
             },
             {
                 q: "AWS or Azure: which is better for a DevOps career in India?",
-                a: "Learn both. AWS is widely used across Indian product companies and startups, while Azure is strong in enterprises and Microsoft-stack firms. This program covers AWS and Google Cloud in depth, with an optional Microsoft Azure module and multi-cloud projects, so you can work with any of them.",
+                a: "Learn both. AWS is widely used across Indian product companies and startups, while Azure is strong in enterprises and Microsoft-stack firms. This program covers AWS and Microsoft Azure in depth, with an optional Google Cloud module and multi-cloud projects, so you can work with any of them.",
             },
             {
                 q: "DevOps vs SRE vs platform engineering: what is the difference?",
@@ -1127,7 +1141,7 @@ const FAQ_V2 = [
             },
             {
                 q: "Is this a good cloud engineer course for IT professionals?",
-                a: "Yes. This cloud engineer course takes IT professionals with 1+ year of experience from Linux and Python to AWS, Google Cloud, virtualization and data migration, then adds DevOps, DevSecOps, GenAI and AI platform engineering, with Azure as an option. An elective starts from your current role: network, system admin, IT support, database or QA.",
+                a: "Yes. This cloud engineer course takes IT professionals with 1+ year of experience from Linux and Python to AWS, Microsoft Azure, virtualization and data migration, then adds DevOps, DevSecOps, GenAI, MLOps and AI platform engineering, with Google Cloud as an option. An elective starts from your current role: network, system admin, IT support, database or QA.",
             },
             {
                 q: "Which AI DevOps certification will I get?",
@@ -1135,7 +1149,7 @@ const FAQ_V2 = [
             },
             {
                 q: "Is this a cloud computing course or a DevOps course?",
-                a: "Both. It is a cloud computing and DevOps course in one masters program: Linux and Python first, then AWS and Google Cloud, virtualization and data migration, then DevOps and DevSecOps, then GenAI and AI platform engineering, with Azure as an option. It suits IT professionals who want to become cloud engineers, DevOps engineers or both.",
+                a: "Both. It is a cloud computing and DevOps course in one masters program: Linux and Python first, then AWS and Microsoft Azure, virtualization and data migration, then DevOps and DevSecOps, then GenAI, MLOps and AI platform engineering, with Google Cloud as an option. It suits IT professionals who want to become cloud engineers, DevOps engineers or both.",
             },
             {
                 q: "What is the duration of the Cloud and DevOps Engineering Masters Program?",
@@ -1143,7 +1157,7 @@ const FAQ_V2 = [
             },
             {
                 q: "What is the DevOps course syllabus?",
-                a: "5 terms, 11 modules and 360+ live hours, plus an optional Microsoft Azure module. Term 1: Linux Fundamentals and Python Programming. Term 2: AWS Cloud Mastery and Google Cloud Platform. Term 3: Server and Application Virtualization, and Data Migration and Resilience. Term 4: DevOps Mastery and Tooling, and Advanced Security and DevSecOps. Term 5: GenAI Essentials for Cloud and DevOps, AI Platform Engineering, the optional Microsoft Azure module, and Electives and Specialized Cloud Projects, with one elective for your current role. The full syllabus is on this page.",
+                a: "5 terms, 12 modules and 360+ live hours, plus an optional Google Cloud module. Term 1: Linux Fundamentals and Python Programming. Term 2: AWS Cloud Mastery and Microsoft Azure Proficiency. Term 3: Server and Application Virtualization, and Data Migration and Resilience. Term 4: DevOps Mastery and Tooling, and Advanced Security and DevSecOps. Term 5: GenAI Essentials for Cloud and DevOps, MLOps Engineering, AI Platform Engineering, the optional Google Cloud Platform module, and Electives and Specialized Cloud Projects, with one elective for your current role. The full syllabus is on this page.",
             },
             {
                 q: "What is the AI Co-Lab experience?",
@@ -1179,7 +1193,7 @@ const FAQ_V2 = [
             },
             {
                 q: "What cloud platforms are covered in the Cloud and DevOps Engineering Masters Program?",
-                a: "Amazon AWS and Google Cloud in depth, and Microsoft Azure in an optional module, with hands-on labs in their concepts and tools, plus multi-cloud networking, data migration, high availability and disaster recovery.",
+                a: "Amazon AWS and Microsoft Azure in depth, and Google Cloud in an optional module, with hands-on labs in their concepts and tools, plus multi-cloud networking, data migration, high availability and disaster recovery.",
             },
             {
                 q: "How do I stay updated on course content and any changes?",
