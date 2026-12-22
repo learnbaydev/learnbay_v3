@@ -1,0 +1,471 @@
+{
+ "slug": "dba-to-cloud-engineer",
+ "layout": "v2",
+ "title": "DBA to Cloud Engineer: How to Become a Cloud DBA (2027)",
+ "description": "Move from DBA to cloud engineer: the skills to add, AWS for DBAs, database DevOps, certifications in order and the cloud DBA job titles to target.",
+ "canonical": "https://www.learnbay.co/blogs/dba-to-cloud-engineer",
+ "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+ "keywords": "dba to cloud engineer, how to become a cloud dba, cloud database engineer, database devops, aws for dbas, dba career switch to devops, cloud dba roadmap",
+ "h1": "DBA to Cloud Engineer: How to Become a Cloud DBA, Step by Step",
+ "h1Highlight": "DBA to Cloud Engineer",
+ "eyebrow": null,
+ "category": "Skills & roadmaps",
+ "standfirst": "What a cloud DBA does, the skills you add to the ones you already have, the AWS services to learn first, how database DevOps works, and the roles to apply for.",
+ "caption": null,
+ "facts": [
+  {
+   "value": "5",
+   "label": "steps, from Linux and Python to database projects"
+  },
+  {
+   "value": "6",
+   "label": "DBA skills that carry into the cloud, each with what you add"
+  },
+  {
+   "value": "4",
+   "label": "projects that prove you can do the cloud DBA job"
+  }
+ ],
+ "author": {
+  "name": "Sonalisha Mohanty",
+  "url": "/blogs/author/sonalisha-mohanty",
+  "initials": "SM",
+  "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+  "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+ },
+ "published": "2026-12-22T00:00:00+05:30",
+ "modified": "2026-12-22T00:00:00+05:30",
+ "readTime": "8 min",
+ "cover": {
+  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+  "alt": "DBA to cloud engineer: taking database skills to managed cloud databases and DevOps",
+  "width": 1280,
+  "height": 853
+ },
+ "program": {
+  "source": "live-card",
+  "label": "LEARNBAY PROGRAM",
+  "title": "Cloud & DevOps for Database Administrators",
+  "meta": "5 months · 150+ live hours · Microsoft-verified certification · ₹1,20,000 + GST",
+  "cta": "Explore the program",
+  "href": "/cloud-and-devops/cloud-computing-and-devops-for-database-administrators"
+ },
+ "bodyProgramLinks": [
+  {
+   "href": "/cloud-and-devops/cloud-computing-and-devops-for-database-administrators",
+   "count": 3
+  }
+ ],
+ "finalCta": {
+  "title": "Not sure where your DBA skills fit in the cloud?",
+  "text": "Tell a counsellor which databases you run today. You will get a straight answer on which step to start from and whether a 5-month course fits around your job.",
+  "primaryCta": "Talk to a counsellor"
+ },
+ "breadcrumbName": "DBA to Cloud Engineer",
+ "itemList": null,
+ "liveLdTypes": [],
+ "related": [
+  "network-engineer-to-cloud-engineer",
+  "qa-to-devops-engineer",
+  "sysadmin-to-devops-engineer",
+  "it-support-to-cloud-engineer"
+ ],
+ "next": null,
+ "blocks": [
+  {
+   "type": "p",
+   "html": "To move from <strong>DBA to cloud engineer</strong>, keep your database skills and add four layers on top: Linux and Python, one cloud platform (most often AWS), DevOps tools such as Git, CI/CD and Terraform, and cloud database work such as managed databases, Multi-AZ, migrations and schema CI/CD. Prove each layer with a project. Most DBAs aim first for Cloud DBA or Cloud Database Engineer roles, then widen into DevOps."
+  },
+  {
+   "type": "p",
+   "html": "This guide is for working database administrators who run MySQL, PostgreSQL, Oracle or SQL Server today and want to know what to learn next, in what order, and which roles to apply for. Nothing you know is wasted. Backup, recovery, replication and tuning are still the job. The tools around them have changed."
+  },
+  {
+   "type": "takeaways",
+   "title": "In short",
+   "items": [
+    "Your DBA fundamentals carry over. What changes is where the database runs and how changes reach it.",
+    "Learn in this order: Linux and Python, AWS, DevOps tools, then a cloud database specialisation.",
+    "Take AWS Cloud Practitioner (CLF-C02), then Solutions Architect - Associate (SAA-C03). Add Azure only if your target employers use it.",
+    "Target Cloud DBA, Cloud Database Engineer, Database Reliability Engineer or DevOps Engineer roles.",
+    "Show projects, not just certificates: a tested backup, a failover, a migration and a schema pipeline."
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "why-the-dba-to-cloud-engineer-move-makes-sense",
+   "text": "Why the DBA to Cloud Engineer Move Makes Sense",
+   "live": "Why the DBA to Cloud Engineer Move Makes Sense",
+   "toc": "Why the move makes sense"
+  },
+  {
+   "type": "p",
+   "html": "The database moved, and the DBA's job moved with it. Many companies now run their databases on managed cloud services such as Amazon RDS, Amazon Aurora or Azure SQL, rather than on servers they rack and patch themselves. The provider takes over much of the hardware, patching and routine backups."
+  },
+  {
+   "type": "p",
+   "html": "What the provider does not take over is the judgement. Which backup policy meets the business's recovery target? How do you fail over without losing data? How do you move a live database with little downtime? How do you stop schema changes drifting between environments? That is DBA work. A DBA who also understands cloud networking, access control and automation is well placed for it, because they already know what can go wrong with data."
+  },
+  {
+   "type": "p",
+   "html": "So the DBA job is not dying. It is moving to the cloud, and the DBAs who move with it are the ones who add cloud and DevOps skills to what they already know."
+  },
+  {
+   "type": "h2",
+   "id": "what-does-a-cloud-dba-do",
+   "text": "What Does a Cloud DBA Do?",
+   "live": "What Does a Cloud DBA Do?",
+   "toc": "What a cloud DBA does"
+  },
+  {
+   "type": "p",
+   "html": "A cloud DBA, often called a <strong>cloud database engineer</strong>, runs databases on managed cloud services instead of on-premise servers. The work covers:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Backup and recovery design.</strong> Point-in-time recovery, automated snapshot policies and cross-region backup copies, tested rather than assumed.",
+    "<strong>Availability.</strong> Multi-AZ deployments, read replicas and failover plans, so one failed node does not take the application down.",
+    "<strong>Migrations.</strong> Moving on-premise MySQL, PostgreSQL, Oracle or SQL Server databases to the cloud with AWS Database Migration Service (DMS), with validation and a planned cutover.",
+    "<strong>Performance.</strong> Slow-query analysis, Performance Insights, partitioning, caching and read/write separation.",
+    "<strong>Security.</strong> IAM authentication, encryption and secret rotation.",
+    "<strong>Automation.</strong> Provisioning databases with Terraform and shipping schema changes through CI/CD."
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "skills-map-what-you-do-today-and-what-you-add",
+   "text": "Skills Map: What You Do Today and What You Add",
+   "live": "Skills Map: What You Do Today and What You Add",
+   "toc": "Skills map"
+  },
+  {
+   "type": "p",
+   "html": "Each part of a DBA's current work has a cloud version. Here is what to add to each:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "You do today",
+    "You add in the cloud",
+    "Main tools"
+   ],
+   "rows": [
+    [
+     "Backup and recovery",
+     "Point-in-time recovery and snapshot policies",
+     "AWS Backup, RDS snapshots"
+    ],
+    [
+     "Replication",
+     "Read replicas, Multi-AZ and cross-region copies",
+     "Amazon RDS, Amazon Aurora"
+    ],
+    [
+     "Performance tuning",
+     "Performance Insights, partitioning and caching",
+     "Performance Insights, CloudWatch"
+    ],
+    [
+     "Database moves",
+     "DMS, schema conversion and cutover planning",
+     "AWS DMS"
+    ],
+    [
+     "Access control",
+     "IAM authentication, encryption, secret rotation",
+     "AWS IAM"
+    ],
+    [
+     "Schema changes",
+     "Git-based change control, Liquibase and Flyway",
+     "Git, GitHub Actions, Liquibase, Flyway"
+    ]
+   ],
+   "caption": "Based on the task map in Learnbay's Cloud & DevOps for Database Administrators syllabus."
+  },
+  {
+   "type": "h2",
+   "id": "the-dba-to-cloud-engineer-roadmap-step-by-step",
+   "text": "The DBA to Cloud Engineer Roadmap, Step by Step",
+   "live": "The DBA to Cloud Engineer Roadmap, Step by Step",
+   "toc": "The roadmap"
+  },
+  {
+   "type": "p",
+   "html": "Five steps, in this order: Linux and Python; AWS for DBAs; database DevOps; a specialisation in cloud databases; and projects that prove it. Each one builds on the one before it, and each ends with work you can show in an interview."
+  },
+  {
+   "type": "h3",
+   "id": "step-1-linux-and-python",
+   "text": "Step 1: Linux and Python",
+   "live": "Step 1: Linux and Python",
+   "toc": "Step 1: Linux and Python"
+  },
+  {
+   "type": "p",
+   "html": "Most cloud databases run on Linux, so start with the operating system under the database: file permissions, users and groups, sudo, SSH keys, networking basics and shell scripts. You probably run some of these checks on database hosts already."
+  },
+  {
+   "type": "p",
+   "html": "Then learn Python well enough to automate routine work: reading and writing files, handling errors, and calling cloud libraries to script tasks such as taking a snapshot or checking backup status. You do not need to become a software developer. You need to stop doing repetitive work by hand."
+  },
+  {
+   "type": "h3",
+   "id": "step-2-aws-for-dbas",
+   "text": "Step 2: AWS for DBAs",
+   "live": "Step 2: AWS for DBAs",
+   "toc": "Step 2: AWS for DBAs"
+  },
+  {
+   "type": "p",
+   "html": "Pick one cloud and learn it properly. AWS is a common first choice, and its database services map closely to DBA work. The AWS services a DBA should learn first:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Amazon RDS</strong> for managed MySQL, PostgreSQL, Oracle and SQL Server.",
+    "<strong>Amazon Aurora</strong>, the MySQL and PostgreSQL compatible engine, and how it differs from standard RDS.",
+    "<strong>Amazon DynamoDB</strong> for NoSQL workloads, and <strong>Amazon Redshift</strong> for analytics.",
+    "<strong>AWS Backup</strong> and RDS snapshots for recovery, and <strong>AWS DMS</strong> for migrations.",
+    "<strong>IAM</strong>, security groups and <strong>VPC</strong> design, because a database is only as safe as the network and access around it.",
+    "<strong>CloudWatch</strong> and <strong>Performance Insights</strong> for monitoring and tuning.",
+    "<strong>EC2, S3 and EBS</strong>, since the systems around your database run on them."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Learn the architecture side too: Multi-AZ and multi-region design, and disaster recovery planned around RPO and RTO. These are the topics where a DBA's background gives the clearest advantage."
+  },
+  {
+   "type": "h3",
+   "id": "step-3-database-devops",
+   "text": "Step 3: Database DevOps",
+   "live": "Step 3: Database DevOps",
+   "toc": "Step 3: database DevOps"
+  },
+  {
+   "type": "p",
+   "html": "<strong>Database DevOps</strong> means treating database changes the way developers treat code. Schema changes live in Git, are reviewed in pull requests, and reach every environment through an automated pipeline, so test, staging and production stay the same. The database itself is provisioned with code rather than by clicking through a console. To get there, learn:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Git:</strong> branching, merging and pull requests.",
+    "<strong>CI/CD</strong> with Jenkins, GitLab CI or GitHub Actions.",
+    "<strong>Terraform</strong> for provisioning RDS and Aurora, and <strong>Ansible</strong> for configuration.",
+    "<strong>Liquibase or Flyway</strong> for version-controlled schema migrations.",
+    "<strong>Docker and Kubernetes</strong> basics, because the applications that use your database often run in containers.",
+    "<strong>Prometheus, Grafana and the ELK Stack</strong> for monitoring and logs."
+   ]
+  },
+  {
+   "type": "h3",
+   "id": "step-4-specialise-in-cloud-databases",
+   "text": "Step 4: Specialise in Cloud Databases",
+   "live": "Step 4: Specialise in Cloud Databases",
+   "toc": "Step 4: specialise"
+  },
+  {
+   "type": "p",
+   "html": "Now bring it together for the database. Work through backup design, scaling and security, resilience and failover, migration with DMS, performance engineering, and DevOps for databases. This is where you stop being a general cloud learner and become a cloud DBA. Learnbay's <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-database-administrators\">cloud and DevOps course for DBAs</a> gives this stage its own six-week specialisation, one week per topic."
+  },
+  {
+   "type": "h3",
+   "id": "step-5-build-projects-that-prove-it",
+   "text": "Step 5: Build Projects That Prove It",
+   "live": "Step 5: Build Projects That Prove It",
+   "toc": "Step 5: projects"
+  },
+  {
+   "type": "p",
+   "html": "Interviewers ask what you have built. These four projects cover most of what a cloud DBA does:"
+  },
+  {
+   "type": "checklist",
+   "twoCol": true,
+   "items": [
+    {
+     "title": "Backup automation.",
+     "html": "Deploy a managed database with automated backups, point-in-time recovery and cross-region copies, then restore it and audit the backup policy.",
+     "cross": false
+    },
+    {
+     "title": "High availability.",
+     "html": "Set up Multi-AZ with read replicas, trigger a failover and show the application stays up.",
+     "cross": false
+    },
+    {
+     "title": "Migration.",
+     "html": "Move an on-premise or legacy database to the cloud with DMS, validate the data and plan a low-downtime cutover.",
+     "cross": false
+    },
+    {
+     "title": "Schema CI/CD.",
+     "html": "Provision the database with Terraform and ship a schema change through GitHub Actions with Liquibase or Flyway.",
+     "cross": false
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "which-certifications-should-a-cloud-dba-take",
+   "text": "Which Certifications Should a Cloud DBA Take?",
+   "live": "Which Certifications Should a Cloud DBA Take?",
+   "toc": "Certifications"
+  },
+  {
+   "type": "p",
+   "html": "Certifications open the first conversation. Projects carry the interview. A sensible order for a DBA:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "<strong>AWS Certified Cloud Practitioner (CLF-C02).</strong> Core services, security, pricing and the shared responsibility model. Do not stop here: on its own, this level says little about database work.",
+    "<strong>AWS Certified Solutions Architect - Associate (SAA-C03).</strong> The one that matters most for a cloud DBA, because it covers architecture: RDS, Multi-AZ, DynamoDB and disaster recovery.",
+    "<strong>Azure Solutions Architect Expert, if your employer or target companies use Azure.</strong> It needs two exams: AZ-104 (Azure Administrator Associate), then AZ-305 (Azure Solutions Architect). On Azure, focus on Azure SQL and Cosmos DB, the services closest to DBA work."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Check the current exam guides on the official <a href=\"https://aws.amazon.com/certification/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">AWS Certification</a> and <a href=\"https://learn.microsoft.com/credentials/\" target=\"_blank\" rel=\"nofollow noopener noreferrer\">Microsoft Learn credentials</a> pages before you book, since exam versions change."
+  },
+  {
+   "type": "h2",
+   "id": "which-job-titles-should-you-target",
+   "text": "Which Job Titles Should You Target?",
+   "live": "Which Job Titles Should You Target?",
+   "toc": "Job titles"
+  },
+  {
+   "type": "p",
+   "html": "Look for roles that use your database depth rather than ignore it. These are the roles DBAs most often aim for:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Job title",
+    "What the role focuses on",
+    "A good fit if you"
+   ],
+   "rows": [
+    [
+     "Cloud DBA",
+     "Running managed databases: backup, availability, tuning, security",
+     "Want to stay close to databases"
+    ],
+    [
+     "Cloud Database Engineer",
+     "Designing and migrating database platforms on cloud",
+     "Enjoy architecture and migrations"
+    ],
+    [
+     "Database Reliability Engineer",
+     "Uptime, failover, monitoring and automation for data systems",
+     "Like solving live problems and automating the fix"
+    ],
+    [
+     "DevOps Engineer",
+     "CI/CD, infrastructure as code and containers across the stack",
+     "Want to widen beyond databases"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Read job descriptions for the tools they name. If most listings you see ask for Terraform and Kubernetes, weight your practice that way."
+  },
+  {
+   "type": "h2",
+   "id": "how-long-does-it-take-to-move-from-dba-to-cloud",
+   "text": "How Long Does It Take to Move From DBA to Cloud?",
+   "live": "How Long Does It Take to Move From DBA to Cloud?",
+   "toc": "How long it takes"
+  },
+  {
+   "type": "p",
+   "html": "It depends on what you already know and how many hours you can give each week. A DBA who already scripts in Python and has used a cloud console will move faster than one who has only worked on-premise. We found no reliable source that tracks typical switch times, so be wary of anyone promising a fixed number of weeks."
+  },
+  {
+   "type": "p",
+   "html": "For reference, Learnbay's structured course runs for 5 months alongside a full-time job, with 150+ hours of live classes in weekday or weekend batches. Self-study can be faster or slower. The usual risk is stalling at Step 3, where nobody reviews your pipelines."
+  },
+  {
+   "type": "h2",
+   "id": "common-mistakes-in-a-dba-career-switch-to-devops",
+   "text": "Common Mistakes in a DBA Career Switch to DevOps",
+   "live": "Common Mistakes in a DBA Career Switch to DevOps",
+   "toc": "Common mistakes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Collecting certificates without projects.</strong> A certificate says you learned it. A restored backup or a working schema pipeline shows you can do it.",
+    "<strong>Skipping Linux and networking.</strong> Many cloud database problems turn out to be security group, VPC or permission problems.",
+    "<strong>Learning three clouds at once.</strong> Go deep on one, then add a second.",
+    "<strong>Dropping your database strength.</strong> Hiring managers value DBAs in cloud roles for what they know about data. Lead with it.",
+    "<strong>Ignoring automation.</strong> If you still change schemas by hand in production, you are doing on-premise work on cloud hardware.",
+    "<strong>Aiming only at senior DevOps roles.</strong> Cloud DBA or Cloud Database Engineer roles are a more natural first step. DevOps breadth can follow."
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "how-the-learnbay-course-fits",
+   "text": "How the Learnbay Course Fits",
+   "live": "How the Learnbay Course Fits",
+   "toc": "How the Learnbay course fits"
+  },
+  {
+   "type": "p",
+   "html": "Learnbay's <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-database-administrators\">Cloud & DevOps for Database Administrators</a> course follows the roadmap above across eight modules over 5 months: Linux, Python, AWS Cloud Practitioner, AWS Solutions Architect, DevOps, an optional Azure module, MLOps, and the six-week DBA specialisation. Its four capstones are the four projects in Step 5, all from the database domain. You work with Amazon RDS for MySQL, PostgreSQL, Oracle and SQL Server, and with Aurora."
+  },
+  {
+   "type": "p",
+   "html": "It is for working DBAs with 1+ years of experience, not freshers. You get 10+ guided projects, 5 mock interviews, dedicated placement support and interview calls from partner companies. It ends in a Microsoft-verified certification, and Microsoft and AWS exam vouchers are included in the fee of ₹1,20,000 + GST, with No Cost EMI. Learnbay has upskilled 40,000+ professionals since 2015."
+  },
+  {
+   "type": "p",
+   "html": "For a longer, deeper program that is not tied to the DBA role, see the <a href=\"/cloud-and-devops/ai-powered-cloud-devops-masters-certification\">AI-powered Cloud & DevOps masters program</a>. If databases are your base, the <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-database-administrators\">DBA course syllabus</a> is the closer match."
+  }
+ ],
+ "faq": {
+  "heading": "FAQs",
+  "live": null,
+  "id": "faqs",
+  "items": [
+   {
+    "q": "What does a cloud DBA do?",
+    "a": "A cloud DBA runs databases on managed cloud services such as Amazon RDS and Aurora. The work covers backup and point-in-time recovery, Multi-AZ and read replicas for availability, migrations with AWS DMS, performance tuning, access control with IAM and encryption, and shipping schema changes through CI/CD."
+   },
+   {
+    "q": "Is the DBA job dying, or moving to the cloud?",
+    "a": "It is moving. Cloud providers now handle much of the hardware, patching and routine backups, but someone still has to design recovery, plan failover, run migrations, tune performance and automate schema changes. DBAs who add cloud and DevOps skills are well placed for that work."
+   },
+   {
+    "q": "Can a DBA become a DevOps or cloud engineer?",
+    "a": "Yes. A DBA already understands data, recovery and performance. Add Linux and Python, one cloud platform such as AWS, and DevOps tools such as Git, CI/CD and Terraform. Many DBAs move first into Cloud DBA or Cloud Database Engineer roles, then widen into DevOps."
+   },
+   {
+    "q": "Which certification is best for a cloud DBA?",
+    "a": "AWS Certified Solutions Architect - Associate (SAA-C03) is the most useful for most cloud DBAs, because it covers RDS, Multi-AZ, DynamoDB and disaster recovery. Take AWS Certified Cloud Practitioner (CLF-C02) before it. If your target employers use Azure, work towards Azure Solutions Architect Expert next, through AZ-104 and AZ-305."
+   },
+   {
+    "q": "What is database DevOps?",
+    "a": "Database DevOps means managing database changes like code. Schema changes are kept in Git, reviewed, and deployed through a CI/CD pipeline with tools such as Liquibase or Flyway, and databases are provisioned with Terraform. Every environment then gets the same change, the same way."
+   },
+   {
+    "q": "Which AWS services should a DBA learn?",
+    "a": "Start with Amazon RDS and Aurora, then AWS Backup, AWS DMS, IAM, VPC and security groups, CloudWatch and Performance Insights. Add DynamoDB for NoSQL and Redshift for analytics, plus EC2, S3 and EBS, since the systems around your database run on them."
+   },
+   {
+    "q": "How long does it take to move from DBA to cloud?",
+    "a": "It depends on your starting point and the hours you can give each week. Self-study times vary widely. A structured course such as Learnbay's Cloud & DevOps for Database Administrators runs for 5 months alongside a full-time job."
+   },
+   {
+    "q": "Do I need coding to move from DBA to cloud engineer?",
+    "a": "You need scripting, not software development. Shell scripts and Python are enough to automate backups, checks and routine tasks, and you will read and write Terraform and pipeline files. SQL stays as important as it is today."
+   }
+  ],
+  "source": "written for this article, 22 Dec 2026"
+ }
+}

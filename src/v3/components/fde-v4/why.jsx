@@ -111,7 +111,7 @@ export function FdeV4Why({ collab, highlights, whoBody, yesAdd, copy, fold } = {
     const no = copy?.no ?? NO;
     return (<section aria-labelledby="why-title" className="v9-panel v9-panel--plain">
       <div className="v9-wrap v9-pad">
-        <SectionHead id="why-title" tag="Built for working professionals" title={copy?.title ?? "Why choose Learnbay?"} lede={copy?.lede ?? "Because an FDE is hired for what they have deployed, not what they have watched. Learnbay's FDE course ends every module in a project, and the last stretch is real client work: discovery, a prototype, a pilot and a handover."}/>
+        <SectionHead id="why-title" tag={copy?.tag ?? "Built for working professionals"} title={copy?.title ?? "Why choose Learnbay?"} lede={copy?.lede ?? "Because an FDE is hired for what they have deployed, not what they have watched. Learnbay's FDE course ends every module in a project, and the last stretch is real client work: discovery, a prototype, a pilot and a handover."}/>
         <Proof collab={collab} highlights={highlights}/>
         {/* each set of cards shows its covers until the whole set is on screen, then all turn together (./flip) */}
         {/* the why cards turn one per scroll, in order, while the set holds on screen (client, 8 Dec 2026) */}
@@ -141,7 +141,7 @@ export function FdeV4Why({ collab, highlights, whoBody, yesAdd, copy, fold } = {
                   </span>
                 </div>} back={
             // the fit lists stay stacked on phones: heading row, then the list (not the icon-beside layout of the tiles)
-            <div className={cn(card, "flex-col gap-0")}>
+            <div className={cn(card, "fv4-fit flex-col gap-0")}>
               <div className="flex items-center gap-3">
                 <span aria-hidden className={cn("inline-flex size-12 items-center justify-center rounded-2xl", c.tone)}>
                   <c.Icon strokeWidth={2.2} className={cn("size-6", c.mark)}/>

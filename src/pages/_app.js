@@ -101,6 +101,13 @@ const V3_PAGES = new Set([
   "/datascience/india/artificial-intelligence-ai-course-training-kolkata",
   // Cloud & DevOps Masters V3 (reference release-2026-12-18/cloudmaster-program), the final page on its own URL
   "/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
+  // 22 Dec 2026, reference CND_OtherPagesANDblogs: the Advanced program and the five role pages in the Cloud V2 design
+  "/cloud-and-devops/advanced-cloud-computing-and-devops-program",
+  "/cloud-and-devops/cloud-computing-and-devops-for-network-professionals",
+  "/cloud-and-devops/cloud-computing-and-devops-for-qa-and-software-test-engineers",
+  "/cloud-and-devops/cloud-computing-and-devops-for-database-administrators",
+  "/cloud-and-devops/cloud-computing-and-devops-for-system-administrators",
+  "/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations",
   // FDE course page: the Forward Deployed AI Engineer Accelerator (reference FDEAccelerator branch, 19 Dec 2026)
   "/artificial-intelligence/forward-deployed-engineer-course",
 ]);

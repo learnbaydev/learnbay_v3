@@ -31,7 +31,6 @@ import { skillJumpFor } from "@/v3/content/skill-jump";
 import { marksFor } from "@/v3/content/locations";
 import { realStories } from "@/v3/content/locations/stories";
 import { pointsFit } from "@/v3/lib/one-line";
-
 /** alumni faces beside the hero's Google rating (real learners from the alumni pack), as on the city pages */
 const HERO_FACES = ["jaya", "shubham", "preksha", "arvind"];
 
@@ -111,7 +110,7 @@ const isElective = (m) => /^Elective [A-Z]\b/.test(m.title);
 /** `storiesSub`: the stories section's line under its heading, for this page (FDE V7, 9 Dec 2026) */
 const NO_COST_FROM = "No-cost EMI from";
 
-export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScroll, noStory, why, skillJumpKit, tools, skillJumpTravel, projects, skillJumpArt, skillJumpOwnCta, admissionSteps, outline, feeExtra, feeSide, afterSkillJump, syllabusFull, syllabusFrom, syllabusPlain, mentorsAdd, mentorsFix, compare, afterAnswer, storiesSub, syllabusPhoneFold, monthlyLabel = NO_COST_FROM, noLoanLine, noMonthly, feeTitle = "Fee & Batch Details", feeSwipe, storiesReviews, storiesLead }) {
+export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScroll, noStory, why, skillJumpKit, tools, skillJumpTravel, projects, skillJumpArt, skillJumpOwnCta, admissionSteps, outline, feeExtra, feeSide, afterSkillJump, syllabusFull, syllabusFrom, syllabusPlain, mentorsAdd, mentorsFix, compare, afterAnswer, storiesSub, syllabusPhoneFold, monthlyLabel = NO_COST_FROM, noLoanLine, noMonthly, feeTitle = "Fee & Batch Details", feeSwipe, storiesReviews, storiesLead, storiesExclude, storiesCta, admissionTag = "Three simple steps", feeCompare, feeCta }) {
     const partners = kit?.collab ?? collab;
     const jumpKit = kit ?? skillJumpKit;
     const shortTitle = d.breadcrumb[d.breadcrumb.length - 1].label;
@@ -195,7 +194,7 @@ export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScr
         { label: "Capstones", live: "Online Capstone projects", hybrid: "Included" },
         { label: "Mock interviews", live: "Virtual Mock interviews", hybrid: "Included" },
         // from each program's own data, not hard-coded
-        ...(ov.stats[2] ? [{ label: ov.stats[2].label || "Subscription", live: ov.stats[2].value, hybrid: ov.stats[2].value }] : []),
+        ...(ov.stats[2] ? [{ label: ov.stats[2].label || "Subscription", live: ov.stats[2].value, hybrid: ov.stats[2].hybrid ?? ov.stats[2].value }] : []),
         ...(d.hero.certLogos.length ? [{ label: "Certifications", live: certNames, hybrid: certNames }] : []),
     ];
     // the Live Online / Hybrid table: beside the fee card, or full width under it when a page passes `feeSide` (then the
@@ -503,7 +502,7 @@ export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScr
       </section>
 
       {/* Real Stories, Real Success: the polaroid strip (only where the live page has it) */}
-      {d.stories.h2 ? <Stories plain ratingAs={outline ? "p" : undefined} sub={storiesSub} reviews={storiesReviews ?? pageReviews(d.slug)} lead={storiesLead}/> : null}
+      {d.stories.h2 ? <Stories plain ratingAs={outline ? "p" : undefined} sub={storiesSub} reviews={storiesReviews ?? pageReviews(d.slug)} lead={storiesLead} exclude={storiesExclude} cta={storiesCta}/> : null}
 
       {/* Meet Our Mentors */}
       {d.mentors.h2 ? <Mentors title={d.mentors.h2} lede={d.mentors.sub} rows={[[...(mentorsAdd ?? []).filter((_, i) => i % 2 === 0), ...mentorRow(mentorsLive.slice(0, half))], [...(mentorsAdd ?? []).filter((_, i) => i % 2 === 1), ...mentorRow(mentorsLive.slice(half))]]}/> : null}
@@ -674,7 +673,8 @@ export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScr
                   <span className="text-[1.5rem] leading-none font-extrabold tracking-[-0.03em]">{kit ? kit.feeMonthly.amount : pay.monthly}</span>
                   <span className="text-sm font-semibold text-smoke">/month{!kit && pay.upTo ? `, up to ${pay.upTo} months` : kit ? ` ${kit.feeMonthly.note}` : ""}</span>
                 </p>) : null}
-              <ul className="mt-3 grid grid-cols-3 gap-2 first:mt-6">
+              {/* no empty row where a page names no EMI plans (10-month FDE program, 22 Dec 2026) */}
+              <ul className="mt-3 grid grid-cols-3 gap-2 first:mt-6 empty:hidden">
                 {(d.fee.emiTiles.length ? d.fee.emiTiles : pay.tenures.map((m) => `${m}-month no-cost EMI`)).map((t) => {
             const [n, ...rest] = t.split("-");
             return (<li key={t} className="rounded-[1.125rem] bg-white p-4">
@@ -694,13 +694,13 @@ export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScr
               <div className="mt-auto flex flex-wrap gap-2 pt-8">
                 {kit ? <CtaCounsel {...preset}>Apply Now</CtaCounsel> : <CtaLink href="/submit-info">Apply Now</CtaLink>}
                 <CounsellingButton className="v9-ghost" intent={kit ? "emi" : undefined} {...preset}>
-                  Check EMI Options
+                  {feeCta ?? "Check EMI Options"}
                 </CounsellingButton>
               </div>
             </div>
             {feeSide ?? compareCard}
           </div>
-          {feeSide ? <div className="mx-auto mt-3 max-w-[65rem]">{compareCard}</div> : null}
+          {feeSide && feeCompare !== null ? <div className="mx-auto mt-3 max-w-[65rem]">{feeCompare ?? compareCard}</div> : null}
           {kit ? (<div className="mx-auto max-w-[65rem]">
               {/* scholarship: the visitor checks eligibility right here (inline form, as on the city pages) */}
               <div className="mt-3 grid items-center gap-6 rounded-[1.75rem] bg-t-mint p-7 sm:p-9 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-10">
@@ -726,7 +726,7 @@ export function ProgramPageV9({ data: d, kit, collab, heroVisual, hero, storyScr
       {/* Admission Process */}
       <section aria-labelledby="admission-title" className="v9-panel">
         <div className="v9-wrap v9-pad">
-          <SectionHead id="admission-title" tag="Three simple steps" title={d.admission.h2} lede={d.admission.body}/>
+          <SectionHead id="admission-title" tag={admissionTag} title={d.admission.h2} lede={d.admission.body}/>
           {admissionSteps ?? (<ol className="mt-10 grid gap-3 md:grid-cols-3">
             {d.admission.steps.map((st, i) => {
                     const Icon = stepIcons[i] ?? PhoneCall;

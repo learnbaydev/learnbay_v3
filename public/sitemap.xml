@@ -914,6 +914,31 @@
 		<priority>0.90</priority>
 	</url>
 	<url>
+		<loc>https://www.learnbay.co/blogs/network-engineer-to-cloud-engineer</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/qa-to-devops-engineer</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/dba-to-cloud-engineer</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/sysadmin-to-devops-engineer</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/it-support-to-cloud-engineer</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
 		<loc>https://www.learnbay.co/blogs/ai-projects</loc>
 		<changefreq>daily</changefreq>
 		<priority>0.90</priority>

@@ -1,0 +1,519 @@
+{
+ "slug": "network-engineer-to-cloud-engineer",
+ "layout": "v2",
+ "title": "Network Engineer to Cloud Engineer: 2027 Career Roadmap",
+ "description": "How to move from network engineer to cloud network engineer: the skills map, a 5-step roadmap, AWS and Azure certifications, NetDevOps tools and job titles.",
+ "canonical": "https://www.learnbay.co/blogs/network-engineer-to-cloud-engineer",
+ "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+ "keywords": "network engineer to cloud engineer, how to become a cloud network engineer, devops for network engineers, netdevops, cloud course for network engineers, can a network engineer become a devops engineer, cloud networking certification, network automation",
+ "h1": "Network Engineer to Cloud Engineer: A Step-by-Step Roadmap for 2027",
+ "h1Highlight": "Network Engineer to Cloud Engineer",
+ "eyebrow": null,
+ "category": "Skills & roadmaps",
+ "standfirst": "Your routing, firewall and VPN skills carry over. Here is what to add, in what order, which exams to take and which roles to apply for.",
+ "caption": null,
+ "facts": [
+  {
+   "value": "5",
+   "label": "steps, from Linux and Python to cloud network projects"
+  },
+  {
+   "value": "6",
+   "label": "networking skills you already have, each mapped to its cloud version"
+  },
+  {
+   "value": "4",
+   "label": "job titles network engineers aim for after the switch"
+  }
+ ],
+ "author": {
+  "name": "Sonalisha Mohanty",
+  "url": "/blogs/author/sonalisha-mohanty",
+  "initials": "SM",
+  "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+  "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+ },
+ "published": "2026-12-22T00:00:00+05:30",
+ "modified": "2026-12-22T00:00:00+05:30",
+ "readTime": "9 min",
+ "cover": {
+  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+  "alt": "Network engineer to cloud engineer: moving routing, firewall and VPN skills to cloud networks on AWS and Azure",
+  "width": 1280,
+  "height": 853
+ },
+ "program": {
+  "source": "live-card",
+  "label": "LEARNBAY PROGRAM",
+  "title": "Cloud & DevOps for Network Professionals",
+  "meta": "5 months · 150+ live hours · Microsoft-verified certification · ₹1,20,000 + GST",
+  "cta": "Explore the program",
+  "href": "/cloud-and-devops/cloud-computing-and-devops-for-network-professionals"
+ },
+ "bodyProgramLinks": [
+  {
+   "href": "/cloud-and-devops/cloud-computing-and-devops-for-network-professionals",
+   "count": 3
+  }
+ ],
+ "finalCta": {
+  "title": "Not sure where your networking skills fit in the cloud?",
+  "text": "Tell a counsellor what you work on today: routing, firewalls, WAN links or the data centre. You will get a straight answer on where you join the roadmap and which gaps to close first.",
+  "primaryCta": "Talk to a counsellor"
+ },
+ "breadcrumbName": "Network Engineer to Cloud Engineer",
+ "itemList": null,
+ "liveLdTypes": [],
+ "related": [
+  "sysadmin-to-devops-engineer",
+  "it-support-to-cloud-engineer",
+  "dba-to-cloud-engineer",
+  "qa-to-devops-engineer"
+ ],
+ "next": null,
+ "blocks": [
+  {
+   "type": "p",
+   "html": "Yes, you can move from <strong>network engineer to cloud engineer</strong>, and networking is one of the strongest starting points for the switch. Add Linux and Python, learn AWS networking (VPCs, subnets, route tables, load balancers and hybrid links), then pick up DevOps tools such as Git, CI/CD and Terraform, and prove it all with cloud network projects. Most people take AWS Cloud Practitioner and Solutions Architect - Associate first, then add Azure networking if their target employers use it."
+  },
+  {
+   "type": "takeaways",
+   "title": "In short",
+   "items": [
+    "Your routing, subnetting, firewall and VPN knowledge still counts. The cloud delivers the same ideas as software.",
+    "The order that works: Linux and Python, then AWS, then DevOps tools, then a cloud networking specialisation, then projects.",
+    "Certifications: AWS Cloud Practitioner (CLF-C02), then Solutions Architect - Associate (SAA-C03); Azure AZ-104 and AZ-700 if your employers run Azure.",
+    "Roles to aim for: Cloud Network Engineer, Cloud Engineer, DevOps Engineer and Network Automation Engineer."
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "can-a-network-engineer-become-a-cloud-engineer",
+   "text": "Can a Network Engineer Become a Cloud Engineer?",
+   "live": "Can a Network Engineer Become a Cloud Engineer?",
+   "toc": "Why the move makes sense"
+  },
+  {
+   "type": "p",
+   "html": "Yes. Every cloud system sits on a network, and a weak network exposes everything on it. VPCs, subnets, route tables, DNS, load balancers, firewalls and VPNs are the same concepts you work with today. What has changed is where they live and how you configure them: in software, through APIs and code, instead of on routers and switches in a rack."
+  },
+  {
+   "type": "p",
+   "html": "That gives you a head start over people coming from other backgrounds. You already understand how traffic moves, why a route fails and what a firewall rule really does. Cloud teams need that, because many production problems turn out to be network problems. Your gap is mostly in tools and working style, not in fundamentals."
+  },
+  {
+   "type": "h2",
+   "id": "what-do-you-already-know-and-what-do-you-add",
+   "text": "What Do You Already Know, and What Do You Add?",
+   "live": "What Do You Already Know, and What Do You Add?",
+   "toc": "Skills map"
+  },
+  {
+   "type": "p",
+   "html": "Start from your current job, not from zero. This map shows each networking skill and its cloud version on AWS:"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you do today",
+    "What you add in the cloud",
+    "Where Learnbay's course practises it"
+   ],
+   "rows": [
+    [
+     "Routing and subnetting",
+     "VPC design, CIDR planning and route tables on AWS; NAT Gateway, Transit Gateway, IPv6 and dual-stack VPCs",
+     "Specialisation Week 1; Capstone 1"
+    ],
+    [
+     "Load balancers",
+     "ALB, NLB and DNS routing with Route 53; CloudFront and Global Accelerator",
+     "Week 2; Capstone 2"
+    ],
+    [
+     "Firewalls and ACLs",
+     "Security groups, NACLs, AWS Network Firewall, WAF and GuardDuty",
+     "Week 3"
+    ],
+    [
+     "VPN and WAN links",
+     "Site-to-site VPN, Direct Connect with BGP, Transit Gateway and PrivateLink",
+     "Weeks 2 and 6"
+    ],
+    [
+     "Monitoring and troubleshooting",
+     "VPC Flow Logs and network-level troubleshooting on cloud",
+     "Week 3; Capstone 2"
+    ],
+    [
+     "Device configuration",
+     "Network automation with Python, Terraform and CI/CD",
+     "Week 5; Capstone 3"
+    ]
+   ],
+   "caption": "The first two columns follow the skills map on Learnbay's course page for network professionals."
+  },
+  {
+   "type": "p",
+   "html": "On Azure the ideas are the same with different names: Virtual Network (VNet) design and VNet peering, Azure Firewall, VPN Gateway and ExpressRoute."
+  },
+  {
+   "type": "h2",
+   "id": "how-is-cloud-networking-different-from-traditional-networking",
+   "text": "How Is Cloud Networking Different from Traditional Networking?",
+   "live": "How Is Cloud Networking Different from Traditional Networking?",
+   "toc": "Cloud vs traditional networking"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>No boxes to rack.</strong> Routers, gateways and firewalls are managed services you create from a console, an API or code.",
+    "<strong>Security moves to each resource.</strong> Security groups sit on every instance, alongside subnet-level NACLs, instead of one perimeter firewall guarding everything.",
+    "<strong>East-west traffic matters more.</strong> Microservices talk to each other constantly, so service meshes, mTLS and zero-trust rules control traffic inside the network.",
+    "<strong>Changes ship like code.</strong> Network changes go through Git, peer review and a CI/CD pipeline rather than a CLI session in a change window.",
+    "<strong>Traffic has a cost.</strong> How you route data between zones, regions and the internet shows up on the bill, so cost-efficient routing is part of the design."
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "how-to-become-a-cloud-network-engineer",
+   "text": "How to Become a Cloud Network Engineer: A 5-Step Roadmap",
+   "live": "How to Become a Cloud Network Engineer: A 5-Step Roadmap",
+   "toc": "The 5-step roadmap"
+  },
+  {
+   "type": "p",
+   "html": "The five steps, in order: Linux and Python; AWS, from Cloud Practitioner to Solutions Architect; DevOps for network engineers (NetDevOps); a cloud networking specialisation; and cloud network projects. Each one builds on the last, and each ends with something you can show an interviewer."
+  },
+  {
+   "type": "h3",
+   "id": "step-1-linux-and-python",
+   "text": "Step 1: Linux and Python",
+   "live": "Step 1: Linux and Python",
+   "toc": "Step 1: Linux and Python"
+  },
+  {
+   "type": "p",
+   "html": "Cloud networks connect Linux servers, so you need the server side of the network you already know. Learn the shell, file permissions, users and sudo, monitoring with top and df, SSH keys, static IPs and interfaces, and shell scripts with loops. Then learn Python: data types, loops, functions, dictionaries, reading and writing files, error handling and cloud libraries. Network automation starts with a script."
+  },
+  {
+   "type": "p",
+   "html": "<strong>Build this:</strong> a Python script that automates a repetitive cloud task you would otherwise do by hand."
+  },
+  {
+   "type": "h3",
+   "id": "step-2-learn-aws-from-cloud-practitioner-to-solutions-architect",
+   "text": "Step 2: Learn AWS, from Cloud Practitioner to Solutions Architect",
+   "live": "Step 2: Learn AWS, from Cloud Practitioner to Solutions Architect",
+   "toc": "Step 2: AWS"
+  },
+  {
+   "type": "p",
+   "html": "Begin with the basics: regions and availability zones, the shared responsibility model, EC2, S3, RDS, Lambda, IAM users, roles and policies, and CloudWatch. Then go into architecture, which is where AWS networking really begins: VPC design, subnets, route tables, gateways, network ACLs, Auto Scaling, load balancing, Multi-AZ and multi-region design, and disaster recovery."
+  },
+  {
+   "type": "p",
+   "html": "<strong>Build this:</strong> a static website on S3 behind CloudFront, then a multi-tier application with a load balancer, EC2 Auto Scaling and a Multi-AZ database."
+  },
+  {
+   "type": "h3",
+   "id": "step-3-devops-for-network-engineers-netdevops",
+   "text": "Step 3: DevOps for Network Engineers (NetDevOps)",
+   "live": "Step 3: DevOps for Network Engineers (NetDevOps)",
+   "toc": "Step 3: DevOps and NetDevOps"
+  },
+  {
+   "type": "p",
+   "html": "NetDevOps means running network changes the way software teams run code: stored in version control, reviewed, tested and released through a pipeline. It is the bridge between your current job and DevOps roles."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Version control.</strong> Git, branching, merging and pull requests on GitHub or GitLab.",
+    "<strong>CI/CD.</strong> Pipelines in Jenkins, GitLab CI or GitHub Actions that lint, test and release changes.",
+    "<strong>Infrastructure as Code.</strong> Terraform for networks and servers, Ansible playbooks and roles for configuration.",
+    "<strong>Containers.</strong> Docker images and registries, then Kubernetes pods, services and Helm charts.",
+    "<strong>Monitoring.</strong> Prometheus, Grafana dashboards and the ELK Stack.",
+    "<strong>Device automation.</strong> Python with Netmiko, Ansible network modules, and NETCONF and RESTCONF for pushing configuration to network devices."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "<strong>Build this:</strong> a Git-based CI pipeline with pull-request checks, and a Dockerized service deployed with proper networking."
+  },
+  {
+   "type": "h3",
+   "id": "step-4-specialise-in-cloud-networking",
+   "text": "Step 4: Specialise in Cloud Networking",
+   "live": "Step 4: Specialise in Cloud Networking",
+   "toc": "Step 4: specialise"
+  },
+  {
+   "type": "p",
+   "html": "This is where your background pays off. Go deep on six areas:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "<strong>Cloud network architecture:</strong> CIDR planning, IPv6 and dual-stack VPCs, NAT Gateway, Transit Gateway and multi-VPC patterns.",
+    "<strong>Load balancing and hybrid connectivity:</strong> DNS routing strategies, PrivateLink and VPC endpoints, redundant VPN and Direct Connect routing with BGP.",
+    "<strong>Network security:</strong> AWS Network Firewall, WAF, GuardDuty, IDS/IPS threat detection, TLS termination and encryption in transit.",
+    "<strong>Service mesh and zero trust:</strong> east-west and north-south traffic, Envoy sidecars and mTLS.",
+    "<strong>Network automation:</strong> Terraform and CloudFormation, reusable modules and CI/CD pipelines for network configuration.",
+    "<strong>Advanced routing and multi-cloud:</strong> peering, cloud-native firewalls, cost-efficient routing and troubleshooting distributed systems."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Learnbay's <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-network-professionals\">cloud course for network engineers</a> gives this stage a six-week specialisation, one week per area above. Its optional Azure module adds VNet design, VNet peering, Azure Firewall, VPN Gateway and ExpressRoute."
+  },
+  {
+   "type": "h3",
+   "id": "step-5-build-cloud-network-projects",
+   "text": "Step 5: Build Cloud Network Projects",
+   "live": "Step 5: Build Cloud Network Projects",
+   "toc": "Step 5: projects"
+  },
+  {
+   "type": "p",
+   "html": "Hiring managers want to see that you can design, deploy and fix a network in the cloud. Four projects cover it:"
+  },
+  {
+   "type": "checklist",
+   "twoCol": true,
+   "items": [
+    {
+     "title": "A secure VPC.",
+     "html": "Public and private subnets, routing rules and controlled access with security groups.",
+     "cross": false
+    },
+    {
+     "title": "A resilient traffic design.",
+     "html": "ALB or NLB, Route 53 failover and a network performance analysis using VPC Flow Logs.",
+     "cross": false
+    },
+    {
+     "title": "A network deployed as code.",
+     "html": "Terraform modules, environment-specific CIDR ranges, validation checks and a CI/CD pipeline for network releases.",
+     "cross": false
+    },
+    {
+     "title": "Zero-trust service traffic.",
+     "html": "A microservices cluster with controlled east-west traffic, mTLS, traffic shifting and simulated failures.",
+     "cross": false
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "html": "If you have a real problem at work, such as a VPC design for your team, a hybrid connectivity setup or a network automation pipeline, build that instead. A project from your own job is the easiest one to explain in an interview."
+  },
+  {
+   "type": "h2",
+   "id": "which-certifications-should-a-network-engineer-take",
+   "text": "Which Certifications Should a Network Engineer Take, and in What Order?",
+   "live": "Which Certifications Should a Network Engineer Take, and in What Order?",
+   "toc": "Certifications in order"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "<strong>AWS Certified Cloud Practitioner (CLF-C02).</strong> Cloud concepts, core services, security basics and billing. A short, useful first exam.",
+    "<strong>AWS Certified Solutions Architect - Associate (SAA-C03).</strong> The one that matters most for this switch: VPC design, high availability and architecture trade-offs.",
+    "<strong>Azure, if your target employers use it.</strong> AZ-104 (Azure Administrator Associate) first, then AZ-700 (Azure Network Engineer Associate) for networking depth, and AZ-305 (Azure Solutions Architect) towards the Azure Solutions Architect Expert title.",
+    "<strong>Later, a networking specialty.</strong> AWS also offers an Advanced Networking - Specialty exam. It suits people with hands-on AWS networking experience, so treat it as a next step after your first cloud role."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Learnbay's AWS modules prepare you for CLF-C02 and SAA-C03, and its optional Azure module covers AZ-700 topics and Azure Solutions Architect Expert readiness (AZ-104 and AZ-305). Check current exam details on the <a href=\"https://aws.amazon.com/certification/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Certification page</a> and Microsoft's <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/azure-network-engineer-associate/\" target=\"_blank\" rel=\"noopener noreferrer\">Azure Network Engineer Associate page</a>."
+  },
+  {
+   "type": "note",
+   "html": "A certificate says you learned something. A project shows you can do it. Interviewers for cloud network roles usually ask you to walk through a design, so build alongside every exam."
+  },
+  {
+   "type": "h2",
+   "id": "which-job-titles-should-you-target",
+   "text": "Which Job Titles Should You Target?",
+   "live": "Which Job Titles Should You Target?",
+   "toc": "Job titles"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Role",
+    "What the work involves",
+    "How close it is to your current job"
+   ],
+   "rows": [
+    [
+     "Cloud Network Engineer",
+     "Designs and runs VPCs, hybrid links, cloud firewalls and DNS",
+     "Closest: the shortest step"
+    ],
+    [
+     "Network Automation Engineer",
+     "Automates device and cloud network changes with Python, Ansible, Terraform and pipelines",
+     "Close, if you enjoy scripting"
+    ],
+    [
+     "Cloud Engineer",
+     "Builds and operates cloud infrastructure: compute, storage, identity and networks",
+     "Medium: more services beyond networking"
+    ],
+    [
+     "DevOps Engineer",
+     "Runs CI/CD, containers, Kubernetes, Infrastructure as Code and monitoring",
+     "Furthest: more coding and pipeline work"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "html": "<strong>Can a network engineer become a DevOps engineer?</strong> Yes, but it is a longer jump than cloud networking. Many people take a cloud network or network automation role first, then move into DevOps once Git, CI/CD and containers are part of their daily work."
+  },
+  {
+   "type": "h2",
+   "id": "how-long-does-it-take",
+   "text": "How Long Does It Take to Move from Networking to Cloud?",
+   "live": "How Long Does It Take to Move from Networking to Cloud?",
+   "toc": "How long it takes"
+  },
+  {
+   "type": "p",
+   "html": "It depends on where you start. If you already script in Python and use Linux daily, you can skip most of Step 1. If you have only worked on device CLIs, plan for all five steps. Self-study time varies widely with the hours you can give each week, and we found no reliable source on how long the switch usually takes, so be wary of anyone promising a fixed number of weeks."
+  },
+  {
+   "type": "p",
+   "html": "For reference, Learnbay's program runs for 5 months alongside a full-time job, with weekday and weekend batches and the option to pause and resume if work gets busy."
+  },
+  {
+   "type": "h2",
+   "id": "common-mistakes-network-engineers-make",
+   "text": "Common Mistakes Network Engineers Make When Moving to Cloud",
+   "live": "Common Mistakes Network Engineers Make When Moving to Cloud",
+   "toc": "Common mistakes"
+  },
+  {
+   "type": "checklist",
+   "twoCol": true,
+   "items": [
+    {
+     "title": "Collecting certificates only.",
+     "html": "Passing exams without building anything leaves you with nothing to walk through in an interview.",
+     "cross": true
+    },
+    {
+     "title": "Skipping Linux and Python.",
+     "html": "The console looks easy, but automation, troubleshooting and most cloud jobs assume both.",
+     "cross": true
+    },
+    {
+     "title": "Copying the data centre design.",
+     "html": "Flat networks and one big perimeter firewall do not suit the cloud. Use private subnets, security groups and zero trust.",
+     "cross": true
+    },
+    {
+     "title": "Clicking instead of coding.",
+     "html": "Changes made by hand in the console cannot be reviewed or repeated. Use Terraform and a pipeline.",
+     "cross": true
+    },
+    {
+     "title": "Learning three clouds at once.",
+     "html": "Get deep on AWS first. Azure is far easier once the concepts are clear.",
+     "cross": true
+    },
+    {
+     "title": "Hiding your networking past.",
+     "html": "Lead with it on your resume. It is your advantage over other cloud candidates.",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "how-the-learnbay-course-fits",
+   "text": "How Learnbay's Cloud & DevOps Course for Network Professionals Fits",
+   "live": "How Learnbay's Cloud & DevOps Course for Network Professionals Fits",
+   "toc": "How the Learnbay course fits"
+  },
+  {
+   "type": "p",
+   "html": "Learnbay's <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-network-professionals\">Cloud & DevOps for Network Professionals</a> course follows the roadmap above: Linux and Python, AWS from Cloud Practitioner to Solutions Architect, DevOps tools, an optional Azure module, an MLOps module on running AI services in production, and a six-week cloud networking specialisation that ends in four networking capstones."
+  },
+  {
+   "type": "spec",
+   "items": [
+    {
+     "k": "Duration",
+     "v": "5 months, 150+ hours of live online classes, weekday and weekend batches"
+    },
+    {
+     "k": "Projects",
+     "v": "10+ guided projects, including 4 capstones from the networking domain"
+    },
+    {
+     "k": "Certification",
+     "v": "Microsoft-verified certification; Microsoft and AWS exam vouchers included"
+    },
+    {
+     "k": "Career support",
+     "v": "5 mock interviews, dedicated placement support and interview calls from partner companies"
+    },
+    {
+     "k": "Who it is for",
+     "v": "Working network professionals with 1+ years of experience; not for freshers"
+    },
+    {
+     "k": "Fee",
+     "v": "₹1,20,000 + GST, with No Cost EMI"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Since 2015, Learnbay has upskilled 40,000+ professionals. Before you decide, <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-network-professionals\">see the full syllabus and the four networking capstones</a>, or attend a live demo class. For a longer, deeper program that goes further into AI-powered cloud work, look at the <a href=\"/cloud-and-devops/ai-powered-cloud-devops-masters-certification\">AI-powered Cloud & DevOps masters program</a>."
+  }
+ ],
+ "faq": {
+  "heading": "FAQs",
+  "live": null,
+  "id": "faqs",
+  "items": [
+   {
+    "q": "Can a network engineer become a cloud engineer or DevOps engineer?",
+    "a": "Yes. Networking is a strong base because VPCs, routing, DNS, load balancing and firewalls are core to every cloud. Add Linux, Python, AWS and Infrastructure as Code for a cloud role. DevOps needs more on top: Git, CI/CD, containers and Kubernetes, so many people take a cloud network or network automation role first."
+   },
+   {
+    "q": "Is cloud a good career move for network engineers?",
+    "a": "For most, yes. Workloads keep moving from data centres to AWS and Azure, and every one of them still needs a network that is designed, secured and monitored. The move lets you keep your networking depth while adding cloud, automation and DevOps skills that open more roles."
+   },
+   {
+    "q": "Which cloud certification is best for network engineers?",
+    "a": "Start with AWS Certified Cloud Practitioner (CLF-C02), then AWS Certified Solutions Architect - Associate (SAA-C03), which covers VPC design and high availability. If your employers use Azure, take AZ-104 and then AZ-700, the Azure Network Engineer Associate exam. AWS Advanced Networking - Specialty is a later step, after hands-on experience."
+   },
+   {
+    "q": "Do network engineers need Python?",
+    "a": "Yes, for cloud and automation roles. You do not need to be a software developer, but you should be able to write scripts that read data, call APIs, handle errors and automate repetitive changes. Python with Netmiko, Ansible network modules and NETCONF or RESTCONF is the usual toolkit for network automation."
+   },
+   {
+    "q": "What is NetDevOps?",
+    "a": "NetDevOps applies DevOps practices to networks. Configuration lives in Git, changes are reviewed through pull requests, tested automatically and released through a CI/CD pipeline, often with Terraform or Ansible. It replaces manual CLI changes made one device at a time."
+   },
+   {
+    "q": "AWS or Azure: which should a network engineer learn first?",
+    "a": "AWS first for most people, because the concepts you learn there (VPCs, route tables, security groups, hybrid links) transfer easily. Learn Azure next if your current or target employer runs it. On Azure the matching topics are VNet design, VNet peering, Azure Firewall, VPN Gateway and ExpressRoute."
+   },
+   {
+    "q": "How is cloud networking different from traditional networking?",
+    "a": "The concepts are the same, but there is no hardware to manage. You build networks through consoles, APIs and code, security sits on each resource through security groups, traffic between microservices needs its own controls, changes ship through pipelines, and data transfer has a cost you design around."
+   },
+   {
+    "q": "Is there a cloud course for network engineers that builds on networking experience?",
+    "a": "Yes. Learnbay's Cloud & DevOps for Network Professionals runs for 5 months with 150+ live hours, starts from what network engineers already know and ends with a six-week cloud networking specialisation and four networking capstones. It needs 1+ years of work experience and is not for freshers."
+   }
+  ],
+  "source": "written for this article, 22 Dec 2026"
+ }
+}

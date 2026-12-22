@@ -141,6 +141,9 @@ export function loadPost(slug) {
       'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp',
   };
 
+  // v3 posts on the newer reference stylesheet (the Cloud & DevOps career guides, 22 Dec 2026)
+  if (layout === 'v3' && data.v3styles) postData.v3styles = data.v3styles;
+
   // v2-only frontmatter. Kept off the v1 payload so existing posts serialize
   // exactly the props they did before.
   if (layout === 'v2') {

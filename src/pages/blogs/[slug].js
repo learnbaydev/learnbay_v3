@@ -13,6 +13,8 @@ import BlogAutoPopup from '@/components/Blog/BlogAutoPopup';
 const BlogV1 = dynamic(() => import('@/components/Blog/v1/BlogV1'));
 const BlogV2 = dynamic(() => import('@/components/Blog/v2/BlogV2'));
 const BlogV3 = dynamic(() => import('@/components/Blog/v3/BlogV3'));
+// the Cloud & DevOps career guides (22 Dec 2026): v3 with the newer reference stylesheet (`v3styles: guide`)
+const BlogV3Guide = dynamic(() => import('@/components/Blog/v3/BlogV3Guide'));
 
 const normalizeDate = (dateStr) => {
   if (!dateStr) return null;
@@ -31,6 +33,7 @@ const Blog = ({ postData, nextPost, article }) => {
 
   // v3 owns its whole page: head, JSON-LD, reading progress and lead popups
   // come from the ported design (src/v3), so none of the shared v1/v2 chrome.
+  if (postData.layout === 'v3' && postData.v3styles === 'guide') return <BlogV3Guide article={article} />;
   if (postData.layout === 'v3') return <BlogV3 article={article} />;
 
   const canonicalURL = `https://www.learnbay.co${router.asPath}`;

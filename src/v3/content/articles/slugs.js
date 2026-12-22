@@ -77,7 +77,17 @@ export const COURSE_BLOG_SLUGS = [
     "best-ai-courses-in-hyderabad",
 ];
 
-export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS];
+/** the five Cloud & DevOps career-switch guides (reference CND_OtherPagesANDblogs, 22 Dec 2026), one per role course
+ *  page; they render with their own stylesheet (components/Blog/v3/BlogV3Guide.jsx, `v3styles: guide` in the frontmatter) */
+export const CLOUD_GUIDE_SLUGS = [
+    "network-engineer-to-cloud-engineer",
+    "qa-to-devops-engineer",
+    "dba-to-cloud-engineer",
+    "sysadmin-to-devops-engineer",
+    "it-support-to-cloud-engineer",
+];
+
+export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS, ...CLOUD_GUIDE_SLUGS];
 const SLUG_SET = new Set(ARTICLE_SLUGS);
 
 export function isArticleSlug(slug) {

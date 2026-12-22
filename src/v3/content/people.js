@@ -116,6 +116,22 @@ export const mentorsLive = [
     { name: "Ankur K.", company: "Walmart", photo: `${CDN}/web/s3_main/learnbayMain/AnkurK.webp`, tile: "pink" },
     { name: "Disha M.", photo: `${CDN}/web/s3_main/mentor-sec-min.webp`, tile: "sand" },
 ];
+/** Two more mentors, shown on every page with mentors (client, 21 Dec 2026: "add these mentors in the mentors capsules in
+    all the pages"); here only the Cloud & DevOps role pages add them, the other pages are unchanged). Name and company from the client's own file names (D:/Learnbay/Testimonial Images/Mentors); the photos
+    sent are the same files. Cropped to head and shoulders, not retouched. */
+export const mentorsNew = [
+    { name: "Abhishek Gupta", company: "Learnvista", photo: `${ASSET}/images/mentors/abhishek-gupta-320.webp`, tile: "pink" },
+    { name: "Spandan Saha", company: "Learnvista", photo: `${ASSET}/images/mentors/spandan-saha-320.webp`, tile: "sky" },
+];
+/** `m` put into a looping row at `at`, in a colour neither neighbour has */
+const place = (row, m, at) => {
+    const near = [row[at]?.tile ?? row[0]?.tile, (row[at - 1] ?? row[row.length - 1])?.tile];
+    const tile = [m.tile, ...tileCycle].find((t) => !near.includes(t)) ?? m.tile;
+    return [...row.slice(0, at), { ...m, tile }, ...row.slice(at)];
+};
+/** a page's own mentors with the two new ones: in a single row one leads and one comes a little later; two rows get one each */
+export const withNewMentors = (list) => place(place(list, mentorsNew[1], 2), mentorsNew[0], 0);
+export const rowsWithNewMentors = (rows) => rows.map((row, i) => (mentorsNew[i] ? place(row, mentorsNew[i], 0) : row));
 /** Mentors from the client's own pack (D:/Learnbay/Testimonial Images/Mentors/Mentors.zip, 9 Dec 2026): name and company
     from the file names (both Data Scientists); photos cropped to head and shoulders in public/images/mentors. FDE V4 for
     now. The mentor pills show the company only, no role, and the short company name (client, 9 Dec 2026: "only shows

@@ -111,7 +111,9 @@ function build(d) {
     const tabs = certs?.tabs ?? [];
     const lead = tabs.find((t) => t.points.length > 0) ?? tabs[0];
     const ordered = lead ? [lead, ...tabs.filter((t) => t !== lead)] : [];
-    const imagesOf = (t) => [t.image, ...(t.gallery ?? []).map((g) => g.image)].filter((i) => i !== null);
+    const imagesOf = (t) => [t.image, ...(t.gallery ?? []).map((g) => g.image)].filter((i) => i !== null)
+        // the live data writes this file's plus signs unencoded, which the image host answers with 404 (22 Dec 2026)
+        .map((i) => ({ ...i, src: i.src.replace("/Azure+AI+Fundamentals.png", "/Azure%2BAI%2BFundamentals.png") }));
     const firsts = ordered.map((t) => imagesOf(t)[0]).filter((i) => i !== undefined);
     const deck = [...firsts, ...ordered.flatMap((t) => imagesOf(t).slice(1))];
 

@@ -3653,3 +3653,5 @@
   :global(html):has(.root), :global(body):has(.root) {touch-action:pan-x pan-y;
   }
 }
+/* phones: the hero light as a still picture, no WebGL; the Masters hero text shows at once (website_2027 097ffe8, client 22 Dec 2026) */
+@media (max-width:47.99rem){.root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.cv2-day--still){background:var(--day-still) 0 0 / 100% 100% no-repeat, var(--pg)}.root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.cv2-day--still canvas){display:none}.root:is(.root, #lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3#lb3) :global(.cv2--masters .gv2-hero .fv3-anim-rise){animation:none}}

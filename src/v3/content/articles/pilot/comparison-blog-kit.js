@@ -228,9 +228,12 @@ export function upgradeComparisonBlog(source, c) {
         readTime: readTime(blocks),
         blocks: addInterlinks(blocks, c.links, c.panel),
         // Sonalisha's photo and bio apply only to her own articles; other authors keep their published byline
-        author: a.author.name === AUTHOR.name ? { ...a.author, photo: AUTHOR.photo, bio: AUTHOR.bio } : a.author,
-        reviewer: REVIEWER,
-        kicker: { label: "Course guides", href: "/blogs?topic=course-guides" },
+        // and her job title, which the byline schema left out (E-E-A-T check, 22 Dec 2026)
+        author: a.author.name === AUTHOR.name ? { ...a.author, photo: AUTHOR.photo, bio: AUTHOR.bio, jobTitle: a.author.jobTitle ?? AUTHOR.jobTitle } : a.author,
+        reviewer: c.reviewer === false ? undefined : REVIEWER,
+        ...(c.about ? { about: c.about } : {}),
+        ...(c.mentions ? { mentions: c.mentions } : {}),
+        kicker: c.kicker ?? { label: "Course guides", href: "/blogs?topic=course-guides" },
         jump: c.jump,
         disclosure: c.disclosure,
         leads: c.leads,

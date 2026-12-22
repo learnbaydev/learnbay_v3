@@ -93,6 +93,14 @@ import { article as guide_best_data_science_course_in_chennai } from "./pilot/co
 // 21 Dec 2026, set new-hyderabad
 import { article as guide_best_ai_courses_in_hyderabad } from "./pilot/course-blogs/best-ai-courses-in-hyderabad";
 
+// 22 Dec 2026, reference CND_OtherPagesANDblogs: the five Cloud & DevOps career-switch guides, one per role course page
+import j_network_engineer_to_cloud_engineer from "./data/network-engineer-to-cloud-engineer.json";
+import j_qa_to_devops_engineer from "./data/qa-to-devops-engineer.json";
+import j_dba_to_cloud_engineer from "./data/dba-to-cloud-engineer.json";
+import j_sysadmin_to_devops_engineer from "./data/sysadmin-to-devops-engineer.json";
+import j_it_support_to_cloud_engineer from "./data/it-support-to-cloud-engineer.json";
+import { CLOUD_GUIDES } from "./pilot/cloud-guides";
+
 import { applyYear2027 } from "./year-2027";
 
 export * from "./slugs";
@@ -148,6 +156,12 @@ const sources = {
     "best-data-science-course-in-chennai": guide_best_data_science_course_in_chennai,
     // ---- 21 Dec 2026: set new-hyderabad ----
     "best-ai-courses-in-hyderabad": guide_best_ai_courses_in_hyderabad,
+    // ---- 22 Dec 2026: the Cloud & DevOps career-switch guides ----
+    "network-engineer-to-cloud-engineer": j_network_engineer_to_cloud_engineer,
+    "qa-to-devops-engineer": j_qa_to_devops_engineer,
+    "dba-to-cloud-engineer": j_dba_to_cloud_engineer,
+    "sysadmin-to-devops-engineer": j_sysadmin_to_devops_engineer,
+    "it-support-to-cloud-engineer": j_it_support_to_cloud_engineer,
 };
 
 /** release 2026-12-11: the comparison blogs' configs (pilot/comparison-blog-kit.js upgrades the live article) */
@@ -162,6 +176,12 @@ const COMPARE_CONFIGS = {
     "best-data-analytics-course-in-bangalore": COMPARE_DA_BANGALORE,
     "best-data-analytics-course-in-india": COMPARE_DA_INDIA,
     "best-generative-ai-agentic-ai-courses": COMPARE_AI_GENAI,
+    // the five Cloud & DevOps career-switch guides take the same template and lead blocks (22 Dec 2026)
+    "network-engineer-to-cloud-engineer": CLOUD_GUIDES["network-engineer-to-cloud-engineer"],
+    "qa-to-devops-engineer": CLOUD_GUIDES["qa-to-devops-engineer"],
+    "dba-to-cloud-engineer": CLOUD_GUIDES["dba-to-cloud-engineer"],
+    "sysadmin-to-devops-engineer": CLOUD_GUIDES["sysadmin-to-devops-engineer"],
+    "it-support-to-cloud-engineer": CLOUD_GUIDES["it-support-to-cloud-engineer"],
 };
 
 /** release 2026-12-11: retargets of live blogs, applied after the comparison upgrade (as in the source's getArticle) */

@@ -24,7 +24,7 @@ export function SkillGapPolaroid({ cta, tilt, copy }) {
           </span>
           <span className="mt-3 block px-1 text-[0.9375rem] leading-tight font-bold tracking-[-0.015em] text-char">{cta.title}</span>
           <span className="mt-1 block px-1 text-[0.8125rem] leading-snug text-smoke">{cta.caption}</span>
-          <button type="button" tabIndex={copy ? -1 : undefined} onClick={() => setOpen(true)} aria-haspopup="dialog" className="mt-3 inline-flex min-h-10 w-full items-center justify-center rounded-full bg-char px-3 text-[0.8125rem] font-semibold text-white transition-colors hover:bg-sapphire">
+          <button type="button" tabIndex={copy ? -1 : undefined} onClick={() => setOpen(true)} aria-haspopup="dialog" className={`mt-3 inline-flex min-h-10 w-full items-center justify-center rounded-full bg-char font-semibold text-white transition-colors hover:bg-sapphire ${cta.oneLine ? "px-1 text-[0.8125rem] whitespace-nowrap md:text-[0.75rem]" : "px-3 text-[0.8125rem]"}`}>
             {cta.button}
           </button>
         </div>

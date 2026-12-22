@@ -1,0 +1,493 @@
+{
+ "slug": "sysadmin-to-devops-engineer",
+ "layout": "v2",
+ "title": "Sysadmin to DevOps Engineer: A Step-by-Step Roadmap (2027)",
+ "description": "Moving from sysadmin to DevOps? A step-by-step roadmap for system administrators: skills to add, certifications in order, job titles and mistakes to avoid.",
+ "canonical": "https://www.learnbay.co/blogs/sysadmin-to-devops-engineer",
+ "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+ "keywords": "sysadmin to devops, system administrator to devops engineer, system administrator to cloud engineer, linux admin to devops engineer, can a system administrator become a devops engineer, sysadmin to devops roadmap",
+ "h1": "Sysadmin to DevOps Engineer: How to Make the Switch in 2027",
+ "h1Highlight": "Sysadmin to DevOps",
+ "eyebrow": null,
+ "category": "Skills & roadmaps",
+ "standfirst": "What a system administrator already brings, what to add for cloud and DevOps, which certifications to aim for in which order, and the roles to apply for.",
+ "caption": null,
+ "facts": [
+  {
+   "value": "5",
+   "label": "steps, from shell scripts to sysadmin capstones"
+  },
+  {
+   "value": "6",
+   "label": "everyday sysadmin tasks mapped to cloud skills"
+  },
+  {
+   "value": "4",
+   "label": "job titles that fit a sysadmin background"
+  }
+ ],
+ "author": {
+  "name": "Sonalisha Mohanty",
+  "url": "/blogs/author/sonalisha-mohanty",
+  "initials": "SM",
+  "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+  "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+ },
+ "published": "2026-12-22T00:00:00+05:30",
+ "modified": "2026-12-22T00:00:00+05:30",
+ "readTime": "9 min",
+ "cover": {
+  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+  "alt": "Cloud and DevOps infrastructure, the next step for a system administrator moving from sysadmin to DevOps",
+  "width": 1280,
+  "height": 853
+ },
+ "program": {
+  "source": "live-card",
+  "label": "LEARNBAY PROGRAM",
+  "title": "Cloud & DevOps for System Administrators",
+  "meta": "5 months · 150+ live hours · Microsoft-verified certification · ₹1,20,000 + GST",
+  "cta": "Explore the program",
+  "href": "/cloud-and-devops/cloud-computing-and-devops-for-system-administrators"
+ },
+ "bodyProgramLinks": [
+  {
+   "href": "/cloud-and-devops/cloud-computing-and-devops-for-system-administrators",
+   "count": 3
+  }
+ ],
+ "finalCta": {
+  "title": "Not sure which step you start from?",
+  "text": "Tell a counsellor what you run today. You will get a straight answer on where you join the sysadmin to DevOps roadmap and how the 5-month course fits around your job.",
+  "primaryCta": "Talk to a counsellor"
+ },
+ "breadcrumbName": "Sysadmin to DevOps Engineer",
+ "itemList": null,
+ "liveLdTypes": [],
+ "related": [
+  "network-engineer-to-cloud-engineer",
+  "qa-to-devops-engineer",
+  "dba-to-cloud-engineer",
+  "it-support-to-cloud-engineer"
+ ],
+ "next": null,
+ "blocks": [
+  {
+   "type": "p",
+   "html": "Yes, a system administrator can become a DevOps engineer, and the move from <strong>sysadmin to DevOps</strong> is one of the most natural switches in IT. You already run servers, users, patches and backups. The switch means doing the same work as code: scripting and Python, one cloud platform such as AWS, and DevOps tools such as Git, CI/CD, Terraform, Ansible, Docker and Kubernetes."
+  },
+  {
+   "type": "p",
+   "html": "This guide is for working Linux and server admins in India who want to move from <strong>system administrator to DevOps engineer</strong> or cloud engineer. It maps what you do today to what the cloud asks for, gives a five-step roadmap, lists certifications in a sensible order, and covers the mistakes that slow the switch down."
+  },
+  {
+   "type": "takeaways",
+   "title": "In short",
+   "items": [
+    "Your admin skills are the base. The switch is about doing the same work as code.",
+    "Learn in order: scripting and Python, one cloud (AWS), the DevOps toolchain, then automation of sysadmin work.",
+    "Aim for AWS Certified Solutions Architect - Associate (SAA-C03) early; add Azure (AZ-104, then AZ-305) if your target employers run on it.",
+    "Apply for Cloud Engineer, Cloud Infrastructure Engineer, DevOps Engineer and SRE roles.",
+    "Prove it with finished projects in Git, not a list of tutorials."
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "why-is-the-move-from-sysadmin-to-devops-a-natural-one",
+   "text": "Why Is the Move From Sysadmin to DevOps a Natural One?",
+   "live": "Why Is the Move From Sysadmin to DevOps a Natural One?",
+   "toc": "Why the move makes sense"
+  },
+  {
+   "type": "p",
+   "html": "Servers are now written as code. The work a sysadmin owns has not gone away: someone still builds machines, controls access, applies patches, takes backups and watches for failures. What has changed is how it is done. In the cloud, a server is created from a template, access is an IAM role, and a patch goes out through a pipeline rather than a late-night login."
+  },
+  {
+   "type": "p",
+   "html": "That puts a system administrator ahead of most people trying to enter DevOps. You already understand processes, permissions, networking, logs and what tends to break overnight. A developer moving into DevOps has to learn all of that from scratch. You mostly need to add automation, cloud services and the habit of keeping every change in Git."
+  },
+  {
+   "type": "h2",
+   "id": "what-is-the-difference-between-a-system-administrator-and-a-devops-engineer",
+   "text": "What Is the Difference Between a System Administrator and a DevOps Engineer?",
+   "live": "What Is the Difference Between a System Administrator and a DevOps Engineer?",
+   "toc": "Sysadmin vs DevOps engineer"
+  },
+  {
+   "type": "p",
+   "html": "A system administrator keeps systems running, often by hand: building servers, managing users, patching, restoring backups. A DevOps engineer automates that work and ties it to how software is built and released, through CI/CD pipelines, infrastructure as code and monitoring that can fix common problems on its own. Put simply, the sysadmin runs the servers; the DevOps engineer writes the code that runs them. Both stand on the same foundations: Linux, networking, security and uptime."
+  },
+  {
+   "type": "h2",
+   "id": "which-sysadmin-skills-carry-over-and-what-do-you-add",
+   "text": "Which Sysadmin Skills Carry Over, and What Do You Add?",
+   "live": "Which Sysadmin Skills Carry Over, and What Do You Add?",
+   "toc": "Skills map"
+  },
+  {
+   "type": "p",
+   "html": "Use this map to see where your current work goes in the cloud. Each row is a job you already do, next to the cloud and DevOps skill that replaces the manual version."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you do today",
+    "What you add for cloud and DevOps"
+   ],
+   "rows": [
+    [
+     "Server builds",
+     "VM lifecycle management and secure image baselining on AWS"
+    ],
+    [
+     "Patching",
+     "Automated patching pipelines"
+    ],
+    [
+     "Users and access",
+     "IAM roles, instance profiles and keyless SSH"
+    ],
+    [
+     "Backups",
+     "Snapshot automation and cross-region DR replication"
+    ],
+    [
+     "Monitoring",
+     "CloudWatch, Prometheus and automated remediation"
+    ],
+    [
+     "Change requests",
+     "Git-based workflows and policy-as-code"
+    ]
+   ],
+   "caption": "Task map taken from Learnbay's Cloud & DevOps for System Administrators course."
+  },
+  {
+   "type": "p",
+   "html": "Nothing on the left disappears. Each row is the same responsibility, done with code that can be reviewed, repeated and rolled back."
+  },
+  {
+   "type": "h2",
+   "id": "sysadmin-to-devops-roadmap-in-five-steps",
+   "text": "Sysadmin to DevOps Roadmap in Five Steps",
+   "live": "Sysadmin to DevOps Roadmap in Five Steps",
+   "toc": "The five-step roadmap"
+  },
+  {
+   "type": "p",
+   "html": "The five steps, in this order: turn Linux commands into scripts, then learn Python; learn one cloud platform properly, starting with AWS; add the DevOps toolchain; apply the tools to sysadmin work; and build projects that prove it. Each one builds on the last, and each ends with something you can show in an interview."
+  },
+  {
+   "type": "h3",
+   "id": "step-1-turn-linux-commands-into-scripts-then-learn-python",
+   "text": "Step 1: Turn Linux Commands Into Scripts, Then Learn Python",
+   "live": "Step 1: Turn Linux Commands Into Scripts, Then Learn Python",
+   "toc": "Step 1: scripting and Python"
+  },
+  {
+   "type": "p",
+   "html": "You may already know most of Linux. The gap for most admins is scripting. Start by turning the commands you type every day into shell scripts with loops, so a task you repeat becomes one you run once. Then learn Python: variables, functions, reading and writing files, exception handling, and the cloud libraries that let you create and manage infrastructure without clicking through a console."
+  },
+  {
+   "type": "p",
+   "html": "<strong>Show this:</strong> a shell script that automates one real chore, such as creating users or checking disk space, and a Python script that performs a cloud task."
+  },
+  {
+   "type": "h3",
+   "id": "step-2-learn-one-cloud-platform-properly-starting-with-aws",
+   "text": "Step 2: Learn One Cloud Platform Properly, Starting With AWS",
+   "live": "Step 2: Learn One Cloud Platform Properly, Starting With AWS",
+   "toc": "Step 2: AWS"
+  },
+  {
+   "type": "p",
+   "html": "Pick one cloud and go deep before touching a second. AWS is a sensible first choice, because EC2, IAM and CloudWatch map directly onto servers, access and monitoring. Learn the basics first: regions and availability zones, the shared responsibility model, EC2, S3, RDS, Lambda, IAM users, roles and policies, security groups and billing alerts. Then move to architecture: Auto Scaling, load balancing, VPC design, network ACLs, EBS snapshots, Multi-AZ databases, and disaster recovery planned around RPO and RTO targets."
+  },
+  {
+   "type": "p",
+   "html": "<strong>Show this:</strong> a static website on S3 behind CloudFront, an application on EC2 with CloudWatch alarms and dashboards, and a multi-tier setup with a load balancer, Auto Scaling and a Multi-AZ database."
+  },
+  {
+   "type": "h3",
+   "id": "step-3-add-the-devops-toolchain",
+   "text": "Step 3: Add the DevOps Toolchain",
+   "live": "Step 3: Add the DevOps Toolchain",
+   "toc": "Step 3: DevOps tools"
+  },
+  {
+   "type": "p",
+   "html": "This is the core of the switch. Work through the tools in roughly this order:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Git.</strong> Branching, merging and pull requests. From now on, every change you make should live in a repository.",
+    "<strong>CI/CD.</strong> Pipelines in Jenkins, GitLab CI or GitHub Actions that lint, test, package and store builds.",
+    "<strong>Configuration and infrastructure as code.</strong> Ansible playbooks and roles to configure servers, and Terraform to create them, with state you understand.",
+    "<strong>Containers.</strong> Docker images, containers and registries, and how a container differs from a VM.",
+    "<strong>Orchestration.</strong> Kubernetes pods, services, ConfigMaps and secrets, and Helm charts.",
+    "<strong>Monitoring.</strong> Prometheus, Grafana dashboards and the ELK Stack for logs."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "<strong>Show this:</strong> a CI pipeline with pull-request checks, and a containerised service pushed to a registry and deployed with proper networking."
+  },
+  {
+   "type": "h3",
+   "id": "step-4-apply-the-tools-to-sysadmin-work",
+   "text": "Step 4: Apply the Tools to Sysadmin Work",
+   "live": "Step 4: Apply the Tools to Sysadmin Work",
+   "toc": "Step 4: your specialisation"
+  },
+  {
+   "type": "p",
+   "html": "Generic DevOps courses stop at the tools. The step that makes a <strong>Linux admin to DevOps engineer</strong> move convincing is using them on problems you already know well:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Hardening and access.</strong> OS hardening, secure image baselines, IAM roles and instance profiles, keyless SSH.",
+    "<strong>Automation.</strong> Patching pipelines, drift detection, desired state configuration and immutable infrastructure.",
+    "<strong>Recovery.</strong> Snapshot automation, cross-region DR replication, failover orchestration and runbooks.",
+    "<strong>Containers for admins.</strong> Container security, image lifecycle, resource isolation and vulnerability scanning.",
+    "<strong>Operations.</strong> Alerting pipelines, automatic remediation, automated rollbacks, policy-as-code and compliance automation."
+   ]
+  },
+  {
+   "type": "h3",
+   "id": "step-5-build-projects-that-prove-it",
+   "text": "Step 5: Build Projects That Prove It",
+   "live": "Step 5: Build Projects That Prove It",
+   "toc": "Step 5: projects"
+  },
+  {
+   "type": "p",
+   "html": "Hiring managers want evidence that you can run infrastructure as code. These four projects cover most of what a sysadmin moving into DevOps will be asked about:"
+  },
+  {
+   "type": "checklist",
+   "twoCol": true,
+   "items": [
+    {
+     "title": "Automated server hardening.",
+     "html": "Harden and patch cloud servers with Linux, EC2 and Ansible, with access management built in.",
+     "cross": false
+    },
+    {
+     "title": "A migration to the cloud.",
+     "html": "Move a legacy setup to AWS with secure access and a written recovery plan.",
+     "cross": false
+    },
+    {
+     "title": "Terraform modules.",
+     "html": "Reusable modules that build the same environment every time, with managed IAM roles.",
+     "cross": false
+    },
+    {
+     "title": "Self-healing monitoring.",
+     "html": "CloudWatch alarms that trigger Lambda and SNS to fix and report a failure without waking anyone up.",
+     "cross": false
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Keep each project in Git with a short README: the problem, what you built and what you would change. That record answers most interview questions before they are asked."
+  },
+  {
+   "type": "h2",
+   "id": "which-certifications-should-a-sysadmin-take-and-in-what-order",
+   "text": "Which Certifications Should a Sysadmin Take, and in What Order?",
+   "live": "Which Certifications Should a Sysadmin Take, and in What Order?",
+   "toc": "Certifications in order"
+  },
+  {
+   "type": "p",
+   "html": "Certifications help a resume get through screening, but they work best next to projects. A sensible order for a system administrator:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "<strong>AWS Certified Cloud Practitioner (CLF-C02).</strong> A quick way to learn AWS vocabulary and core services. You can skip it if you already work on AWS.",
+    "<strong>AWS Certified Solutions Architect - Associate (SAA-C03).</strong> The one most worth having for cloud and DevOps roles. It tests design rather than memory: networking, storage, high availability, disaster recovery and cost.",
+    "<strong>Azure Solutions Architect Expert (AZ-104 and AZ-305).</strong> Worth adding later if your employer or target companies run on Azure. You first pass AZ-104 (Azure Administrator Associate), which is largely identity, role-based access and governance, familiar ground for an admin, then AZ-305 (Azure Solutions Architect).",
+    "<strong>A program certification with projects behind it.</strong> If you study through a course, a certificate tied to graded projects shows what you built, not only what you passed."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "Exam details change, so check the official <a href=\"https://aws.amazon.com/certification/\" target=\"_blank\" rel=\"noopener noreferrer\">AWS Certification</a> and <a href=\"https://learn.microsoft.com/en-us/credentials/\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn credentials</a> pages before you book."
+  },
+  {
+   "type": "h2",
+   "id": "which-job-titles-should-a-sysadmin-target",
+   "text": "Which Job Titles Should a Sysadmin Target?",
+   "live": "Which Job Titles Should a Sysadmin Target?",
+   "toc": "Job titles to target"
+  },
+  {
+   "type": "p",
+   "html": "Do not limit your search to \"DevOps Engineer\". The same skills are hired under several titles, and some are a shorter step from system administration:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "<strong>Cloud Engineer.</strong> Builds and runs cloud infrastructure. The most direct route for a <strong>system administrator to cloud engineer</strong> move.",
+    "<strong>Cloud Infrastructure Engineer.</strong> Focuses on compute, networking, storage and access, usually managed through Terraform.",
+    "<strong>DevOps Engineer.</strong> Owns pipelines, automation and the path from code to production.",
+    "<strong>Site Reliability Engineer (SRE).</strong> Focuses on uptime, monitoring, incident response and automating repeat fixes. It suits admins who have carried the on-call phone."
+   ]
+  },
+  {
+   "type": "p",
+   "html": "These are roles you can apply for, not guarantees. Read several listings for each title, note the tools that keep coming up, and match your projects to them."
+  },
+  {
+   "type": "h2",
+   "id": "how-long-does-it-take-to-move-from-sysadmin-to-devops",
+   "text": "How Long Does It Take to Move From Sysadmin to DevOps?",
+   "live": "How Long Does It Take to Move From Sysadmin to DevOps?",
+   "toc": "How long it takes"
+  },
+  {
+   "type": "p",
+   "html": "It depends on how much scripting and cloud work you already do. An admin who writes shell scripts and has used AWS can start at Step 2 or Step 3. Someone who has only managed on-premise servers through a console should start at Step 1. Self-study time varies widely with the hours you can give each week, and there is no reliable data on a typical figure, so be wary of anyone promising a fixed number of weeks."
+  },
+  {
+   "type": "p",
+   "html": "A structured program gives you a fixed timeline. Learnbay's course for system administrators runs for 5 months and is built for working professionals, with weekday and weekend batches and the option to pause and resume if work gets busy."
+  },
+  {
+   "type": "h2",
+   "id": "common-mistakes-when-switching-from-sysadmin-to-devops",
+   "text": "Common Mistakes When Switching From Sysadmin to DevOps",
+   "live": "Common Mistakes When Switching From Sysadmin to DevOps",
+   "toc": "Common mistakes"
+  },
+  {
+   "type": "checklist",
+   "twoCol": true,
+   "items": [
+    {
+     "title": "Collecting tutorials.",
+     "html": "A Docker video and a Terraform tutorial do not add up to a transition. Finish complete projects instead.",
+     "cross": true
+    },
+    {
+     "title": "Learning three clouds at once.",
+     "html": "Go deep on one, usually AWS, before adding Azure or Google Cloud.",
+     "cross": true
+    },
+    {
+     "title": "Skipping Python.",
+     "html": "Shell scripts take you far, but most cloud automation and tooling expects some Python.",
+     "cross": true
+    },
+    {
+     "title": "Starting with Kubernetes.",
+     "html": "Learn Docker and containers well first. Kubernetes makes far more sense once images and registries are familiar.",
+     "cross": true
+    },
+    {
+     "title": "Working outside Git.",
+     "html": "If your changes are not in a repository, interviewers cannot see them and teams cannot review them.",
+     "cross": true
+    },
+    {
+     "title": "Hiding your admin background.",
+     "html": "Your experience with outages, access and recovery is your advantage. Put it on your resume next to the new tools.",
+     "cross": true
+    }
+   ]
+  },
+  {
+   "type": "h2",
+   "id": "how-learnbays-course-for-system-administrators-fits",
+   "text": "How Learnbay's Course for System Administrators Fits",
+   "live": "How Learnbay's Course for System Administrators Fits",
+   "toc": "Learnbay's sysadmin course"
+  },
+  {
+   "type": "p",
+   "html": "If you would rather follow a set path with mentors than plan it alone, Learnbay's <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-system-administrators\">Cloud & DevOps course for system administrators</a> follows the roadmap above across eight modules in five terms: Linux and Python, AWS from Cloud Practitioner to Solutions Architect, the DevOps toolchain, an optional Azure module with MLOps, and a six-week specialisation built for sysadmins."
+  },
+  {
+   "type": "spec",
+   "items": [
+    {
+     "k": "Duration",
+     "v": "5 months, 150+ hours of live classes"
+    },
+    {
+     "k": "Projects",
+     "v": "10+ guided projects, including 4 capstones from the system administration domain"
+    },
+    {
+     "k": "Certification",
+     "v": "Microsoft-verified certification; preparation for AWS Cloud Practitioner (CLF-C02) and Solutions Architect - Associate (SAA-C03); Azure Solutions Architect Expert (AZ-104 and AZ-305) readiness in the optional Azure module; Microsoft and AWS exam vouchers included"
+    },
+    {
+     "k": "Who it is for",
+     "v": "Working system administrators with 1+ years of experience; not for freshers"
+    },
+    {
+     "k": "Career support",
+     "v": "5 mock interviews, dedicated placement support, interview calls from partner companies"
+    },
+    {
+     "k": "Fee",
+     "v": "₹1,20,000 + GST, with No Cost EMI"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "html": "The specialisation runs week by week through cloud system administration, infrastructure automation, backup and DR, containers for sysadmins, monitoring and observability, and DevOps operations, ending in the four capstones described in Step 5. You can also bring a project from your own job and build it with a mentor. Learnbay has upskilled 40,000+ professionals since 2015; you can read the <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-system-administrators\">full sysadmin to DevOps syllabus</a> or attend a demo class before you decide."
+  },
+  {
+   "type": "p",
+   "html": "For a longer, deeper program across cloud, DevOps and AI, see the <a href=\"/cloud-and-devops/ai-powered-cloud-devops-masters-certification\">AI-powered Cloud & DevOps masters certification</a>. If the sysadmin path is the right fit, the <a href=\"/cloud-and-devops/cloud-computing-and-devops-for-system-administrators\">Learnbay course for system administrators</a> is where to start."
+  }
+ ],
+ "faq": {
+  "heading": "FAQs",
+  "live": null,
+  "id": "faqs",
+  "items": [
+   {
+    "q": "Can a system administrator become a DevOps engineer?",
+    "a": "Yes. A system administrator already understands Linux, networking, access, patching, backups and monitoring, which is the foundation of DevOps. The switch means adding scripting and Python, one cloud platform such as AWS, and tools such as Git, CI/CD, Terraform, Ansible, Docker and Kubernetes, then proving it with projects."
+   },
+   {
+    "q": "How long does it take to move from sysadmin to DevOps?",
+    "a": "It depends on how much scripting and cloud work you already do and how many hours you can give each week. Self-study timelines vary widely. Learnbay's course for system administrators runs for 5 months alongside work, with weekday and weekend batches."
+   },
+   {
+    "q": "Do I need programming experience to become a DevOps engineer?",
+    "a": "You do not need to be a software developer. You do need to write scripts: shell scripting first, then Python for cloud automation. Most DevOps work is automating infrastructure and pipelines, not building applications, so scripting skills matter more than a development background."
+   },
+   {
+    "q": "Which DevOps or cloud certification should a sysadmin take first?",
+    "a": "Start with AWS. AWS Certified Cloud Practitioner (CLF-C02) is an easy first step if AWS is new to you; AWS Certified Solutions Architect - Associate (SAA-C03) is the one most worth having for cloud and DevOps roles. Add Azure Solutions Architect Expert (AZ-104, then AZ-305) later if your target employers run on Azure."
+   },
+   {
+    "q": "What is the difference between a system administrator and a DevOps engineer?",
+    "a": "A system administrator keeps servers and users running, often with manual work. A DevOps engineer automates that work with code and connects it to how software is built and released, using CI/CD pipelines, infrastructure as code and automated monitoring."
+   },
+   {
+    "q": "Should I learn Docker before Kubernetes?",
+    "a": "Yes. Kubernetes runs containers, so it makes much more sense once you can build Docker images, push them to a registry and run containers with proper networking. Learn Docker well first, then move on to Kubernetes pods, services, ConfigMaps, secrets and Helm."
+   },
+   {
+    "q": "Can I make this switch while working as a system administrator?",
+    "a": "Yes, and your current job helps. Start automating tasks you already own, such as user creation, patching or backups, and keep the scripts in Git. Learnbay's course is built for working system administrators, with weekday and weekend batches and the option to pause and resume."
+   },
+   {
+    "q": "Can a system administrator become a cloud engineer instead of a DevOps engineer?",
+    "a": "Yes. Cloud Engineer and Cloud Infrastructure Engineer roles are often a shorter step from system administration, since they focus on servers, networking, storage and access in the cloud. The same roadmap prepares you for Cloud Engineer, DevOps Engineer and Site Reliability Engineer (SRE) roles."
+   }
+  ],
+  "source": "written for this article, 22 Dec 2026"
+ }
+}

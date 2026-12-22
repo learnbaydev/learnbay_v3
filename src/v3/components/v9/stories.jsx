@@ -1,6 +1,5 @@
 import { Fragment } from "react";
 import { BlurFade } from "@/v3/components/ui/blur-fade";
-import { Play } from "@/v3/components/icons";
 import { Marquee } from "@/v3/components/ui/marquee";
 import { ASCI_LINE, stories } from "@/v3/content/home";
 import { HIKE_NOTE } from "@/v3/content/figma-home";
@@ -27,9 +26,6 @@ function PolaroidCard({ p, i, copy }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               {/* resized for the card (about 180px wide, 200px from sm): the CDN file is 440-480px (mobile speed, 22 Dec 2026) */}
               <img src={p.src} srcSet={resizedSrcSet(p.src)} sizes="(min-width: 640px) 200px, 180px" alt={copy ? "" : `${p.name}, ${p.caption}`} width={440} height={418} loading="lazy" decoding="async" className="size-full object-cover object-top"/>
-              {p.video ? (<span className="absolute top-2 right-2 inline-flex items-center gap-1 rounded-full bg-white/95 px-2 py-0.5 text-[0.6875rem] font-semibold text-char">
-                  <Play aria-hidden className="size-3 fill-current"/> Watch
-                </span>) : null}
             </span>
             {/* current employer's logo (client, 3 Dec 2026): a round badge sitting on the photo's bottom edge near the
                 right corner, half over the photo and half over the details (client's wireframe). The card's size, tilt
@@ -52,8 +48,8 @@ function PolaroidCard({ p, i, copy }) {
  * `exclude`: names shown elsewhere on the same page, so no face repeats.
  */
 export function PolaroidStrip({ className, exclude, cta, photosOnly, lead }) {
-    // `photosOnly`: real photos only, no video-testimonial thumbnails (their play icon is printed into the image
-    // and there is no video to open), so no "Watch" or play marks (city page, client 3 Dec 2026)
+    // `photosOnly`: real photos only, without the seven older "Real Stories" cards (city page, client 3 Dec 2026).
+    // Those cards no longer carry a Watch tag or a printed play mark (client, 21 Dec 2026)
     // `lead`: real alumni-pack slugs shown first, e.g. the DevOps learners on the Cloud page (Cloud & DevOps Masters V3,
     // 18 Dec 2026); left out, the strip is as before
     const first = (lead ?? []).map(packPolaroid).filter((p) => !!p);
@@ -83,8 +79,9 @@ export function PolaroidStrip({ className, exclude, cta, photosOnly, lead }) {
  *  (FDE V4 on-page SEO, client 8 Dec 2026) */
 /** `sub`: a page's own line under the heading (FDE V7, 9 Dec 2026); default the shared line */
 /** `photosOnly`, `reviews` (this page's own written reviews) and `lead` (alumni shown first in the photo strip): set only
- *  by the Cloud & DevOps Masters page (18 Dec 2026); left out, the section is as before */
-export function Stories({ plain, ratingAs, sub, photosOnly, reviews = realReviews, lead } = {}) {
+ *  by the Cloud & DevOps Masters page (18 Dec 2026); left out, the section is as before. `exclude`, `cta`: the strip's
+ *  own options, passed through (Cloud & DevOps role pages, 22 Dec 2026) */
+export function Stories({ plain, ratingAs, sub, photosOnly, reviews = realReviews, lead, exclude, cta } = {}) {
     return (<section aria-labelledby="stories-title" className={`v9-panel overflow-hidden ${plain ? "v9-panel--plain" : ""}`}>
       <div className="v9-pad">
         <BlurFade inView className="v9-wrap flex flex-col items-center text-center">
@@ -96,7 +93,7 @@ export function Stories({ plain, ratingAs, sub, photosOnly, reviews = realReview
         </BlurFade>
 
         {/* polaroids on a string */}
-        <PolaroidStrip className="mt-12" photosOnly={photosOnly} lead={lead}/>
+        <PolaroidStrip className="mt-12" photosOnly={photosOnly} lead={lead} exclude={exclude} cta={cta}/>
 
         {/* written reviews: full-width slow loop with faded edges, so no card ends in a hard cut */}
         <div className="v9-fade-x relative mt-8">

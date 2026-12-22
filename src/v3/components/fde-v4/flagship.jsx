@@ -94,14 +94,14 @@ export function FdeV4Flagship({ program, programTitle, lede, projects, title, ta
       <div className="v9-wrap v9-pad">
         <SectionHead id="flagship-title" tag={tag ?? "Capstone projects"} title={title ?? "6 Flagship Projects. Built, Fine-tuned, Deployed."} lede={lede ?? "Each one covers a different AI modality, is built on open-source models, gets fine-tuned, deployed and wrapped in an application layer, and can be reused across several industries."}/>
 
-        {/* the project switcher */}
-        <div role="tablist" aria-label="Flagship projects" className="mt-10 grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-6">
+        {/* the project switcher; five projects fill their rows: 5, 3 + 2, or 2 + 2 + 1 (10-month FDE program, 22 Dec 2026) */}
+        <div role="tablist" aria-label="Flagship projects" className={cn("mt-10 grid grid-cols-2 gap-2", list.length === 5 ? "max-sm:[&>*:last-child]:col-span-2 sm:max-xl:grid-cols-6 sm:max-xl:[&>*]:col-span-2 sm:max-xl:[&>*:nth-child(n+4)]:col-span-3 xl:grid-cols-5" : "sm:grid-cols-3 xl:grid-cols-6")}>
           {list.map((q, k) => {
             const Icon = TAB_BY_SHORT[q.short] ?? TAB_ICONS[k] ?? Sparkles;
             const on = k === active;
             return (<button key={q.name} ref={(el) => {
                     tabs.current[k] = el;
-                }} type="button" role="tab" id={`fv4f-tab-${k}`} aria-selected={on} aria-controls="fv4f-panel" tabIndex={on ? 0 : -1} onClick={() => setActive(k)} onKeyDown={onKey} className={cn("fv4f-tab relative isolate flex items-center gap-3 rounded-[1.125rem] p-2.5 pr-3 text-left", on ? "" : "shadow-[0_0_0_1px_rgb(255_255_255/0.09)] hover:bg-[rgb(255_255_255/0.04)]")}>
+                }} type="button" role="tab" id={`fv4f-tab-${k}`} aria-selected={on} aria-controls="fv4f-panel" tabIndex={on ? 0 : -1} onClick={() => setActive(k)} onKeyDown={onKey} className={cn("fv4f-tab relative isolate flex items-center gap-3 rounded-[1.125rem] p-2.5 pr-3 text-left max-[23.4375rem]:gap-2 max-[23.4375rem]:pr-2", on ? "" : "shadow-[0_0_0_1px_rgb(255_255_255/0.09)] hover:bg-[rgb(255_255_255/0.04)]")}>
                 {/* the selected tab is a white card that glides to the tab picked (client, 9 Dec 2026: "the selected one
                     will look in white"); one shared element, so it moves rather than blinks. Reduced motion: it jumps */}
                 {on ? (<motion.span aria-hidden layoutId="fv4f-tab-on" transition={still ? { duration: 0 } : { type: "spring", stiffness: 380, damping: 34, mass: 0.9 }} className="absolute inset-0 -z-10 rounded-[1.125rem] bg-[#fff] shadow-[0_0.75rem_2rem_-1rem_rgb(255_255_255/0.45)]"/>) : null}
@@ -211,7 +211,7 @@ function Panel({ p, k, program, programTitle, imageOnly }) {
       </div>
 
       <div className={cn("rounded-[1.5rem] bg-[#fff] p-6 sm:p-8", !more && "max-md:hidden")}>
-        <CardHead title="Tools by layer" aside="Open-source first"/>
+        <CardHead title="Tools by layer" aside={p.toolsAside ?? "Open-source first"}/>
         <Stack p={p}/>
       </div>
 
