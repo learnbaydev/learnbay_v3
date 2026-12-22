@@ -23,6 +23,9 @@ async function uploadFileToS3(localPath, s3Key) {
     Key: s3Key,
     Body: fileContent,
     ContentType: contentType,
+    // every file under _next/static has a content hash (or the build id) in its path, so it never changes:
+    // browsers and CloudFront may keep it for a year (PageSpeed "efficient cache policy", 22 Dec 2026)
+    CacheControl: "public, max-age=31536000, immutable",
   };
 
   try {
