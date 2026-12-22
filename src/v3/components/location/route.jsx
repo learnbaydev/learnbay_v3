@@ -1,6 +1,7 @@
 import { FloatingActions } from "@/v3/components/site/floating-actions";
 import { unshipped } from "@/v3/content/locations/course-city/unshipped";
 import { RevealHeads } from "@/v3/components/home/reveal-heads";
+import lazy from "@/v3/styles/lazy-sections.module.css";
 import { BANGALORE_AI_PATH, BANGALORE_FDE_PATH, getBangaloreFde, getFdeCity, getLocation } from "@/v3/content/locations";
 
 /** The WhatsApp chat the floating button opens on pages whose data has no `whatsappLauncher` of its own. */
@@ -107,7 +108,8 @@ export function LocationView({ d: page, batches }) {
     };
     return (<div className="v9">
       {locationJsonLd(d, next).map((o, i) => (<script key={i} type="application/ld+json" dangerouslySetInnerHTML={ld(o)}/>))}
-      <div id="main">
+      {/* lazy.main: sections 2-5 skip rendering until near the viewport, as the later ones already do (mobile speed) */}
+      <div id="main" className={lazy.main}>
         <LocationProgramPage d={d} batches={batches}/>
       </div>
       {/* pages with a hero demo form: the sticky bar opens it in a popup ("lb:demo" = DEMO_EVENT in skill-gap-cta.tsx) */}
