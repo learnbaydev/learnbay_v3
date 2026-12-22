@@ -11,6 +11,7 @@ import { packPolaroid, polaroids } from "@/v3/content/people";
 import { ReviewCard } from "@/v3/components/v9/review-card";
 import { SkillGapPolaroid } from "@/v3/components/location/skill-gap-cta";
 import { HikeCard, RatingBoard } from "@/v3/components/v9/rating-proof";
+import { resizedSrcSet } from "@/v3/lib/resized";
 
 const tilts = [-3, 2.2, -1.6, 3, -2.4, 1.4];
 
@@ -24,7 +25,8 @@ function PolaroidCard({ p, i, copy }) {
           <span className="relative block">
             <span className="relative block aspect-[1/0.95] overflow-hidden rounded-[0.625rem] bg-canvas">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={p.src} alt={copy ? "" : `${p.name}, ${p.caption}`} width={440} height={418} loading="lazy" decoding="async" className="size-full object-cover object-top"/>
+              {/* resized for the card (about 180px wide, 200px from sm): the CDN file is 440-480px (mobile speed, 22 Dec 2026) */}
+              <img src={p.src} srcSet={resizedSrcSet(p.src)} sizes="(min-width: 640px) 200px, 180px" alt={copy ? "" : `${p.name}, ${p.caption}`} width={440} height={418} loading="lazy" decoding="async" className="size-full object-cover object-top"/>
               {p.video ? (<span className="absolute top-2 right-2 inline-flex items-center gap-1 rounded-full bg-white/95 px-2 py-0.5 text-[0.6875rem] font-semibold text-char">
                   <Play aria-hidden className="size-3 fill-current"/> Watch
                 </span>) : null}
