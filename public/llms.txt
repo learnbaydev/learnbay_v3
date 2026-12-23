@@ -38,6 +38,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
  
 ## Forward Deployed Engineer (FDE) Programs
 [Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): 32-week live FDE course for software engineers with 3+ years of experience, covering LLMs, RAG, voice AI, AI agents and MCP, MLOps and LLMOps, with 320+ live hours, 10+ projects (4 for real clients), Microsoft and IIT Patna certificates, and placement support
+[FDE Career Transition Program](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition): 10-month live online program for people new to coding who want to become Forward Deployed AI Engineers: Python and software basics from zero, then the full FDE track with GenAI and AI agents, 22 modules, 35 projects (4 for clients), Microsoft certification, and placement support
 [Forward Deployed Engineer Course in India](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india): 12-month live online FDE course for IT professionals across India, with 400+ live hours, IIT Patna, IBM, and Microsoft certifications, and placement assistance
  
 ## Cloud & DevOps Programs by IT Role

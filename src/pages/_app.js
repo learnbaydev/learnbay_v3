@@ -110,6 +110,8 @@ const V3_PAGES = new Set([
   "/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations",
   // FDE course page: the Forward Deployed AI Engineer Accelerator (reference FDEAccelerator branch, 19 Dec 2026)
   "/artificial-intelligence/forward-deployed-engineer-course",
+  // the FDE Career Transition Program (10 months), 23 Dec 2026
+  "/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition",
 ]);
 // every v3 blog counts too (slug list only, no article data), so a new blog needs no line above
 const isV3Page = (asPath = "") => {

@@ -11,6 +11,10 @@ const warn = (...a) => { if (!(a[0] === "nesting selector" && a[1].includes("\\&
 const inKeyframes = (n) => { for (let p = n.parent; p; p = p.parent) if (p.type === "atrule" && /keyframes$/.test(p.name)) return true; return false; };
 const inAtRule = (n, re) => { for (let p = n.parent; p; p = p.parent) if (p.type === "atrule" && re.test(p.name)) return true; return false; };
 
+// 0. Tailwind source directives a package's CSS left uncompiled in the build (@theme, @utility, ...): browsers
+// drop them, and Next's production CSS minifier fails on them ("Double colon") (FDE Career Transition, 23 Dec 2026)
+root.walkAtRules(/^(theme|utility|custom-variant|tailwind|variant|source|plugin|config|reference|apply)$/, (a) => a.remove());
+
 // 1. fonts come from next/font in learnbay_v3 (same families, same --font-* variables)
 root.walkAtRules("font-face", (a) => a.remove());
 root.walkRules((r) => { if (/plus_jakarta_sans|instrument_serif/.test(r.selector)) r.remove(); });

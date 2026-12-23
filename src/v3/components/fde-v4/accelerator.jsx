@@ -34,7 +34,7 @@ export function FdeProgramFit({ c }) {
             </li>))}
         </ol>
 
-        <ul className="mt-3 grid gap-3 md:grid-cols-3">
+        <ul className={cn("mt-3 grid gap-3", c.options.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3")}>
           {c.options.map((o) => {
             const ours = Boolean(o.badge);
             return (<li key={o.name} className={cn(ours ? dark : card, "flex flex-col !p-6 sm:!p-7")}>
