@@ -157,7 +157,6 @@ const Blogs = (props) => (
     <Head>
       <title>{TITLE}</title>
       <meta name="description" content={DESCRIPTION} />
-      <meta name="keywords" content={KEYWORDS.join(', ')} />
       <meta name="robots" content="index, follow, max-image-preview:large" />
       <link rel="canonical" href={CANONICAL} />
       <link
@@ -188,14 +187,16 @@ const Blogs = (props) => (
           <meta name="twitter:image:alt" content={IMAGE_ALT} />
         </>
       )}
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(buildSchema(props)),
-        }}
-      />
     </Head>
+
+    {/* In the body, not next/head: _document leaves out its site-wide Organization block only when it finds the
+        page's own Organization node in the body HTML, so in <Head> /blogs had two Organization blocks. */}
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(buildSchema(props)),
+      }}
+    />
 
     <BlogHome {...props} />
   </>
