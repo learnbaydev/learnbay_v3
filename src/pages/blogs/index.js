@@ -157,7 +157,6 @@ const Blogs = (props) => (
     <Head>
       <title>{TITLE}</title>
       <meta name="description" content={DESCRIPTION} />
-      <meta name="keywords" content={KEYWORDS.join(', ')} />
       <meta name="robots" content="index, follow, max-image-preview:large" />
       <link rel="canonical" href={CANONICAL} />
       <link
