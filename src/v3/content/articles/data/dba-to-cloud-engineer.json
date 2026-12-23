@@ -4,7 +4,7 @@
  "title": "DBA to Cloud Engineer: How to Become a Cloud DBA (2027)",
  "description": "Move from DBA to cloud engineer: the skills to add, AWS for DBAs, database DevOps, certifications in order and the cloud DBA job titles to target.",
  "canonical": "https://www.learnbay.co/blogs/dba-to-cloud-engineer",
- "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+ "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/dba-to-cloud-engineer-cover-1200x630.webp",
  "keywords": "dba to cloud engineer, how to become a cloud dba, cloud database engineer, database devops, aws for dbas, dba career switch to devops, cloud dba roadmap",
  "h1": "DBA to Cloud Engineer: How to Become a Cloud DBA, Step by Step",
  "h1Highlight": "DBA to Cloud Engineer",
@@ -37,10 +37,10 @@
  "modified": "2026-12-22T00:00:00+05:30",
  "readTime": "8 min",
  "cover": {
-  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/dba-to-cloud-engineer-cover-1200x630.webp",
   "alt": "DBA to cloud engineer: taking database skills to managed cloud databases and DevOps",
-  "width": 1280,
-  "height": 853
+  "width": 1200,
+  "height": 630
  },
  "program": {
   "source": "live-card",

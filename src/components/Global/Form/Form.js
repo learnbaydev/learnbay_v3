@@ -40,6 +40,7 @@ const Form = ({
   courseId,
   gatedPdf,
   leadPlatform,
+  thankYou,
 }) => {
   const router = useRouter();
   const inPopup = useContext(InPopupContext);
@@ -242,6 +243,14 @@ const Form = ({
             "cloud-sys-admin",
             "cloud-network-pro",
           ];
+
+          // A page can name its own thank-you page: the 7 Cloud & DevOps V2 pages' header form passed no flag, so the
+          // lead was sent and the popup just closed, with no thank-you page and no form_complete event (SEO check, 23 Dec 2026)
+          if (thankYou) {
+            router.push(thankYou);
+            setSubmitting(false);
+            return;
+          }
 
           // 1. Determine which thank you page to use
           const thankYouPath = cloudAndDevopsCouserIds.includes(courseId)

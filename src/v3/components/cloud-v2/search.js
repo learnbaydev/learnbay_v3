@@ -1,7 +1,7 @@
 export const ROLE_SEARCH = {
     network: {
         title: "Cloud & DevOps Course for Network Engineers - Learnbay",
-        description: "Cloud and DevOps course for network engineers: 150+ live hours, AWS cloud networking, Terraform network automation and 4 networking capstones. Enrol now!",
+        description: "Cloud and DevOps course for network engineers: 150+ live hours on AWS networking, Terraform automation and 4 capstones. Enrol now!",
         audience: "Network engineers and network professionals with 1+ years of experience",
         teaches: ["Cloud networking on AWS", "VPC design and CIDR planning", "Network automation with Terraform and CI/CD", "Network device automation with Python and Ansible", "Azure Virtual Network (VNet) design", "Network security on AWS", "Service mesh and zero trust", "Docker and Kubernetes", "DevOps"],
         jobs: ["Cloud Network Engineer", "Cloud Engineer", "DevOps Engineer", "Network Automation Engineer"],
@@ -26,7 +26,7 @@ export const ROLE_SEARCH = {
     },
     qa: {
         title: "Cloud & DevOps Course for Testers and QA Engineers - Learnbay",
-        description: "DevOps course for testers, QA engineers and SDETs: 150+ live hours on CI/CD quality gates, Terraform, Selenium Grid on Kubernetes and AWS. Enrol now!",
+        description: "DevOps course for testers, QA engineers and SDETs: 150+ live hours on CI/CD, Terraform, Selenium Grid, Kubernetes and AWS.",
         audience: "QA engineers, software testers and SDETs with 1+ years of QA experience",
         teaches: ["Continuous testing in CI/CD", "CI/CD quality gates with Jenkins and GitLab CI", "Test environments with Terraform", "Selenium Grid on Kubernetes", "Cloud testing on AWS", "Docker and Kubernetes", "DevOps"],
         jobs: ["SDET", "QA DevOps Engineer", "DevOps Engineer", "Cloud Engineer"],
@@ -47,7 +47,7 @@ export const ROLE_SEARCH = {
     },
     dba: {
         title: "Cloud DBA & DevOps Course for Database Admins - Learnbay",
-        description: "Cloud DBA course for working DBAs: AWS RDS, Aurora and DMS migrations, plus database DevOps with Terraform, Liquibase and Flyway. 150+ live hours, 4 capstones.",
+        description: "Cloud DBA course for working DBAs: AWS RDS, Aurora, DMS migrations and database DevOps. 150+ live hours and 4 capstones.",
         audience: "Database administrators with 1+ years of experience",
         jobs: ["Cloud DBA", "Cloud Database Engineer", "Database Reliability Engineer", "DevOps Engineer"],
         teaches: ["Managed cloud databases on AWS: RDS for MySQL, PostgreSQL, Oracle and SQL Server, Aurora and DynamoDB", "Database migration with AWS DMS", "Backup, recovery and high availability in the cloud", "Database DevOps with Terraform, Liquibase and Flyway", "CI/CD for schema changes", "DevOps"],
@@ -72,7 +72,7 @@ export const ROLE_SEARCH = {
     },
     sysadmin: {
         title: "Cloud & DevOps Course for System Administrators - Learnbay",
-        description: "Sysadmin to DevOps in 5 months: live classes on Linux, AWS, Terraform, Ansible, Docker and Kubernetes, 4 sysadmin capstones and Microsoft certification.",
+        description: "Sysadmin to DevOps in 5 months: live classes on Linux, AWS, Terraform, Docker and Kubernetes, 4 capstones and Microsoft certification.",
         audience: "System administrators and Linux administrators with 1+ years of experience",
         jobs: ["Cloud Engineer", "DevOps Engineer", "Site Reliability Engineer (SRE)", "Cloud Infrastructure Engineer"],
         teaches: ["Linux administration and shell scripting", "Python for automation", "AWS cloud infrastructure", "Infrastructure as code with Terraform", "Configuration management with Ansible", "Patching pipelines and auto-remediation", "Docker and Kubernetes", "DevOps"],
@@ -93,7 +93,7 @@ export const ROLE_SEARCH = {
     },
     itops: {
         title: "Cloud Support & DevOps Course for IT Support & Ops - Learnbay",
-        description: "Cloud support and DevOps course for IT support and IT operations engineers with 1+ years of experience: 150+ live hours, 10+ projects, AWS and Azure. Enrol now!",
+        description: "Cloud support and DevOps course for IT support and IT operations: 150+ live hours, 10+ projects, AWS and Azure. Enrol now!",
         audience: "IT support and IT operations engineers with 1+ years of experience",
         jobs: ["Cloud Support Engineer", "Cloud Operations Engineer", "Site Reliability Engineer (SRE)", "DevOps Engineer"],
         teaches: ["Cloud support and cloud operations", "Alert handling and incident management", "Root cause analysis and on-call readiness", "AIOps and automated remediation", "SLOs, error budgets and SRE runbooks", "AWS", "DevOps"],

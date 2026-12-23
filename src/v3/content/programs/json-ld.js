@@ -14,11 +14,15 @@ export function programMetadata(d) {
     };
 }
 
-/** Course + BreadcrumbList + FAQPage. No Product and no AggregateRating. */
+const ORG_ID = `${SITE}/#organization`;
+
+/** Course + BreadcrumbList + FAQPage + WebPage. No Product and no AggregateRating. */
 export function programJsonLd(d) {
+    const page = d.meta.canonical;
     const course = {
         "@context": "https://schema.org",
         "@type": "Course",
+        "@id": `${page}#course`,
         name: d.jsonLd.name ?? d.meta.title,
         ...(d.jsonLd.alternateName ? { alternateName: d.jsonLd.alternateName } : {}),
         description: d.jsonLd.description ?? d.meta.description,
@@ -28,7 +32,10 @@ export function programJsonLd(d) {
         ...(d.jsonLd.audience ? { audience: { "@type": "EducationalAudience", audienceType: d.jsonLd.audience } } : {}),
         ...(d.jsonLd.credential ? { educationalCredentialAwarded: d.jsonLd.credential } : {}),
         ...(d.jsonLd.language ? { inLanguage: d.jsonLd.language } : {}),
-        provider: { "@type": "Organization", name: "Learnbay", url: `${SITE}/`, sameAs: organizationJsonLd.sameAs },
+        // the provider is the site's Learnbay Organization node, by its @id (SEO check, 23 Dec 2026). "name" stays ahead of
+        // "@id": _document.js drops the site-wide Organization block from a page whose JSON-LD has "@id":"…#organization",
+        // "name":"Learnbay" in that order, and this is a reference to that block, not a copy of it
+        provider: { "@type": "Organization", name: "Learnbay", "@id": ORG_ID, url: `${SITE}/`, sameAs: organizationJsonLd.sameAs },
         // a page with no published fee leaves the price out (10-month FDE program, 22 Dec 2026)
         offers: { "@type": "Offer", ...(d.jsonLd.price ? { price: d.jsonLd.price, priceCurrency: "INR" } : {}), category: d.jsonLd.category ?? "Educational" },
         ...(d.jsonLd.syllabus
@@ -44,6 +51,7 @@ export function programJsonLd(d) {
     const breadcrumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
+        "@id": `${page}#breadcrumb`,
         itemListElement: d.breadcrumb.map((b, i) => ({
             "@type": "ListItem",
             position: i + 1,
@@ -60,5 +68,19 @@ export function programJsonLd(d) {
             acceptedAnswer: { "@type": "Answer", text: it.list ? `${it.a} ${it.list.join(", ")}.` : it.a },
         }))),
     };
-    return [course, breadcrumb, faq];
+    // the page itself, tying the course, the breadcrumb and the publisher together, as the v3 city pages do (SEO check,
+    // 23 Dec 2026: the Cloud & DevOps pages had no WebPage block)
+    const webPage = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": `${page}#webpage`,
+        url: page,
+        name: d.meta.title,
+        description: d.meta.description,
+        inLanguage: "en-IN",
+        breadcrumb: { "@id": `${page}#breadcrumb` },
+        mainEntity: { "@id": `${page}#course` },
+        publisher: { "@id": ORG_ID },
+    };
+    return [webPage, course, breadcrumb, faq];
 }

@@ -2,9 +2,9 @@
  "slug": "sysadmin-to-devops-engineer",
  "layout": "v2",
  "title": "Sysadmin to DevOps Engineer: A Step-by-Step Roadmap (2027)",
- "description": "Moving from sysadmin to DevOps? A step-by-step roadmap for system administrators: skills to add, certifications in order, job titles and mistakes to avoid.",
+ "description": "Moving from sysadmin to DevOps? A step-by-step roadmap: skills to add, certifications in order, job titles and mistakes to avoid.",
  "canonical": "https://www.learnbay.co/blogs/sysadmin-to-devops-engineer",
- "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+ "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/sysadmin-to-devops-engineer-cover-1200x630.webp",
  "keywords": "sysadmin to devops, system administrator to devops engineer, system administrator to cloud engineer, linux admin to devops engineer, can a system administrator become a devops engineer, sysadmin to devops roadmap",
  "h1": "Sysadmin to DevOps Engineer: How to Make the Switch in 2027",
  "h1Highlight": "Sysadmin to DevOps",
@@ -37,10 +37,10 @@
  "modified": "2026-12-22T00:00:00+05:30",
  "readTime": "9 min",
  "cover": {
-  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/sysadmin-to-devops-engineer-cover-1200x630.webp",
   "alt": "Cloud and DevOps infrastructure, the next step for a system administrator moving from sysadmin to DevOps",
-  "width": 1280,
-  "height": 853
+  "width": 1200,
+  "height": 630
  },
  "program": {
   "source": "live-card",

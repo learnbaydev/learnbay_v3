@@ -7,7 +7,7 @@ v3styles: guide
 topic: skills
 title: 'Network Engineer to Cloud Engineer: A Step-by-Step Roadmap for 2027'
 Stitle: 'Network Engineer to Cloud Engineer: 2027 Career Roadmap'
-description: 'How to move from network engineer to cloud network engineer: the skills map, a 5-step roadmap, AWS and Azure certifications, NetDevOps tools and job titles.'
+description: 'How to move from network engineer to cloud network engineer: skills map, 5-step roadmap, AWS and Azure certifications and job titles.'
 keywords: 'network engineer to cloud engineer, how to become a cloud network engineer, devops for network engineers, netdevops, cloud course for network engineers, can a network engineer become a devops engineer, cloud networking certification, network automation'
 category: 'Skills & roadmaps'
 date: 22/12/2026
@@ -16,7 +16,7 @@ author: Sonalisha Mohanty
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
 readTime: 9 min
 canonicalUrl: https://www.learnbay.co/blogs/network-engineer-to-cloud-engineer
-image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg
-imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg
+image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/network-engineer-to-cloud-engineer-cover-1200x630.webp
+imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/network-engineer-to-cloud-engineer-cover-1200x630.webp
 alt: 'Network engineer to cloud engineer: moving routing, firewall and VPN skills to cloud networks on AWS and Azure'
 ---
