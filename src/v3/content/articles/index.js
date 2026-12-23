@@ -93,6 +93,10 @@ import { article as guide_best_data_science_course_in_chennai } from "./pilot/co
 // 21 Dec 2026, set new-hyderabad
 import { article as guide_best_ai_courses_in_hyderabad } from "./pilot/course-blogs/best-ai-courses-in-hyderabad";
 
+// 23 Dec 2026, set new-mumbai
+import { article as guide_best_ai_courses_in_mumbai } from "./pilot/course-blogs/best-ai-courses-in-mumbai";
+import { article as guide_best_data_science_course_in_mumbai } from "./pilot/course-blogs/best-data-science-course-in-mumbai";
+
 // 22 Dec 2026, reference CND_OtherPagesANDblogs: the five Cloud & DevOps career-switch guides, one per role course page
 import j_network_engineer_to_cloud_engineer from "./data/network-engineer-to-cloud-engineer.json";
 import j_qa_to_devops_engineer from "./data/qa-to-devops-engineer.json";
@@ -156,6 +160,9 @@ const sources = {
     "best-data-science-course-in-chennai": guide_best_data_science_course_in_chennai,
     // ---- 21 Dec 2026: set new-hyderabad ----
     "best-ai-courses-in-hyderabad": guide_best_ai_courses_in_hyderabad,
+    // ---- 23 Dec 2026: set new-mumbai ----
+    "best-ai-courses-in-mumbai": guide_best_ai_courses_in_mumbai,
+    "best-data-science-course-in-mumbai": guide_best_data_science_course_in_mumbai,
     // ---- 22 Dec 2026: the Cloud & DevOps career-switch guides ----
     "network-engineer-to-cloud-engineer": j_network_engineer_to_cloud_engineer,
     "qa-to-devops-engineer": j_qa_to_devops_engineer,
