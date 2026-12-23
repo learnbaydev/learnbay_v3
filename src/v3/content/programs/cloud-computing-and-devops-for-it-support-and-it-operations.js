@@ -802,7 +802,7 @@ export const cloudComputingAndDevopsForItSupportAndItOperations = {
         ]
     },
     "jsonLd": {
-        "workload": "P5M",
+        "workload": "PT150H",
         "price": "120000",
         "prerequisites": "This program is suitable for entry to mid-level IT professionals with a minimum of 1 year of work experience. Professionals working as IT support and IT Ops Engineers are the most welcomed for this certification.."
     },

@@ -45,7 +45,7 @@ export default function CloudComputingAndDevopsForDatabaseAdministratorsPage() {
           href="https://d32and0ii3b8oy.cloudfront.net/web/s3_main/cloud-computing/website-icon.webp"
         />
       </MetaHead>
-      <Navbar popup={true} interstedInHide={true} />
+      <Navbar popup={true} interstedInHide={true} thankYou="/Thank-you-cloud" />
       <V3Root styles={rootStyles}>
         <div className="v9 fv4-page">
           {programJsonLd(data).map((o, i) => (

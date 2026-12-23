@@ -2,9 +2,9 @@
  "slug": "qa-to-devops-engineer",
  "layout": "v2",
  "title": "QA to DevOps Engineer: A Step-by-Step Career Guide (2027)",
- "description": "How testers and SDETs move from QA to DevOps engineer: continuous testing, a skills map, a 5-step roadmap, certifications in order and roles to target.",
+ "description": "How testers and SDETs move from QA to DevOps engineer: skills map, 5-step roadmap, certifications in order and roles to target.",
  "canonical": "https://www.learnbay.co/blogs/qa-to-devops-engineer",
- "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+ "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/qa-to-devops-engineer-cover-1200x630.webp",
  "keywords": "QA to DevOps engineer, devops for QA engineers, devops for testers, devops for SDET, continuous testing, can a manual tester move to devops, QA to DevOps roadmap, tester to DevOps",
  "h1": "QA to DevOps Engineer: How Testers Move Into DevOps, Step by Step",
  "h1Highlight": "QA to DevOps Engineer",
@@ -37,10 +37,10 @@
  "modified": "2026-12-22T00:00:00+05:30",
  "readTime": "9 min",
  "cover": {
-  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg",
+  "src": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/qa-to-devops-engineer-cover-1200x630.webp",
   "alt": "QA to DevOps engineer: moving from test automation to CI/CD pipelines and cloud test infrastructure",
-  "width": 1280,
-  "height": 853
+  "width": 1200,
+  "height": 630
  },
  "program": {
   "source": "live-card",

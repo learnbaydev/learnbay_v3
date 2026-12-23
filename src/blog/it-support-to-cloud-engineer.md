@@ -16,7 +16,7 @@ author: Sonalisha Mohanty
 authorUrl: https://www.learnbay.co/blogs/author/sonalisha-mohanty
 readTime: 8 min
 canonicalUrl: https://www.learnbay.co/blogs/it-support-to-cloud-engineer
-image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg
-imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/generated/cloud-devops-w1280.jpg
+image: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/it-support-to-cloud-engineer-cover-1200x630.webp
+imagephone: https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/it-support-to-cloud-engineer-cover-1200x630.webp
 alt: 'Cloud infrastructure illustration for a guide on moving from IT support to a cloud engineer role'
 ---

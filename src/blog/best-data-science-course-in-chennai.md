@@ -5,8 +5,8 @@
 layout: v3
 topic: comparisons
 title: 'Best Data Science Course in Chennai (2027): 10 Programs Ranked'
-Stitle: 'Best Data Science Course in Chennai 2027: Top 10 Programs Ranked'
-description: 'Best data science courses in Chennai 2027: Compare 10 programs, including CMI, IIT Madras and local institutes, by GenAI, projects, fees and access.'
+Stitle: 'Best Data Science Course in Chennai 2027: Top 10 Ranked'
+description: 'Best data science courses in Chennai 2027: 10 programs compared, including CMI and IIT Madras, on GenAI, projects, fees and access.'
 keywords: 'best data science course in chennai, top data science courses in chennai, best data science institute comparison chennai, iit madras data science, cmi msc data science'
 category: 'Data science, Course comparison'
 date: 18/12/2026

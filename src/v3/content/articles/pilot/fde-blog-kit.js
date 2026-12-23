@@ -42,7 +42,8 @@ export const h3 = (text) => ({ type: "h3", id: slug(text), text, live: "" });
 export const p = (html) => ({ type: "p", html });
 export const quick = (html) => ({ type: "note", html: `<p><strong>Quick answer:</strong> ${html}</p>` });
 export const note = (label, html) => ({ type: "note", html: `<p><strong>${label}:</strong> ${html}</p>` });
-const official = (href, label, internal = false) => p(`<span class="arc-official">${internal ? "Program page" : "Official page"}: ${internal ? a(href, label) : ext(href, label)}</span>`);
+// (no href: the site is named in plain text, for an official page that has gone offline: SEMrush, 23 Dec 2026)
+const official = (href, label, internal = false) => p(`<span class="arc-official">${internal ? "Program page" : "Official page"}: ${!href ? label : internal ? a(href, label) : ext(href, label)}</span>`);
 
 export const LEARNBAY = (local, diffLocal) => ({
     title: "1. Learnbay + IIT Patna + IBM: Forward Deployed AI Engineer Program",

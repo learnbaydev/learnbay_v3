@@ -17,10 +17,6 @@ export const aiPoweredCloudDevopsMastersCertification = {
             "href": "/"
         },
         {
-            "label": "Programs",
-            "href": "/#programs"
-        },
-        {
             "label": "AI Powered Cloud and DevOps Engineering Masters Certification Program",
             "href": "/cloud-and-devops/ai-powered-cloud-devops-masters-certification"
         }

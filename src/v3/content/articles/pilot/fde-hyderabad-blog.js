@@ -227,7 +227,9 @@ const QUALITYTHOUGHT = {
     short: "Quality Thought",
     program: "AI Forward Deployed Engineer Program",
     provider: "Quality Thought",
-    page: { href: "https://fde.qualitythought.in/", label: "fde.qualitythought.in" },
+    // fde.qualitythought.in, read 8 Dec 2026, is offline now (a dead link, SEMrush 23 Dec 2026): named without a link, the
+    // entry kept as read that day (client, 23 Dec 2026)
+    page: { href: null, label: "fde.qualitythought.in" },
     duration: "20 weeks, part-time",
     fee: "Not on the FDE site (a separate page lists INR 2,00,000)",
     total: "Not published",

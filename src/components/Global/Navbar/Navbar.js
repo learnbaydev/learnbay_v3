@@ -16,6 +16,7 @@ const Navbar = ({
   interstedInHide,
   DMD,
   careerportalbtn,
+  thankYou,
 }) => {
   const [popups, setPopups] = useState(false);
 
@@ -41,6 +42,7 @@ const Navbar = ({
               dataScienceCounselling={dataScienceCounselling}
               upSkillingHide={true}
               interstedInHide={interstedInHide}
+              thankYou={thankYou}
             />
           )}
         </div>

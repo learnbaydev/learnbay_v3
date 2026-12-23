@@ -111,10 +111,10 @@ const AC_RNTBCI = "https://www.autocarpro.in/news/renault-nissan-technology-busi
 // The Tribune (ANI), 30 Jul 2026: Chubb, first Chennai GCC, about 220 professionals; Nordex, Chennai R&D centre,
 // about 1,000 jobs; 1,220 jobs combined
 const TRIB_CHUBB = "https://www.tribuneindia.com/news/business/global-giants-chubb-nordex-to-establish-maiden-chennai-centres-as-tamil-nadu-expands-industrial-base/";
-// Outsource Accelerator, 25 Mar 2026 (citing Prop News Time): U.S. Bancorp leasing 650,000+ sq ft at Embassy Tech
-// Splendid, Chennai, for its first India GCC; Cognizant to build and operate first (BOT); technology development, data
-// analytics, back office; 3,000-5,000 hires over five years
-const OA_USBANK = "https://news.outsourceaccelerator.com/u-s-bank-chennai-office-lease/";
+// Prop News Time, 20 Mar 2026: U.S. Bancorp leasing more than 650,000 sq ft at Embassy Tech Splendid, Chennai, for its
+// first India GCC; build-operate-transfer with Cognizant; technology, analytics, back office; 3,000-5,000 hires over the
+// next few years. (Was Outsource Accelerator's write-up of this report; its news site went dead, SEMrush 23 Dec 2026)
+const OA_USBANK = "https://propnewstime.com/latestnewsstories/Mjc4MzY=/us-bancorp-plans-6-5-lakh-sq-ft-office-lease-in-chennai-to-establish-first-india-gcc";
 // Analytics India Magazine, 17 Jul 2025: Zoho's Zia LLM (1.3B, 2.6B, 7B parameters), 25+ AI agents, an MCP server
 const AIM_ZOHO = "https://analyticsindiamag.com/ai-news-updates/zoho-goes-all-in-on-ai-with-25-agents-3-zia-llms-and-an-mcp-server";
 // ThePrint (PTI), 18 Sep 2026: Walgreens' first India GCC at DLF Downtown Taramani on the OMR GCC corridor, 250+
@@ -323,8 +323,8 @@ const COPY = {
             {
                 k: "p",
                 r: [
-                    "U.S. Bancorp, for its part, is reported to be leasing 650,000+ sq ft at Embassy Tech Splendid for its first India centre. Cognizant would build and run it first, and 3,000 to 5,000 hires are expected over five years (",
-                    src("Outsource Accelerator, Mar 2026", OA_USBANK),
+                    "U.S. Bancorp, for its part, is reported to be leasing 650,000+ sq ft at Embassy Tech Splendid for its first India centre. Cognizant would build and run it first, and 3,000 to 5,000 hires are expected over the next few years (",
+                    src("Prop News Time, Mar 2026", OA_USBANK),
                     ").",
                 ],
             },
@@ -885,7 +885,7 @@ const COPY = {
                 ],
                 [
                     "Banking technology and analytics",
-                    ["U.S. Bancorp: first India GCC at Embassy Tech Splendid, 3,000 to 5,000 hires expected over five years (", src("Outsource Accelerator, Mar 2026", OA_USBANK), ")"],
+                    ["U.S. Bancorp: first India GCC at Embassy Tech Splendid, 3,000 to 5,000 hires expected over the next few years (", src("Prop News Time, Mar 2026", OA_USBANK), ")"],
                     "Loan Underwriting Copilot, plus the BFSI domain elective",
                 ],
                 [
@@ -913,7 +913,7 @@ const COPY = {
                 ", ",
                 src("The Tribune", TRIB_CHUBB),
                 ", ",
-                src("Outsource Accelerator", OA_USBANK),
+                src("Prop News Time", OA_USBANK),
                 ", ",
                 src("Analytics India Magazine", AIM_ZOHO),
                 ", ",
@@ -1011,7 +1011,7 @@ const COPY = {
         `${AC_HYUNDAI} | Hyundai Chennai plant as software-defined factory test bed: AI end-of-line confirmation in minutes, AI predictive maintenance on vibration and temperature data, SPOT quality inspection | Autocar Professional, 15 Oct 2025; read 10 Dec 2026`,
         `${AC_RNTBCI} | RNTBCI new workspace at Mahindra World City for 2,000 more employees; simulation, after-sales engineering, software validation, AI | Autocar Professional, 25 Sep 2024; read 10 Dec 2026`,
         `${TRIB_CHUBB} | Chubb first Chennai GCC, about 220 professionals; Nordex Chennai R&D centre, about 1,000 jobs | The Tribune (ANI), 30 Jul 2026; read 10 Dec 2026`,
-        `${OA_USBANK} | U.S. Bancorp first India GCC: 650,000+ sq ft at Embassy Tech Splendid, Chennai; Cognizant build-operate-transfer; tech, data analytics, back office; 3,000-5,000 hires over five years (citing Prop News Time) | Outsource Accelerator, 25 Mar 2026; read 10 Dec 2026`,
+        `${OA_USBANK} | U.S. Bancorp first India GCC: more than 650,000 sq ft at Embassy Tech Splendid, Chennai; build-operate-transfer with Cognizant; technology, analytics, back office; 3,000-5,000 hires over the next few years | Prop News Time, 20 Mar 2026; read 23 Dec 2026`,
         `${AIM_ZOHO} | Zoho Zia LLM in 1.3B, 2.6B and 7B sizes; 25+ AI agents; MCP server | Analytics India Magazine, 17 Jul 2025; read 10 Dec 2026`,
         `${PRINT_WBA} | Walgreens first India GCC at DLF Downtown Taramani (OMR GCC corridor), 250+ technology and operational jobs in year one | ThePrint (PTI), 18 Sep 2026; read 10 Dec 2026`,
         "Checked, not used (10 Dec 2026): Ford careers AI job pages for Chennai (search results listed AI, agentic AI and warranty analytics roles, but the pages returned 404 when opened); Freshworks 2026 hiring (only job boards and a 2025 Mint summary; May 2026 layoff news); BioSpectrum, 1 Sep 2026 (its AstraZeneca, GSK and Lilly headcounts refer to Bengaluru, not Chennai)",

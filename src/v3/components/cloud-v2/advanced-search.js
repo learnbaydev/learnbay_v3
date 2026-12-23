@@ -12,7 +12,7 @@
  * Every fact here is from the program's 2027 brochure (Advanced_Cloud_DevOps_Brochure_2027.pdf) or already on the page.
  */
 const TITLE = "Advanced Cloud & DevOps Course: AWS, Azure, GCP - Learnbay";
-const DESCRIPTION = "Advanced cloud and DevOps course for working professionals: 190+ live hours in 5 months on AWS, Azure, GCP, Kubernetes, Terraform and multicloud. Enrol now!";
+const DESCRIPTION = "Advanced cloud and DevOps course: 190+ live hours in 5 months on AWS, Azure, GCP, Kubernetes, Terraform and multicloud. Enrol now!";
 const NAME = "Advanced Cloud & DevOps Program";
 /** job titles learners aim for, as on the role pages' "What jobs can I apply for" answer */
 const JOBS = ["Cloud Engineer", "DevOps Engineer", "Cloud Operations Engineer", "Build and Release Engineer"];

@@ -137,7 +137,9 @@ function guide(g) {
         about: g.about.map((name) => ({ "@type": "Occupation", name })),
         mentions: [
             ...g.creds.map((k) => ({ "@type": "EducationalOccupationalCredential", ...CREDENTIALS[k] })),
-            { "@type": "Course", name: page.label, url: `https://www.learnbay.co${page.href}` },
+            // the course page as a WebPage: a bare Course here (name and url only) was flagged invalid, missing description, offers,
+            // provider and hasCourseInstance (SEMrush, 23 Dec 2026); the course page itself carries the full Course schema
+            { "@type": "WebPage", name: page.label, url: `https://www.learnbay.co${page.href}` },
         ],
         factLinks: g.factLinks,
         jump: [

@@ -815,7 +815,7 @@ export const advancedCloudComputingAndDevopsProgram = {
         ]
     },
     "jsonLd": {
-        "workload": "P5M",
+        "workload": "PT190H",
         "price": "120000",
         "prerequisites": "You should know about Python, Machine Learning, & basic Deep Learning before joining the program."
     },

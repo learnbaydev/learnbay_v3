@@ -790,7 +790,7 @@ export const cloudComputingAndDevopsForQaAndSoftwareTestEngineers = {
         ]
     },
     "jsonLd": {
-        "workload": "P5M",
+        "workload": "PT150H",
         "price": "120000",
         "prerequisites": "This program is suitable for entry to mid-level working professionals with a minimum of 1 year of work experience in the IT domain."
     },

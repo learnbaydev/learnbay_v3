@@ -57,7 +57,8 @@ export function advancedData(live) {
     };
     return {
         ...d,
-        breadcrumb: d.breadcrumb.map((b, i) => (i === 1 && b.href === "/#programs" ? { ...b, label: "Cloud and DevOps" } : b)),
+        // the second step opens the Cloud & DevOps Masters page, as on the role pages: /#programs is no page (SEO check, 23 Dec 2026)
+        breadcrumb: d.breadcrumb.map((b, i) => (i === 1 && b.href === "/#programs" ? { label: "Cloud and DevOps", href: "/cloud-and-devops/ai-powered-cloud-devops-masters-certification" } : b)),
         hero: { ...d.hero, facts: d.hero.facts.map((f) => (f.label === "Program fee" ? { ...f, value: `${FEE} + 18% GST` } : f)) },
         overview: {
             ...d.overview,
