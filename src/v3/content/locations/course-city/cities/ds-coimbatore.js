@@ -104,8 +104,9 @@ const BGSW = "https://www.bosch-softwaretechnologies.com/en/our-company/press-re
 const INDIALAND = "https://m.thewire.in/article/ptiprnews/a-new-chapter-begins-state-street-moves-into-indialand-tech-park-strengthening-coimbatores-rise-as-a-global-tech-hub";
 // CRISIL rating rationale, Sep 2025: KMCH "operates a 854-bed multispecialty hospital in Coimbatore"
 const KMCH = "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/KovaiMedicalCenterandHospitalLimited_September%2026_%202025_RR_376955.html";
-// PSG Hospitals events page (live, latest item 9 Dec 2026): PSG Hospitals, Coimbatore
-const PSG = "https://www.psghospitals.com/event/";
+// PSG Hospitals, Coimbatore: a 1,400-bed tertiary care hospital of PSG IMSR (Wikipedia). The hospital's own events page
+// went dead and its site stopped answering (SEMrush 23 Dec 2026)
+const PSG = "https://en.wikipedia.org/wiki/PSG_Institute_of_Medical_Sciences_%26_Research";
 export const DS_COIMBATORE_CITY = {
     course: "ds",
     place: "india",
@@ -696,7 +697,7 @@ const COPY = {
                 ],
                 [
                     "Healthcare",
-                    [k("Kovai Medical Center and Hospital"), ", 854 beds (", src("CRISIL, Sep 2025", KMCH), "); ", k("PSG Hospitals"), " (", src("PSG Hospitals", PSG), ")"],
+                    [k("Kovai Medical Center and Hospital"), ", 854 beds (", src("CRISIL, Sep 2025", KMCH), "); ", k("PSG Hospitals"), " (", src("Wikipedia", PSG), ")"],
                     "Samsung Health Monitor App project; Healthcare domain elective",
                 ],
             ],
@@ -778,7 +779,7 @@ const COPY = {
         `${BGSW} | BGSW Coimbatore, first R&D unit outside Bangalore (Jan 2023) | 10 Dec 2026`,
         `${INDIALAND} | IndiaLand Tech Park tenants incl. Accenture, Cognizant, State Street (Jul 2025, company release) | 10 Dec 2026`,
         `${KMCH} | KMCH 854-bed hospital, Coimbatore (CRISIL, Sep 2025) | 10 Dec 2026`,
-        `${PSG} | PSG Hospitals, Coimbatore | 10 Dec 2026`,
+        `${PSG} | PSG Hospitals, Coimbatore: a 1,400-bed tertiary care hospital (PSG IMSR, Wikipedia) | 23 Dec 2026`,
     ],
 };
 export const applyCoimbatoreDs = (d) => buildCourseCity(d, DS_COURSE, C, COPY);

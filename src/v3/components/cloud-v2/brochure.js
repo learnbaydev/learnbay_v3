@@ -150,7 +150,9 @@ export function withBrochure(d, role) {
         // second step is the Cloud and DevOps category in place of "Programs" on the home page ("point to that")
         // and the title and description now carry the words people search with (competitor check, 22 Dec 2026; ./search.ts)
         meta: { ...d.meta, title: ROLE_SEARCH[role].title, description: enrol(ROLE_SEARCH[role].description), ogTitle: ROLE_SEARCH[role].title, ogDescription: enrol(ROLE_SEARCH[role].description) },
-        breadcrumb: d.breadcrumb.map((b, i) => (i === 1 && b.href === "/#programs" ? { label: "Cloud and DevOps", href: "/cloud-and-devops" } : b)),
+        // (/cloud-and-devops is no page, a 404 SEMrush reported on 23 Dec 2026: the step now opens the Cloud & DevOps Masters
+        // program, the category's flagship page)
+        breadcrumb: d.breadcrumb.map((b, i) => (i === 1 && b.href === "/#programs" ? { label: "Cloud and DevOps", href: "/cloud-and-devops/ai-powered-cloud-devops-masters-certification" } : b)),
         // and the credential the page awards, for answer engines (AEO check, 22 Dec 2026: the Course schema had none)
         jsonLd: { ...d.jsonLd, prerequisites: `For ${r.many} with 1+ years of experience. Not for freshers, fresh graduates or students.`, audience: ROLE_SEARCH[role].audience, teaches: ROLE_SEARCH[role].teaches, credential: "Microsoft-verified certification in Cloud & DevOps" },
     };

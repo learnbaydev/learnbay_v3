@@ -82,8 +82,9 @@ const MP_AUTO = "https://invest.mp.gov.in/old_portal/?p=5134";
 const VECV = "https://www.autocarpro.in/news/ve-commercial-vehicles-to-set-up-%e2%82%b9544-crore-amt-manufacturing-facility-in-madhya-pradesh-129135?amp=1";
 // Indian Television, Apr 2026: "Indore-based" Prataap Snacks, maker of Yellow Diamond
 const PRATAAP = "https://indiantelevision.com/?p=221898";
-// SOPA, About (live): The Soybean Processors Association of India, headquartered in Indore
-const SOPA = "https://laravel.sopa.org/about-sopa/info";
+// SOPA, About us (live): "SOPA was established in 1979 with its headquarters at Indore" (the old laravel.sopa.org page
+// went dead, SEMrush 23 Dec 2026)
+const SOPA = "https://sopa.org/about-us/";
 // About Amazon India, Jun 2025: Amazon fulfilment network, including its first fulfilment centre in Indore
 const AMZ = "https://www.aboutamazon.in/news/operations/prime-day-2025-amazon-fulfillment-centers-india";
 export const DS_INDORE_CITY = {
@@ -743,7 +744,7 @@ const COPY = {
         `${MP_AUTO} | Pithampur auto cluster: VECV, Force Motors, Mahindra 2 Wheelers | 10 Dec 2026`,
         `${VECV} | VECV ₹544 cr AMT facility in Madhya Pradesh (Oct 2025) | 10 Dec 2026`,
         `${PRATAAP} | Prataap Snacks (Yellow Diamond), Indore-based (Apr 2026) | 10 Dec 2026`,
-        `${SOPA} | SOPA headquartered in Indore | 10 Dec 2026`,
+        `${SOPA} | SOPA established in 1979 with its headquarters at Indore | 23 Dec 2026`,
         `${AMZ} | Amazon's first fulfilment centre in Indore (Jun 2025) | 10 Dec 2026`,
     ],
 };
