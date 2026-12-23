@@ -188,14 +188,16 @@ const Blogs = (props) => (
           <meta name="twitter:image:alt" content={IMAGE_ALT} />
         </>
       )}
-
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(buildSchema(props)),
-        }}
-      />
     </Head>
+
+    {/* In the body, not next/head: _document leaves out its site-wide Organization block only when it finds the
+        page's own Organization node in the body HTML, so in <Head> /blogs had two Organization blocks. */}
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(buildSchema(props)),
+      }}
+    />
 
     <BlogHome {...props} />
   </>
