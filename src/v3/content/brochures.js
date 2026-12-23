@@ -12,6 +12,7 @@ export const BROCHURES = {
     "/datascience/india/artificial-intelligence-ai-course-training-india": AI_MASTER,
     "/datascience/india/artificial-intelligence-ai-course-training-kolkata": AI_MASTER,
     "/blogs/best-ai-courses-in-hyderabad": AI_MASTER,
+    "/blogs/best-ai-courses-in-mumbai": AI_MASTER,
     // the Cloud & DevOps role pages (22 Dec 2026): each role's 2027 brochure, uploaded 22 Dec under the same names; each
     // career guide offers its own role's brochure
     "/cloud-and-devops/cloud-computing-and-devops-for-network-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_Network_Professionals.pdf",

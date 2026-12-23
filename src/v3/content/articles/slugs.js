@@ -75,6 +75,9 @@ export const COURSE_BLOG_SLUGS = [
     "best-data-science-course-in-chennai",
     // 21 Dec 2026: set new-hyderabad
     "best-ai-courses-in-hyderabad",
+    // 23 Dec 2026: set new-mumbai
+    "best-ai-courses-in-mumbai",
+    "best-data-science-course-in-mumbai",
 ];
 
 /** the five Cloud & DevOps career-switch guides (reference CND_OtherPagesANDblogs, 22 Dec 2026), one per role course

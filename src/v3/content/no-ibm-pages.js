@@ -7,6 +7,8 @@ export const NO_IBM_PAGES = new Set([
     "/blogs/best-ai-courses-in-hyderabad",
     "/blogs/best-ai-courses-in-chennai",
     "/blogs/best-data-science-course-in-chennai",
+    "/blogs/best-ai-courses-in-mumbai",
+    "/blogs/best-data-science-course-in-mumbai",
     "/blogs/ai-course-fees-in-india",
     "/blogs/ai-engineer-salary-in-india",
     "/blogs/how-to-become-an-ai-engineer",
