@@ -3,6 +3,7 @@ export const NO_IBM_PAGES = new Set([
     "/datascience/india/artificial-intelligence-ai-course-training-india",
     "/datascience/india/artificial-intelligence-ai-course-training-kolkata",
     "/artificial-intelligence/forward-deployed-engineer-course",
+    "/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition",
     "/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
     "/blogs/best-ai-courses-in-hyderabad",
     "/blogs/best-ai-courses-in-chennai",

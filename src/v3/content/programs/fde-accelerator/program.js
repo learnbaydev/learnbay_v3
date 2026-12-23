@@ -27,18 +27,15 @@ export const FDE_ACCELERATOR = {
                 body: "Start at AI engineering. Ship for clients from Term 1.",
                 badge: "This program",
             },
+            // two programs only, the Career Transition Program at 10 months (its 2027 brochure) and linked to its page
+            // (client, 22 Dec 2026: "which program fits you shall have only two programs - one 32 weeks program that is for
+            // this program and one for 10 months program the career transition program")
             {
                 when: "Want FDE, not from a coding background",
-                length: "12 months",
+                length: "10 months",
                 name: "FDE Career Transition Program",
                 body: "Learn coding and software engineering fundamentals first, then FDE.",
-            },
-            {
-                when: "Want AI skills for your current role",
-                length: "For your current role",
-                name: "GenAI for SDE",
-                body: "Add GenAI skills to the software you build today.",
-                href: "/artificial-intelligence/genai-software-developers",
+                href: "/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition",
             },
         ],
         unsure: "Not sure? Your Program Advisor checks your background and confirms the track with you.",
@@ -69,7 +66,7 @@ export const FDE_ACCELERATOR = {
             math: "6 months of modules + 6 weeks of client delivery = one career move.",
             // client, 19 Dec 2026: "Put at end if you need all go for the Learnbay's 12-months FDE Career Transition Program"
             // shown as a callout (client, 19 Dec 2026: "Highlight this in someway"), the program name in bold
-            more: { ask: "Need all the basics?", go: "Go for Learnbay's", name: "12-month FDE Career Transition Program" },
+            more: { ask: "Need all the basics?", go: "Go for Learnbay's", name: "10-month FDE Career Transition Program" },
         },
     },
     roadmap: {

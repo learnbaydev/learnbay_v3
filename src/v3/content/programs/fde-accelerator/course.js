@@ -111,7 +111,7 @@ export const FDE_ACCELERATOR_COPY = {
             "You want to build and deploy AI, not just use it",
             "You enjoy client conversations as much as writing code",
         ],
-        no: ["You don't code professionally yet (see the 12-month FDE Career Transition Program)", "You want a job promise in 3 months", "You only want recorded videos"],
+        no: ["You don't code professionally yet (see the 10-month FDE Career Transition Program)", "You want a job promise in 3 months", "You only want recorded videos"],
         fitTitle: "Is this forward deployed engineer course right for you?",
     },
     // the brochure's program pages (pp8, 10-22) as their own sections, in the brochure's order (19 Dec 2026, client: "these
@@ -516,8 +516,8 @@ const FAQ = [
                 a: "For engineers who like both code and clients, yes. Demand is rising fast (FDE job postings rose more than 1,000%, against 13% for all tech jobs, per Lightcast data reported by Fortune), and the role builds engineering and client skills together, which carry into senior FDE, solutions architect and AI engineering lead roles.",
             },
             {
-                q: "Can a fresher become a forward deployed engineer?",
-                a: "Not through this course. It is built for software engineers with 3+ years of experience, so it starts straight at AI. If you don't code professionally yet, Learnbay's 12-month FDE Career Transition Program teaches coding and software engineering fundamentals first, then FDE.",
+                q: "Is the FDE Accelerator for freshers?",
+                a: "Not through this course. It is built for software engineers with 3+ years of experience, so it starts straight at AI. If you don't code professionally yet, Learnbay's 10-month FDE Career Transition Program teaches coding and software engineering fundamentals first, then FDE.",
             },
             {
                 q: "Is this FDE course online, and is it available across India?",
@@ -587,7 +587,7 @@ const FAQ = [
             },
             {
                 q: "Is this program beginner-friendly?",
-                a: "No, and that is by design. It is for software engineers with 3+ years of experience, so you skip the programming basics you already know and start with AI from week 1. Not from a coding background? Learnbay's 12-month FDE Career Transition Program starts with coding fundamentals.",
+                a: "No, and that is by design. It is for software engineers with 3+ years of experience, so you skip the programming basics you already know and start with AI from week 1. Not from a coding background? Learnbay's 10-month FDE Career Transition Program starts with coding fundamentals.",
             },
             {
                 q: "What are the learning modes at Learnbay?",
@@ -628,7 +628,7 @@ const FAQ = [
             },
             {
                 q: "Do I need coding experience to join?",
-                a: "Yes. You should code professionally today. The program makes your Python production-grade for AI in Term 1, but it does not teach programming from zero. If you need that first, the 12-month FDE Career Transition Program covers coding and software engineering fundamentals before FDE.",
+                a: "Yes. You should code professionally today. The program makes your Python production-grade for AI in Term 1, but it does not teach programming from zero. If you need that first, the 10-month FDE Career Transition Program covers coding and software engineering fundamentals before FDE.",
             },
             {
                 q: "Can I pursue the FDE course while having a full-time job or from a different time zone?",
@@ -651,7 +651,7 @@ const FAQ = [
             },
             {
                 q: "Should I choose the FDE Accelerator, the FDE Career Transition Program or GenAI for SDE?",
-                a: "Choose the FDE Accelerator (32 weeks) if you want to become a forward deployed AI engineer and already code professionally with 3+ years of experience. Choose the 12-month FDE Career Transition Program if you want the FDE role but need coding fundamentals first. Choose GenAI for SDE to add GenAI skills to your current software role. Your Program Advisor confirms the track with you.",
+                a: "Choose the FDE Accelerator (32 weeks) if you want to become a forward deployed AI engineer and already code professionally with 3+ years of experience. Choose the 10-month FDE Career Transition Program if you want the FDE role but need coding fundamentals first. Choose GenAI for SDE to add GenAI skills to your current software role. Your Program Advisor confirms the track with you.",
             },
         ],
     },
