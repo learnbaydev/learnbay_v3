@@ -9,6 +9,8 @@ export const BROCHURES = {
     "/cloud-and-devops/ai-powered-cloud-devops-masters-certification": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI-Powered_Cloud_DevOps_Engineering_Master_Program.pdf",
     // the 2027 Accelerator brochure replaces the old 12-month PDF under the same name (upload it before deploying)
     "/artificial-intelligence/forward-deployed-engineer-course": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/forward-deployed-engineer-course.pdf",
+    // the Hyderabad FDE blog offers the Accelerator brochure too (SEO check row 19, approved 24 Dec 2026)
+    "/blogs/best-forward-deployed-engineer-courses-in-hyderabad": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/forward-deployed-engineer-course.pdf",
     // the 10-month Career Transition brochure (24 Dec 2026; upload it before deploying)
     "/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/forward-deployed-engineer-career-transition-course.pdf",
     // the GenAI and Agentic AI Master Program brochure, as on its program page. It still names IBM; linked for now
