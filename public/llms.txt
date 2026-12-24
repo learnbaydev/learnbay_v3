@@ -273,12 +273,16 @@ Research each program individually to understand its curriculum, mentorship opti
 [Best Data Analytics Course in Bangalore](https://www.learnbay.co/blogs/best-data-analytics-course-in-bangalore): Compares 10 data analytics programs in Bangalore on SQL, Power BI, AI skills, A/B testing, and GCC and startup hiring
 [Best Data Analyst Course in Pune](https://www.learnbay.co/blogs/best-data-analyst-course-in-pune): Compares 10 data analyst programs in Pune on Excel, SQL, Power BI, AI automation, and BFSI and supply chain projects
 [Data Analyst Course Fee Guide](https://www.learnbay.co/blogs/data-analyst-course-fee-guide): Explains data analyst course fees, certifications, EMI options, and factors that affect program pricing
+[Data Science Course Fees in India](https://www.learnbay.co/blogs/data-science-course-fees-in-india): 22 official fees, from bootcamps to IIT and IIM programs, with GST, EMI, duration and payback
 [How to Choose the Right Data Science Program](https://www.learnbay.co/blogs/how-to-choose-the-right-data-science-program-for-your-career-goals): How to evaluate goals, skills, and learning modes when choosing a data science program
 
 ### Careers, Hiring & Job Market
 [AI Hiring Trends: 6 High-Value AI Jobs in India](https://www.learnbay.co/blogs/ai-jobs-in-india): AI hiring trends in India covering 6 high-value AI roles, career paths, skills, and salaries
 [Impact of AI on India's Job Market](https://www.learnbay.co/blogs/impact-of-ai-on-indias-job-market): AI's impact on hiring, layoffs, in-demand skills, and career opportunities across Indian industries
 [Will AI Replace Data Scientists?](https://www.learnbay.co/blogs/will-ai-replace-data-scientists): Facts and myths about AI agents and the future of data science jobs
+[Data Scientist Salary in India](https://www.learnbay.co/blogs/data-scientist-salary-in-india): Pay by experience, city, company and skill from Indeed, AmbitionBox and Taggd, plus open data science jobs
+[Data Science vs Data Analytics](https://www.learnbay.co/blogs/data-science-vs-data-analytics): Roles, skills, tools, daily work, India pay and career paths compared, plus data science vs machine learning
+[Data Science Interview Questions](https://www.learnbay.co/blogs/data-science-interview-questions): 70 questions with model answers on statistics, SQL, Python, ML, case studies, GenAI and behavioural rounds
 [Accelerate Data Science Careers in the Agentic AI Age](https://www.learnbay.co/blogs/accelerate-data-science-careers-in-agentic-ai): How agentic AI is changing data science careers and the skills needed to stay relevant
 [Tech Layoffs Survival Skills](https://www.learnbay.co/blogs/master-tech-layoffs-survival-skills): 4 future-proof skills that help professionals stay resilient through tech layoffs and automation
 [Tech & Non-Tech Careers in Bangalore](https://www.learnbay.co/blogs/tech-non-tech-careers-bangalore-guide): Trending tech and non-tech careers in Bangalore, with job demand, skill gaps, and opportunities
@@ -294,6 +298,7 @@ Research each program individually to understand its curriculum, mentorship opti
 ### Skills & Roadmaps
 [Generative AI Learning Path](https://www.learnbay.co/blogs/step-by-step-generative-ai-learning-path): A step-by-step GenAI learning path with skills, tools, and projects for freshers and professionals
 [Top Generative AI Skills to Get Hired](https://www.learnbay.co/blogs/top-generative-ai-skills-to-get-hired): Job-ready GenAI skills including LLMs, prompt engineering, RAG, and AI agents
+[Data Science Projects](https://www.learnbay.co/blogs/data-science-projects): 35 project ideas from beginner to advanced across six industries, each with a checked public dataset
 [Data Science Roadmap: Beginner to Specialist](https://www.learnbay.co/blogs/data-science-roadmap-beginner-to-specialist): A step-by-step roadmap covering Python, SQL, ML, GenAI, MLOps, and cloud with real projects
 [8 Most Demanded Data Science Tools](https://www.learnbay.co/blogs/8-most-demanded-data-science-tools): The top 8 data science tools, including Spark, TensorFlow, and Tableau, and how they help careers
 [Latest Data Science Trends](https://www.learnbay.co/blogs/latest-data-science-trends): Data science trends including GenAI, explainable AI, and quantum computing

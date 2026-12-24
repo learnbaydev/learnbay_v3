@@ -20,15 +20,10 @@ export const UNSHIPPED = new Set([
     "/datascience/india/data-science-course-training-in-dehradun",
     B("best-data-science-course-in-delhi"),
     B("best-machine-learning-course-in-india"),
-    B("data-science-course-fees-in-india"),
-    B("data-scientist-salary-in-india"),
     B("machine-learning-engineer-salary-in-india"),
-    B("data-science-projects"),
     B("machine-learning-projects"),
-    B("data-science-interview-questions"),
     B("machine-learning-interview-questions"),
     B("machine-learning-roadmap"),
-    B("data-science-vs-data-analytics"),
 ]);
 const shipped = (href) => !UNSHIPPED.has(href);
 /** new URLs (not on the live site) built so far */
