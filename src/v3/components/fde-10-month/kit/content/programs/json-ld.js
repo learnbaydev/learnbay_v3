@@ -12,11 +12,15 @@ export function programMetadata(d) {
         twitter: { card: "summary_large_image", site: "@Learnbay", creator: "@Learnbay", title: ogTitle, description: ogDescription, images: [d.meta.ogImage] },
     };
 }
-/** Course + BreadcrumbList + FAQPage. No Product and no AggregateRating. */
+const ORG_ID = `${SITE}/#organization`;
+
+/** Course + BreadcrumbList + FAQPage + WebPage, as on the FDE Accelerator page (SEO check, 24 Dec 2026). No Product and no AggregateRating. */
 export function programJsonLd(d) {
+    const page = d.meta.canonical;
     const course = {
         "@context": "https://schema.org",
         "@type": "Course",
+        "@id": `${page}#course`,
         name: d.jsonLd.name ?? d.meta.title,
         ...(d.jsonLd.alternateName ? { alternateName: d.jsonLd.alternateName } : {}),
         description: d.jsonLd.description ?? d.meta.description,
@@ -27,7 +31,8 @@ export function programJsonLd(d) {
         ...(d.jsonLd.audience ? { audience: { "@type": "EducationalAudience", audienceType: d.jsonLd.audience } } : {}),
         ...(d.jsonLd.credential ? { educationalCredentialAwarded: d.jsonLd.credential } : {}),
         ...(d.jsonLd.language ? { inLanguage: d.jsonLd.language } : {}),
-        provider: { "@type": "Organization", name: "Learnbay", url: `${SITE}/`, sameAs: organizationJsonLd.sameAs },
+        // "name" stays ahead of "@id": _document.js drops the site-wide Organization block when a page has them the other way round
+        provider: { "@type": "Organization", name: "Learnbay", "@id": ORG_ID, url: `${SITE}/`, sameAs: organizationJsonLd.sameAs },
         // a page with no published fee leaves the price out (10-month FDE program, 22 Dec 2026)
         offers: { "@type": "Offer", ...(d.jsonLd.price ? { price: d.jsonLd.price, priceCurrency: "INR" } : {}), category: d.jsonLd.category ?? "Educational" },
         ...(d.jsonLd.syllabus
@@ -43,6 +48,7 @@ export function programJsonLd(d) {
     const breadcrumb = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
+        "@id": `${page}#breadcrumb`,
         itemListElement: d.breadcrumb.map((b, i) => ({
             "@type": "ListItem",
             position: i + 1,
@@ -59,5 +65,17 @@ export function programJsonLd(d) {
             acceptedAnswer: { "@type": "Answer", text: it.list ? `${it.a} ${it.list.join(", ")}.` : it.a },
         }))),
     };
-    return [course, breadcrumb, faq];
+    const webPage = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": `${page}#webpage`,
+        url: page,
+        name: d.meta.title,
+        description: d.meta.description,
+        inLanguage: "en-IN",
+        breadcrumb: { "@id": `${page}#breadcrumb` },
+        mainEntity: { "@id": `${page}#course` },
+        publisher: { "@id": ORG_ID },
+    };
+    return [webPage, course, breadcrumb, faq];
 }

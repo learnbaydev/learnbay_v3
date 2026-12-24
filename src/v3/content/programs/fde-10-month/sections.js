@@ -92,9 +92,9 @@ export const FDE10_CERTIFICATION = {
         { title: "AI Co-Lab dual certificate", points: ["Endorsed by the startup you build for."] },
     ],
 };
-/** the fee (p67): no figure, the brochure leaves it open */
+/** the fee (p67); the figures are in program.js */
 export const FDE10_FEE = {
-    intro: "Pay at once, or in no-cost EMIs. Ask your Program Advisor for the current fee.",
+    intro: "Pay at once, or in no-cost EMIs.",
     covers: [
         "Live interactive classes",
         "1:1 doubt clearing",

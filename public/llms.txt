@@ -19,11 +19,13 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 ### For Working Professionals
 [GenAI & Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program): 9-month flagship master’s program for working professionals with IBM certification
 [AI Course in India](https://www.learnbay.co/datascience/india/artificial-intelligence-ai-course-training-india): 9-month live online AI course for working professionals and graduates across India, covering Python, ML, GenAI, AI agents, and LLMOps, with projects and placement assistance
+[GenAI & Agentic AI Certification Program](https://www.learnbay.co/genai-agentic-ai-program): Live classes on LLMs, AI agents, and real-world AI projects with IBM certification
  
 ### For Software Developers & Tech Professionals
 [GenAI & Agentic AI for Software Developers](https://www.learnbay.co/artificial-intelligence/genai-software-developers): Designed for software engineers — build LLM-powered applications, autonomous AI agents, RAG pipelines, and production-grade AI systems
 [SDE Master Program in GenAI & Agentic AI](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai): Designed for SDEs and senior IT professionals – build autonomous AI agents, learn LLMOps, and automation with IBM certification
 [AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program): A master’s program for tech professionals to learn LLMOps and Agentic AI, automation & AI system architecture
+[Generative AI & Machine Learning Program](https://www.learnbay.co/datascience/artificial-intelligence-certification-course): Program for tech professionals to gain hands-on skills in AI, machine learning, and generative AI
  
 ### For Cloud & DevOps Professionals
 [Advanced Cloud & DevOps Program](https://www.learnbay.co/cloud-and-devops/advanced-cloud-computing-and-devops-program): 5-month live online cloud and DevOps course for working professionals in tech and non-tech roles with 1+ years of experience (not for freshers): 190+ hours across 7 modules, from Linux and Python to AWS Cloud Practitioner and Solutions Architect level, an optional Microsoft Azure module, DevOps with CI/CD, Docker, Kubernetes, Terraform and Ansible, and multicloud architecture across AWS, Azure and GCP. 50+ hours of industrial projects, 12+ hours of capstones, Microsoft-verified certification, 5 mock interviews and job referrals; ₹70,000 + GST with No Cost EMI.
@@ -32,6 +34,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
  
 ### For Managers & Leaders
 [GenAI & Agentic AI Program for Managers & Leaders](https://www.learnbay.co/genai-agentic-ai-managers-leaders): IBM-certified course tailored for managers, leaders, and CXOs to lead AI strategy and manage AI teams
+[Data Science & Generative AI Program for Managers & Leaders](https://www.learnbay.co/datascience/data-science-ai-for-managers): Certification program for managers and leaders to make data-driven decisions with data science and AI
  
 ### For Non-tech Professionals
 [Applied AI Practitioner Program](https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program): Designed for non-programmers to gain hands-on applied AI skills without deep coding | IIT Patna certification.
@@ -52,9 +55,13 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 [Master's in Data Science and AI](https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs): Woolf University degree & IBM-certified program to step into high-value careers globally as data scientists
 [Advanced Data Science and GenAI Master Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program): A 13-month program for professionals to learn advanced data science, GenAI, Agentic AI, DSA, and big data with projects | IBM certified
 [Data Science and GenAI Program](https://www.learnbay.co/data-science-genai-program): IBM-certified course for professionals to gain blended learning of data science and GenAI
+[Data Science Courses](https://www.learnbay.co/data-science-courses): Overview of all Learnbay data science courses, from foundation to advanced and GenAI programs
+[Data Science Course in India](https://www.learnbay.co/datascience/data-science-course-training-in-india): Live classes on Python, statistics, machine learning, and GenAI with IBM certification and job support
+[Data Science Foundation Program](https://www.learnbay.co/datascience/data-science-certification-courses): Online foundation program in data science and AI
  
 ## Other Popular Courses
 [Data Analytics & Business Analytics with GenAI](https://www.learnbay.co/artificial-intelligence/generative-ai-analytics-course): IBM-certified course for professionals to improve business decisions with analytics
+[Data Analytics Certification Program](https://www.learnbay.co/datascience/data-analytics-certification-course): For non-tech professionals to learn Excel, SQL, Power BI, Tableau, and GenAI in live classes with real projects and IBM certification
  
 ## City-wise Course Pages
 [Data Science Course in Bangalore](https://www.learnbay.co/datascience/bangalore/data-science-course-training-in-bangalore)
@@ -254,6 +261,7 @@ Research each program individually to understand its curriculum, mentorship opti
 [How to Choose an AI Course in India](https://www.learnbay.co/blogs/how-to-choose-best-ai-course-in-india-with-placement): A 5-learning-model framework for picking an AI course based on live training, projects, mentorship, and career goals
 [Best Generative AI & Agentic AI Courses](https://www.learnbay.co/blogs/best-generative-ai-agentic-ai-courses): Reviews of GenAI and Agentic AI courses covering curriculum and fee structure for working professionals
 [Top Courses in AI, Cybersecurity, Data Science & ML](https://www.learnbay.co/blogs/top-courses-in-ai-cybersecurity-data-science-ml): An overview of top AI, ML, data science, and cybersecurity courses to build practical, job-ready skills
+[AI Course Fees in India](https://www.learnbay.co/blogs/ai-course-fees-in-india): Compares GenAI, agentic AI, and AI/ML course fees from 25 official pages, with cost per hour, EMI, GST, and ROI
 
 ### Course Guides & Comparisons: Forward Deployed Engineer
 [Best Forward Deployed Engineer Courses in India](https://www.learnbay.co/blogs/best-forward-deployed-engineer-courses-in-india): Compares 10 FDE courses in India on fees, placement support, client projects, and syllabus
@@ -278,6 +286,7 @@ Research each program individually to understand its curriculum, mentorship opti
 
 ### Careers, Hiring & Job Market
 [AI Hiring Trends: 6 High-Value AI Jobs in India](https://www.learnbay.co/blogs/ai-jobs-in-india): AI hiring trends in India covering 6 high-value AI roles, career paths, skills, and salaries
+[AI Engineer Salary in India](https://www.learnbay.co/blogs/ai-engineer-salary-in-india): AI engineer pay in India by experience, city, employer, and skill
 [Impact of AI on India's Job Market](https://www.learnbay.co/blogs/impact-of-ai-on-indias-job-market): AI's impact on hiring, layoffs, in-demand skills, and career opportunities across Indian industries
 [Will AI Replace Data Scientists?](https://www.learnbay.co/blogs/will-ai-replace-data-scientists): Facts and myths about AI agents and the future of data science jobs
 [Data Scientist Salary in India](https://www.learnbay.co/blogs/data-scientist-salary-in-india): Pay by experience, city, company and skill from Indeed, AmbitionBox and Taggd, plus open data science jobs
@@ -292,11 +301,15 @@ Research each program individually to understand its curriculum, mentorship opti
 ### GenAI & Agentic AI
 [Agentic AI: Frameworks, Use Cases & Ethics](https://www.learnbay.co/blogs/agentic-ai-ultimate-guide-to-frameworks-use-cases-and-ethics): A guide to agentic AI frameworks, real-world use cases, and ethical challenges
 [What Is Generative AI? Complete Guide](https://www.learnbay.co/blogs/generative-ai-complete-guide): Explains generative AI, deepfakes, and synthetic data, with their benefits, risks, and business impact
+[Agentic AI vs Generative AI](https://www.learnbay.co/blogs/agentic-ai-vs-generative-ai): How an LLM call differs from an agent loop with tools, memory, and planning, with use cases and risks
+[AI vs Machine Learning](https://www.learnbay.co/blogs/ai-vs-machine-learning): 8 key differences, how ML, deep learning, and GenAI fit inside AI, and what to learn first
 [Agentic AI Projects That Get You Hired](https://www.learnbay.co/blogs/agentic-ai-projects-that-get-you-hired): How to build an agentic AI portfolio with real-world projects and case studies that stand out to recruiters
+[25 AI Projects to Build](https://www.learnbay.co/blogs/ai-projects): 25 AI projects across GenAI, RAG, agents, computer vision, and NLP, each with a real dataset or API
 [Top AI Trends](https://www.learnbay.co/blogs/top-ai-trends): The latest AI trends, from generative and agentic AI to NLP, and how they are changing industries
 
 ### Skills & Roadmaps
 [Generative AI Learning Path](https://www.learnbay.co/blogs/step-by-step-generative-ai-learning-path): A step-by-step GenAI learning path with skills, tools, and projects for freshers and professionals
+[How to Become an AI Engineer](https://www.learnbay.co/blogs/how-to-become-an-ai-engineer): A 5-stage AI engineer roadmap with skills, tools, projects, and a 90-day plan
 [Top Generative AI Skills to Get Hired](https://www.learnbay.co/blogs/top-generative-ai-skills-to-get-hired): Job-ready GenAI skills including LLMs, prompt engineering, RAG, and AI agents
 [Data Science Projects](https://www.learnbay.co/blogs/data-science-projects): 35 project ideas from beginner to advanced across six industries, each with a checked public dataset
 [Data Science Roadmap: Beginner to Specialist](https://www.learnbay.co/blogs/data-science-roadmap-beginner-to-specialist): A step-by-step roadmap covering Python, SQL, ML, GenAI, MLOps, and cloud with real projects

@@ -37,7 +37,7 @@ export const FDE_ACCELERATOR_META = {
     title: "FDE Course | Forward Deployed Engineer Course with Placement",
     description: 
     // under 155 characters, so Google shows it whole (SEO pass, 19 Dec 2026); the longer one is the schema's
-    "Learnbay's FDE course for engineers with 3+ years: 32 weeks, 320+ live hours, 4 client projects, placement support, Microsoft and IIT Patna certificates.",
+    "Learnbay's FDE course for engineers with 3+ years: 32 weeks, 320+ live hours, 4 client projects, Microsoft and IIT Patna certificates.",
 };
 
 /** what the program costs and how it can be paid (the brochure, p. 57) */

@@ -1,7 +1,6 @@
 /**
  * FDE 10-month page (FDE Career Transition Program): the FAQ. Every fact is the brochure's (68 pages); the pages each
- * group follows are noted beside it. Direct answer first, 40-60 words each. The fee and EMI answers carry no figures,
- * because the brochure's fee is still to be confirmed (p. 67).
+ * group follows are noted beside it. Direct answer first, 40-60 words each.
  */
 export const FDE10_FAQ = {
     h2: "FDE Career Transition Program FAQs",
@@ -165,11 +164,11 @@ export const FDE10_FAQ = {
             items: [
                 {
                     q: "What is the fee, and what does it cover?",
-                    a: "Ask your Program Advisor for the current fee; GST is added to it. One fee covers the live classes, 1:1 doubt clearing, a project mentor, all 35 projects, AI Co-Lab, the Client Room, 5+ mock interviews and the certification with Microsoft. Ask about the optional DSA module separately.",
+                    a: "The program fee is ₹1,59,000 + GST. One fee covers the live classes, 1:1 doubt clearing, a project mentor, all 35 projects, AI Co-Lab, the Client Room, 5+ mock interviews and the certification with Microsoft. Ask about the optional DSA module separately.",
                 },
                 {
                     q: "Can I pay the fee in EMIs?",
-                    a: "Yes. You can pay the full fee at once, or in no-cost EMIs, which split it into monthly payments. Your Program Advisor shares the current EMI plans and answers your questions on a call. You can see a demo class and check your fit first, then block your seat.",
+                    a: "Yes. You can pay the full fee at once, or in no-cost EMIs from ₹7,999 per month. Your Program Advisor shares the current EMI plans and answers your questions on a call. You can see a demo class and check your fit first, then block your seat.",
                 },
             ],
         },

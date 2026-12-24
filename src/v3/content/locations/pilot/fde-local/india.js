@@ -8,6 +8,7 @@ import { k, link, src } from "../fde-pack/types";
  */
 
 const PROGRAM = "/artificial-intelligence/forward-deployed-engineer-course";
+const CAREER_TRANSITION = "/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition";
 const ROADMAP = "/blogs/forward-deployed-engineer-roadmap";
 const SALARY = "/blogs/forward-deployed-engineer-salary-in-india";
 const CO_LAB = "/ai-co-lab";
@@ -155,6 +156,14 @@ export const LOCAL = {
                 " shows how to close the experience gap these listings set, and the ",
                 link("FDE pay guide for India", SALARY),
                 " shows what each level earns.",
+            ],
+        },
+        {
+            k: "p",
+            r: [
+                "New to coding? This course asks for IT experience, so look at Learnbay's 10-month ",
+                link("FDE Career Transition Program", CAREER_TRANSITION),
+                " instead. It starts with Python from zero and then moves into the FDE track.",
             ],
         },
     ],

@@ -64,6 +64,6 @@ export function Fde10MonthPage() {
             <FdeV4Projects own projects={FDE10_PROJECTS} counts={FDE10_PROJECTS.summary.map(({ value, label }) => ({ value, label }))} note="" {...preset}/>
           </>} tools={<FdeV4Tools groups={FDE10_TOOLS} title="FDE Tools You'll Work With" lede="From Python in week 1 to the cloud a client runs on, across the modules and the capstones." fold/>} skillJumpKit={{ ...FDE_LEAD_KIT, skillJump: "fde-v4" }} skillJumpTravel skillJumpArt={<FdeV4SkillCheck form={{ ...FDE_LEAD_KIT.skillGapForm, program: FDE10_NAME }} source={`program:${FDE10_PATH}`}>
             <FdeV4Roadmap {...FDE10_SKILLS}/>
-          </FdeV4SkillCheck>} skillJumpOwnCta afterSkillJump={<FdeV4PromiseLine line={PROMISE} phrases={PROMISE.match(/[^.]+\./g)?.map((x) => x.trim()) ?? phrasesOf(PROMISE)}/>} outline syllabusFull syllabusPhoneFold feeTitle={d.fee.h2} feeSide={<FeeCovers items={FDE10_FEE.covers}/>} feeCompare={null} feeCta="Ask for the Fee" noMonthly noLoanLine admissionSteps={<FdeV4Admission steps={d.admission.steps}/>}/>
+          </FdeV4SkillCheck>} skillJumpOwnCta afterSkillJump={<FdeV4PromiseLine line={PROMISE} phrases={PROMISE.match(/[^.]+\./g)?.map((x) => x.trim()) ?? phrasesOf(PROMISE)}/>} outline syllabusFull syllabusPhoneFold feeTitle={d.fee.h2} feeSide={<FeeCovers items={FDE10_FEE.covers}/>} feeCompare={null} feeCta="Ask About EMI" noMonthly noLoanLine admissionSteps={<FdeV4Admission steps={d.admission.steps}/>}/>
     </div>);
 }

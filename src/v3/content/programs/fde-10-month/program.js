@@ -6,8 +6,8 @@ import { FDE10_SYLLABUS } from "./syllabus";
 /**
  * /artificial-intelligence/forward-deployed-engineer-course-fde-career-transition: the 10-month FDE program for people new to
  * coding (client, 22 Dec 2026: "this is the brochure of FDe 10 month course program use this and create the webpage for it").
- * Source of every fact: Learnbay_FDE_Career_Transition_Brochure_2027 (68 pages). The brochure leaves the fee open, so the page
- * shows none. It names Microsoft only, and live online classes only: no IIT Patna, IBM, hybrid, Flexi Pass or scholarship here.
+ * Source of every fact: Learnbay_FDE_Career_Transition_Brochure_2027 (68 pages). The fee is on p. 67 since its
+ * 24 Dec 2026 version. It names Microsoft only, and live online classes only: no IIT Patna, IBM, hybrid, Flexi Pass or scholarship here.
  * Learnbay-wide data (company logos, mentors) is the main FDE page's.
  */
 // final address (client, 22 Dec 2026); the first review address redirects (next.config.ts)
@@ -20,7 +20,7 @@ export const fde10Program = {
     meta: {
         // search (22 Dec 2026): "for Beginners" is the search no FDE rival page targets; every one asks for coding first
         title: "FDE Career Transition Program for Beginners | Learnbay",
-        description: "New to coding? Become a Forward Deployed AI Engineer in 10 months: Python from zero, GenAI, AI agents, 35 projects, Microsoft certification, placement support.",
+        description: "New to coding? Become a Forward Deployed AI Engineer in 10 months: Python from zero, GenAI, AI agents, 35 projects and placement support.",
         canonical: `https://www.learnbay.co/${SLUG}`,
         ogImage: fdeProgram.meta.ogImage,
     },
@@ -81,10 +81,10 @@ export const fde10Program = {
         h2: "FDE Career Transition Program Fee",
         mode: "Live online",
         benefits: [],
-        // the brochure's fee is still to be confirmed: no figure anywhere on this page
-        fee: "On request",
+        // p. 67 (24 Dec 2026); the brochure names no EMI tenures, so the page shows none
+        fee: "₹1,59,000",
         gst: "+ GST",
-        emi: "No-cost EMI available",
+        emi: "No-cost EMI from ₹7,999/month",
         emiDetail: FDE10_FEE.intro,
         included: FDE10_FEE.covers,
         emiTiles: [],
@@ -95,8 +95,10 @@ export const fde10Program = {
         name: "Forward Deployed AI Engineer - Career Transition Program",
         alternateName: ["FDE Career Transition Program", "10-month FDE program"],
         description: "A 10-month live online program that takes people new to coding from their first line of Python to a Forward Deployed AI Engineer role: 22 modules, 35 projects with 4 for clients, the full 6-month FDE Accelerator track, 6 weeks of client delivery, certification with Microsoft and placement support.",
-        workload: "",
-        price: "",
+        // 17 weeks of foundations + 32 of the FDE track (syllabus below). No live-hours figure is published, so weeks, not hours
+        workload: "P49W",
+        schedule: { repeatFrequency: "Weekly", repeatCount: 49 },
+        price: "159000",
         modes: ["Online"],
         prerequisites: "No coding background is needed. The program teaches Python and software basics from zero.",
         // tells search and AI answers who the page is for; the FDE Accelerator is the page for engineers with 3+ years
