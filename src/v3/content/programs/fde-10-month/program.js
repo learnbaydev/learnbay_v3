@@ -6,8 +6,8 @@ import { FDE10_SYLLABUS } from "./syllabus";
 /**
  * /artificial-intelligence/forward-deployed-engineer-course-fde-career-transition: the 10-month FDE program for people new to
  * coding (client, 22 Dec 2026: "this is the brochure of FDe 10 month course program use this and create the webpage for it").
- * Source of every fact: Learnbay_FDE_Career_Transition_Brochure_2027 (68 pages). The brochure leaves the fee open, so the page
- * shows none. It names Microsoft only, and live online classes only: no IIT Patna, IBM, hybrid, Flexi Pass or scholarship here.
+ * Source of every fact: Learnbay_FDE_Career_Transition_Brochure_2027 (68 pages). The fee is on p. 67 since its
+ * 24 Dec 2026 version. It names Microsoft only, and live online classes only: no IIT Patna, IBM, hybrid, Flexi Pass or scholarship here.
  * Learnbay-wide data (company logos, mentors) is the main FDE page's.
  */
 // final address (client, 22 Dec 2026); the first review address redirects (next.config.ts)
@@ -81,10 +81,10 @@ export const fde10Program = {
         h2: "FDE Career Transition Program Fee",
         mode: "Live online",
         benefits: [],
-        // the brochure's fee is still to be confirmed: no figure anywhere on this page
-        fee: "On request",
+        // p. 67 (24 Dec 2026); the brochure names no EMI tenures, so the page shows none
+        fee: "₹1,59,000",
         gst: "+ GST",
-        emi: "No-cost EMI available",
+        emi: "No-cost EMI from ₹7,999/month",
         emiDetail: FDE10_FEE.intro,
         included: FDE10_FEE.covers,
         emiTiles: [],
@@ -98,7 +98,7 @@ export const fde10Program = {
         // 17 weeks of foundations + 32 of the FDE track (syllabus below). No live-hours figure is published, so weeks, not hours
         workload: "P49W",
         schedule: { repeatFrequency: "Weekly", repeatCount: 49 },
-        price: "",
+        price: "159000",
         modes: ["Online"],
         prerequisites: "No coding background is needed. The program teaches Python and software basics from zero.",
         // tells search and AI answers who the page is for; the FDE Accelerator is the page for engineers with 3+ years
