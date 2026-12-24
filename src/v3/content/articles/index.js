@@ -97,6 +97,13 @@ import { article as guide_best_ai_courses_in_hyderabad } from "./pilot/course-bl
 import { article as guide_best_ai_courses_in_mumbai } from "./pilot/course-blogs/best-ai-courses-in-mumbai";
 import { article as guide_best_data_science_course_in_mumbai } from "./pilot/course-blogs/best-data-science-course-in-mumbai";
 
+// 24 Dec 2026, set new-ds-guides
+import { article as guide_data_science_course_fees_in_india } from "./pilot/course-blogs/data-science-course-fees-in-india";
+import { article as guide_data_scientist_salary_in_india } from "./pilot/course-blogs/data-scientist-salary-in-india";
+import { article as guide_data_science_projects } from "./pilot/course-blogs/data-science-projects";
+import { article as guide_data_science_interview_questions } from "./pilot/course-blogs/data-science-interview-questions";
+import { article as guide_data_science_vs_data_analytics } from "./pilot/course-blogs/data-science-vs-data-analytics";
+
 // 22 Dec 2026, reference CND_OtherPagesANDblogs: the five Cloud & DevOps career-switch guides, one per role course page
 import j_network_engineer_to_cloud_engineer from "./data/network-engineer-to-cloud-engineer.json";
 import j_qa_to_devops_engineer from "./data/qa-to-devops-engineer.json";
@@ -163,6 +170,12 @@ const sources = {
     // ---- 23 Dec 2026: set new-mumbai ----
     "best-ai-courses-in-mumbai": guide_best_ai_courses_in_mumbai,
     "best-data-science-course-in-mumbai": guide_best_data_science_course_in_mumbai,
+    // ---- 24 Dec 2026: set new-ds-guides ----
+    "data-science-course-fees-in-india": guide_data_science_course_fees_in_india,
+    "data-scientist-salary-in-india": guide_data_scientist_salary_in_india,
+    "data-science-projects": guide_data_science_projects,
+    "data-science-interview-questions": guide_data_science_interview_questions,
+    "data-science-vs-data-analytics": guide_data_science_vs_data_analytics,
     // ---- 22 Dec 2026: the Cloud & DevOps career-switch guides ----
     "network-engineer-to-cloud-engineer": j_network_engineer_to_cloud_engineer,
     "qa-to-devops-engineer": j_qa_to_devops_engineer,

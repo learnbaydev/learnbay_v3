@@ -499,6 +499,67 @@ export const blogPosts = [
         "read": "5 min",
         "date": "2025-04-14",
         "author": "Sonalisha Mohanty"
+    },
+    // 24 Dec 2026, set new-ds-guides: kept last, so the fallback cards on other pages do not change
+    {
+        "slug": "data-science-course-fees-in-india",
+        "title": "Data Science Course Fees in India (2027): Costs, Duration and EMI",
+        "excerpt": "22 official fees, from bootcamps to IIT and IIM programs, with GST, EMI, duration and the real total cost.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/data-science-course-fees-in-india-cover-1200.webp",
+        "alt": "Data science course fees in India for 2027: degrees, IIT and IIM programs and bootcamps compared on fee, GST, EMI and duration",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "10 min",
+        "date": "2026-12-24",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "data-scientist-salary-in-india",
+        "title": "Data Scientist Salary in India 2027: By Experience, City, Company and Skill",
+        "excerpt": "Pay by experience, city, company and skill, each figure with its source and date, plus the data science jobs open today.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/data-scientist-salary-in-india-cover-1200.webp",
+        "alt": "Data scientist salary in India for 2027, rising from fresher to lead, by experience, city, company and skill",
+        "category": "Careers & hiring",
+        "filter": "careers",
+        "read": "9 min",
+        "date": "2026-12-24",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "data-science-projects",
+        "title": "Data Science Projects: 35 Ideas With Real Datasets, by Level and Domain",
+        "excerpt": "Thirty-five projects from beginner to advanced across six industries, each with a checked public dataset and the proof to show.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/data-science-projects-cover-1200.webp",
+        "alt": "Data science projects for 2027: 35 ideas with real datasets across BFSI, healthcare, retail, supply chain, HR and manufacturing",
+        "category": "Skills & roadmaps",
+        "filter": "skills",
+        "read": "20 min",
+        "date": "2026-12-24",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "data-science-interview-questions",
+        "title": "Data Science Interview Questions: 70 Real Questions With Model Answers",
+        "excerpt": "Seventy questions grouped by interview round, each with a short model answer, plus how loops run in India.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/data-science-interview-questions-cover-1200.webp",
+        "alt": "Data science interview questions for 2027 with model answers: statistics, SQL, Python, machine learning, case studies and GenAI rounds",
+        "category": "Careers & hiring",
+        "filter": "careers",
+        "read": "19 min",
+        "date": "2026-12-24",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "data-science-vs-data-analytics",
+        "title": "Data Science vs Data Analytics: Which Career Fits You in 2027?",
+        "excerpt": "Roles, skills, tools, daily work, pay and career paths side by side, and which one to start with.",
+        "image": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/blog/data-science-vs-data-analytics-cover-1200.webp",
+        "alt": "Data science vs data analytics in 2027: the two careers compared on roles, skills, tools and pay in India",
+        "category": "Careers & hiring",
+        "filter": "careers",
+        "read": "8 min",
+        "date": "2026-12-24",
+        "author": "Sonalisha Mohanty"
     }
 ];
 
