@@ -794,6 +794,12 @@ export const CourseData = [
         url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india',
       },
       {
+        // SEO check, 24 Dec 2026: the home page links to the Career Transition page here
+        id: 83,
+        name: 'FDE Career Transition Program for Beginners',
+        url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition',
+      },
+      {
         // AI India release, 21 Dec 2026: footer link to the India AI page
         id: 79,
         name: 'AI Course in India',

@@ -825,6 +825,7 @@ const byBackground = [
     p("<strong>Where Learnbay's track splits.</strong> Its FDE program ends in one of three specialisations, so the final phase fits the clients you intend to work with:"),
     tracks,
     p("Specialisation tracks inside an FDE program are not offered by any other program here. FDE Masters splits its learners by experience instead (an 18-week Career track and a 10-week Advanced track), and the other Hyderabad institutes run one syllabus for everyone."),
+    p(`<strong>New to coding?</strong> The Learnbay program reviewed here asks for IT experience. Its separate 10-month ${a("/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition", "FDE Career Transition Program")} starts with Python from zero, then moves into the FDE track.`),
     {
         type: "band",
         label: "LEARNBAY · FORWARD DEPLOYED AI ENGINEER PROGRAM",

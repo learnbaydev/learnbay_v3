@@ -1189,7 +1189,7 @@ export const article = {
     slug: SLUG,
     layout: "v2",
     title: `Best AI Courses in Mumbai 2027: ${N} Programs Compared`,
-    description: `The best AI courses in Mumbai for 2027: ${N} programs with a Mumbai classroom or lab, compared on syllabus, live hours, fees, placement and certificates.`,
+    description: `The best AI courses in Mumbai for 2027: ${N} programs with a Mumbai classroom or lab, compared on syllabus, fees, placement and certificates.`,
     canonical: URL,
     ogImage: COVER,
     keywords: "best ai courses in mumbai, top ai courses in mumbai, best ai programs mumbai compared, generative ai and agentic ai courses mumbai compared",

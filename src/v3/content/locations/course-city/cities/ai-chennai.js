@@ -141,7 +141,7 @@ export const AI_CHENNAI_CITY = {
     },
     // 54 characters / 508px; description 152 characters / 901px at 13px (audit, 10 Dec 2026)
     title: "AI Course in Chennai with Placement Support - Learnbay",
-    description: "AI course in Chennai: 9 months, 400+ live hours, GenAI and agent projects, Nungambakkam labs, IIT Patna, IBM, Microsoft certificates. From ₹7,999/month.",
+    description: "AI course in Chennai: 9 months, 400+ live hours, GenAI projects, Nungambakkam labs, IIT Patna, IBM, Microsoft certificates. From ₹7,999/month.",
     ogDescription: "Live online AI and ML training for Chennai: build GenAI apps, RAG assistants and AI agents, use the optional Nungambakkam lab, earn IIT Patna, IBM and Microsoft certificates.",
     keywords: [
         "AI course in Chennai",

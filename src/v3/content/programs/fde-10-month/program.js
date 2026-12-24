@@ -20,7 +20,7 @@ export const fde10Program = {
     meta: {
         // search (22 Dec 2026): "for Beginners" is the search no FDE rival page targets; every one asks for coding first
         title: "FDE Career Transition Program for Beginners | Learnbay",
-        description: "New to coding? Become a Forward Deployed AI Engineer in 10 months: Python from zero, GenAI, AI agents, 35 projects, Microsoft certification, placement support.",
+        description: "New to coding? Become a Forward Deployed AI Engineer in 10 months: Python from zero, GenAI, AI agents, 35 projects and placement support.",
         canonical: `https://www.learnbay.co/${SLUG}`,
         ogImage: fdeProgram.meta.ogImage,
     },
@@ -95,7 +95,9 @@ export const fde10Program = {
         name: "Forward Deployed AI Engineer - Career Transition Program",
         alternateName: ["FDE Career Transition Program", "10-month FDE program"],
         description: "A 10-month live online program that takes people new to coding from their first line of Python to a Forward Deployed AI Engineer role: 22 modules, 35 projects with 4 for clients, the full 6-month FDE Accelerator track, 6 weeks of client delivery, certification with Microsoft and placement support.",
-        workload: "",
+        // 17 weeks of foundations + 32 of the FDE track (syllabus below). No live-hours figure is published, so weeks, not hours
+        workload: "P49W",
+        schedule: { repeatFrequency: "Weekly", repeatCount: 49 },
         price: "",
         modes: ["Online"],
         prerequisites: "No coding background is needed. The program teaches Python and software basics from zero.",

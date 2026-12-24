@@ -3,16 +3,26 @@
  * counsellor callback message. The files must be served as attachments (the bucket's /2026/ copies are).
  */
 const AI_MASTER = "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/GenAI_and_Agentic_AI_Master_Program_for_Tech_Professionals.pdf";
+// the Data Science and GenAI Program brochure (names IBM, like AI_MASTER)
+const DS_GENAI = "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Data_Science_and_GenAI_Program.pdf";
 export const BROCHURES = {
     "/cloud-and-devops/ai-powered-cloud-devops-masters-certification": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI-Powered_Cloud_DevOps_Engineering_Master_Program.pdf",
     // the 2027 Accelerator brochure replaces the old 12-month PDF under the same name (upload it before deploying)
     "/artificial-intelligence/forward-deployed-engineer-course": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/forward-deployed-engineer-course.pdf",
+    // the 10-month Career Transition brochure (24 Dec 2026; upload it before deploying)
+    "/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/forward-deployed-engineer-course-fde-career-transition.pdf",
     // the GenAI and Agentic AI Master Program brochure, as on its program page. It still names IBM; linked for now
     // (22 Dec 2026) until an IBM-free version is uploaded for these no-IBM pages.
     "/datascience/india/artificial-intelligence-ai-course-training-india": AI_MASTER,
     "/datascience/india/artificial-intelligence-ai-course-training-kolkata": AI_MASTER,
     "/blogs/best-ai-courses-in-hyderabad": AI_MASTER,
     "/blogs/best-ai-courses-in-mumbai": AI_MASTER,
+    // SEO check, 24 Dec 2026: these buttons took the lead but gave no PDF
+    "/datascience/chennai/artificial-intelligence-ai-course-training-chennai": AI_MASTER,
+    "/blogs/best-data-science-course-in-mumbai": DS_GENAI,
+    "/blogs/best-data-science-course-in-chennai": DS_GENAI,
+    "/datascience/india/data-science-course-training-in-coimbatore": DS_GENAI,
+    "/datascience/india/data-science-course-training-in-indore": DS_GENAI,
     // the Cloud & DevOps role pages (22 Dec 2026): each role's 2027 brochure, uploaded 22 Dec under the same names; each
     // career guide offers its own role's brochure
     "/cloud-and-devops/cloud-computing-and-devops-for-network-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_Network_Professionals.pdf",
