@@ -35,7 +35,7 @@ export const BROCHURES = {
     "/blogs/sysadmin-to-devops-engineer": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_System_Admin_Professionals.pdf",
     "/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_ITS_and_ITOps_Professionals.pdf",
     "/blogs/it-support-to-cloud-engineer": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_ITS_and_ITOps_Professionals.pdf",
-    // the Advanced program: the bucket's copy (19 Oct 2026) says 180+ hours and INR 1,20,000 where the page says 190+ and
-    // INR 70,000, so its buttons keep the counsellor callback until the 2027 PDF is uploaded (SEO check, 23 Dec 2026):
-    // "/cloud-and-devops/advanced-cloud-computing-and-devops-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Advanced_Cloud_and_Devops_Program.pdf",
+    // the Advanced program: its 2027 brochure (190+ hours, INR 70,000) replaces the 19 Oct file under the same name (upload
+    // it before deploying; 24 Dec 2026)
+    "/cloud-and-devops/advanced-cloud-computing-and-devops-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Advanced_Cloud_and_Devops_Program.pdf",
 };
