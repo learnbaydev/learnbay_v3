@@ -84,6 +84,8 @@ export const COURSE_BLOG_SLUGS = [
     "data-science-projects",
     "data-science-interview-questions",
     "data-science-vs-data-analytics",
+    // 26 Dec 2026: set new-delhi
+    "best-data-science-course-in-delhi",
 ];
 
 /** the five Cloud & DevOps career-switch guides (reference CND_OtherPagesANDblogs, 22 Dec 2026), one per role course
