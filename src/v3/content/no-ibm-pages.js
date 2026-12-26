@@ -10,6 +10,7 @@ export const NO_IBM_PAGES = new Set([
     "/blogs/best-data-science-course-in-chennai",
     "/blogs/best-ai-courses-in-mumbai",
     "/blogs/best-data-science-course-in-mumbai",
+    "/blogs/best-data-science-course-in-delhi",
     "/blogs/data-science-course-fees-in-india",
     "/blogs/data-scientist-salary-in-india",
     "/blogs/data-science-projects",

@@ -104,6 +104,9 @@ import { article as guide_data_science_projects } from "./pilot/course-blogs/dat
 import { article as guide_data_science_interview_questions } from "./pilot/course-blogs/data-science-interview-questions";
 import { article as guide_data_science_vs_data_analytics } from "./pilot/course-blogs/data-science-vs-data-analytics";
 
+// 26 Dec 2026, set new-delhi
+import { article as guide_best_data_science_course_in_delhi } from "./pilot/course-blogs/best-data-science-course-in-delhi";
+
 // 22 Dec 2026, reference CND_OtherPagesANDblogs: the five Cloud & DevOps career-switch guides, one per role course page
 import j_network_engineer_to_cloud_engineer from "./data/network-engineer-to-cloud-engineer.json";
 import j_qa_to_devops_engineer from "./data/qa-to-devops-engineer.json";
@@ -176,6 +179,8 @@ const sources = {
     "data-science-projects": guide_data_science_projects,
     "data-science-interview-questions": guide_data_science_interview_questions,
     "data-science-vs-data-analytics": guide_data_science_vs_data_analytics,
+    // ---- 26 Dec 2026: set new-delhi ----
+    "best-data-science-course-in-delhi": guide_best_data_science_course_in_delhi,
     // ---- 22 Dec 2026: the Cloud & DevOps career-switch guides ----
     "network-engineer-to-cloud-engineer": j_network_engineer_to_cloud_engineer,
     "qa-to-devops-engineer": j_qa_to_devops_engineer,
