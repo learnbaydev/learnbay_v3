@@ -99,6 +99,8 @@ const V3_PAGES = new Set([
   "/datascience/india/artificial-intelligence-ai-course-training-india",
   // 22 Dec 2026, set new-kolkata: the AI Kolkata page
   "/datascience/india/artificial-intelligence-ai-course-training-kolkata",
+  // 28 Dec 2026, set new-lucknow: the DS Lucknow page
+  "/datascience/india/data-science-course-training-in-lucknow",
   // Cloud & DevOps Masters V3 (reference release-2026-12-18/cloudmaster-program), the final page on its own URL
   "/cloud-and-devops/ai-powered-cloud-devops-masters-certification",
   // 22 Dec 2026, reference CND_OtherPagesANDblogs: the Advanced program and the five role pages in the Cloud V2 design
