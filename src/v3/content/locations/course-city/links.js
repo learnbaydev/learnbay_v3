@@ -16,7 +16,6 @@ const B = (slug) => `/blogs/${slug}`;
 export const UNSHIPPED = new Set([
     "/datascience/india/data-science-course-training-in-chandigarh",
     "/datascience/india/data-science-course-training-in-ahmedabad",
-    "/datascience/india/data-science-course-training-in-lucknow",
     "/datascience/india/data-science-course-training-in-dehradun",
     B("best-machine-learning-course-in-india"),
     B("machine-learning-engineer-salary-in-india"),

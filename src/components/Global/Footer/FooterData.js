@@ -390,6 +390,17 @@ export const CityFooterData = [
           },
         ],
       },
+      {
+        id: 'lucknow',
+        city: 'Lucknow',
+        cityData: [
+          {
+            id: 0,
+            name: 'Data Science Course Training in Lucknow',
+            url: '/datascience/india/data-science-course-training-in-lucknow',
+          },
+        ],
+      },
     ],
   },
 
