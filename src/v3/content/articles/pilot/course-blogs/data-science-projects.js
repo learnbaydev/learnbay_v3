@@ -714,7 +714,7 @@ export const article = {
     // 52 characters
     title: "Data Science Projects: 35 Ideas With Datasets (2027)",
     // 157 characters
-    description: "35 data science projects from beginner to advanced across BFSI, healthcare, retail, supply chain, HR and manufacturing, each with a checked public dataset.",
+    description: "35 data science projects from beginner to advanced across BFSI, healthcare, retail, HR and manufacturing, each with a checked public dataset.",
     canonical: URL,
     ogImage: COVER,
     keywords: "data science projects",

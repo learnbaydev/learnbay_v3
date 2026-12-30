@@ -65,6 +65,7 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
  
 ## City-wise Course Pages
 [Data Science Course in Bangalore](https://www.learnbay.co/datascience/bangalore/data-science-course-training-in-bangalore)
+[Data Science Course in Marathahalli](https://www.learnbay.co/datascience/bangalore/data-science-course-training-in-marathahalli)
 [Data Science Course in Pune](https://www.learnbay.co/datascience/pune/data-science-course-training-in-pune)
 [Data Science Course in Hyderabad](https://www.learnbay.co/datascience/hyderabad/data-science-course-training-in-hyderabad)
 [Data Science Course in Delhi](https://www.learnbay.co/datascience/delhi/data-science-course-training-in-delhi)

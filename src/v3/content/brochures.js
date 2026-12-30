@@ -25,6 +25,12 @@ export const BROCHURES = {
     "/blogs/best-data-science-course-in-chennai": DS_GENAI,
     "/datascience/india/data-science-course-training-in-coimbatore": DS_GENAI,
     "/datascience/india/data-science-course-training-in-indore": DS_GENAI,
+    // SEO check, 30 Dec 2026: the same missing PDF on these pages
+    "/blogs/best-data-science-course-in-delhi": DS_GENAI,
+    "/datascience/india/data-science-course-training-in-patna": DS_GENAI,
+    "/datascience/india/data-science-course-training-in-kochi": DS_GENAI,
+    "/datascience/india/data-science-course-training-in-noida": DS_GENAI,
+    "/datascience/bangalore/data-science-course-training-in-marathahalli": DS_GENAI,
     // 28 to 30 Dec 2026: no-IBM pages; the brochure still names IBM, linked for now as on the DS blogs above
     "/datascience/india/data-science-course-training-in-lucknow": DS_GENAI,
     "/datascience/india/data-science-course-training-in-chandigarh": DS_GENAI,

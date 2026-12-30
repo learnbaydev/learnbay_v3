@@ -21,8 +21,9 @@ const HR_PROJECT = {
 };
 /** the two alumni whose quotes name IBM are left off these pages; the other four real quotes show as written */
 const IBM_QUOTES = new Set(["jaya", "israr"]);
+/** also: the borrowed data's 175% average hike shows as the 129%* used on the rest of the page (SEO check, 30 Dec 2026) */
 export const noIbmBase = (d) => ({
     ...d,
-    stories: { ...d.stories, people: d.stories.people.filter((p) => !IBM_QUOTES.has(p)) },
+    stories: { ...d.stories, people: d.stories.people.filter((p) => !IBM_QUOTES.has(p)), stats: d.stories.stats.map((s) => (s.value === "175%" ? { ...s, value: "129%*" } : s)) },
     sections: d.sections.map((s) => (s.projects ? { ...s, projects: s.projects.map((p) => (p.title.includes("IBM") ? { ...p, ...HR_PROJECT } : p)) } : s)),
 });

@@ -53,7 +53,7 @@ export const DS_AHMEDABAD_CITY = {
     centre: null,
     // isNew left out: indexable, on the release plan for 30 Dec 2026
     title: "Data Science Course in Ahmedabad, Online - Learnbay",
-    description: "Data science course in Ahmedabad, live online for Gandhinagar and GIFT City: 9 months, real projects, placement help. ₹1,20,000 + GST, no-cost EMI.",
+    description: "Data science course in Ahmedabad, live online for Gandhinagar and GIFT City: 9 months, real projects, placement help. ₹1,20,000 + GST.",
     ogDescription: "Live online data science training for Ahmedabad, Gandhinagar and GIFT City: Python, ML and GenAI projects, a BFSI elective, a capstone certificate and placement support.",
     keywords: ["data science course in Ahmedabad", "data science courses in Ahmedabad", "data science training in Ahmedabad", "data science institute in Ahmedabad"],
     updated: "2026-12-30",

@@ -58,7 +58,7 @@ export const DS_LUCKNOW_CITY = {
     centre: null,
     // isNew left out: indexable, on the release plan for 28 Dec 2026
     title: "Data Science Course in Lucknow, Online Batches - Learnbay",
-    description: "Data science course in Lucknow, live online in evening or weekend batches: Python to GenAI, real projects, placement help. ₹1,20,000 + GST, no-cost EMI.",
+    description: "Data science course in Lucknow, live online in evening or weekend batches: Python to GenAI, real projects, placement help. ₹1,20,000 + GST.",
     ogDescription: "Learn data science from Lucknow in live evening or weekend classes: Python to AI agents, mentor-reviewed projects, a capstone certificate and career support.",
     keywords: ["data science course in Lucknow", "data science courses in Lucknow", "data science training in Lucknow", "data science institute in Lucknow"],
     updated: "2026-12-28",
@@ -680,9 +680,10 @@ const HR_PROJECT = {
 };
 /** the two alumni whose quotes name IBM are left off this page; the other four real quotes show as written */
 const IBM_QUOTES = new Set(["jaya", "israr"]);
+/** also: the borrowed data's 175% average hike shows as the 129%* used on the rest of the page (SEO check, 30 Dec 2026) */
 const noIbmBase = (d) => ({
     ...d,
-    stories: { ...d.stories, people: d.stories.people.filter((p) => !IBM_QUOTES.has(p)) },
+    stories: { ...d.stories, people: d.stories.people.filter((p) => !IBM_QUOTES.has(p)), stats: d.stories.stats.map((s) => (s.value === "175%" ? { ...s, value: "129%*" } : s)) },
     sections: d.sections.map((s) => (s.projects ? { ...s, projects: s.projects.map((p) => (p.title.includes("IBM") ? { ...p, ...HR_PROJECT } : p)) } : s)),
 });
 export const applyLucknowDs = (d) => buildCourseCity(noIbmBase(d), COURSE, C, COPY, { borrowed: true });

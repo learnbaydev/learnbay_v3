@@ -17,7 +17,7 @@ import { mapsSearch } from "@/v3/content/contact";
 import { areaInterest, collabMarks, labFor } from "@/v3/content/locations";
 import { realStories } from "@/v3/content/locations/stories";
 import { cn } from "@/v3/lib/utils";
-import { DemoDialogButton, DemoPopupHost, SkillGapPopupHost } from "./skill-gap-cta";
+import { DEMO_EVENT, DemoDialogButton, DemoPopupHost, SkillGapPopupHost } from "./skill-gap-cta";
 import { ReviewCard } from "@/v3/components/v9/review-card";
 import { Marquee } from "@/v3/components/ui/marquee";
 import { realReviews } from "@/v3/content/reviews-real";
@@ -586,6 +586,14 @@ export function SpecialBlock({ sec, b, preset, trust, }) {
         return <ToolStack groups={b.groups}/>;
     if (b.k !== "button")
         return null;
+    // opens the page's demo form (DemoPopupHost); a "#" link opens the skill-gap popup on these pages
+    if (b.demoPopup)
+        return (<div className="pt-2">
+        <button type="button" aria-haspopup="dialog" onClick={() => window.dispatchEvent(new CustomEvent(DEMO_EVENT))} className={b.primary ? "v9-cta" : "v9-ghost"}>
+          {b.label}
+          {b.primary ? <Dot /> : null}
+        </button>
+      </div>);
     if (b.href?.startsWith("#"))
         return (<div className="pt-2">
         <DemoLink className={b.primary ? "v9-cta" : "v9-ghost"}>

@@ -48,7 +48,7 @@ export const DS_CHANDIGARH_CITY = {
     centre: null,
     // isNew left out: indexable, on the release plan for 29 Dec 2026
     title: "Data Science Course in Chandigarh, Live Online - Learnbay",
-    description: "Data science course in Chandigarh, live online for Mohali and Panchkula: 9 months of ML and GenAI projects, placement help. ₹1,20,000 + GST, no-cost EMI.",
+    description: "Data science course in Chandigarh, live online for Mohali and Panchkula: 9 months of ML and GenAI projects, placement help. ₹1,20,000 + GST.",
     ogDescription: "One online data science program for the whole tricity: live classes, Python to GenAI projects, BFSI and healthcare electives, a capstone certificate and placement help.",
     keywords: ["data science course in Chandigarh", "data science courses in Chandigarh", "data science training in Chandigarh", "data science institute in Chandigarh"],
     updated: "2026-12-29",
