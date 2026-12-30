@@ -401,6 +401,28 @@ export const CityFooterData = [
           },
         ],
       },
+      {
+        id: 'chandigarh',
+        city: 'Chandigarh',
+        cityData: [
+          {
+            id: 0,
+            name: 'Data Science Course Training in Chandigarh',
+            url: '/datascience/india/data-science-course-training-in-chandigarh',
+          },
+        ],
+      },
+      {
+        id: 'ahmedabad',
+        city: 'Ahmedabad',
+        cityData: [
+          {
+            id: 0,
+            name: 'Data Science Course Training in Ahmedabad',
+            url: '/datascience/india/data-science-course-training-in-ahmedabad',
+          },
+        ],
+      },
     ],
   },
 
