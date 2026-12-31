@@ -174,7 +174,7 @@ const python = [
     h2(H_PY, "Python and pandas"),
     p("Python rounds mix language basics with pandas tasks on a small dataset. Clean, readable code beats clever one-liners, so name things well and talk through edge cases."),
     ...qa("What is the difference between a list and a tuple, and when does it matter?", "Lists are mutable and tuples are not. So tuples of hashable items can be dictionary keys or set members, and they signal a fixed record, such as a (latitude, longitude) pair."),
-    ...qa("What goes wrong with <code>def add(x, items=[])</code>?", "The default list is created once, when the function is defined, so every call shares it and it keeps growing. Instead, use <code>items=None</code> and create a new list inside the function."),
+    ...qa("What goes wrong with def add(x, items=[])?", "The default list is created once, when the function is defined, so every call shares it and it keeps growing. Instead, use <code>items=None</code> and create a new list inside the function."),
     ...qa("What is the difference between groupby().agg() and groupby().transform()?", "agg returns one row per group; transform returns a result aligned to the original rows. Use transform to add a group-level column, such as each order's share of its user's spend:", code('df["share"] = df.amount / df.groupby("user_id").amount.transform("sum")')),
     ...qa("loc or iloc: what is the difference?", "loc selects by label (index values and column names), and its slices include the end label. iloc selects by integer position, and its slices exclude the end, as in plain Python. Mixing them up causes off-by-one bugs."),
     ...qa("How do you handle missing values in a DataFrame?", "First find out why they are missing, starting with <code>df.isna().mean()</code>. Then drop, impute (median, group median or a model) or add an is_missing flag, since missingness can itself predict the target. Fit any imputation on training data only."),
@@ -401,7 +401,7 @@ export const article = {
     // 54 characters
     title: `${N} Data Science Interview Questions and Answers (2027)`,
     // 152 characters
-    description: `${N} data science interview questions with model answers: statistics, SQL, Python, ML, product cases, GenAI and behavioural rounds, and how Indian loops run.`,
+    description: `${N} data science interview questions with model answers: statistics, SQL, Python, ML, product cases, GenAI, and how Indian interview loops run.`,
     canonical: URL,
     ogImage: COVER,
     keywords: "data science interview questions, data science interview questions and answers, data scientist interview questions, data science interview questions for freshers, sql interview questions for data scientists, statistics interview questions",

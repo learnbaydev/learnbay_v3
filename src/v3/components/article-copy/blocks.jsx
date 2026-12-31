@@ -50,7 +50,7 @@ function BlockView({ b, ctx, first }) {
             const cards = b.head.length >= 5 || (b.head.length === 4 && b.rows.length > 4);
             const more = cards && b.rows.length > 4;
             return (<figure className="ar-table" data-cols={Math.min(8, Math.max(b.head.length, b.rows[0]?.length ?? 0))} data-cards={cards || undefined} data-more={more || undefined}>
-          <div className="ar-table-scroll" tabIndex={0} role="region" aria-label={b.caption ?? (b.head.length ? `Table: ${strip(b.head[0])}, ${strip(b.head[1] ?? "")}` : "Table")}>
+          <div className="ar-table-scroll" tabIndex={0} role="region" aria-label={b.caption ? strip(b.caption) : (b.head.length ? `Table: ${strip(b.head[0])}, ${strip(b.head[1] ?? "")}` : "Table")}>
             <table>
               {b.head.length ? (<thead>
                   <tr>
@@ -69,7 +69,7 @@ function BlockView({ b, ctx, first }) {
               <span className="arc-more-closed">Show all {b.rows.length}</span>
               <span className="arc-more-open">Show fewer</span>
             </label>) : null}
-          {b.caption ? <figcaption>{b.caption}</figcaption> : null}
+          {b.caption ? (b.caption.includes("<a ") ? <figcaption dangerouslySetInnerHTML={{ __html: b.caption }}/> : <figcaption>{b.caption}</figcaption>) : null}
         </figure>);
         }
         case "chips":
@@ -85,7 +85,7 @@ function BlockView({ b, ctx, first }) {
             // related guides and courses (internal links, same tab, dofollow); the label is not a heading
             return (<aside className="arc-links" aria-label={b.label}>
           <p className="arc-links-label">{b.label}</p>
-          {b.rows.map((r) => (<nav key={r.title} className="arc-links-row" aria-label={r.title}>
+          {b.rows.filter((r) => r.items.length).map((r) => (<nav key={r.title} className="arc-links-row" aria-label={r.title}>
               <p className="arc-links-title">{r.title}</p>
               <ul>
                 {r.items.map((l) => (<li key={l.href}>

@@ -30,7 +30,7 @@ export const courses = {
     // {
     //   title: "Generative AI & Machine Learning Program",
     //   duration: "9 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Inclusive of Generative AI",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ai_ML_cardss.webp",
@@ -46,7 +46,7 @@ export const courses = {
     //   title:
     //     "Executive Program in Data Science & Generative AI for Managers & Leaders",
     //   duration: "11 months | 3 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Manager & Team leaderS",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cardss.webp",
@@ -60,7 +60,7 @@ export const courses = {
     // {
     //   title: "Data Analytics Certification Program",
     //   duration: "5 months | 1 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Non-Tech Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/DA_card+(1).webp",
@@ -74,7 +74,7 @@ export const courses = {
     // {
     //   title: "Business Analytics Master Certification Program",
     //   duration: "7 months | 4 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/BS_Cardsss.webp",
@@ -86,7 +86,7 @@ export const courses = {
     {
       title: 'Data Analytics and Business Analytics with Generative AI',
       duration: '9 months | 4 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Working Professional',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/BS_Cardsss.webp',
@@ -100,7 +100,7 @@ export const courses = {
     //   {
     //     title: "Data Structure Algorithms & System Design ",
     //     duration: "7 months | 2 capstone Projects",
-    //     certification: "Project Certification form microsoft",
+    //     certification: "Project Certification from microsoft",
     //     description: "For Working Professional",
     //     image:
     //       "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ada_cards.webp",
@@ -127,7 +127,7 @@ export const courses = {
     //   {
     //     title: "HR Analytics Certification Program",
     //     duration: "5 months | 2 capstone Projects",
-    //     certification: "Project Certification form IBM",
+    //     certification: "Project Certification from IBM",
     //     description: "For HR Professional",
     //     image:
     //       "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/HR_cardssss.webp",
@@ -139,7 +139,7 @@ export const courses = {
     // {
     //   title: "Advanced Data Science & AI Certification ",
     //   duration: "7 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ada_cards.webp",
@@ -152,7 +152,7 @@ export const courses = {
     // {
     //   title: "Data Science & AI for BFSI Professionals",
     //   duration: "7 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
@@ -165,7 +165,7 @@ export const courses = {
     // {
     //   title: "Professional Certificate in AWS Cloud Computing & Devops",
     //   duration: "18 months | 3 Capstone Project",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Designed by industry experts",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/micro_aws2.webp",
@@ -179,7 +179,7 @@ export const courses = {
     // {
     //   title: "Software Development Certification",
     //   duration: "11 months | 4 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/sogtware_card+(1).webp",
@@ -192,7 +192,7 @@ export const courses = {
     // {
     //   title: "Data Science & AI for BFSI Professionals",
     //   duration: "7 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
@@ -207,7 +207,7 @@ export const courses = {
     // {
     //   title: "Business Analytics Master Certification Program",
     //   duration: "7 months | 4 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/BS_Cardsss.webp",
@@ -219,7 +219,7 @@ export const courses = {
     // {
     //   title: "Data Analytics Certification Program",
     //   duration: "5 months | 1 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Non-Tech Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/DA_card+(1).webp",
@@ -232,7 +232,7 @@ export const courses = {
     //   title:
     //     "Executive Program in Data Science & Generative AI for Managers & Leaders",
     //   duration: "11 months | 3 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Manager & Team leaderS",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cardss.webp",
@@ -245,7 +245,7 @@ export const courses = {
     // {
     //   title: "HR Analytics Certification Program",
     //   duration: "5 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For HR Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/HR_cardssss.webp",
@@ -258,7 +258,7 @@ export const courses = {
     // {
     //   title: "Data Science & Generative AI for BFSI Professionals",
     //   duration: "7 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
@@ -274,7 +274,7 @@ export const courses = {
     // {
     //   title: "Data Structure Algorithms & System Design ",
     //   duration: "9-10 Months",
-    //   certification: "Certification form Microsoft",
+    //   certification: "Certification from Microsoft",
     //   description: "with Gen-AI for Software Developers",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/DSA-card_imgs.webp",
@@ -313,7 +313,7 @@ export const courses = {
     // {
     //   title: "Professional Certificate in AWS Cloud Computing & Devops",
     //   duration: "18 months | 3 Capstone Project",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Designed by industry experts",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/micro_aws2.webp",
@@ -326,7 +326,7 @@ export const courses = {
     // {
     //   title: "Software Development Certification",
     //   duration: "11 months | 4 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/sogtware_card+(1).webp",
@@ -419,7 +419,7 @@ export const courses = {
     // {
     //   title: "Data Science & AI Program For Freshers",
     //   duration: "6 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "for fresher",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/freshers_card.webp",
@@ -431,7 +431,7 @@ export const courses = {
     // {
     //   title: "Data Science & AI for Healthcare Professionals",
     //   duration: "5 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Marketing Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/demo_card.webp",
@@ -444,7 +444,7 @@ export const courses = {
     // {
     //   title: "Marketing Analytics Certification Program",
     //   duration: "5 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Marketing Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/marketing_anaC.webp",
@@ -471,7 +471,7 @@ export const courses = {
     // {
     //   title: "Data Science Foundation Program ",
     //   duration: "4 months | 4 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Data science enthusiasts",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/Foundation_cards.webp",
@@ -484,7 +484,7 @@ export const courses = {
     // {
     //   title: "Advanced Certification Program in Generative Ai",
     //   duration: "26 weeks | 2 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Bonus Module",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/Gen_aiII.webp",
@@ -524,7 +524,7 @@ export const courses = {
     // {
     //   title: "Generative AI & Machine Learning Program",
     //   duration: "9 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Inclusive of Generative AI",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ai_ML_cardss.webp",
@@ -540,7 +540,7 @@ export const courses = {
     //   title:
     //     "Executive Program in Data Science & Generative AI for Managers & Leaders",
     //   duration: "11 months | 3 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Manager & Team leader",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cardss.webp",
@@ -553,7 +553,7 @@ export const courses = {
     // {
     //   title: "Full Stack Software Development Master Certification",
     //   duration: "12 Months",
-    //   certification: "Certification form IBM",
+    //   certification: "Certification from IBM",
     //   description: "Gen-AI for Software Developers",
     //   image: "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/fullstack.webp",
     //   link: "/fullstack/full-stack-software-development",
@@ -580,7 +580,7 @@ export const courses = {
     // {
     //   title: "Data Analytics Certification Program",
     //   duration: "5 months | 1 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Non-Tech Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/DA_card+(1).webp",
@@ -594,7 +594,7 @@ export const courses = {
     // {
     //   title: "HR Analytics Certification Program",
     //   duration: "5 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For HR Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/HR_cardssss.webp",
@@ -608,7 +608,7 @@ export const courses = {
     // {
     //   title: "Advanced Data Science & AI Certification ",
     //   duration: "7 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ada_cards.webp",
@@ -621,7 +621,7 @@ export const courses = {
     // {
     //   title: "Business Analytics Master Certification Program",
     //   duration: "7 months | 4 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/BS_Cardsss.webp",
@@ -633,7 +633,7 @@ export const courses = {
     // {
     //   title: "Data Analytics and Business Analytics with Generative AI",
     //   duration: "9 months | 4 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/BS_Cardsss.webp",
@@ -646,7 +646,7 @@ export const courses = {
     // {
     //   title: "Data Science & Generative AI for BFSI Professionals",
     //   duration: "7 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
@@ -660,7 +660,7 @@ export const courses = {
     // {
     //   title: "Professional Certificate in AWS Cloud Computing & Devops",
     //   duration: "18 months | 3 Capstone Project",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Designed by industry experts",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/micro_aws2.webp",
@@ -675,7 +675,7 @@ export const courses = {
     // {
     //   title: "Software Development Certification",
     //   duration: "11 months | 4 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/sogtware_card+(1).webp",
@@ -691,7 +691,7 @@ export const courses = {
     {
       title: 'GenAI & Agentic AI Master Certification Program ',
       duration: '9 months | 4 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Working Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV42026.webp',
@@ -706,7 +706,7 @@ export const courses = {
     {
       title: 'AI-Powered Cloud and DevOps Master Program',
       duration: '9 months | 4 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV52026.webp',
@@ -719,7 +719,7 @@ export const courses = {
     {
       title: 'SDE Master Program With GenAI & Agentic AI',
       duration: '11 months | 4 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV32026.webp',
@@ -733,7 +733,7 @@ export const courses = {
     {
       title: 'Advanced Data Science & GenAI Master Program',
       duration: '13 months | 4 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICROIBMV12026.webp',
@@ -751,7 +751,7 @@ export const courses = {
     {
       title: 'GenAI & Agentic AI Master Certification Program ',
       duration: '9 months | 4 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Working Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/gennew202608.webp',
@@ -766,7 +766,7 @@ export const courses = {
     {
       title: 'GenAI & Agentic AI For Managers & Leaders ',
       duration: '5 months | 2 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Manager & Leaders',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENIBM1.webp',
@@ -781,7 +781,7 @@ export const courses = {
     {
       title: 'GenAI & Agentic AI For Cloud & DevOps ',
       duration: '5 months | 2 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENIBM2.webp',
@@ -796,7 +796,7 @@ export const courses = {
     {
       title: 'GenAI & Agentic AI For Software Developers ',
       duration: '5 months | 2 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENIBM3.webp',
@@ -811,7 +811,7 @@ export const courses = {
     {
       title: 'GenAI & Agentic AI Program ',
       duration: '5 months | 2 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Non Programmers',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENIBM4.webp',
@@ -826,7 +826,7 @@ export const courses = {
     {
       title: 'Applied AI Practitioner Program ',
       duration: '4 months | 2 capstone Projects',
-      certification: 'Certification form IIT Patna',
+      certification: 'Certification from IIT Patna',
       description: 'For Non Programmers',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/IITPATNAIBM2026.webp',
@@ -855,7 +855,7 @@ export const courses = {
     // {
     //   title: "Business Analytics Master Certification Program",
     //   duration: "7 months | 4 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/BS_Cardsss.webp",
@@ -867,7 +867,7 @@ export const courses = {
     // {
     //   title: "Data Analytics and Business Analytics with Generative AI",
     //   duration: "9 months | 4 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/BS_Cardsss.webp",
@@ -881,7 +881,7 @@ export const courses = {
     // {
     //   title: "Generative AI & Machine Learning Program",
     //   duration: "9 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Inclusive of Generative Ai",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ai_ML_cardss.webp",
@@ -896,7 +896,7 @@ export const courses = {
     // {
     //   title: "Advanced Data Science & Generative AI Certification ",
     //   duration: "7 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ada_cards.webp",
@@ -909,7 +909,7 @@ export const courses = {
     // {
     //   title: "Data Science & AI Program For Freshers",
     //   duration: "6 months | 2 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "for fresher",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/freshers_card.webp",
@@ -922,7 +922,7 @@ export const courses = {
     // {
     //   title: "Data Analytics Certification Program",
     //   duration: "5 months | 1 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Non-Tech Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/DA_card+(1).webp",
@@ -935,7 +935,7 @@ export const courses = {
     // {
     //   title: "Data Science Foundation Program ",
     //   duration: "4 months | 4 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Data science enthusiasts",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/Foundation_cards.webp",
@@ -980,7 +980,7 @@ export const courses = {
     {
       title: 'Data Analytics and Business Analytics with Generative AI',
       duration: '9 months | 4 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Working Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/IITPATNAIBM2026.webp',
@@ -996,7 +996,7 @@ export const courses = {
     // {
     //   title: "Full Stack Software Development Master Certification",
     //   duration: "12 Months",
-    //   certification: "Certification form IBM",
+    //   certification: "Certification from IBM",
     //   description: "Gen-AI for Software Developers",
     //   image: "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/fullstack.webp",
     //   link: "/fullstack/full-stack-software-development",
@@ -1009,7 +1009,7 @@ export const courses = {
     {
       title: 'AI-Powered Cloud and DevOps Master Program',
       duration: '9 months',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV52026.webp',
@@ -1023,7 +1023,7 @@ export const courses = {
     {
       title: 'Cloud & DevOps for Network Professionals',
       duration: '5 months',
-      certification: 'Certification form Microsoft',
+      certification: 'Certification from Microsoft',
       description: 'For Network Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICRO1.webp',
@@ -1036,7 +1036,7 @@ export const courses = {
     {
       title: 'Cloud & DevOps for QA and Software Test Engineers',
       duration: '5 months',
-      certification: 'Certification form Microsoft',
+      certification: 'Certification from Microsoft',
       description: 'For QA and Software Test Engineers',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICRO1.webp',
@@ -1050,7 +1050,7 @@ export const courses = {
     {
       title: 'Cloud & DevOps for System Administrators',
       duration: '5 months',
-      certification: 'Certification form Microsoft',
+      certification: 'Certification from Microsoft',
       description: 'For System Administrators',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICRO2.webp',
@@ -1064,7 +1064,7 @@ export const courses = {
     // {
     //   title: "GenAI & Agentic AI For Cloud & DevOps ",
     //   duration: "5 months",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Tech Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENIBM1.webp",
@@ -1078,7 +1078,7 @@ export const courses = {
     {
       title: 'Cloud & DevOps for IT Support & IT Operations',
       duration: '5 months',
-      certification: 'Certification form Microsoft',
+      certification: 'Certification from Microsoft',
       description: 'For IT Support & IT Operations',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICRO3.webp',
@@ -1092,7 +1092,7 @@ export const courses = {
     {
       title: 'Cloud & DevOps for Database Administrators',
       duration: '5 months',
-      certification: ' Certification form Microsoft',
+      certification: ' Certification from Microsoft',
       description: 'For Database Administrators',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICRO4.webp',
@@ -1106,7 +1106,7 @@ export const courses = {
     {
       title: 'Advanced Cloud & DevOps Program',
       duration: '5 months',
-      certification: ' Certification form Microsoft',
+      certification: ' Certification from Microsoft',
       description: 'For Database Administrators',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICRO5.webp',
@@ -1148,7 +1148,7 @@ export const courses = {
     // {
     //   title: "Professional Certificate in AWS Cloud Computing & Devops",
     //   duration: "18 months | 3 Capstone Project",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "Designed by industry experts",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/micro_aws2.webp",
@@ -1163,7 +1163,7 @@ export const courses = {
     // {
     //   title: "Software Development Certification",
     //   duration: "11 months | 4 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/sogtware_card+(1).webp",
@@ -1179,7 +1179,7 @@ export const courses = {
     {
       title: 'SDE Master Program With GenAI & Agentic AI',
       duration: '11 months | 4 Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV32026.webp',
@@ -1192,7 +1192,7 @@ export const courses = {
     {
       title: 'AI Engineering Master Program  ',
       duration: '9 months | 4 capstone Projects',
-      certification: 'Certification form IBM and Microsoft',
+      certification: 'Certification from IBM and Microsoft',
       description: 'For Programmers',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV52026.webp',
@@ -1206,7 +1206,7 @@ export const courses = {
     {
       title: 'GenAI and Agentic AI for Software Developers',
       duration: '5 months | 2 capstone Projects',
-      certification: 'Project Certification form IBM',
+      certification: 'Project Certification from IBM',
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENIBM3.webp',
@@ -1219,7 +1219,7 @@ export const courses = {
     // {
     //   title: "GenAI & Agentic AI Master Certification Program",
     //   duration: "9 months | 4 capstone Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Working Professionals",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENMICROIBMV12026.webp",
@@ -1235,7 +1235,7 @@ export const courses = {
     // {
     //   title: "GenAI Certification for Managers & Tech Leaders",
     //   duration: "4 months",
-    //   certification: "Project Certification form Guwahati",
+    //   certification: "Project Certification from Guwahati",
     //   description: "For Managers & Tech Leaders",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GEN_AI_Techs.webp",
@@ -1248,7 +1248,7 @@ export const courses = {
     // {
     //   title: "GenAI Developer Certification for Professionals",
     //   duration: "3 months",
-    //   certification: "Project Certification form IIT Guwahati",
+    //   certification: "Project Certification from IIT Guwahati",
     //   description: "For Working Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/genAI_IIT_Devs.webp",
@@ -1317,7 +1317,7 @@ export const courses = {
     //   title:
     //     "Executive Program in Data Science & Generative AI for Managers & Leaders",
     //   duration: "11 months | 3 Projects",
-    //   certification: "Project Certification form IBM",
+    //   certification: "Project Certification from IBM",
     //   description: "For Manager & Team leader",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/Manager_cards.webp",

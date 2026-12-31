@@ -261,7 +261,7 @@ function centre(c, x) {
         return {
             id: "Centre",
             label: "Learn Online",
-            blocks: [{ k: "h2", t: x.centre.h2 }, ...body, { k: "button", label: "Book a Live Demo Class", href: "#hero", primary: 1 }],
+            blocks: [{ k: "h2", t: x.centre.h2 }, ...body, { k: "button", label: "Book a Live Demo Class", demoPopup: 1, primary: 1 }],
         };
     return {
         id: "Centre",

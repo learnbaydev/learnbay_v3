@@ -22,7 +22,7 @@ export const courseDetails = [
               'Data Science and AI Master Certification Program         ',
             para: [
               '13 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1:
@@ -142,7 +142,7 @@ export const courseDetails = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -346,7 +346,7 @@ export const courseDetails = [
               'Data Science & AI Certification Program For Managers and Leaders',
             para: [
               '11 months | 3 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               '3 Domain Electives',
             ],
             link1: '/datascience/data-science-ai-for-managers',
@@ -468,7 +468,7 @@ export const courseDetails = [
               'Data Science & AI Certification Program For Managers and Leaders',
             para: [
               '11 months | 3 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               '3 Domain Electives',
             ],
             link1: '/datascience/data-science-ai-for-managers',
@@ -604,7 +604,7 @@ export const courseDetails = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -808,7 +808,7 @@ export const courseDetails = [
               'Data Science and AI Master Certification Program         ',
             para: [
               '13 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1:
@@ -1115,7 +1115,7 @@ export const courseDetails = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -1317,7 +1317,7 @@ export const courseDetails = [
               'Data Science and AI Master Certification Program         ',
             para: [
               '13 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1:
@@ -1471,7 +1471,7 @@ export const courseDetails = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -1675,7 +1675,7 @@ export const courseDetails = [
               'Data Science and AI Master Certification Program         ',
             para: [
               '13 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1:
@@ -1803,7 +1803,7 @@ export const courseDetails = [
             titleCourse: 'Cloud Computing & DevOps Certification Program',
             para: [
               '3-4 months  |  4 Capstone Projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
               ,
             ],
@@ -1874,7 +1874,7 @@ export const courseDetails = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -2078,7 +2078,7 @@ export const courseDetails = [
               'Data Science and AI Master Certification Program         ',
             para: [
               '13 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1:
@@ -2186,7 +2186,7 @@ export const courseDetailsM = [
               'Data Science and AI Master Certification Program         ',
             para: [
               '13 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1:
@@ -2306,7 +2306,7 @@ export const courseDetailsM = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -2510,7 +2510,7 @@ export const courseDetailsM = [
               'Data Science & AI Certification Program For Managers and Leaders',
             para: [
               '11 months | 3 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               '3 Domain Electives',
             ],
             link1: '/datascience/data-science-ai-for-managers',
@@ -2833,7 +2833,7 @@ export const courseDetailsM = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -3037,7 +3037,7 @@ export const courseDetailsM = [
               'Data Science & AI Certification Program For Managers and Leaders',
             para: [
               '11 months | 3 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               '3 Domain Electives',
             ],
             link1: '/datascience/data-science-ai-for-managers',
@@ -3180,7 +3180,7 @@ export const courseDetailsM = [
             titleCourse: 'Cloud Computing & DevOps Certification Program',
             para: [
               '3-4 months  |  4 Capstone Projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
               ,
             ],
@@ -3250,7 +3250,7 @@ export const courseDetailsM = [
             titleCourse: 'Data Structure Algorithm & System Design',
             para: [
               '10 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1: 'fullstack/dsa-system-design',
@@ -3453,7 +3453,7 @@ export const courseDetailsM = [
               'Data Science and AI Master Certification Program         ',
             para: [
               '13 months | 4 capstone projects',
-              'Project Certification form IBM',
+              'Project Certification from IBM',
               'Job-readiness with interview support',
             ],
             link1:

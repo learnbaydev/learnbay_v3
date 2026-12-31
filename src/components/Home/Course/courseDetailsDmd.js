@@ -39,7 +39,7 @@ export const courseDetails = [
               "Data Science & AI Certification Program For Managers and Leaders",
             para: [
               "11 months | 3 capstone projects",
-              "Project Certification form IBM",
+              "Project Certification from IBM",
               "3 Domain Electives",
             ],
             link1: "/datascience/data-science-ai-for-managers",
@@ -131,7 +131,7 @@ export const courseDetailsM = [
               "Data Science & AI Certification Program For Managers and Leaders",
             para: [
               "11 months | 3 capstone projects",
-              "Project Certification form IBM",
+              "Project Certification from IBM",
               "3 Domain Electives",
             ],
             link1: "/datascience/data-science-ai-for-managers",

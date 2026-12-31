@@ -55,6 +55,8 @@ const B = (s) => `/blogs/${s}`;
 const COVER = `${ASSET}/images/blog/best-data-science-course-in-delhi-cover-1200.webp`;
 const COVER_ALT = "Best data science course in Delhi NCR for 2027: 10 programs in Delhi, Noida and Gurugram compared on eight skill areas";
 const READ = "9 December 2026";
+/** the Uncodemy and DataMites fees were read again after both pages changed them (SEO check, 30 Dec 2026) */
+const FEES_REREAD = "Uncodemy and DataMites fees read again on 30 December 2026";
 /* ---------- sources, each read on 9 Dec 2026 ---------- */
 const INDEED_GGN = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
 const INDEED_NOIDA = ""; // no job-board or job-post links (client, 17 Dec 2026): the source is named in plain text
@@ -241,9 +243,9 @@ const UNCODEMY = {
     program: "Data Science with AI (Training and Placement Program)",
     page: { href: "https://uncodemy.com/course/data-science-training-course-in-noida", label: "uncodemy.com" },
     length: "8 to 9 months, 90+ live sessions",
-    fee: "₹17,500 + 18% GST",
-    total: "₹20,650",
-    feeSort: 20650,
+    fee: "₹25,370 total fee",
+    total: "₹25,370; GST not mentioned",
+    feeSort: 25370,
     ncr: "Classroom at Laxmi Nagar and Noida Sector 1",
     format: "Classroom or live online, weekday or weekend batches, with recordings",
     cert: "Uncodemy's own certificates",
@@ -268,7 +270,7 @@ const UNCODEMY = {
         "GenAI is taught at a basic level: LLM basics, prompt engineering, RAG basics and working with AI tools.",
     ],
     edge: [
-        "It has the lowest published fee in this comparison, ₹17,500 + 18% GST or ₹20,650 in all. Also, two classes can be attended before you pay.",
+        "It has the lowest published fee in this comparison, a total fee of ₹25,370. Also, two classes can be attended before you pay.",
         "Projects are named: for example topic modelling on BBC news, Netflix show clustering, bankruptcy prediction, tweet sentiment, a book recommender, retail sales and credit card default prediction, plus a capstone.",
     ],
     where: "Classroom and online batches run at Laxmi Nagar (Madhuban Road, Shakarpur Extension) and at Udhyog Marg, Noida Sector 1, near the Sector 15 metro station.",
@@ -418,9 +420,9 @@ const DATAMITES = {
     program: "Certified Data Scientist",
     page: { href: "https://datamites.com/data-science-course-training-gurgaon/", label: "datamites.com" },
     length: "7 months: 13 weeks live, then internship",
-    fee: "₹40,460 to ₹74,610 by mode (offer); GST not mentioned",
+    fee: "₹42,483 to ₹78,341 by mode (offer); GST not mentioned",
     total: "GST not mentioned",
-    feeSort: 40460,
+    feeSort: 42483,
     ncr: "Gurugram centre in Sector 45; mainly online, per its FAQ",
     format: "Live virtual, blended or classroom; one FAQ says offline sessions are on request",
     cert: "IABAC and NASSCOM FutureSkills",
@@ -596,7 +598,7 @@ const feeTable = {
     type: "table",
     head: ["Program", "Listed fee", "With tax, where stated", "Length"],
     rows: [...RANKED].sort((x, y) => (x.feeSort ?? Infinity) - (y.feeSort ?? Infinity)).map((pr) => [`${pr.short}: ${pr.program}`, pr.fee, pr.total, pr.length]),
-    caption: `Lowest figure with tax first, then the programs that publish no fee. Fees as listed on each official page on ${READ}; IIT Delhi CEP's Applied programme as reported by Careers360.`,
+    caption: `Lowest figure with tax first, then the programs that publish no fee. Fees as listed on each official page on ${READ}; ${FEES_REREAD}; IIT Delhi CEP's Applied programme as reported by Careers360.`,
 };
 const whereTable = {
     type: "table",
@@ -653,12 +655,12 @@ const perHourTable = {
     head: ["Program", "Fee with tax", "Live hours stated", "Fee per live hour", "RAG and agents in those hours?"],
     rows: [
         ["Learnbay", "₹1,41,600", "250+", "About ₹566", "Yes, both taught in full"],
-        ["DataMites", "₹40,460 to ₹74,610 (GST not mentioned)", "About 104", "About ₹389 to ₹717", "No"],
+        ["DataMites", "₹42,483 to ₹78,341 (GST not mentioned)", "About 104", "About ₹408 to ₹753", "No"],
         ["IIT Delhi CEP (Applied)", "About ₹2,28,920, as reported", "75", "About ₹3,052", "Not named in the reports"],
         ["Others", "Fee or live hours not published", "Not stated", "Cannot be worked out", "See the skill grid"],
     ],
     highlight: [0],
-    caption: `Our arithmetic from figures on each official page (IIT Delhi CEP from Careers360), read ${READ}. A lower figure per hour is not better or worse on its own; it depends on what the hours teach.`,
+    caption: `Our arithmetic from figures on each official page (IIT Delhi CEP from Careers360), read ${READ}; DataMites fees read again on 30 December 2026. A lower figure per hour is not better or worse on its own; it depends on what the hours teach.`,
 };
 /** fee order (0 lowest to 1 highest, by the figure with tax), against readiness */
 const priced = RANKED.filter((pr) => pr.feeSort !== null).sort((x, y) => x.feeSort - y.feeSort);
@@ -675,7 +677,7 @@ const scatter = {
         y: readiness(pr),
         ...(i === 0 ? { hl: true } : {}),
     })),
-    caption: `ExcelR, Boston Institute of Analytics and the IIT Delhi CEP and Emeritus certificate publish no fee, so they sit in the right-hand lane. DataMites does not say whether its figure includes GST. Scores from official pages read ${READ}.`,
+    caption: `ExcelR, Boston Institute of Analytics and the IIT Delhi CEP and Emeritus certificate publish no fee, so they sit in the right-hand lane. Uncodemy and DataMites do not say whether their figures include GST. Scores from official pages read ${READ}.`,
 };
 /* ---------- blocks ---------- */
 const top = [
@@ -690,14 +692,14 @@ const top = [
         rows: [
             ["Programs compared", `${N}, each teaching in Delhi NCR or issued by a Delhi institute`],
             ["Programs with an NCR classroom", `${CLASSROOMS}, plus Learnbay's optional lab at Noida Sector 3`],
-            ["Published fees, with tax", "₹20,650 (Uncodemy) to about ₹2.29 lakh (IIT Delhi CEP, as reported)"],
+            ["Published fees", "₹25,370 (Uncodemy, GST not mentioned) to about ₹2.29 lakh (IIT Delhi CEP, as reported)"],
             ["Programs teaching all 8 skill areas", `${FULL_SKILLS} of ${N} (Learnbay)`],
             ["Written interview guarantee", "1 of 10 (Imarticus, with conditions)"],
             ["Data scientist pay, city averages", "₹15.6 LPA (Noida) to ₹17.6 LPA (Gurugram), AmbitionBox"],
             ["Learnbay's fee", "₹1,20,000 + GST, no-cost EMI over 6, 9 or 12 months"],
             ["Learnbay's fee per live hour", "About ₹566 (₹1,41,600 with GST over 250+ live hours)"],
         ],
-        caption: `Program facts from official pages and pay figures from ${ext(IITKGP_PAY, "IIT Kharagpur Online, Dec 2026")} (AmbitionBox data), all read ${READ}. Pay figures are market data, not course outcomes.`,
+        caption: `Program facts from official pages and pay figures from ${ext(IITKGP_PAY, "IIT Kharagpur Online, Dec 2026")} (AmbitionBox data), read ${READ}; ${FEES_REREAD}. Pay figures are market data, not course outcomes.`,
     },
 ];
 const overview = {
@@ -715,7 +717,7 @@ const overview = {
     },
     picks: [
         { need: "Classroom with a big project list", name: "AnalytixLabs", why: "Centres in Noida Sector 2 and Gurugram Sector 44, 41 industry projects, fees from ₹53,100 with tax.", href: `#${rid(ANALYTIXLABS)}` },
-        { need: "Lowest published fee", name: "Uncodemy", why: "₹20,650 in all, classrooms at Laxmi Nagar and Noida Sector 1; agents and deployment are not taught.", href: `#${rid(UNCODEMY)}` },
+        { need: "Lowest published fee", name: "Uncodemy", why: "₹25,370 total fee, classrooms at Laxmi Nagar and Noida Sector 1; agents and deployment are not taught.", href: `#${rid(UNCODEMY)}` },
     ],
     found: [
         "Only one of the ten syllabi covers all eight skill areas, because most stop at LLM basics or skip agents entirely.",
@@ -790,9 +792,9 @@ const skills = [
 ];
 const fees = [
     h2(H_FEES, "Fees compared"),
-    quick("Published fees with tax run from ₹20,650 at Uncodemy to about ₹2.29 lakh for IIT Delhi CEP's Applied programme. Learnbay is ₹1,20,000 + 18% GST (₹1,41,600) with no-cost EMI, and three of the ten publish no fee."),
+    quick("Published fees run from ₹25,370 at Uncodemy (GST not mentioned) to about ₹2.29 lakh for IIT Delhi CEP's Applied programme. Learnbay is ₹1,20,000 + 18% GST (₹1,41,600) with no-cost EMI, and three of the ten publish no fee."),
     feeTable,
-    p("Read the tax line before comparing. AnalytixLabs, Imarticus and AccioJob quote fees that include tax, but Learnbay, Uncodemy and IIT Delhi add 18% GST on top. DataMites does not say."),
+    p("Read the tax line before comparing. AnalytixLabs, Imarticus and AccioJob quote fees that include tax, but Learnbay and IIT Delhi add 18% GST on top. Uncodemy and DataMites do not mention GST."),
     h3("Why the Lowest Fee Can Cost More"),
     p("A low fee is not the same as low cost. If a course skips GenAI or deployment, you often pay again a year later, and you also lose months you could have spent applying."),
     p("A fairer yardstick is the fee per live hour, because a live hour is time an instructor can correct you. Only three pages here state both a fee and live hours, so the table covers those three."),
@@ -1126,7 +1128,7 @@ const fit = [
         rows: [
             ["Data science with GenAI and agents", a(PROGRAM_PAGE, "Data Science and GenAI Program"), "9 months, ₹1,20,000 + GST"],
             ["Building GenAI and agentic AI systems", a("/genai-and-agentic-ai-master-program", "GenAI and Agentic AI Master Program"), "400+ live hours, ₹1,59,000 + GST"],
-            ["Machine learning for tech professionals (1+ years)", a("/datascience/artificial-intelligence-certification-course", "Generative AI and Machine Learning Program"), "9 months, ₹1,59,000"],
+            ["Machine learning for tech professionals (1+ years)", a("/datascience/artificial-intelligence-certification-course", "Generative AI and Machine Learning Program"), "9 months, ₹1,59,000 + GST"],
         ],
         highlight: [0],
     },
@@ -1218,7 +1220,7 @@ const verdict = [
             ["Working professional who wants the full skill set", a(PROGRAM_PAGE, "Learnbay Data Science and GenAI Program"), "All eight skill areas, 250+ live hours, evening or weekend classes, optional Noida labs"],
             ["You want a classroom and a large project list", "AnalytixLabs", "Noida or Gurugram classroom, 41 projects, fees with tax"],
             ["You want deployment and Spark near Connaught Place", "ExcelR", "MLOps and big data modules; fee not published"],
-            ["You need the lowest fee and a classroom", "Uncodemy", "₹20,650 in all; no agents or deployment"],
+            ["You need the lowest fee and a classroom", "Uncodemy", "₹25,370 total fee; no agents or deployment"],
             ["You want interview numbers in writing", "Imarticus", "Its page states 10 guaranteed interviews, with conditions"],
             ["You want an IIT Delhi certificate", "IIT Delhi CEP certificates", "Online, about 3 live hours a week; limited career support"],
         ],
@@ -1296,7 +1298,7 @@ const FAQ = [
     },
     {
         q: "How much do the ranked Delhi NCR data science programs cost?",
-        a: "With tax, published fees run from ₹20,650 (Uncodemy) to about ₹2.29 lakh (IIT Delhi CEP's Applied programme, as reported). Learnbay is ₹1,41,600 (₹1,20,000 + GST) with no-cost EMI. However, ExcelR, Boston Institute of Analytics and the IIT Delhi CEP and Emeritus certificate publish no fee.",
+        a: "Published fees run from ₹25,370 (Uncodemy, GST not mentioned) to about ₹2.29 lakh (IIT Delhi CEP's Applied programme, as reported). Learnbay is ₹1,41,600 (₹1,20,000 + GST) with no-cost EMI. However, ExcelR, Boston Institute of Analytics and the IIT Delhi CEP and Emeritus certificate publish no fee.",
     },
     {
         q: "Does IIT Delhi offer a data science certificate, and is it worth it?",
@@ -1375,7 +1377,7 @@ export const article = {
     author: AUTHOR,
     reviewer: REVIEWER,
     published: "2026-12-26T00:00:00+05:30",
-    modified: "2026-12-26T00:00:00+05:30",
+    modified: "2026-12-30T00:00:00+05:30",
     readTime: readTime(body),
     cover: { src: COVER, alt: COVER_ALT, width: 1200, height: 400 },
     program: {
