@@ -423,6 +423,17 @@ export const CityFooterData = [
           },
         ],
       },
+      {
+        id: 'dehradun',
+        city: 'Dehradun',
+        cityData: [
+          {
+            id: 0,
+            name: 'Data Science Course Training in Dehradun',
+            url: '/datascience/india/data-science-course-training-in-dehradun',
+          },
+        ],
+      },
     ],
   },
 

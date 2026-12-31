@@ -735,6 +735,7 @@ export const locations = [
     { city: "Lucknow", links: [ds("india", "data-science-course-training-in-lucknow", "Data Science Course Training in Lucknow")] },
     { city: "Chandigarh", links: [ds("india", "data-science-course-training-in-chandigarh", "Data Science Course Training in Chandigarh")] },
     { city: "Ahmedabad", links: [ds("india", "data-science-course-training-in-ahmedabad", "Data Science Course Training in Ahmedabad")] },
+    { city: "Dehradun", links: [ds("india", "data-science-course-training-in-dehradun", "Data Science Course Training in Dehradun")] },
     { city: "coimbatore", links: [ds("india", "data-science-course-training-in-coimbatore", "Data Science Course Training in coimbatore")] },
     { city: "Patna", links: [ds("india", "data-science-course-training-in-patna", "Data Science Course Training in Patna")] },
     { city: "Noida", links: [ds("india", "data-science-course-training-in-noida", "Data Science Course Training in Noida")] },
