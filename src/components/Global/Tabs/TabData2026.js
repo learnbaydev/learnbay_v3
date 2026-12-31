@@ -163,9 +163,14 @@ export const TabData = [
         url: '/artificial-intelligence/genai-software-developers',
       },
       {
-        CName: 'Forward Deployed Engineer Course',
-        hours: '12 months',
+        CName: 'Forward Deployed Engineer Course (Career Accelerator)',
+        hours: '06 Months',
         url: '/artificial-intelligence/forward-deployed-engineer-course',
+      },
+      {
+        CName: 'Forward Deployed Engineer Course (Career Transition)',
+        hours: '10 Months',
+        url: '/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition',
       },
       {
         CName: 'AI Engineering Master Program',
