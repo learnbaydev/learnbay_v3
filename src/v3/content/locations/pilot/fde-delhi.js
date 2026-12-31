@@ -351,7 +351,6 @@ export function applyFdeDelhi(d) {
             guides: guides(C, "Still shortlisting, or sketching out your route into forward deployed engineering? These Learnbay reads compare courses, map careers and list the skills interviewers test.", [
                 { label: "Data Science Course in Delhi", href: "/datascience/delhi/data-science-course-training-in-delhi" },
                 { label: "Machine Learning Course in Delhi", href: "/datascience/delhi/machine-learning-course-training-in-delhi" },
-                { label: "Full Stack Developer Course in Delhi", href: "/fullstack/delhi/full-stack-software-developer-course-in-delhi" },
             ]),
         },
         faq: FAQ,

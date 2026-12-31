@@ -340,7 +340,6 @@ export function applyFdeChennai(d) {
             guides: guides(C, "Still on the fence, or sketching out a move into forward deployed engineering from where you are now? These Learnbay reads help with course choice, career moves and the skills that get tested.", [
                 { label: "Data Science Course in Chennai", href: "/datascience/chennai/data-science-course-training-in-chennai" },
                 { label: "Machine Learning Course in Chennai", href: "/datascience/chennai/machine-learning-course-training-in-chennai" },
-                { label: "Full Stack Developer Course in Chennai", href: "/fullstack/chennai/full-stack-software-developer-course-in-chennai" },
             ]),
         },
         faq: FAQ,

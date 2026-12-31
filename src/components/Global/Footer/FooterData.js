@@ -38,11 +38,6 @@ export const CityFooterData = [
             url: '/artificial-intelligence/forward-deployed-engineer-course-in-pune',
           },
           {
-            id: 6,
-            name: 'Full stack software developer course in Pune',
-            url: '/fullstack/pune/full-stack-software-developer-course-in-pune',
-          },
-          {
             id: 7,
             name: 'Cloud Computing Course in Pune',
             url: '/cloud-and-devops/pune/online-cloud-computing-course-pune',
@@ -77,11 +72,6 @@ export const CityFooterData = [
             id: 5,
             name: 'artificial intelligence AI course training in Mumbai',
             url: '/datascience/mumbai/artificial-intelligence-ai-course-training-mumbai',
-          },
-          {
-            id: 6,
-            name: 'Full stack software developer course in Mumbai',
-            url: '/fullstack/mumbai/full-stack-software-developer-course-in-mumbai',
           },
         ],
       },
@@ -120,11 +110,6 @@ export const CityFooterData = [
             name: 'Forward Deployed Engineer course in Chennai',
             url: '/artificial-intelligence/forward-deployed-engineer-course-in-chennai',
           },
-          {
-            id: 6,
-            name: 'Full stack software developer course in Chennai',
-            url: '/fullstack/chennai/full-stack-software-developer-course-in-chennai',
-          },
         ],
       },
       {
@@ -155,11 +140,6 @@ export const CityFooterData = [
             id: 5,
             name: 'artificial intelligence AI course training in Canada',
             url: '/datascience/canada/artificial-intelligence-ai-course-training-canada',
-          },
-          {
-            id: 6,
-            name: 'Full stack software developer course in Canada',
-            url: '/fullstack/canada/full-stack-software-developer-course-in-canada',
           },
         ],
       },
@@ -204,11 +184,6 @@ export const CityFooterData = [
             url: '/artificial-intelligence/forward-deployed-engineer-course-in-bangalore',
           },
           {
-            id: 6,
-            name: 'Full stack software developer course in Bangalore',
-            url: '/fullstack/bangalore/full-stack-software-developer-course-in-bangalore',
-          },
-          {
             id: 7,
             name: 'Cloud Computing Course in Bangalore',
             url: '/cloud-and-devops/bangalore/online-cloud-computing-course-bangalore',
@@ -250,11 +225,6 @@ export const CityFooterData = [
             name: 'Forward Deployed Engineer course in Hyderabad',
             url: '/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad',
           },
-          {
-            id: 6,
-            name: 'Full stack software developer course in Hyderabad',
-            url: '/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad',
-          },
         ],
       },
       {
@@ -285,11 +255,6 @@ export const CityFooterData = [
             id: 5,
             name: 'artificial intelligence AI course training Dubai',
             url: '/datascience/dubai/artificial-intelligence-ai-course-training-dubai',
-          },
-          {
-            id: 6,
-            name: 'Full stack software developer course in Dubai',
-            url: '/fullstack/dubai/full-stack-software-developer-course-in-dubai',
           },
         ],
       },
@@ -327,11 +292,6 @@ export const CityFooterData = [
             id: 8,
             name: 'Forward Deployed Engineer course in Delhi',
             url: '/artificial-intelligence/forward-deployed-engineer-course-in-delhi',
-          },
-          {
-            id: 6,
-            name: 'Full stack software developer course in Delhi',
-            url: '/fullstack/delhi/full-stack-software-developer-course-in-delhi',
           },
         ],
       },
@@ -527,11 +487,6 @@ export const CityFooterData = [
             id: 1,
             name: 'Data Science Course Training in USA',
             url: '/datascience/usa/data-science-course-training-in-usa',
-          },
-          {
-            id: 2,
-            name: "Master's Degree in Data Science in USA",
-            url: '/datascience/usa/masters-degree-in-data-science-in-usa',
           },
         ],
       },

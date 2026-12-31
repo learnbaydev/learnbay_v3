@@ -233,46 +233,6 @@
 		<priority>0.80</priority>
 	</url>
 	<url>
-		<loc>https://www.learnbay.co/fullstack/pune/full-stack-software-developer-course-in-pune</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/fullstack/mumbai/full-stack-software-developer-course-in-mumbai</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/fullstack/chennai/full-stack-software-developer-course-in-chennai</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/fullstack/canada/full-stack-software-developer-course-in-canada</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/fullstack/bangalore/full-stack-software-developer-course-in-bangalore</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/fullstack/dubai/full-stack-software-developer-course-in-dubai</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/fullstack/delhi/full-stack-software-developer-course-in-delhi</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
 		<loc>https://www.learnbay.co/datascience/canada/data-analytics-course-training-in-canada</loc>
 		<changefreq>daily</changefreq>
 		<priority>0.80</priority>
@@ -373,11 +333,6 @@
 		<priority>0.80</priority>
 	</url>
 
-	<url>
-		<loc>https://www.learnbay.co/datascience/usa/masters-degree-in-data-science-in-usa</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 
 	<url>
 		<loc>https://www.learnbay.co/datascience/southafrica/data-science-course-training-in-south-africa</loc>

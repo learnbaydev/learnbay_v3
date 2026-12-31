@@ -71,7 +71,6 @@ export const FDE_HYD_BLOG_PANEL = {
             items: [
                 { label: "Hyderabad Data Science Course", href: "/datascience/hyderabad/data-science-course-training-in-hyderabad" },
                 { label: "Hyderabad Machine Learning Course", href: "/datascience/hyderabad/machine-learning-course-training-in-hyderabad" },
-                { label: "Hyderabad Full Stack Developer Course", href: "/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad" },
             ],
         },
     ],

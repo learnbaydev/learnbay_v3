@@ -32,6 +32,87 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // the rest of the client's redirect plan (approved 1 Jan 2027): retired Full Stack, master's and Cloud pages, dead ad links
+      {
+        source: '/datascience/usa/masters-degree-in-data-science-in-usa',
+        destination: '/datascience/usa/data-science-course-training-in-usa',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/bangalore/full-stack-software-developer-course-in-bangalore',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course-in-bangalore',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/chennai/full-stack-software-developer-course-in-chennai',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course-in-chennai',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/delhi/full-stack-software-developer-course-in-delhi',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course-in-delhi',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/pune/full-stack-software-developer-course-in-pune',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course-in-pune',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/mumbai/full-stack-software-developer-course-in-mumbai',
+        destination: '/datascience/mumbai/artificial-intelligence-ai-course-training-mumbai',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/dubai/full-stack-software-developer-course-in-dubai',
+        destination: '/datascience/dubai/artificial-intelligence-ai-course-training-dubai',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/canada/full-stack-software-developer-course-in-canada',
+        destination: '/datascience/canada/artificial-intelligence-ai-course-training-canada',
+        permanent: true,
+      },
+      {
+        source: '/cloud-and-devops/cloud-and-devops-engineering-masters',
+        destination: '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/fssd-s2',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course',
+        permanent: true,
+      },
+      {
+        source: '/cloud-and-devops/s2-cloud-computing-and-devOps-certification-program',
+        destination: '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
+        permanent: true,
+      },
+      {
+        source: '/cloud-and-devops/cloud-computing-and-devops-for-system-administratorshttps\\:/www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-system-administrators',
+        destination: '/cloud-and-devops/cloud-computing-and-devops-for-system-administrators',
+        permanent: true,
+      },
+      {
+        source: '/cloud-and-devops',
+        destination: '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/s2-generative-ai-course-for-fullstack-professionals',
+        destination: '/artificial-intelligence/genai-software-developers',
+        permanent: true,
+      },
+      {
+        source: '/cloud&devops/s2-cloud-computing-and-devOps-certification-program',
+        destination: '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
+        permanent: true,
+      },
       // the 2027 program pages (client's redirect plan, branch A2P2-31-Dec, 31 Dec 2026): review addresses and retired
       // course pages, each straight to its final page
       {
@@ -1160,7 +1241,7 @@ const nextConfig = {
       },
       {
         source: '/full-stack-software-development-program',
-        destination: 'https://www.learnbay.co',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course',
         permanent: true,
       },
 
@@ -1416,49 +1497,49 @@ const nextConfig = {
       {
         source: '/full-stack-software-developer-course-in-bangalore',
         destination:
-          '/fullstack/bangalore/full-stack-software-developer-course-in-bangalore',
+          '/artificial-intelligence/forward-deployed-engineer-course-in-bangalore',
         permanent: true,
       },
       {
         source: '/full-stack-software-developer-course-in-canada',
         destination:
-          '/fullstack/canada/full-stack-software-developer-course-in-canada',
+          '/datascience/canada/artificial-intelligence-ai-course-training-canada',
         permanent: true,
       },
       {
         source: '/full-stack-software-developer-course-in-chennai',
         destination:
-          '/fullstack/chennai/full-stack-software-developer-course-in-chennai',
+          '/artificial-intelligence/forward-deployed-engineer-course-in-chennai',
         permanent: true,
       },
       {
         source: '/full-stack-software-developer-course-in-delhi',
         destination:
-          '/fullstack/delhi/full-stack-software-developer-course-in-delhi',
+          '/artificial-intelligence/forward-deployed-engineer-course-in-delhi',
         permanent: true,
       },
       {
         source: '/full-stack-software-developer-course-in-dubai',
         destination:
-          '/fullstack/dubai/full-stack-software-developer-course-in-dubai',
+          '/datascience/dubai/artificial-intelligence-ai-course-training-dubai',
         permanent: true,
       },
       {
         source: '/full-stack-software-developer-course-in-hyderabad',
         destination:
-          '/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad',
+          '/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad',
         permanent: true,
       },
       {
         source: '/full-stack-software-developer-course-in-mumbai',
         destination:
-          '/fullstack/mumbai/full-stack-software-developer-course-in-mumbai',
+          '/datascience/mumbai/artificial-intelligence-ai-course-training-mumbai',
         permanent: true,
       },
       {
         source: '/full-stack-software-developer-course-in-pune',
         destination:
-          '/fullstack/pune/full-stack-software-developer-course-in-pune',
+          '/artificial-intelligence/forward-deployed-engineer-course-in-pune',
         permanent: true,
       },
 
@@ -1942,7 +2023,7 @@ const nextConfig = {
       {
         source:
           '/artificial-intelligence/generative-ai-course-for-fullstack-professionals',
-        destination: 'https://www.learnbay.co',
+        destination: '/artificial-intelligence/genai-software-developers',
         permanent: true,
       },
 
@@ -2264,7 +2345,7 @@ const nextConfig = {
         source:
           '/cloud&devops/cloud-and-devops-for-system-administrators-master-certification',
         destination:
-          '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
+          '/cloud-and-devops/cloud-computing-and-devops-for-system-administrators',
         permanent: true,
       },
 
@@ -2301,7 +2382,7 @@ const nextConfig = {
       {
         source: '/cloud-and-devops-for-system-administrators',
         destination:
-          '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
+          '/cloud-and-devops/cloud-computing-and-devops-for-system-administrators',
         permanent: true,
       },
 
@@ -2328,7 +2409,7 @@ const nextConfig = {
         // As per Ravi Pradhan suggestion
         source: '/fullstack/dsa-course-training-bangalore',
         destination:
-          '/artificial-intelligence/forward-deployed-engineer-course',
+          '/artificial-intelligence/forward-deployed-engineer-course-in-bangalore',
         permanent: true,
       },
       {
@@ -2347,7 +2428,7 @@ const nextConfig = {
       {
         source: '/fullstack/dsa-course-training-pune',
         destination:
-          '/artificial-intelligence/forward-deployed-engineer-course',
+          '/artificial-intelligence/forward-deployed-engineer-course-in-pune',
         permanent: true,
       },
 
@@ -2388,7 +2469,7 @@ const nextConfig = {
       {
         source: '/advanced-cloud-and-devops-program',
         destination:
-          '/cloud-and-devops/advanced-cloud-computing-and-devops-program',
+          '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
         permanent: true,
       },
       {
