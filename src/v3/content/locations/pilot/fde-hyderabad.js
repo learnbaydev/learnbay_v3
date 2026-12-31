@@ -371,7 +371,6 @@ export function applyFdeHyderabad(d) {
             guides: guides(C, "Comparing programs, or planning a move into forward deployed engineering? These Learnbay reads help with picking a course, understanding AI careers and knowing which skills hiring managers check.", [
                 { label: "Data Science Course in Hyderabad", href: "/datascience/hyderabad/data-science-course-training-in-hyderabad" },
                 { label: "Machine Learning Course in Hyderabad", href: "/datascience/hyderabad/machine-learning-course-training-in-hyderabad" },
-                { label: "Full Stack Developer Course in Hyderabad", href: "/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad" },
             ]),
         },
         faq: FAQ,

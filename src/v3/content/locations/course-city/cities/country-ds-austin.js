@@ -64,7 +64,6 @@ const APPLE = "https://www.apple.com/newsroom/2019/11/apple-expands-in-austin/";
 const CHAMBER = "https://www.austinchamber.com/";
 // Samsung Austin Semiconductor, 10 Dec 2026: a foundry with "30 years of storied history in the Central Texas area"
 const SAS = "https://semiconductor.samsung.com/sas/";
-const MASTERS = "/datascience/usa/masters-degree-in-data-science-in-usa";
 const USA = "/datascience/usa/data-science-course-training-in-usa";
 export const DS_AUSTIN_COUNTRY = {
     course: "ds",
@@ -408,7 +407,7 @@ const COPY = {
             { k: "p", r: ["Learnbay bills this program in rupees, at ₹1,20,000 + GST. So for budgeting, the fee section converts it to dollars at today's rate and then adds a 7% currency conversion fee."] },
             { k: "p", r: ["A one-time international price of $1,700 is also listed. You pay by card or internet banking; still, confirm the amount that applies with a counsellor first."] },
             { k: "h3", t: "Program or Degree?" },
-            { k: "p", r: ["This program ends with IBM and capstone certificates, not a degree. So if your target employer insists on a master's, Learnbay also lists an online master's awarded by Woolf; see the ", link("master's in data science in the USA", MASTERS), " page."] },
+            { k: "p", r: ["This program ends with IBM and capstone certificates, not a degree. So if your target employer insists on a master's, you will need a university degree instead."] },
             { k: "h3", t: "What a First Austin Data Role Looks Like Day to Day" },
             { k: "p", r: ["Job titles sound glamorous, yet first-year work is mostly practical. On a fab floor, for example, you might spend mornings checking sensor feeds and afternoons explaining yield dips to engineers."] },
             {

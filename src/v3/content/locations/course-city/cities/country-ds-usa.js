@@ -67,7 +67,6 @@ const HIRING_LAB = "https://hiringlab.indeed.com/2026/01/22/january-labor-market
 // years of analytics experience; tools Python, Conda, AWS, H2O, Spark; clustering, classification, sentiment
 // analysis, time series, deep learning
 const CAPONE = "/images/job-posts/capitalonecareers-job-mclean-director-data-science-1732.webp";
-const MASTERS = "/datascience/usa/masters-degree-in-data-science-in-usa";
 const AUSTIN = "/datascience/austin/data-science-course-training-in-austin";
 export const DS_USA_COUNTRY = {
     course: "ds",
@@ -389,7 +388,7 @@ const COPY = {
             },
             { k: "h3", t: "Certificate or Degree?" },
             { k: "p", r: ["This program gives you IBM and capstone certificates, not a US degree. Since BLS notes some employers prefer a master's, decide early which one you need."] },
-            { k: "p", r: ["If a degree matters for your goal, look at Learnbay's separate Woolf-awarded online master's on the ", link("master's in data science in the USA", MASTERS), " page. Otherwise, this program plus a strong portfolio is the faster route."] },
+            { k: "p", r: ["If a degree matters for your goal, a university master's is the right choice. Otherwise, this program plus a strong portfolio is the faster route."] },
             { k: "h3", t: "Paying from the USA" },
             { k: "p", r: ["Learnbay charges this course in rupees, so the INR figure is ₹1,20,000 + GST. For a dollar view, the fee section applies the day's exchange rate plus a 7% conversion charge; the exact charge is fixed when you pay."] },
             { k: "p", r: ["International learners also see a listed one-time price of $1,700. Because two figures appear, ask your counsellor which one applies to you before you pay by card or internet banking."] },
@@ -549,7 +548,7 @@ const COPY = {
         },
         {
             q: "Is this a degree?",
-            a: "No. Instead, the program awards IBM's course completion certificate and a capstone project certificate. Should you need a degree, Learnbay lists a separate Woolf-awarded online master's.",
+            a: "No. Instead, the program awards IBM's course completion certificate and a capstone project certificate.",
         },
         {
             q: "Will Learnbay place me in a US job?",

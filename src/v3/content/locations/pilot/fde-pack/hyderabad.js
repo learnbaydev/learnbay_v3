@@ -184,7 +184,6 @@ export const PACK = {
                 "/artificial-intelligence/genai-software-developers": "GenAI and Agentic AI for Developers",
                 "/datascience/hyderabad/data-science-course-training-in-hyderabad": "Data Science Course, Hyderabad",
                 "/datascience/hyderabad/machine-learning-course-training-in-hyderabad": "Machine Learning Course, Hyderabad",
-                "/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad": "Full Stack Developer Course, Hyderabad",
                 "/artificial-intelligence/forward-deployed-engineer-course-in-india": "All-India FDE Course",
                 "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore": "FDE Course, Bangalore",
                 "/artificial-intelligence/forward-deployed-engineer-course-in-pune": "FDE Course, Pune",

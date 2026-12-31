@@ -73,13 +73,13 @@ export function middleware(req) {
     {
       source: '/fullstack/generative-ai-course-for-professional/',
       destination:
-        '/artificial-intelligence/generative-ai-course-for-fullstack-professionals',
+        '/artificial-intelligence/genai-software-developers',
     },
 
     {
       source:
         '/artificial-intelligence/generative-ai-course-for-fullstack-professionals',
-      destination: 'https://www.learnbay.co/',
+      destination: '/artificial-intelligence/genai-software-developers',
     },
 
     {

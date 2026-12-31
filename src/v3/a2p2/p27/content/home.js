@@ -599,7 +599,7 @@ export const locations = [
             ds("pune", "data-analytics-course-training-in-pune", "data analytics course training in pune"),
             ds("pune", "business-analytics-course-training-in-pune", "business analytics course training in pune"),
             ds("pune", "artificial-intelligence-ai-course-training-pune", "artificial intelligence AI course training pune"),
-            { label: "Full stack software developer course in Pune", href: "/fullstack/pune/full-stack-software-developer-course-in-pune" },
+            { label: "Forward Deployed Engineer course in Pune", href: "/artificial-intelligence/forward-deployed-engineer-course-in-pune" },
             { label: "Cloud Computing Course in Pune", href: "/cloud-and-devops/pune/online-cloud-computing-course-pune" },
         ],
     },
@@ -611,7 +611,6 @@ export const locations = [
             ds("mumbai", "data-analytics-course-training-in-mumbai", "data analytics course training in Mumbai"),
             ds("mumbai", "business-analytics-course-training-in-mumbai", "business analytics course training in Mumbai"),
             ds("mumbai", "artificial-intelligence-ai-course-training-mumbai", "artificial intelligence AI course training in Mumbai"),
-            { label: "Full stack software developer course in Mumbai", href: "/fullstack/mumbai/full-stack-software-developer-course-in-mumbai" },
         ],
     },
     {
@@ -622,7 +621,7 @@ export const locations = [
             ds("chennai", "data-analytics-course-training-in-chennai", "data analytics course training in Chennai"),
             ds("chennai", "business-analytics-course-training-in-chennai", "business analytics course training in Chennai"),
             ds("chennai", "artificial-intelligence-ai-course-training-chennai", "artificial intelligence AI course training in Chennai"),
-            { label: "Full stack software developer course in Chennai", href: "/fullstack/chennai/full-stack-software-developer-course-in-chennai" },
+            { label: "Forward Deployed Engineer course in Chennai", href: "/artificial-intelligence/forward-deployed-engineer-course-in-chennai" },
         ],
     },
     {
@@ -633,7 +632,6 @@ export const locations = [
             ds("canada", "data-analytics-course-training-in-canada", "data analytics course training in Canada"),
             ds("canada", "business-analytics-course-training-in-canada", "business analytics course training in Canada"),
             ds("canada", "artificial-intelligence-ai-course-training-canada", "artificial intelligence AI course training in Canada"),
-            { label: "Full stack software developer course in Canada", href: "/fullstack/canada/full-stack-software-developer-course-in-canada" },
         ],
     },
     {
@@ -644,7 +642,7 @@ export const locations = [
             ds("bangalore", "data-analytics-course-training-in-bangalore", "data analytics course training in Bangalore"),
             ds("bangalore", "business-analytics-course-training-in-bangalore", "business analytics course training in Bangalore"),
             ds("bangalore", "artificial-intelligence-ai-course-training-bangalore", "artificial intelligence AI course training in Bangalore"),
-            { label: "Full stack software developer course in Bangalore", href: "/fullstack/bangalore/full-stack-software-developer-course-in-bangalore" },
+            { label: "Forward Deployed Engineer course in Bangalore", href: "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore" },
             { label: "Cloud Computing Course in Bangalore", href: "/cloud-and-devops/bangalore/online-cloud-computing-course-bangalore" },
         ],
     },
@@ -656,7 +654,7 @@ export const locations = [
             ds("hyderabad", "data-analytics-course-training-in-hyderabad", "data analytics course training in Hyderabad"),
             ds("hyderabad", "business-analytics-course-training-in-hyderabad", "business analytics course training in Hyderabad"),
             ds("hyderabad", "artificial-intelligence-ai-course-training-hyderabad", "artificial intelligence AI course training in Hyderabad"),
-            { label: "Full stack software developer course in Hyderabad", href: "/fullstack/hyderabad/full-stack-software-developer-course-in-hyderabad" },
+            { label: "Forward Deployed Engineer course in Hyderabad", href: "/artificial-intelligence/forward-deployed-engineer-course-in-hyderabad" },
         ],
     },
     {
@@ -667,7 +665,6 @@ export const locations = [
             ds("dubai", "data-analytics-course-training-in-dubai", "data analytics course training in Dubai"),
             ds("dubai", "business-analytics-course-training-in-dubai", "business analytics course training in Dubai"),
             ds("dubai", "artificial-intelligence-ai-course-training-dubai", "artificial intelligence AI course training Dubai"),
-            { label: "Full stack software developer course in Dubai", href: "/fullstack/dubai/full-stack-software-developer-course-in-dubai" },
         ],
     },
     {
@@ -678,7 +675,7 @@ export const locations = [
             ds("delhi", "data-analytics-course-training-in-delhi", "data analytics course training in Delhi"),
             ds("delhi", "business-analytics-course-training-in-delhi", "business analytics course training in Delhi"),
             ds("delhi", "artificial-intelligence-ai-course-training-delhi", "artificial intelligence AI course training in Delhi"),
-            { label: "Full stack software developer course in Delhi", href: "/fullstack/delhi/full-stack-software-developer-course-in-delhi" },
+            { label: "Forward Deployed Engineer course in Delhi", href: "/artificial-intelligence/forward-deployed-engineer-course-in-delhi" },
         ],
     },
     { city: "Kolkata", links: [ds("india", "data-science-course-training-in-kolkata", "Data Science Course Training in Kolkata")] },
@@ -695,7 +692,6 @@ export const locations = [
         city: "USA",
         links: [
             ds("usa", "data-science-course-training-in-usa", "Data Science Course Training in USA"),
-            ds("usa", "masters-degree-in-data-science-in-usa", "Master's Degree in Data Science in USA"),
         ],
     },
     { city: "South africa", links: [ds("southafrica", "data-science-course-training-in-south-africa", "Data Science Course Training in South africa")] },
