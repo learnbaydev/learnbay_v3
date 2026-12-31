@@ -29,6 +29,91 @@ export const blogFilters = [
     { id: "careers", label: "Careers & hiring" },
     { id: "genai", label: "GenAI & agentic AI" },
     { id: "skills", label: "Skills & roadmaps" },
+    // 31 Dec 2026, the 2027 program guides: kept last, so the fallback cards on other pages do not change
+    {
+        "slug": "hr-analytics-course-vs-ai-course-for-hr-professionals",
+        "title": "HR Analytics Course or AI Course for HR Professionals: Which Should You Choose?",
+        "excerpt": "What an HR analytics course teaches, who it suits, and why HR teams now also need AI for policy questions, candidate screening and shortlists.",
+        "image": "/adlearnbay/v3/images/share/p27-hr.jpg",
+        "alt": "HR analytics course or AI course for HR professionals: people data dashboards beside an AI policy helpdesk and shortlisting agents",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "11 min",
+        "date": "2026-12-31",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "marketing-analytics-course-vs-ai-course-for-marketing",
+        "title": "Marketing Analytics Course or AI Course for Marketing: Which Should You Choose?",
+        "excerpt": "What marketing analytics covers, what a marketing analyst does, and how AI now builds brand assistants, campaign visuals and ad-copy agents, compared side by side on skills, projects, cost and time.",
+        "image": "/adlearnbay/v3/images/share/p27-marketing.jpg",
+        "alt": "Marketing analytics course or AI course for marketing: campaign dashboards beside AI-made campaign visuals and ad copy",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "11 min",
+        "date": "2026-12-31",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "bfsi-analytics-vs-ai-course-for-banking-and-finance",
+        "title": "BFSI Analytics or AI for Banking and Finance: Which Course Should You Take?",
+        "excerpt": "What BFSI analytics means for risk, credit, fraud and customer data, how banks and insurers now put AI assistants and agent teams to work, and how to pick the course that moves your career forward.",
+        "image": "/adlearnbay/v3/images/share/p27-finance.jpg",
+        "alt": "BFSI analytics and AI for banking and finance: from credit, fraud and customer data to a loan policy assistant and an underwriter brief",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "12 min",
+        "date": "2026-12-31",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "advanced-cyber-security-course-vs-ai-security-course",
+        "title": "Advanced Cyber Security Course vs AI Security Course: Which Should You Take Next?",
+        "excerpt": "What a classic advanced cyber security course teaches, the AI risks that now sit on top of it, and how AI security and AI governance skills make you the person who can prove a company's AI is safe.",
+        "image": "/adlearnbay/v3/images/share/p27-security.jpg",
+        "alt": "Advanced cyber security course vs AI security course: securing and auditing LLM apps, RAG assistants and AI agents",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "11 min",
+        "date": "2026-12-31",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "masters-in-generative-ai-vs-genai-master-certification",
+        "title": "Masters in Generative AI or a GenAI Master Certification: Which Fits Your Career?",
+        "excerpt": "What a university master's degree in generative AI involves, what a live master certification program gives you, and how to choose the route that gets you building GenAI apps and AI agents while you keep your job.",
+        "image": "/adlearnbay/v3/images/share/p27-genai-master.jpg",
+        "alt": "Masters in generative AI or a GenAI master certification: building GenAI apps and AI agents while you work",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "11 min",
+        "date": "2026-12-31",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "best-dsa-course-for-ai-engineers-in-india",
+        "title": "Best DSA Course in India for AI Engineers: What to Check and What to Learn",
+        "excerpt": "What to check before you pay for DSA prep, why AI engineering interviews now pair DSA with AI system design, and a learning order that works around a full-time job.",
+        "image": "/adlearnbay/v3/images/share/p27-ai-engineering.jpg",
+        "alt": "Best DSA course in India for AI engineers: data structures, algorithms and AI system design for working developers",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "11 min",
+        "date": "2026-12-31",
+        "author": "Sonalisha Mohanty"
+    },
+    {
+        "slug": "iit-patna-ai-course-guide",
+        "title": "IIT Patna AI Course: Six Checks Before You Join, and the Program That Meets Every One",
+        "excerpt": "Who issues the certificate, live or recorded, projects, duration, eligibility and support: what to check in any AI course with an IIT Patna certificate, and how a 24-week live program answers each check.",
+        "image": "/adlearnbay/v3/images/share/p27-applied-ai.jpg",
+        "alt": "IIT Patna AI course guide: checking the certificate, live classes, projects and duration of an applied AI program",
+        "category": "Course guides",
+        "filter": "course-guides",
+        "read": "11 min",
+        "date": "2026-12-31",
+        "author": "Sonalisha Mohanty"
+    }
 ];
 
 export const blogPosts = [

@@ -10,6 +10,7 @@ import { menuItem } from "./NavbarData";
 
 const Button = dynamic(() => import("../Button/Button"));
 const Tabs = dynamic(() => import("../Tabs/Tabs"));
+const SiteHeader = dynamic(() => import("./programs/SiteHeader"));
 
 const NavbarContent = ({ adPage, setPopups, DMD, careerportalbtn }) => {
   const [icon, setIcon] = useState(false);
@@ -26,6 +27,9 @@ const NavbarContent = ({ adPage, setPopups, DMD, careerportalbtn }) => {
   }, []);
 
   const popupShow = () => setPopups?.(true);
+
+  // every page but the ad, webinar and career-portal ones: the header and Programs menu of 31 Dec 2026
+  if (!adPage && !DMD && !careerportalbtn) return <SiteHeader onCounsel={popupShow} />;
 
   // Helper to mark AI Co-lab
   const isAICoLab = (name) => name?.trim().toLowerCase() === "ai co-lab";

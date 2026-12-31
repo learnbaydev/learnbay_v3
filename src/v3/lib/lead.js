@@ -29,6 +29,7 @@ export async function submitLead(lead) {
     put("phone", lead.phone);
     put("workExperience", lead.experience);
     put("platform", lead.program);
+    put("course", lead.course);
     put("url", window.location.pathname + window.location.search);
     put("mode", lead.mode);
     put("intent", lead.intent);

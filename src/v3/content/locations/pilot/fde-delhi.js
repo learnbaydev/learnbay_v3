@@ -221,7 +221,7 @@ const why = [
     WHO_CARDS,
     {
         k: "p",
-        r: ["Want a broader software career with GenAI in it? The ", link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"), " may suit you better."],
+        r: ["Want a broader software career with GenAI in it? The ", link("SDE Master Program in GenAI and Agentic AI", "/ai-engineering-master-program"), " may suit you better."],
     },
     { k: "h3", t: "Does This Program Suit You?" },
     FIT,

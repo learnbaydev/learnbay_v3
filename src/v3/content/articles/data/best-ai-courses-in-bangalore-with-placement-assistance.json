@@ -59,7 +59,7 @@
    "count": 2
   },
   {
-   "href": "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+   "href": "/ai-engineering-master-program",
    "count": 1
   }
  ],
@@ -790,7 +790,7 @@
    "links": [
     {
      "label": "Explore the SDE program",
-     "href": "/artificial-intelligence/sde-master-program-genai-agentic-ai"
+     "href": "/ai-engineering-master-program"
     }
    ],
    "buttons": [
@@ -1543,7 +1543,7 @@
      "accent": "#2664ec"
     },
     {
-     "href": "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+     "href": "/ai-engineering-master-program",
      "cohort": "Live Cohort",
      "name": "SDE Master Program, GenAI & Agentic AI",
      "certified": "IBM & MICROSOFT CERTIFIED",
@@ -1743,7 +1743,7 @@
   },
   {
    "type": "p",
-   "html": "If you are a software engineer, the <a href=\"/artificial-intelligence/sde-master-program-genai-agentic-ai\">SDE Master Program in GenAI and Agentic AI</a> adds Data Structures and Algorithms and System Design, plus electives in backend engineering for RAG microservices, distributed systems and LLM infrastructure."
+   "html": "If you are a software engineer, the <a href=\"/ai-engineering-master-program\">SDE Master Program in GenAI and Agentic AI</a> adds Data Structures and Algorithms and System Design, plus electives in backend engineering for RAG microservices, distributed systems and LLM infrastructure."
   },
   {
    "type": "p",

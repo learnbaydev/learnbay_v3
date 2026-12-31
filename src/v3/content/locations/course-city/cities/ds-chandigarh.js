@@ -36,7 +36,7 @@ const TRIBUNE = "https://www.tribuneindia.com/news/gccmohali/mohali-on-road-to-b
 const DLF = "https://www.dlf.in/offices/chandigarh/dlf-techpark-chandigarh";
 const BADDI = "https://www.outlookindia.com/national/himachal-pradesh-how-spurious-drugs-have-brought-bad-name-regulatory-spotlight-on-state-famed-pharma-industry-news-261661";
 const NOIDA = "/datascience/india/data-science-course-training-in-noida";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_CHANDIGARH_CITY = {
     course: "ds",
     place: "india",

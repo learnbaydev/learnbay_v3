@@ -189,7 +189,7 @@ const COPY = {
         ],
         whoMore: [
             "Heading a unit at a bank or telco? In that case, the ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             " track may fit better; it has moved 300+ people into data science leadership.",
         ],
         fitH3: "Is the Program a Match for You?",

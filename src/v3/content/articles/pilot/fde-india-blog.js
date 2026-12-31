@@ -530,7 +530,7 @@ const CARD_COPY = {
         pitch: "Made for engineers responsible for AI infrastructure at scale, from build to operations",
         points: ["Specialisation by role, in DevOps or cloud.", "At scale: cost, reliability, infrastructure, pipelines.", "Certification track: IBM and Microsoft."],
     },
-    "/artificial-intelligence/sde-master-program-genai-agentic-ai": {
+    "/ai-engineering-master-program": {
         pitch: "Made for software developers who want agents and GenAI in their stack",
         points: ["GenAI, integrated into the stack you work in today.", "Autonomous AI agents you build yourself.", "For top SDE roles: DSA and system design."],
     },

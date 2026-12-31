@@ -14,7 +14,7 @@ import { AUTHOR, REVIEWER, a, ext, h2, h3, note, p, quick, readTime, slug } from
  */
 const SLUG = "data-science-projects";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
-const PROGRAM = "/data-science-genai-program";
+const PROGRAM = "/datascience/data-science-and-ai-master-certification-program";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const COVER = `${ASSET}/images/blog/data-science-projects-cover-1200.webp`;
 const COVER_ALT = "Data science projects for 2027: 35 ideas with real datasets across BFSI, healthcare, retail, supply chain, HR and manufacturing";

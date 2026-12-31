@@ -20,17 +20,42 @@
 	</url>
 
 	<url>
+		<loc>https://www.learnbay.co/ai-course-for-hr-professionals</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/ai-course-for-marketing-professionals</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/ai-course-for-bfsi-professionals</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/ai-course-for-healthcare-professionals</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/ai-course-for-manufacturing-and-supply-chain</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/ai-security-and-governance-course</loc>
+		<changefreq>daily</changefreq>
+		<priority>0.90</priority>
+	</url>
+	<url>
 		<loc>https://www.learnbay.co/datascience/artificial-intelligence-certification-course</loc>
 		<changefreq>daily</changefreq>
 		<priority>0.90</priority>
 	</url>
 
 
-	<url>
-		<loc>https://www.learnbay.co/datascience/data-science-certification-courses</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.90</priority>
-	</url>
 	<url>
 		<loc>https://www.learnbay.co/datascience/business-analytics-certification-course</loc>
 		<changefreq>daily</changefreq>
@@ -334,28 +359,8 @@
 		<priority>0.80</priority>
 	</url>
 
-	<url>
-		<loc>https://www.learnbay.co/datascience/data-science-ai-for-managers</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/datascience/hr-analytics</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 
-	<url>
-		<loc>https://www.learnbay.co/datascience/data-science-for-bfsi-professional</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 
-	<url>
-		<loc>https://www.learnbay.co/datascience/marketing-analytics</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 	<url>
 		<loc>https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-certification-program</loc>
 		<changefreq>daily</changefreq>
@@ -405,11 +410,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.80</priority>
 	</url>
-	<url>
-		<loc>https://www.learnbay.co/datascience/germany/master-degree-in-data-science-in-germany</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 
 	<url>
 		<loc>https://www.learnbay.co/datascience/austin/data-science-course-training-in-austin</loc>
@@ -423,11 +423,6 @@
 	</url>
 
 
-	<url>
-		<loc>https://www.learnbay.co/datascience/australia/masters-degree-in-data-science-in-australia</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 
 	<url>
 		<loc>https://www.learnbay.co/datascience/india/data-science-course-training-in-kolkata</loc>
@@ -463,11 +458,6 @@
 	</url>
 	<url>
 		<loc>https://www.learnbay.co/datascience/india/data-science-course-training-in-patna</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
-	<url>
-		<loc>https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs</loc>
 		<changefreq>daily</changefreq>
 		<priority>0.80</priority>
 	</url>
@@ -517,11 +507,6 @@
 	</url>
 
 
-	<url>
-		<loc>https://www.learnbay.co/fullstack/dsa-system-design</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.80</priority>
-	</url>
 
 
 	<url>
@@ -650,17 +635,7 @@
 		<priority>0.90</priority>
 	</url>
 
-	<url>
-		<loc>https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.90</priority>
-	</url>
 
-	<url>
-		<loc>https://www.learnbay.co/data-science-genai-program</loc>
-		<changefreq>daily</changefreq>
-		<priority>0.90</priority>
-	</url>
 
 	<url>
 		<loc>https://www.learnbay.co/ai-engineering-master-program</loc>
@@ -1042,5 +1017,40 @@
 		<loc>https://www.learnbay.co/datascience/india/data-science-course-training-in-dehradun</loc>
 		<changefreq>daily</changefreq>
 		<priority>0.80</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/hr-analytics-course-vs-ai-course-for-hr-professionals</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.70</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/marketing-analytics-course-vs-ai-course-for-marketing</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.70</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/bfsi-analytics-vs-ai-course-for-banking-and-finance</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.70</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/advanced-cyber-security-course-vs-ai-security-course</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.70</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/masters-in-generative-ai-vs-genai-master-certification</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.70</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/best-dsa-course-for-ai-engineers-in-india</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.70</priority>
+	</url>
+	<url>
+		<loc>https://www.learnbay.co/blogs/iit-patna-ai-course-guide</loc>
+		<changefreq>weekly</changefreq>
+		<priority>0.70</priority>
 	</url>
 </urlset>

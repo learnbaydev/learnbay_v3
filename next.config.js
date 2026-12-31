@@ -32,6 +32,218 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // the 2027 program pages (client's redirect plan, branch A2P2-31-Dec, 31 Dec 2026): review addresses and retired
+      // course pages, each straight to its final page
+      {
+        source: '/ai-engineering-master-program-2027',
+        destination: '/ai-engineering-master-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/advance-data-science-certification-courses-2027',
+        destination: '/datascience/advance-data-science-certification-courses',
+        permanent: true,
+      },
+      {
+        source: '/datascience/data-science-and-ai-master-certification-program-2027',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/generative-ai-analytics-course-2027',
+        destination: '/artificial-intelligence/generative-ai-analytics-course',
+        permanent: true,
+      },
+      {
+        source: '/genai-and-agentic-ai-master-program-2027',
+        destination: '/genai-and-agentic-ai-master-program',
+        permanent: true,
+      },
+      {
+        source: '/genai-agentic-ai-managers-leaders-2027',
+        destination: '/genai-agentic-ai-managers-leaders',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/applied-ai-practitioner-program-v3',
+        destination: '/artificial-intelligence/applied-ai-practitioner-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/hr-analytics-2027',
+        destination: '/ai-course-for-hr-professionals',
+        permanent: true,
+      },
+      {
+        source: '/datascience/marketing-analytics-2027',
+        destination: '/ai-course-for-marketing-professionals',
+        permanent: true,
+      },
+      {
+        source: '/datascience/data-science-for-bfsi-professional-2027',
+        destination: '/ai-course-for-bfsi-professionals',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/ai-for-healthcare-professionals-2027',
+        destination: '/ai-course-for-healthcare-professionals',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/applied-ai-practitioner-program-2027',
+        destination: '/ai-course-for-manufacturing-and-supply-chain',
+        permanent: true,
+      },
+      {
+        source: '/advanced-cyber-security-course-training-2027',
+        destination: '/ai-security-and-governance-course',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/applied-ai-practitioner-program-v2',
+        destination: '/artificial-intelligence/applied-ai-practitioner-program',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/sde-master-program-genai-agentic-ai',
+        destination: '/ai-engineering-master-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/hr-analytics',
+        destination: '/ai-course-for-hr-professionals',
+        permanent: true,
+      },
+      {
+        source: '/datascience/marketing-analytics',
+        destination: '/ai-course-for-marketing-professionals',
+        permanent: true,
+      },
+      {
+        source: '/datascience/data-science-for-bfsi-professional',
+        destination: '/ai-course-for-bfsi-professionals',
+        permanent: true,
+      },
+      {
+        source: '/advanced-cyber-security-course-training',
+        destination: '/ai-security-and-governance-course',
+        permanent: true,
+      },
+      {
+        source: '/datascience/data-science-and-ai-masters-in-cs',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/germany/master-degree-in-data-science-in-germany',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/australia/masters-degree-in-data-science-in-australia',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/dsa-system-design',
+        destination: '/ai-engineering-master-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati-generic',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/data-science-genai-program',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/data-science-certification-courses',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/data-science-ai-for-managers',
+        destination: '/genai-agentic-ai-managers-leaders',
+        permanent: true,
+      },
+      {
+        source: '/datascience/vietnam/data-science-course-training-in-vietnam/vi',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/s2-data-science-generic',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/s2-data-science-program-generic',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/s2-data-analytics-generic',
+        destination: '/artificial-intelligence/generative-ai-analytics-course',
+        permanent: true,
+      },
+      {
+        source: '/s2-data-analytics',
+        destination: '/artificial-intelligence/generative-ai-analytics-course',
+        permanent: true,
+      },
+      {
+        source: '/datascience/s2-business-analytics-generic',
+        destination: '/artificial-intelligence/generative-ai-analytics-course',
+        permanent: true,
+      },
+      {
+        source: '/datascience/s2-artificial-intelligence-generic',
+        destination: '/ai-engineering-master-program',
+        permanent: true,
+      },
+      {
+        source: '/artificial-intelligence/s2-generative-ai-course-for-data-science-professionals',
+        destination: '/datascience/advance-data-science-certification-courses',
+        permanent: true,
+      },
+      {
+        source: '/fullstack/s2-dsa-and-system-design',
+        destination: '/ai-engineering-master-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/s2-hr-analytics',
+        destination: '/ai-course-for-hr-professionals',
+        permanent: true,
+      },
+      {
+        source: '/datascience/s2-marketing-analytics',
+        destination: '/ai-course-for-marketing-professionals',
+        permanent: true,
+      },
+      {
+        source: '/genai-and-agentic-ai-master-program-v2',
+        destination: '/genai-and-agentic-ai-master-program',
+        permanent: true,
+      },
+      {
+        source: '/genai-and-agentic-ai-master-program-v3',
+        destination: '/genai-and-agentic-ai-master-program',
+        permanent: true,
+      },
+      {
+        source: '/genai-and-agentic-ai-master-program-v4',
+        destination: '/genai-and-agentic-ai-master-program',
+        permanent: true,
+      },
+      {
+        source: '/datascience/bangalore/forward-deployed-engineer-course-in-bangalore',
+        destination: '/artificial-intelligence/forward-deployed-engineer-course-in-bangalore',
+        permanent: true,
+      },
       // release 2026-12-11 (base): duplicate India AI blog, one URL owns "best AI courses in India" (client approved the
       // course-city plan, 9 Dec 2026)
       {
@@ -389,7 +601,7 @@ const nextConfig = {
       },
       {
         source: '/data-science-course/data-science-ai-for-managers',
-        destination: '/datascience/data-science-ai-for-managers',
+        destination: '/genai-agentic-ai-managers-leaders',
         permanent: true,
       },
 
@@ -778,7 +990,7 @@ const nextConfig = {
 
       {
         source: '/data-science-course/data-science-course-online',
-        destination: '/datascience/data-science-ai-for-managers',
+        destination: '/genai-agentic-ai-managers-leaders',
         permanent: true,
       },
       {
@@ -852,7 +1064,7 @@ const nextConfig = {
 
       {
         source: '/data-science-ai-for-managers-generic',
-        destination: '/datascience/data-science-ai-for-managers',
+        destination: '/genai-agentic-ai-managers-leaders',
         permanent: true,
       },
 
@@ -902,7 +1114,7 @@ const nextConfig = {
       },
       {
         source: '/data-science-ai-for-managers',
-        destination: '/datascience/data-science-ai-for-managers',
+        destination: '/genai-agentic-ai-managers-leaders',
         permanent: true,
       },
       {
@@ -913,7 +1125,7 @@ const nextConfig = {
       },
       {
         source: '/data-science-certification-course',
-        destination: '/datascience/data-science-certification-courses',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
         permanent: true,
       },
       // {
@@ -928,22 +1140,22 @@ const nextConfig = {
       },
       {
         source: '/data-science-for-bfsi-professional',
-        destination: '/datascience/data-science-for-bfsi-professional',
+        destination: '/ai-course-for-bfsi-professionals',
         permanent: true,
       },
       {
         source: '/hr-analytics',
-        destination: '/datascience/hr-analytics',
+        destination: '/ai-course-for-hr-professionals',
         permanent: true,
       },
       {
         source: '/marketing-analytics',
-        destination: '/datascience/marketing-analytics',
+        destination: '/ai-course-for-marketing-professionals',
         permanent: true,
       },
       {
         source: '/dsa-system-design',
-        destination: '/fullstack/dsa-system-design',
+        destination: '/ai-engineering-master-program',
         permanent: true,
       },
       {
@@ -1287,13 +1499,13 @@ const nextConfig = {
       {
         source: '/master-program-in-software-development',
         destination:
-          '/artificial-intelligence/sde-master-program-genai-agentic-ai',
+          '/ai-engineering-master-program',
         permanent: true,
       },
       {
         source: '/master-program-in-software-development',
         destination:
-          '/artificial-intelligence/sde-master-program-genai-agentic-ai',
+          '/ai-engineering-master-program',
         permanent: true,
       },
 
@@ -1321,7 +1533,7 @@ const nextConfig = {
       },
       {
         source: '/data-science-certification-courses',
-        destination: '/datascience/data-science-certification-courses',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
         permanent: true,
       },
       {
@@ -1338,7 +1550,7 @@ const nextConfig = {
       },
       {
         source: '/hr-analytics-course',
-        destination: '/datascience/hr-analytics',
+        destination: '/ai-course-for-hr-professionals',
         permanent: true,
       },
       {
@@ -1482,7 +1694,7 @@ const nextConfig = {
       },
       {
         source: '/datascience/fullstack/dsa-system-design',
-        destination: '/fullstack/dsa-system-design',
+        destination: '/ai-engineering-master-program',
         permanent: true,
       },
       {
@@ -1526,17 +1738,17 @@ const nextConfig = {
       },
       {
         source: '/fullstack/fullstack/dsa-system-design',
-        destination: '/fullstack/dsa-system-design',
+        destination: '/ai-engineering-master-program',
         permanent: true,
       },
       {
         source: '/cloud&devops/fullstack/dsa-system-design',
-        destination: '/fullstack/dsa-system-design',
+        destination: '/ai-engineering-master-program',
         permanent: true,
       },
       {
         source: '/datascience/india/fullstack/dsa-system-design',
-        destination: '/fullstack/dsa-system-design',
+        destination: '/ai-engineering-master-program',
         permanent: true,
       },
       {
@@ -1578,7 +1790,7 @@ const nextConfig = {
       },
       {
         source: '/datascience/data-science-ai-for-managersData',
-        destination: '/datascience/data-science-ai-for-managers',
+        destination: '/genai-agentic-ai-managers-leaders',
         permanent: true,
       },
       {
@@ -1723,7 +1935,7 @@ const nextConfig = {
       {
         source:
           '/artificial-intelligence/generative-ai-course-for-data-science-professionals',
-        destination: 'https://www.learnbay.co/',
+        destination: '/datascience/advance-data-science-certification-courses',
         permanent: true,
       },
 
@@ -1843,7 +2055,7 @@ const nextConfig = {
       },
       {
         source: '/data-science-gen-ai-program',
-        destination: '/data-science-genai-program',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
         permanent: true,
       },
       {
@@ -1954,7 +2166,7 @@ const nextConfig = {
 
       {
         source: '/datascience/vietnam/data-science-course-training-in-vietnam',
-        destination: 'https://www.learnbay.co/',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
         permanent: true,
       },
 
@@ -1973,24 +2185,24 @@ const nextConfig = {
       {
         source:
           '/executive-program-in-cyber-security-and-ethical-hacking-by-iit-roorkee',
-        destination: 'https://www.learnbay.co',
+        destination: '/ai-security-and-governance-course',
         permanent: true,
       },
 
       {
         source: '/datascience/advance-data-analytics-program-iit-guwahati',
-        destination: 'https://www.learnbay.co',
+        destination: '/artificial-intelligence/generative-ai-analytics-course',
         permanent: true,
       },
       {
         source: '/datascience/data-science-ai-for-freshers',
-        destination: 'https://www.learnbay.co',
+        destination: '/artificial-intelligence/generative-ai-analytics-course',
         permanent: true,
       },
       {
         source:
           '/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati',
-        destination: 'https://www.learnbay.co',
+        destination: '/datascience/data-science-and-ai-master-certification-program',
         permanent: true,
       },
 
@@ -2102,14 +2314,14 @@ const nextConfig = {
       {
         source: '/datascience/data-science-and-ai-for-healthcare-professionals',
         destination:
-          '/datascience/data-science-and-ai-master-certification-program',
+          '/ai-course-for-healthcare-professionals',
         permanent: true,
       },
 
       {
         source: '/fullstack/data-structure-algorithm-online-course-training',
         destination:
-          '/artificial-intelligence/forward-deployed-engineer-course',
+          '/ai-engineering-master-program',
         permanent: true,
       },
       {

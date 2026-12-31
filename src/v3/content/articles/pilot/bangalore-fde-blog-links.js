@@ -15,7 +15,7 @@ export const FDE_BLOG_LINKS = [
     },
     {
         section: "best-fde-programs-in-bangalore-by-background",
-        html: `Not sure the client-facing side is for you? Backend developers can look at the ${ln("/artificial-intelligence/sde-master-program-genai-agentic-ai", "SDE Master Program in GenAI and Agentic AI")}, cloud engineers at ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and data and analytics professionals at ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}.`,
+        html: `Not sure the client-facing side is for you? Backend developers can look at the ${ln("/ai-engineering-master-program", "SDE Master Program in GenAI and Agentic AI")}, cloud engineers at ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and data and analytics professionals at ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}.`,
     },
     {
         section: "forward-deployed-engineer-salaries-what-the-2026-data-shows",

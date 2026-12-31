@@ -100,7 +100,7 @@ const DHN = "https://www.digitalhealthnews.com/charnock-woodlands-manipal-hospit
 // Maritime Gateway, Oct 2026: Syama Prasad Mookerjee Port Kolkata gate system; Adani and JSW Infrastructure took part
 const PORT = "https://www.maritimegateway.com/balagarh-port-gate-system/";
 const ADDRESS = "Ambuja Neotia EcoCentre, 15th Floor, EM-4, EM-Block, Sector 5, Kolkata, West Bengal 700091";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 const DS_INDIA_BLOG = "/blogs/best-data-science-course-in-india";
 // the Kolkata AI page is a new URL: linked only once it is built and registered in links.ts
 const AI_KOLKATA = COURSE_PAGES.ai.kolkata?.page;

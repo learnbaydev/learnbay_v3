@@ -57,7 +57,7 @@ const OUTLOOK_T = "https://www.outlooktraveller.com/whats-new/rajasthan-tourism-
 const RISL = "https://cca.gov.in/rajcomp.html";
 const RAJ_AIP = "https://www.outlookbusiness.com/policy/rajasthan-unveils-ai-machine-learning-policy-2026-employment-policy-to-integrate-ai";
 const NOIDA = "/datascience/india/data-science-course-training-in-noida";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_JAIPUR_CITY = {
     course: "ds",
     place: "india",

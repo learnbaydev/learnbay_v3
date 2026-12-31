@@ -220,7 +220,7 @@ export const programs = {
         meta: ["11 Months", "4 Capstone Projects"],
         audience: "Designed For Tech Professionals",
         bullets: ["Project Certification from IBM", "GenAI and agentic AI built into the SDE track.", "Live, interactive sessions."],
-        href: "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+        href: "/ai-engineering-master-program",
         tone: "slate",
         cert: "IBM certified",
     },
@@ -294,7 +294,7 @@ export const recommendations = {
     },
     dsGenai: {
         title: "Data Science and GenAI Program",
-        href: "/data-science-genai-program",
+        href: "/datascience/data-science-and-ai-master-certification-program",
         facts: [
             { value: "9 months", label: "Duration" },
             { value: "Live", label: "Weekday + weekend" },

@@ -45,7 +45,7 @@ import { AUTHOR, REVIEWER, a, ext, h2, h3, note, p, quick, readTime, slug } from
  */
 export const SLUG = "best-data-science-course-in-delhi";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
-const PROGRAM_PAGE = "/data-science-genai-program";
+const PROGRAM_PAGE = "/datascience/data-science-and-ai-master-certification-program";
 const CITY = "/datascience/delhi/data-science-course-training-in-delhi";
 const NOIDA = "/datascience/india/data-science-course-training-in-noida";
 const AI_CITY = "/datascience/delhi/artificial-intelligence-ai-course-training-delhi";

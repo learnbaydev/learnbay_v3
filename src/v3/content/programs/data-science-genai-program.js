@@ -5,7 +5,7 @@ export const dataScienceGenaiProgram = {
     "meta": {
         "title": "IBM Certified Data Science & GenAI Program - Learnbay",
         "description": "Upskill with Learnbay's IBM-certified Data Science & GenAI Program. Learn Python, ML, NLP, RAG, and Agents through industry projects with job assistance.",
-        "canonical": "https://www.learnbay.co/data-science-genai-program",
+        "canonical": "https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program",
         "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
         "keywords": "ibm data science certification, data science and generative ai program, data science and gen ai certification, data science and gen ai training program"
     },
@@ -20,7 +20,7 @@ export const dataScienceGenaiProgram = {
         },
         {
             "label": "Data Science and GenAI Program",
-            "href": "/data-science-genai-program"
+            "href": "/datascience/data-science-and-ai-master-certification-program"
         }
     ],
     "hero": {

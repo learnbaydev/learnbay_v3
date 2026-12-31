@@ -1091,7 +1091,7 @@ Official page: [learnbay.co/genai-and-agentic-ai-master-program](https://www.lea
 - **LLMOps and Production Deployment (1 month):** LLM lifecycle, evaluation traces, FastAPI, containers, inference serving, RAG and agent deployment pipelines, latency and token-cost monitoring, and rollback
 - **Ethics, Guardrails and Responsible AI (2 weeks):** Bias, hallucination, input and output validation, human approval loops, audit logs and governance
 
-**What sets it apart:** The program forks by role. Software developers can take the [SDE Master Program](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai) with DSA and System Design. Platform engineers can take the [AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program).
+**What sets it apart:** The program forks by role. Software developers can take the [SDE Master Program](https://www.learnbay.co/ai-engineering-master-program) with DSA and System Design. Platform engineers can take the [AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program).
 
 Domain electives cover BFSI, Healthcare, Retail, Manufacturing, Cloud and DevOps, and Managers and Leaders. That matters in Delhi NCR, where BFSI, insurance, consulting and e-commerce GCCs hire heavily.
 
@@ -1421,7 +1421,7 @@ Anyone eager to crack an AI role as a fresher should focus on projects first and
 
 A developer with 3 years of Java or Python experience in Gurugram does not need six weeks of descriptive statistics. That developer needs to build LLM services, design retrieval microservices, orchestrate multi-agent workflows and still clear a DSA and system design round.
 
-The [Learnbay SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai) is built around that path –
+The [Learnbay SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/ai-engineering-master-program) is built around that path –
 
 - Python for GenAI, Foundation for GenAI and Advanced Generative AI
 - Agentic AI and Automation, and LLMOps and Production Deployment
@@ -1568,7 +1568,7 @@ If you get into any institute that offers offline doubt-clearing sessions, you s
 | Your current role | Program |
 | --- | --- |
 | Working professional, 1+ years IT or techno-functional | [GenAI and Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program) |
-| Software developer or SDE | [SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai) |
+| Software developer or SDE | [SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/ai-engineering-master-program) |
 | AI or platform engineer | [AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program) |
 | Cloud, DevOps or SRE | [GenAI and Agentic AI for Cloud and DevOps](https://www.learnbay.co/genai-agentic-ai-for-cloud-devops) |
 | Manager or team lead | [GenAI and Agentic AI for Managers and Leaders](https://www.learnbay.co/genai-agentic-ai-managers-leaders) |
@@ -1652,7 +1652,7 @@ The first group teaches strong classical ML and deep learning but has not added 
 
 That third group matches how NCR’s GCCs and consulting firms hire in 2026.
 
-If you are a working professional who wants that full path with a Noida project lab, the [Learnbay GenAI and Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program), certified by IBM, Microsoft and IIT Patna, is the closest fit among the **best AI courses in Delhi**. If you are a software engineer, the [SDE Master Program](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai) keeps DSA and System Design in the same track.
+If you are a working professional who wants that full path with a Noida project lab, the [Learnbay GenAI and Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program), certified by IBM, Microsoft and IIT Patna, is the closest fit among the **best AI courses in Delhi**. If you are a software engineer, the [SDE Master Program](https://www.learnbay.co/ai-engineering-master-program) keeps DSA and System Design in the same track.
 
 If you want a Gurugram or Noida classroom with an agent-heavy syllabus, AnalytixLabs is a strong pick. If the IIT Delhi name matters most to you, the CEP Certificate Programme in Generative AI delivers it, with no placement service attached. If your budget is tight, NIELIT Delhi gives you classroom foundations at a government fee.
 

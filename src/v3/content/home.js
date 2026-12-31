@@ -101,21 +101,21 @@ export const courseGroups = [
     {
         label: "SDE",
         links: [
-            { label: "SDE Master Program For Software Developers", href: "/artificial-intelligence/sde-master-program-genai-agentic-ai" },
+            { label: "SDE Master Program For Software Developers", href: "/ai-engineering-master-program" },
         ],
     },
     {
         label: "Data Sci & GenAI",
         links: [
             { label: "Data Science and GenAI Master Certification Program", href: "/datascience/data-science-and-ai-master-certification-program" },
-            { label: "Data Science and GenAI Program", href: "/data-science-genai-program" },
+            { label: "Data Science and GenAI Program", href: "/datascience/data-science-and-ai-master-certification-program" },
             { label: "Data Analytics & Business Analytics Course with Gen AI", href: "/artificial-intelligence/generative-ai-analytics-course" },
         ],
     },
     {
         label: "Master's Degree",
         links: [
-            { label: "Master of Science in Computer Science with a Specialisation Certificate in Data Science and AI", href: "/datascience/data-science-and-ai-masters-in-cs" },
+            { label: "Master of Science in Computer Science with a Specialisation Certificate in Data Science and AI", href: "/datascience/data-science-and-ai-master-certification-program" },
         ],
     },
 ];
@@ -335,7 +335,7 @@ export const catalog = {
             id: "sde-master",
             title: "SDE Master Program With GenAI & Agentic AI",
             facts: ["11 Months | 4 Capstone Projects", "Project Certification from IBM", "Designed For Tech Professionals"],
-            href: "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+            href: "/ai-engineering-master-program",
             tabs: ["popular", "master-cert", "sde"],
             interest: "Data Structure Algorithms & System Design",
         },
@@ -377,7 +377,7 @@ export const catalog = {
             id: "ms-cs",
             title: "Master of Science in Computer Science with a Specialisation Certificate in Data Science and AI",
             facts: [],
-            href: "/datascience/data-science-and-ai-masters-in-cs",
+            href: "/datascience/data-science-and-ai-master-certification-program",
             tabs: ["masters-degree"],
             interest: "Data Science & AI Courses",
         },

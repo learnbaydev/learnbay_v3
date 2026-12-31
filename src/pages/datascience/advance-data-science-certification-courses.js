@@ -1,145 +1,17 @@
-import Head from 'next/head';
-import { parseJSONData } from '@/Util/JsonConvertor';
-import FirstPart from '@/components/CoursePage/FirstPart/FirstPart';
-import SecondPart from '@/components/CoursePage/FirstPart/SecondPart';
-import Navbar from '@/components/Global/Navbar/Navbar';
+import { PageShell } from "@/v3/a2p2-pages/page-shell";
+import { Program2027Page, program2027Metadata } from "@/v3/a2p2/components/program-2027/program-2027-page";
+import { THEMES } from "@/v3/a2p2/components/program-2027/themes";
+import { dataProfessionalsCopy as copy } from "@/v3/a2p2/content/programs/program-2027/copy/data-professionals";
+import { dataProfessionalsData as data } from "@/v3/a2p2/content/programs/program-2027/data/data-professionals";
+import styles from "@/v3/styles/p27.module.css";
 
-function Blockchain({ DataScienceCourseDataJson }) {
-  const DataScienceCourseData = parseJSONData(DataScienceCourseDataJson);
+// AI for Data Professionals: the 2027 program page (reference branch A2P2-31-Dec, 31 Dec 2026)
+const metadata = program2027Metadata({ copy, data });
 
+export default function AiForDataProfessionalsPage() {
   return (
-    <>
-      <Head>
-        <title>Advanced Data Science & AI Course Training - Learnbay</title>
-        <meta
-          name="description"
-          content="Master Data Science & AI with Learnbay. Get certified and gain hands-on skills in AI & ML. Start your career transformation today."
-        />
-        <meta name="robots" content="index, follow" />
-        <meta
-          name="keywords"
-          content="data science and ai course, advanced data science course, data science and ai, ai and data science course, artificial intelligence and data science course, advanced certification in data science and ai"
-        />
-        {/* Open Graph / Facebook / LinkedIn */}
-        <meta property="og:type" content="website" />
-        <meta
-          property="og:url"
-          content="https://www.learnbay.co/datascience/advance-data-science-certification-courses"
-        />
-        <meta
-          property="og:title"
-          content="Advanced Data Science & AI Course Training - Learnbay"
-        />
-        <meta
-          property="og:description"
-          content="Master Data Science & AI with Learnbay. Get certified and gain hands-on skills in AI & ML. Start your career transformation today."
-        />
-        <meta
-          property="og:image"
-          content="https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp"
-        />
-
-        {/* Twitter Meta Tags */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta property="twitter:domain" content="learnbay.co" />
-        <meta name="twitter:site" content="@Learnbay" />
-        <meta name="twitter:creator" content="@Learnbay" />
-        <meta
-          property="twitter:url"
-          content="https://www.learnbay.co/datascience/advance-data-science-certification-courses"
-        />
-        <meta
-          name="twitter:title"
-          content="Advanced Data Science Course & AI Program With Certification"
-        />
-        <meta
-          name="twitter:description"
-          content="Are you searching for the Advanced Data Science and Artificial Intelligence Program With Certification? Learnbay is providing the best online Advanced Data Science and AI Program . Enroll now!"
-        />
-        <meta
-          name="twitter:image"
-          content="https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp"
-        />
-        <link
-          rel="icon"
-          href="https://d32and0ii3b8oy.cloudfront.net/web/s3_main/cloud-computing/website-icon.webp"
-        />
-        <link
-          rel="canonical"
-          href="https://www.learnbay.co/datascience/advance-data-science-certification-courses"
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: `{
-      "@context": "http://schema.org",
-  "@type": "Course",
-  "name": "Advance data science and AI Certification",
-  "description": "Our Advance Data Science and AI Course brings you a wide knowledge of Data Science and AI and helps you to make precise data-driven decisions.",
-  "url": "https://www.learnbay.co/datascience/advance-data-science-certification-courses",
-  "offers": {
-    "@type": "offer",
-    "price": "159000",
-    "pricecurrency": "INR",
-    "category": "Educational"
-  },
-   "provider": {
-        "@type": "Organization",
-        "name": "Learnbay",
-        "Url": "https://www.learnbay.co/"
-      },
-  "coursePrerequisites": "There are no prerequisites for Advanced Data Science and AI Program, as all modules are beginner-friendly and are taught from scratch. We provide special classes and assistance for non-IT/Non-Programmers.",
-  "hasCourseInstance": [
-    {
-      "@type": "CourseInstance",
-      "courseMode": "Online",
-      "courseWorkload": "P10W",
-      "courseFee": {
-        "@type": "PriceSpecification",
-        "price": "₹ 1,59,000 + 18% GST",
-        "priceCurrency": "INR"
-      }
-    }
-  ]
-    }`,
-          }}
-        />
-      </Head>
-      <main>
-        <Navbar dataScienceCounselling={true} interstedInHide={true} />
-
-        <FirstPart
-          SecondSectionData={
-            DataScienceCourseData.DataScienceCourseData[0].secondSection
-          }
-          TestimonialData={
-            DataScienceCourseData.DataScienceCourseData[0].testimonial
-          }
-        />
-      </main>
-      <main>
-        <SecondPart
-          masterSyllabusMobile={
-            DataScienceCourseData.DataScienceCourseData[0].masterSyllabusMobile
-          }
-          CertificateData={
-            DataScienceCourseData.DataScienceCourseData[0].Certificate
-          }
-          projectSection={
-            DataScienceCourseData.DataScienceCourseData[0].projectSection
-          }
-          FAQNewData={DataScienceCourseData.DataScienceCourseData[0].faq}
-        />
-      </main>
-    </>
+    <PageShell metadata={metadata} themeColor={THEMES[copy.key].pg} styles={styles} fullBleed fv4>
+      <Program2027Page copy={copy} data={data} />
+    </PageShell>
   );
-}
-export default Blockchain;
-export async function getStaticProps() {
-  const data = await import('../../Data/AdvanceDataScienceCourse');
-  function getDataScienceCourseDataJSON(dataScienceCourseData) {
-    return JSON.stringify(dataScienceCourseData);
-  }
-  const DataScienceCourseDataJson = getDataScienceCourseDataJSON(data);
-  return { props: { DataScienceCourseDataJson } };
 }

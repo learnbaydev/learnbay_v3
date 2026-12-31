@@ -57,7 +57,7 @@ const MSFT = "https://news.microsoft.com/apac/2024/05/02/microsoft-announces-us2
 // Sunday to Thursday; Johor moved to a Saturday-Sunday weekend from 1 January 2025
 const WEEK = "https://en.wikipedia.org/wiki/Workweek_and_weekend";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_MALAYSIA_COUNTRY = {
     course: "ds",
     place: "malaysia",

@@ -17,7 +17,7 @@ export const FDE_INDIA_BLOG_LINKS = [
     },
     {
         section: "fde-programs-in-india-matched-to-your-background",
-        html: `If client-facing work is not for you, Learnbay runs build-only tracks. Analysts can take ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}, cloud engineers ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and developers the ${ln("/artificial-intelligence/sde-master-program-genai-agentic-ai", "GenAI and Agentic AI SDE Master Program")}.`,
+        html: `If client-facing work is not for you, Learnbay runs build-only tracks. Analysts can take ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}, cloud engineers ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and developers the ${ln("/ai-engineering-master-program", "GenAI and Agentic AI SDE Master Program")}.`,
     },
     {
         section: "forward-deployed-engineer-salary-in-india-what-four-sources-show",

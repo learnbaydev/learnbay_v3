@@ -14,7 +14,7 @@ export const FDE_CHENNAI_BLOG_LINKS = [
     },
     {
         section: "matching-a-chennai-fde-program-to-the-work-you-do-today",
-        html: `Not drawn to the client-facing side? Analysts have ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}, cloud engineers have ${ln("/genai-agentic-ai-for-cloud-devops", "a GenAI and agentic AI track for Cloud and DevOps")}, and backend developers have the ${ln("/artificial-intelligence/sde-master-program-genai-agentic-ai", "SDE Master Program in GenAI and Agentic AI")}.`,
+        html: `Not drawn to the client-facing side? Analysts have ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}, cloud engineers have ${ln("/genai-agentic-ai-for-cloud-devops", "a GenAI and agentic AI track for Cloud and DevOps")}, and backend developers have the ${ln("/ai-engineering-master-program", "SDE Master Program in GenAI and Agentic AI")}.`,
     },
     {
         section: "fde-salaries-in-chennai-six-data-points-from-2026",

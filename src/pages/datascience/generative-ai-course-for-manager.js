@@ -80,7 +80,7 @@ function Blockchain({ DataScienceCourseDataJson }) {
       "@type": "Course",
       "name": "Data Structures Algorithms and System Design Course",
       "description": "Elevate your tech skills through our Data Structures Algorithms and System Design Course and switch from service-based to product-based companies. Earn globally recognized IBM and Microsoft Certifications.",
-      "url": "https://www.learnbay.co/fullstack/dsa-system-design",
+      "url": "https://www.learnbay.co/ai-engineering-master-program",
       "offers": {
         "@type": "Offer",
         "price": 115000,

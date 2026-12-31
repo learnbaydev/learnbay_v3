@@ -13,7 +13,7 @@ import { a, at, cite, ext, h2, p, quick, retargeted, scrub, table, ul } from "./
  * Telangana Today, 17 Jul 2026); US BLS data scientists (modified 30 Nov 2026). Kit sources (read 9 Dec 2026): World
  * Economic Forum Future of Jobs 2025, OWASP Top 10 for LLM Applications 2025.
  */
-const DS = "/data-science-genai-program";
+const DS = "/datascience/data-science-and-ai-master-certification-program";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const B = (s) => `/blogs/${s}`;
 const src = (href, label) => `(${ext(href, label)})`;

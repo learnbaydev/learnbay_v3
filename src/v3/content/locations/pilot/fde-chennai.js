@@ -213,7 +213,7 @@ const why = [
     WHO_CARDS_CHN,
     {
         k: "p",
-        r: ["Prefer a wider software career with GenAI built in? The ", link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"), " is the closer match."],
+        r: ["Prefer a wider software career with GenAI built in? The ", link("SDE Master Program in GenAI and Agentic AI", "/ai-engineering-master-program"), " is the closer match."],
     },
     { k: "h3", t: "Quick Fit Check: Should You Apply?" },
     FIT_CHN,

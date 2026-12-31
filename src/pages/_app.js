@@ -30,6 +30,23 @@ const hasBottomBar = (pathname) =>
 // button, mobile sticky bar and counselling popup, so the site-wide ones
 // are skipped there (matched on the real URL: the blog is /blogs/[slug]).
 const V3_PAGES = new Set([
+  // the 2027 program pages, About us, Contact us and Reviews (branch A2P2-31-Dec, 31 Dec 2026)
+  "/ai-engineering-master-program",
+  "/datascience/advance-data-science-certification-courses",
+  "/datascience/data-science-and-ai-master-certification-program",
+  "/artificial-intelligence/generative-ai-analytics-course",
+  "/genai-agentic-ai-managers-leaders",
+  "/ai-course-for-hr-professionals",
+  "/ai-course-for-marketing-professionals",
+  "/ai-course-for-bfsi-professionals",
+  "/ai-course-for-healthcare-professionals",
+  "/ai-course-for-manufacturing-and-supply-chain",
+  "/ai-security-and-governance-course",
+  "/genai-and-agentic-ai-master-program",
+  "/artificial-intelligence/applied-ai-practitioner-program",
+  "/about-us",
+  "/contact-us",
+  "/reviews",
   "/datascience/bangalore/artificial-intelligence-ai-course-training-bangalore",
   "/blogs/best-ai-courses-in-bangalore-with-placement-assistance",
   "/artificial-intelligence/forward-deployed-engineer-course-in-bangalore",

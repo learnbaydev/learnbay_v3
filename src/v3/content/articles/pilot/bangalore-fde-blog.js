@@ -894,7 +894,7 @@ const byRole = [
             // the SDE program page (content/programs/sde-master-program-genai-agentic-ai.ts): 8 months, live online /
             // hybrid, Microsoft and IBM, GenAI in your software stack, autonomous agents, DSA and system design
             {
-                href: "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+                href: "/ai-engineering-master-program",
                 cohort: "Live Cohort",
                 name: "SDE Master Program, GenAI & Agentic AI",
                 certified: "IBM & MICROSOFT CERTIFIED",

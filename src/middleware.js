@@ -57,7 +57,7 @@ export function middleware(req) {
     {
       source: '/datascience/generative-ai-course-for-manager/',
       destination:
-        '/artificial-intelligence/generative-ai-course-for-data-science-professionals',
+        '/datascience/advance-data-science-certification-courses',
     },
 
     {
@@ -68,8 +68,7 @@ export function middleware(req) {
     {
       source:
         '/cyber-security/executive-program-in-cyber-security-and-ethical-hacking-by-iit-roorkee/',
-      destination:
-        '/executive-program-in-cyber-security-and-ethical-hacking-by-iit-roorkee',
+      destination: '/ai-security-and-governance-course',
     },
     {
       source: '/fullstack/generative-ai-course-for-professional/',

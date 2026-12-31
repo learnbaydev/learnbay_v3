@@ -300,7 +300,7 @@ const why = [
     },
     {
         k: "p",
-        r: ["Leaning toward building AI products rather than client work? See the ", link("GenAI and Agentic AI Master Program", MASTER), " or the ", link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"), "."],
+        r: ["Leaning toward building AI products rather than client work? See the ", link("GenAI and Agentic AI Master Program", MASTER), " or the ", link("SDE Master Program in GenAI and Agentic AI", "/ai-engineering-master-program"), "."],
     },
     { k: "h3", t: "How Much Does an FDE Course Cost in India?" },
     {

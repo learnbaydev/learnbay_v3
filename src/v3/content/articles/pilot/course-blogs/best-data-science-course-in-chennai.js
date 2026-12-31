@@ -10,7 +10,7 @@ import { AUTHOR, REVIEWER, a, ext, h2, h3, note, p, quick, readTime, slug } from
  * "top data science courses in chennai". The city page owns "data science course / courses / training / institute /
  * fees in Chennai"; this page links it once near the top and once in the closing section, with its own anchor.
  *
- * Learnbay sells the Data Science and GenAI Program here (course-ds.ts, /data-science-genai-program): 9 months,
+ * Learnbay sells the Data Science and GenAI Program here (course-ds.ts, /datascience/data-science-and-ai-master-certification-program): 9 months,
  * ₹1,20,000 + 18% GST, no-cost EMI over 6, 9 or 12 months, 3-year Flexi Pass, 8 to 15 live industry projects and 2 to
  * 3 capstones, IBM course completion and capstone certificates. Chennai: live online, optional classroom labs and
  * counselling at the Nungambakkam centre (FDE_CENTRES.chennai). "250+ Hours of Live Instructor-Led Classes" is the
@@ -51,7 +51,7 @@ const READ = "9 December 2026";
 
 /* ---------- internal pages ---------- */
 const CITY = "/datascience/chennai/data-science-course-training-in-chennai";
-const PROGRAM = "/data-science-genai-program";
+const PROGRAM = "/datascience/data-science-and-ai-master-certification-program";
 const DS_MASTER = "/datascience/data-science-and-ai-master-certification-program";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const AI_CHN = "/datascience/chennai/artificial-intelligence-ai-course-training-chennai";

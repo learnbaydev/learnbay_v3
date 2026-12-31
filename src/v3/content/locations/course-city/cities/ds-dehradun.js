@@ -41,7 +41,7 @@ const STI = "https://indianmasterminds.com/news/uttarakhand-science-technology-i
 const UK_TOURISM = "https://indianmasterminds.com/news/uttarakhand-tourism-crosses-6-crore-visitors-2025-183127/";
 const AKUMS = "https://www.indianpharmapost.com/news/akums-bags-key-eu-gmp-certifications-for-2-haridwar-plants-18970";
 const NOIDA = "/datascience/india/data-science-course-training-in-noida";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_DEHRADUN_CITY = {
     course: "ds",
     place: "india",

@@ -318,7 +318,7 @@ const why = [
         r: [
             // the Full-Stack course link was removed: Learnbay stopped that program (client, 3 Dec 2026)
             "Want a wider software engineering path with GenAI? See the ",
-            link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"),
+            link("SDE Master Program in GenAI and Agentic AI", "/ai-engineering-master-program"),
             ".",
         ],
     },

@@ -186,7 +186,7 @@ const COPY = {
         ],
         whoMore: [
             "Leading people at a Cairo delivery centre? Then compare this with ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             ", whose graduates include more than 300 now in data science lead or manager seats.",
         ],
         fitH3: "Is This Program Right for You?",

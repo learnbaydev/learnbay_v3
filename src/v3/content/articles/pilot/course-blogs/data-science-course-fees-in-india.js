@@ -24,7 +24,7 @@ const SLUG = "data-science-course-fees-in-india";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
 const READ = "9 Dec 2026";
 /* internal pages */
-const PROGRAM = "/data-science-genai-program";
+const PROGRAM = "/datascience/data-science-and-ai-master-certification-program";
 const MASTER = "/datascience/data-science-and-ai-master-certification-program";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const AI_FEES = "/blogs/ai-course-fees-in-india";

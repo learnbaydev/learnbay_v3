@@ -147,11 +147,11 @@ function domain(co, x, live) {
             k: "p",
             r: [
                 "Prefer a program built around one domain? Learnbay also runs programs for ",
-                link("BFSI professionals", "/datascience/data-science-for-bfsi-professional"),
+                link("BFSI professionals", "/ai-course-for-bfsi-professionals"),
                 ", ",
-                link("HR analytics", "/datascience/hr-analytics"),
+                link("HR analytics", "/ai-course-for-hr-professionals"),
                 " and ",
-                link("marketing analytics", "/datascience/marketing-analytics"),
+                link("marketing analytics", "/ai-course-for-marketing-professionals"),
                 ".",
             ],
         },
@@ -350,10 +350,10 @@ function guides(co, c, x) {
         ]
         : co.key === "ds"
             ? [
-                { label: "Data Science and GenAI Program", href: "/data-science-genai-program" },
+                { label: "Data Science and GenAI Program", href: "/datascience/data-science-and-ai-master-certification-program" },
                 { label: "Data Science and AI Master Program", href: "/datascience/data-science-and-ai-master-certification-program" },
                 { label: "Advanced Data Science Program", href: "/datascience/advance-data-science-certification-courses" },
-                { label: "Data Science and AI for Managers", href: "/datascience/data-science-ai-for-managers" },
+                { label: "Data Science and AI for Managers", href: "/genai-agentic-ai-managers-leaders" },
                 { label: "Data Analytics with Generative AI", href: "/artificial-intelligence/generative-ai-analytics-course" },
             ]
             : [

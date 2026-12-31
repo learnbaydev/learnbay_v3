@@ -866,7 +866,7 @@ const roles = [
     quick("The GenAI and Agentic AI Master Program is Learnbay's main AI track for Chennai. Role-specific versions exist for developers, cloud engineers, managers and client-facing engineers."),
     table(["Your role or goal", "Learnbay program", "Length"], [
         ["Working professional or graduate moving into AI", a(PROGRAM, "GenAI and Agentic AI Master Program"), "9 months"],
-        ["Software developer or SDE", a("/artificial-intelligence/sde-master-program-genai-agentic-ai", "SDE Master Program, GenAI and Agentic AI"), "7-8 months"],
+        ["Software developer or SDE", a("/ai-engineering-master-program", "SDE Master Program, GenAI and Agentic AI"), "7-8 months"],
         ["Engineer building AI platforms", a("/ai-engineering-master-program", "AI Engineering Master Program"), "See program page"],
         ["IT professional delivering AI at client sites", a("/artificial-intelligence/forward-deployed-engineer-course", "Forward Deployed AI Engineer Program"), "12 months"],
     ], undefined, [0]),

@@ -83,7 +83,7 @@ export const courseDetails = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -246,7 +246,7 @@ export const courseDetailsM = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },

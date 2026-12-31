@@ -195,7 +195,7 @@ const COPY = {
         ],
         whoMore: [
             "Managing analysts rather than coding daily? The ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             " program suits team leads; besides, more than 300 Learnbay alumni hold senior or managerial roles today.",
         ],
         fitH3: "Is This Course Right for You?",

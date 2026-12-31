@@ -1,0 +1,493 @@
+{
+  "slug": "masters-in-generative-ai-vs-genai-master-certification",
+  "layout": "v2",
+  "title": "Masters in Generative AI or a Master Certification? (2027)",
+  "description": "Masters in generative AI or a live master certification? Compare duration, cost, syllabus and agentic AI skills, and pick the route that fits your career.",
+  "canonical": "https://www.learnbay.co/blogs/masters-in-generative-ai-vs-genai-master-certification",
+  "ogImage": "https://www.learnbay.co/adlearnbay/v3/images/share/p27-genai-master.jpg",
+  "keywords": "masters in generative ai, agentic ai masters degree, gen ai master program, generative ai master program, generative ai masters for working professionals, genai master certification",
+  "h1": "Masters in Generative AI or a GenAI Master Certification: Which Fits Your Career?",
+  "h1Highlight": "Masters in Generative AI",
+  "eyebrow": null,
+  "category": "Course guides",
+  "standfirst": "What a university master's degree in generative AI involves, what a live master certification program gives you, and how to choose the route that gets you building GenAI apps and AI agents while you keep your job.",
+  "caption": null,
+  "facts": [
+    {
+      "value": "28",
+      "label": "weeks of 100% live classes, alongside your job"
+    },
+    {
+      "value": "12",
+      "label": "hands-on projects, from Python to AI agents"
+    },
+    {
+      "value": "5",
+      "label": "industry specialisations to choose from"
+    }
+  ],
+  "author": {
+    "name": "Sonalisha Mohanty",
+    "url": "/blogs/author/sonalisha-mohanty",
+    "initials": "SM",
+    "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+  },
+  "published": "2026-12-31T00:00:00+05:30",
+  "modified": "2026-12-31T00:00:00+05:30",
+  "readTime": "11 min",
+  "cover": {
+    "src": "/adlearnbay/v3/images/share/p27-genai-master.jpg",
+    "alt": "Masters in generative AI or a GenAI master certification: building GenAI apps and AI agents while you work",
+    "width": 1200,
+    "height": 630
+  },
+  "program": {
+    "source": "live-card",
+    "label": "LEARNBAY PROGRAM",
+    "title": "GenAI and Agentic AI Master Program",
+    "meta": "28 weeks · 100% live classes · Microsoft certification · ₹1,59,000 + GST",
+    "cta": "Explore the program",
+    "href": "/genai-and-agentic-ai-master-program"
+  },
+  "bodyProgramLinks": [
+    {
+      "href": "/genai-and-agentic-ai-master-program",
+      "count": 3
+    }
+  ],
+  "finalCta": {
+    "title": "Not sure which route fits your career?",
+    "text": "Tell a counsellor your role, the systems you work with and where you want to go. You will get a clear answer on whether the GenAI and Agentic AI Master Program fits you, and which of the five specialisations to pick.",
+    "primaryCta": "Talk to a counsellor"
+  },
+  "breadcrumbName": "Masters in Generative AI",
+  "itemList": null,
+  "liveLdTypes": [],
+  "related": [
+    "best-dsa-course-for-ai-engineers-in-india",
+    "iit-patna-ai-course-guide",
+    "bfsi-analytics-vs-ai-course-for-banking-and-finance",
+    "hr-analytics-course-vs-ai-course-for-hr-professionals"
+  ],
+  "next": null,
+  "blocks": [
+    {
+      "type": "p",
+      "html": "A <strong>masters in generative AI</strong> is a university postgraduate degree that teaches how generative models work, usually with heavy theory, a research project and full-time study across several semesters. If your goal is to build GenAI apps and AI agents for your own industry while you keep your job, a live master certification program is the more practical route: you learn by building, and you can use the skills at work within weeks."
+    },
+    {
+      "type": "p",
+      "html": "This guide is for working professionals in India who are weighing the two. It explains what a master's degree in generative AI involves, what a GenAI master certification program gives you, how the two compare side by side, what you learn, what agentic AI adds, the projects and roles each leads to, what they cost, and how to judge any program before you pay."
+    },
+    {
+      "type": "h2",
+      "id": "what-is-a-masters-in-generative-ai",
+      "text": "What Is a Masters in Generative AI?",
+      "live": "What Is a Masters in Generative AI?",
+      "toc": "What a GenAI master's is"
+    },
+    {
+      "type": "p",
+      "html": "A master's degree in generative AI is an academic qualification from a university. Some universities offer a degree with generative AI in its name; more often, generative AI is a specialisation inside a master's in artificial intelligence, data science or computer science. Either way, the course is designed to give you a deep, theory-first understanding of how models are built."
+    },
+    {
+      "type": "p",
+      "html": "Most university programs share a similar shape:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Theory first.</strong> Linear algebra, probability, optimisation and machine learning theory come before you build applications.",
+        "<strong>Research weight.</strong> Many courses end with a dissertation or research project, and grades often depend on written work and exams.",
+        "<strong>Long duration.</strong> Study runs across several semesters, often full time, which can mean time away from your job.",
+        "<strong>Academic entry rules.</strong> Admission usually asks for a relevant bachelor's degree, and sometimes an entrance test or a maths background.",
+        "<strong>A degree at the end.</strong> You graduate with a postgraduate degree, which matters for research careers, teaching and some government or overseas roles."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Searching for an <strong>agentic AI masters degree</strong> usually leads to the same kind of course: an AI or computer science degree where agents are one module among many. Agentic AI is moving fast, and university syllabi are revised on academic cycles, so check how much of any degree is actually spent building agents that use real business tools."
+    },
+    {
+      "type": "h2",
+      "id": "what-is-a-genai-master-certification-program",
+      "text": "What Is a GenAI Master Certification Program?",
+      "live": "What Is a GenAI Master Certification Program?",
+      "toc": "What a master certification is"
+    },
+    {
+      "type": "p",
+      "html": "A GenAI master certification program is a long, structured professional program built for people who already work. It covers the same journey a serious learner needs, from Python to large language models, RAG and AI agents, but every term ends with something you build. The aim is job-ready skill: you finish with projects, a capstone and certifications you can show to an employer."
+    },
+    {
+      "type": "p",
+      "html": "Learnbay's <a href=\"/genai-and-agentic-ai-master-program\">GenAI and Agentic AI Master Program</a> is a master certification program of this kind. It runs for 28 weeks in 8 terms, with 100% live, instructor-led classes, 12 hands-on projects and a capstone in your own industry. What you earn is certification: Microsoft certification, plus 2 Industry Project Certificates from AI Co-Lab. It is the modern route for professionals who want to build GenAI apps and AI agents for their own industry and use them at work while they learn."
+    },
+    {
+      "type": "p",
+      "html": "It is built for techno-functional professionals with 1+ years of experience who work with business systems, automation, reporting or macros: HRIS analysts, RPA developers, SAP and ERP consultants, CRM and MarTech specialists and hospital IT professionals, for example. Python is taught from the start, so you can join without a coding background."
+    },
+    {
+      "type": "h2",
+      "id": "masters-degree-or-master-certification-how-do-they-compare",
+      "text": "Masters Degree or Master Certification: How Do They Compare?",
+      "live": "Masters Degree or Master Certification: How Do They Compare?",
+      "toc": "Side by side"
+    },
+    {
+      "type": "p",
+      "html": "Here are the two routes side by side. The university column describes a typical degree; individual courses vary, so check each one's own page."
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "University masters in generative AI",
+        "Learnbay GenAI and Agentic AI Master Program"
+      ],
+      "rows": [
+        [
+          "What it is",
+          "An academic postgraduate degree",
+          "A master certification program for working professionals"
+        ],
+        [
+          "Time",
+          "Several semesters, often full time",
+          "28 weeks in 8 terms, alongside your job"
+        ],
+        [
+          "How you learn",
+          "Lectures, seminars, exams and written work",
+          "100% live, instructor-led classes, plus project mentorship"
+        ],
+        [
+          "Focus",
+          "Theory and research, with a dissertation",
+          "Building GenAI apps and AI agents for your own industry"
+        ],
+        [
+          "Agentic AI",
+          "Often one module within a wider AI syllabus",
+          "A full term on agents with LangGraph, CrewAI and MCP, plus a term on automation platforms"
+        ],
+        [
+          "Projects",
+          "A research project or thesis",
+          "12 hands-on projects and a capstone with a startup team through AI Co-Lab"
+        ],
+        [
+          "Who can join",
+          "Usually a relevant bachelor's degree and academic entry rules",
+          "1+ years with business systems, automation or reporting; Python taught from the start"
+        ],
+        [
+          "What you earn",
+          "A university master's degree",
+          "Microsoft certification and 2 Industry Project Certificates from AI Co-Lab"
+        ],
+        [
+          "Career support",
+          "University careers service",
+          "5 mock interviews, resume help and job referrals"
+        ],
+        [
+          "Fee",
+          "Varies by university, plus time away from salary if full time",
+          "₹1,59,000 + GST, with no-cost EMIs over 6, 9 or 12 months"
+        ]
+      ],
+      "caption": "Learnbay column from the GenAI and Agentic AI Master Program page. University details vary by course."
+    },
+    {
+      "type": "p",
+      "html": "The short version: a degree is the deeper academic route, and a master certification program is the faster, hands-on route for people who want GenAI and agent skills at work now."
+    },
+    {
+      "type": "h2",
+      "id": "which-one-should-you-choose",
+      "text": "Which One Should You Choose?",
+      "live": "Which One Should You Choose?",
+      "toc": "Which to choose"
+    },
+    {
+      "type": "p",
+      "html": "Start from your goal, not the name of the course."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Choose a university master's if</strong> you want a research or academic career, plan to study further, can step away from work for a long stretch, or need a postgraduate degree for a specific employer or overseas rule.",
+        "<strong>Choose a GenAI master certification program if</strong> you want to keep your job and salary, learn by building, and bring AI into the systems and processes you already know.",
+        "<strong>Choose the GenAI and Agentic AI Master Program in particular if</strong> you work with business systems, automation, reporting or macros, and you want to build assistants and AI agents for your own industry, with a person in control."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Most working professionals who search for a <strong>gen AI master program</strong> fall into the second and third groups. They already know their process, and what they need is the skill to turn that knowledge into working AI."
+    },
+    {
+      "type": "p",
+      "html": "Two other Learnbay programs suit different starting points. If you are a developer, or work in cloud, DevOps or QA, <a href=\"/ai-engineering-master-program\">AI Engineering with GenAI &amp; Agentic AI</a> takes you from writing code to engineering AI products. If you lead a team, <a href=\"/genai-agentic-ai-managers-leaders\">AI for Managers &amp; Leaders</a> is built for managers and leaders with 5+ years of experience."
+    },
+    {
+      "type": "h2",
+      "id": "what-do-you-learn-in-a-generative-ai-master-program",
+      "text": "What Do You Learn in a Generative AI Master Program?",
+      "live": "What Do You Learn in a Generative AI Master Program?",
+      "toc": "What you learn"
+    },
+    {
+      "type": "p",
+      "html": "A good <strong>generative AI master program</strong> covers four layers: the code to connect systems and data, the foundations of how AI models work, the skills to build applications on large language models, and the practice of taking those applications live safely. Here is how the GenAI and Agentic AI Master Program lays them out over 28 weeks:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "<strong>Python for AI (weeks 1-4).</strong> Move from settings, formulas and scripts to code you can reuse: Python, Pandas, files, REST APIs, Git and AI coding assistants.",
+        "<strong>Foundation for GenAI (weeks 5-7).</strong> Machine learning essentials, neural networks, business text and how language models work, including why AI makes things up and how to catch it.",
+        "<strong>Advanced Generative AI (weeks 8-13).</strong> Prompt and context engineering, choosing the right model, LLM applications, RAG with LangChain, LlamaIndex and Pinecone, fine-tuning and enterprise AI on Microsoft Foundry.",
+        "<strong>Agentic AI &amp; Automation (weeks 14-17).</strong> How AI agents work, reliable agents with LangGraph, multi-agent teams with CrewAI, connecting agents with MCP, and no-code and cloud agents.",
+        "<strong>LLMOps, Guardrails &amp; Responsible AI (weeks 18-20).</strong> Taking AI live with FastAPI and Docker, monitoring and cost control, guardrails, red teaming and India's DPDP Act.",
+        "<strong>Intelligent Automation for Business Systems (weeks 21-23).</strong> SQL and system connections, document AI, voice agents, agents inside UiPath, Power Automate and Copilot Studio, and the business case.",
+        "<strong>Industry Specialisation (weeks 24-26).</strong> HR, BFSI, Manufacturing &amp; Supply Chain, Marketing or Healthcare, with your industry's own topics.",
+        "<strong>AI Co-Lab Capstone (weeks 27-28).</strong> Solve one real problem in your industry with a startup team, from first idea to final pitch."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Across the terms you use 23 tools, including Python, SQL, GPT, Claude, Gemini, Hugging Face, LangChain, LangGraph, CrewAI, MCP, n8n, Microsoft Foundry and AWS. There is no DSA, so the time goes into building."
+    },
+    {
+      "type": "h2",
+      "id": "what-does-agentic-ai-add-to-a-genai-master-program",
+      "text": "What Does Agentic AI Add to a GenAI Master Program?",
+      "live": "What Does Agentic AI Add to a GenAI Master Program?",
+      "toc": "What agentic AI adds"
+    },
+    {
+      "type": "p",
+      "html": "Generative AI creates new text, code and images from a prompt, using large language models (LLMs). Agentic AI goes a step further: an AI agent plans a task, calls tools and APIs, and acts on the result with a person in control. That is the jump from AI that answers to AI that gets work done, and it is what employers now ask for when they bring AI into real processes."
+    },
+    {
+      "type": "p",
+      "html": "Building agents well takes more than a prompt. You need to learn:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Planning and memory.</strong> Goals, roles, planning loops, tool use, self-reflection, and short-term, long-term and episodic memory.",
+        "<strong>Reliability.</strong> Stateful graphs, conditional routing, checkpoints and retries in LangGraph, so an exception does not stop the process the way it would stop a macro or bot.",
+        "<strong>Human approval.</strong> Deciding what an agent may do alone, and where it must ask a person before a high-impact action.",
+        "<strong>Safe access to tools.</strong> MCP servers and clients that give agents limited access to your business tools.",
+        "<strong>Agents in the tools you already run.</strong> UiPath, Power Automate, Copilot Studio and n8n, with a clear view of what should stay a rule, a macro or a bot."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "If you were looking for an agentic AI masters degree, this is the part to look for in any syllabus. In the <a href=\"/genai-and-agentic-ai-master-program\">GenAI and Agentic AI Master Program</a>, agents get a full term of their own, and the automation term that follows puts them to work inside real business systems."
+    },
+    {
+      "type": "h2",
+      "id": "which-projects-and-roles-can-a-genai-master-program-lead-to",
+      "text": "Which Projects and Roles Can a GenAI Master Program Lead To?",
+      "live": "Which Projects and Roles Can a GenAI Master Program Lead To?",
+      "toc": "Projects and roles"
+    },
+    {
+      "type": "p",
+      "html": "Projects are what you talk about in an interview. A university master's usually gives you a research project; a master certification program gives you a portfolio. In the GenAI and Agentic AI Master Program you build 12 hands-on projects, one or more in every term, and four of them come in a version for your specialisation. Some of them:"
+    },
+    {
+      "type": "checklist",
+      "twoCol": true,
+      "items": [
+        {
+          "title": "Your First Automation in Python.",
+          "html": "Turn a weekly task you do by hand, by formula or by macro into a script anyone on your team can run.",
+          "cross": false
+        },
+        {
+          "title": "The Company Knowledge Assistant.",
+          "html": "An assistant that answers from your industry's documents, shows the source and says when it does not know.",
+          "cross": false
+        },
+        {
+          "title": "The Agent Team at Work.",
+          "html": "Three agents that work like colleagues: one gathers, one prepares and one reviews. You approve the result.",
+          "cross": false
+        },
+        {
+          "title": "The Go-Live Check.",
+          "html": "Deploy your assistant, attack it with bad inputs, set a cost limit and create a dashboard for its owner.",
+          "cross": false
+        },
+        {
+          "title": "The Agent You Can Call.",
+          "html": "A voice agent that answers a caller from live data and completes one simple request.",
+          "cross": false
+        },
+        {
+          "title": "The System Upgrade.",
+          "html": "Keep the parts of an existing workflow that already work and add an AI agent where judgement is needed.",
+          "cross": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Then comes the capstone. There are 15 in total, three in each specialisation, such as The Payroll Error Catcher in HR, The Macro-to-Agent Makeover in BFSI, The Machine Doctor in Manufacturing &amp; Supply Chain, The Pipeline Engine in Marketing and The Patient Access Agent in Healthcare. You can also bring your own project: a problem you care about, with expert guidance and mentorship."
+    },
+    {
+      "type": "p",
+      "html": "The roles you can aim for depend on your specialisation. Examples from the program page:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>HR:</strong> HR AI Automation Specialist, HRIS and AI Enablement Consultant, People Technology Analyst.",
+        "<strong>BFSI:</strong> Agentic Automation Developer, GenAI Developer for Banking, AI Business Analyst.",
+        "<strong>Manufacturing &amp; Supply Chain:</strong> SAP and AI Solution Consultant, Supply Chain AI Analyst, Smart Factory AI Specialist.",
+        "<strong>Marketing:</strong> GTM Engineer, AI Marketing Automation Specialist, MarTech and AI Consultant.",
+        "<strong>Healthcare:</strong> Healthcare AI Analyst, Clinical AI Implementation Specialist, Revenue Cycle AI Specialist."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-much-does-a-masters-in-generative-ai-cost-and-how-long-does-it-take",
+      "text": "How Much Does a Masters in Generative AI Cost, and How Long Does It Take?",
+      "live": "How Much Does a Masters in Generative AI Cost, and How Long Does It Take?",
+      "toc": "Cost and duration"
+    },
+    {
+      "type": "p",
+      "html": "University fees for a master's in generative AI vary widely between institutions in India and abroad, so check each university's own fee page. When you compare, count the full cost: tuition, any relocation, and, for full-time study, the salary you give up while you are away from work. Duration matters just as much, because several semesters is a long time in a field that changes every few months."
+    },
+    {
+      "type": "p",
+      "html": "The GenAI and Agentic AI Master Program is one fee: ₹1,59,000 + GST. You can pay at once, or in no-cost EMIs over 6, 9 or 12 months. The fee covers:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Live, instructor-led classes for 28 weeks, in 8 terms",
+        "12 hands-on projects and a capstone in your specialisation",
+        "AI Co-Lab experience with a startup team",
+        "Microsoft certification",
+        "5 mock interview sessions, resume help and job referrals",
+        "A 3-year flexible subscription, so you can re-enter, upgrade and refresh your skills as AI evolves"
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Plan for live classes plus practice time on your projects. Because you keep working, you can try each new skill on your own processes as you learn it, which is often the quickest way to show value to your manager."
+    },
+    {
+      "type": "h2",
+      "id": "how-do-you-judge-a-generative-ai-master-program",
+      "text": "How Do You Judge a Generative AI Master Program?",
+      "live": "How Do You Judge a Generative AI Master Program?",
+      "toc": "How to judge a program"
+    },
+    {
+      "type": "p",
+      "html": "Whichever route you take, use the same checks before you pay:"
+    },
+    {
+      "type": "checklist",
+      "twoCol": false,
+      "items": [
+        {
+          "title": "Live teaching.",
+          "html": "Can you ask questions in class, or is it mainly recordings? Sit in a demo class before you decide.",
+          "cross": false
+        },
+        {
+          "title": "Agents, not only prompts.",
+          "html": "Look for LangGraph or similar frameworks, MCP, multi-agent teams and human approval steps in the syllabus.",
+          "cross": false
+        },
+        {
+          "title": "Going live.",
+          "html": "Deployment, monitoring, cost control, guardrails and data privacy rules such as India's DPDP Act should all be taught.",
+          "cross": false
+        },
+        {
+          "title": "Projects you can show.",
+          "html": "Count the projects and ask what each one produces. A portfolio beats a list of topics.",
+          "cross": false
+        },
+        {
+          "title": "Your industry.",
+          "html": "Generic examples are easy to forget. Projects built on your own field's problems are easier to explain at work and in interviews.",
+          "cross": false
+        },
+        {
+          "title": "Career support.",
+          "html": "Ask what is included: mock interviews, resume help, referrals, and for how long.",
+          "cross": false
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-choose-the-learnbay-genai-and-agentic-ai-master-program",
+      "text": "Why Choose the Learnbay GenAI and Agentic AI Master Program?",
+      "live": "Why Choose the Learnbay GenAI and Agentic AI Master Program?",
+      "toc": "The Learnbay program"
+    },
+    {
+      "type": "p",
+      "html": "If you want job-ready GenAI and agent skills while you work, the <a href=\"/genai-and-agentic-ai-master-program\">GenAI and Agentic AI Master Program</a> is built for exactly that. It is a master certification program for techno-functional professionals with 1+ years in business systems, automation or reporting, and it starts with what you already know: your process, your systems and your industry."
+    },
+    {
+      "type": "p",
+      "html": "You get 28 weeks of 100% live classes, Python taught from the start, 12 hands-on projects and a specialisation in HR, BFSI, Manufacturing &amp; Supply Chain, Marketing or Healthcare. In weeks 27 and 28 you build your capstone with a startup team through AI Co-Lab: you define the problem, build the solution, test it with users and present it to an industry panel. You finish with Microsoft certification, 2 Industry Project Certificates from AI Co-Lab and an industry AI portfolio."
+    },
+    {
+      "type": "p",
+      "html": "Career support runs alongside: 5 mock interviews with an industry expert in your specialisation, resume and LinkedIn positioning for techno-functional AI roles, and direct job referrals to hiring companies, including roles that are not posted to job boards, with complete support until you are placed. Start with what you know. Finish with AI you can show."
+    }
+  ],
+  "faq": {
+    "heading": "FAQs",
+    "live": null,
+    "id": "faqs",
+    "items": [
+      {
+        "q": "What is a masters in generative AI?",
+        "a": "It is a university postgraduate degree, or a specialisation inside a master's in AI, data science or computer science, that teaches how generative models work. Most are theory-first, run across several semesters and end with a research project or dissertation. They suit people aiming for research or academic careers."
+      },
+      {
+        "q": "Is there an agentic AI masters degree?",
+        "a": "Most searches lead to AI or computer science degrees where agents are one module among many. If you want to build agents for real business work, look for a syllabus with a full term on agents: LangGraph, multi-agent teams, MCP and human approval. The GenAI and Agentic AI Master Program gives agents a full term, then puts them to work in automation platforms such as UiPath, Power Automate and Copilot Studio."
+      },
+      {
+        "q": "Is Learnbay's GenAI and Agentic AI Master Program a degree?",
+        "a": "It is a master certification program built for working professionals. You earn Microsoft certification and 2 Industry Project Certificates from AI Co-Lab, along with 12 projects and a capstone you can show. It is designed for people who want job-ready GenAI and agent skills in 28 weeks while they keep working."
+      },
+      {
+        "q": "Which is better for working professionals: a gen AI master program or a master's degree?",
+        "a": "For most working professionals who want to use GenAI and AI agents at work, a live gen AI master program is the more practical choice: it runs alongside your job and every term ends with a project. A university master's suits those who want research, further study or need a postgraduate degree for a specific rule."
+      },
+      {
+        "q": "How long is the generative AI master program at Learnbay?",
+        "a": "28 weeks, in 8 terms. All classes are 100% live and instructor-led. Plan for live classes plus practice time on your projects."
+      },
+      {
+        "q": "What is the fee of the GenAI and Agentic AI Master Program?",
+        "a": "The program fee is ₹1,59,000 + GST. You can pay at once, or in no-cost EMIs over 6, 9 or 12 months. The fee includes live classes, 12 projects, a capstone, AI Co-Lab experience, a 3-year flexible subscription, 5 mock interviews, resume help, job referrals and Microsoft certification."
+      },
+      {
+        "q": "Do I need coding experience to join a generative AI master program?",
+        "a": "For the GenAI and Agentic AI Master Program, no. Python is taught from the start, and there is no DSA. You need 1+ years of experience with business systems, automation or reporting."
+      },
+      {
+        "q": "Which projects will I build in the GenAI and Agentic AI Master Program?",
+        "a": "12 projects and a capstone. They run from your first automation in Python to an assistant for company documents, a team of AI agents and a voice agent you can call. You choose your capstone from three in your specialisation, or bring your own project."
+      }
+    ],
+    "source": ""
+  }
+}

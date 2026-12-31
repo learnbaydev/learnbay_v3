@@ -235,7 +235,7 @@ const COPY = {
             "Building GenAI apps is your goal? Compare the ",
             link("AI Course in Mumbai", COURSE_PAGES.ai.mumbai.page),
             ". From a bank or insurer? See Learnbay's ",
-            link("data science program for BFSI professionals", "/datascience/data-science-for-bfsi-professional"),
+            link("data science program for BFSI professionals", "/ai-course-for-bfsi-professionals"),
             ".",
         ],
         fitH3: "Should You Take This Course?",

@@ -88,7 +88,7 @@ const WEEKEND = "https://en.wikipedia.org/wiki/Workweek_and_weekend";
 // timeanddate.com: Bangladesh Standard Time, UTC+6, no clock change 2020-2029
 const TZ = "https://www.timeanddate.com/time/zone/bangladesh/dhaka";
 const DHAKA = "/datascience/bangladesh/data-science-course-training-in-dhaka";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_BANGLADESH_COUNTRY = {
     course: "ds",
     place: "bangladesh",

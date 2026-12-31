@@ -18,7 +18,7 @@ export const FDE_HYD_BLOG_LINKS = [
     },
     {
         section: slug("Matching a Program to Your Background in Hyderabad"),
-        html: `Rather skip the client-facing side? Backend developers can look at the ${ln("/artificial-intelligence/sde-master-program-genai-agentic-ai", "GenAI and Agentic AI track for SDEs")}, cloud engineers at ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud & DevOps engineers")}, and analysts at ${ln("/artificial-intelligence/generative-ai-analytics-course", "the Generative AI analytics course")}.`,
+        html: `Rather skip the client-facing side? Backend developers can look at the ${ln("/ai-engineering-master-program", "GenAI and Agentic AI track for SDEs")}, cloud engineers at ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud & DevOps engineers")}, and analysts at ${ln("/artificial-intelligence/generative-ai-analytics-course", "the Generative AI analytics course")}.`,
     },
     {
         section: slug("FDE Pay in Hyderabad: Reading the 2026 Salary Data"),

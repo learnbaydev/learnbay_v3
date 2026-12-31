@@ -16,7 +16,7 @@ export const FDE_PUNE_BLOG_LINKS = [
     },
     {
         section: "matching-a-pune-fde-program-to-your-current-job",
-        html: `Not drawn to client-facing work? Backend developers can consider the ${ln("/artificial-intelligence/sde-master-program-genai-agentic-ai", "SDE Master Program in GenAI and Agentic AI")}, cloud engineers ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and analysts ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}.`,
+        html: `Not drawn to client-facing work? Backend developers can consider the ${ln("/ai-engineering-master-program", "SDE Master Program in GenAI and Agentic AI")}, cloud engineers ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and analysts ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}.`,
     },
     {
         section: "fde-pay-in-pune-thin-local-data-clearer-national-bands",

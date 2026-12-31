@@ -44,7 +44,7 @@ const LV_DS = "https://www.levels.fyi/t/data-scientist/levels/entry-level/locati
 const LV_DA = "https://www.levels.fyi/t/data-analyst/locations/united-arab-emirates";
 const DNATA = "/images/job-posts/talentmate-jobs-uae-dubai-data-scientist-ai-engineer-dnata-travel-management-2606.webp";
 const WEEKEND = "https://en.wikipedia.org/wiki/Workweek_and_weekend";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_DUBAI_CITY = {
     course: "ds",
     place: "dubai",

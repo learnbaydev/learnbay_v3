@@ -390,37 +390,6 @@ export default function Home() {
       "position": 6,
       "item": {
         "@type": "Course",
-        "name": "SDE Master Program With GenAI & Agentic AI",
-        "description": "Master GenAI, Agentic AI, DSA & system design to crack top SDE roles. Build real-world AI projects and become industry-ready. Enroll now!",
-        "provider": {
-          "@type": "Organization",
-          "name": "Learnbay",
-          "sameAs": "https://www.learnbay.co"
-        },
-        "educationalCredentialAwarded": "SDE Master Certification With GenAI & Agentic AI",
-        "url": "https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai",
-        "offers": {
-          "@type": "Offer",
-          "price": "159000",
-          "priceCurrency": "INR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai",
-          "category": "Software Developer Program"
-        },
-        "hasCourseInstance": {
-          "@type": "CourseInstance",
-          "startDate": "2026-02-20",
-          "endDate": "2026-12-20",
-          "courseMode": "Online",
-          "courseWorkload": "P43W"
-        }
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 7,
-      "item": {
-        "@type": "Course",
         "name": "Applied AI Practitioner Program",
         "description": "Master 35+ AI tools with IIT Patna certification. 4-month applied AI practitioner program for professionals. Real startup projects, no coding required. Enroll now.",
         "provider": {
@@ -458,16 +427,23 @@ export default function Home() {
       <InfinityLogo />
       {/* <PartnersSlider /> */}
       <ProgramSection />
-      <KickStart />
+      {/* anchors of the header and footer links: /#track-finder, /#placement-support, /#comparison */}
+      <div id="track-finder" style={{ scrollMarginTop: 90 }}>
+        <KickStart />
+      </div>
       <div id="course-section">
         <NewCourse dataScience={true} radio={true} />
       </div>
       <LearningToPlacement />
-      <AnimationNew />
+      <div id="placement-support" style={{ scrollMarginTop: 90 }}>
+        <AnimationNew />
+      </div>
       <ReviewSlider idss="eautK0odE7Q" showRealStories={true} />
       <ContactUs dataScienceCounselling={true} radio={true} />
       <CLogo />
-      <Other />
+      <div id="comparison" style={{ scrollMarginTop: 90 }}>
+        <Other />
+      </div>
       <MobileTestimonial radio={true} dataScienceCounselling={true} />
       <Media projectData={data} />
       <NewSevenSection radio={true} dataScienceCounselling={true} />

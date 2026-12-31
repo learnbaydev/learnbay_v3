@@ -230,7 +230,7 @@ const why = [
     WHO_CARDS_HYD,
     {
         k: "p",
-        r: ["Leaning toward general software development with a GenAI layer? The ", link("SDE Master Program in GenAI and Agentic AI", "/artificial-intelligence/sde-master-program-genai-agentic-ai"), " is the closer match."],
+        r: ["Leaning toward general software development with a GenAI layer? The ", link("SDE Master Program in GenAI and Agentic AI", "/ai-engineering-master-program"), " is the closer match."],
     },
     { k: "h3", t: "Is This Program Right for You?" },
     FIT_HYD,

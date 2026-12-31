@@ -76,7 +76,7 @@ const AI_POLICY = "https://www.thedailystar.net/business/economy/news/draft-ai-p
 // Wikipedia, Workweek and weekend: Bangladesh works Sunday to Thursday
 const WEEKEND = "https://en.wikipedia.org/wiki/Workweek_and_weekend";
 const BANGLADESH = "/datascience/bangladesh/data-science-course-training-in-bangladesh";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_DHAKA_COUNTRY = {
     course: "ds",
     place: "bangladesh",

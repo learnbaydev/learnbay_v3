@@ -327,7 +327,7 @@ In such instances, if you’re in these positions, you can pursue a <a href="htt
       <td>❌</td>
     </tr>
     <tr>
-      <td><a href="https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs" target="_blank">Master’s in CS: Data Science and GenAI</a></td>
+      <td><a href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program" target="_blank">Master’s in CS: Data Science and GenAI</a></td>
       <td>Learnbay</td>
       <td>
         Python<br>
@@ -417,7 +417,7 @@ However, besides master’s courses, you can pursue an <a href="https://www.lear
       <td>Four Domain Specializations</td>
     </tr>
     <tr>
-      <td><a href="https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai" target="_blank">SDE Master Program Generative AI and Agentic AI</a></td>
+      <td><a href="https://www.learnbay.co/ai-engineering-master-program" target="_blank">SDE Master Program Generative AI and Agentic AI</a></td>
       <td>Learnbay</td>
       <td>
         Python<br>

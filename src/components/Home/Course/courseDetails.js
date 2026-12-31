@@ -49,7 +49,7 @@ export const courseDetails = [
           //     "2 days Campus Immersion at IIT",
           //   ],
           //   link1:
-          //     "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+          //     "/datascience/data-science-and-ai-master-certification-program",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
           // },
@@ -234,7 +234,7 @@ export const courseDetails = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -300,7 +300,7 @@ export const courseDetails = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -349,7 +349,7 @@ export const courseDetails = [
               'Project Certification from IBM',
               '3 Domain Electives',
             ],
-            link1: '/datascience/data-science-ai-for-managers',
+            link1: '/genai-agentic-ai-managers-leaders',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Managers+%26+Leaders+Program_compv1.pdf',
           },
@@ -371,7 +371,7 @@ export const courseDetails = [
               'Global Certification',
               'Designed by industry experts',
             ],
-            link1: '/datascience/data-science-for-bfsi-professional',
+            link1: '/ai-course-for-bfsi-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf',
           },
@@ -392,7 +392,7 @@ export const courseDetails = [
               'Global Certification from IBM',
               'Job-ready with interview support',
             ],
-            link1: '/datascience/hr-analytics',
+            link1: '/ai-course-for-hr-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/HR+Analytics+Certification+Program.pdf',
           },
@@ -413,7 +413,7 @@ export const courseDetails = [
               'Global Certification from IBM',
               '3 Years Flexible Subscription',
             ],
-            link1: '/datascience/marketing-analytics',
+            link1: '/ai-course-for-marketing-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Marketing+Analytics+Certification+Program.pdf',
           },
@@ -436,7 +436,7 @@ export const courseDetails = [
               'Job-ready with interview support',
             ],
             link1:
-              '/datascience/data-science-and-ai-for-healthcare-professionals',
+              '/ai-course-for-healthcare-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Healthcare-Pharma-and-Clinical-Research-domain.pdf',
           },
@@ -471,7 +471,7 @@ export const courseDetails = [
               'Project Certification from IBM',
               '3 Domain Electives',
             ],
-            link1: '/datascience/data-science-ai-for-managers',
+            link1: '/genai-agentic-ai-managers-leaders',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Managers+%26+Leaders+Program_compv1.pdf',
           },
@@ -493,7 +493,7 @@ export const courseDetails = [
               'Global Certification',
               'Designed by industry experts',
             ],
-            link1: '/datascience/data-science-for-bfsi-professional',
+            link1: '/ai-course-for-bfsi-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf',
           },
@@ -514,7 +514,7 @@ export const courseDetails = [
               'Global Certification from IBM',
               'Job-ready with interview support',
             ],
-            link1: '/datascience/hr-analytics',
+            link1: '/ai-course-for-hr-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/HR+Analytics+Certification+Program.pdf',
           },
@@ -535,7 +535,7 @@ export const courseDetails = [
               'Global Certification from IBM',
               '3 Years Flexible Subscription',
             ],
-            link1: '/datascience/marketing-analytics',
+            link1: '/ai-course-for-marketing-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Marketing+Analytics+Certification+Program.pdf',
           },
@@ -558,7 +558,7 @@ export const courseDetails = [
               'Job-ready with interview support',
             ],
             link1:
-              '/datascience/data-science-and-ai-for-healthcare-professionals',
+              '/ai-course-for-healthcare-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Healthcare-Pharma-and-Clinical-Research-domain.pdf',
           },
@@ -696,7 +696,7 @@ export const courseDetails = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -762,7 +762,7 @@ export const courseDetails = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -835,7 +835,7 @@ export const courseDetails = [
           //     "2 days Campus Immersion at IIT",
           //   ],
           //   link1:
-          //     "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+          //     "/datascience/data-science-and-ai-master-certification-program",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
           // },
@@ -1024,7 +1024,7 @@ export const courseDetails = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -1205,7 +1205,7 @@ export const courseDetails = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -1271,7 +1271,7 @@ export const courseDetails = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -1344,7 +1344,7 @@ export const courseDetails = [
           //     "2 days Campus Immersion at IIT",
           //   ],
           //   link1:
-          //     "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+          //     "/datascience/data-science-and-ai-master-certification-program",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
           // },
@@ -1563,7 +1563,7 @@ export const courseDetails = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -1629,7 +1629,7 @@ export const courseDetails = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -1702,7 +1702,7 @@ export const courseDetails = [
           //     "2 days Campus Immersion at IIT",
           //   ],
           //   link1:
-          //     "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+          //     "/datascience/data-science-and-ai-master-certification-program",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
           // },
@@ -1966,7 +1966,7 @@ export const courseDetails = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -2032,7 +2032,7 @@ export const courseDetails = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -2105,7 +2105,7 @@ export const courseDetails = [
           //     "2 days Campus Immersion at IIT",
           //   ],
           //   link1:
-          //     "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+          //     "/datascience/data-science-and-ai-master-certification-program",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
           // },
@@ -2213,7 +2213,7 @@ export const courseDetailsM = [
           //     "2 days Campus Immersion at IIT",
           //   ],
           //   link1:
-          //     "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+          //     "/datascience/data-science-and-ai-master-certification-program",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
           // },
@@ -2398,7 +2398,7 @@ export const courseDetailsM = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -2464,7 +2464,7 @@ export const courseDetailsM = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -2513,7 +2513,7 @@ export const courseDetailsM = [
               'Project Certification from IBM',
               '3 Domain Electives',
             ],
-            link1: '/datascience/data-science-ai-for-managers',
+            link1: '/genai-agentic-ai-managers-leaders',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Managers+%26+Leaders+Program_compv1.pdf',
           },
@@ -2535,7 +2535,7 @@ export const courseDetailsM = [
               'Global Certification',
               'Designed by industry experts',
             ],
-            link1: '/datascience/data-science-for-bfsi-professional',
+            link1: '/ai-course-for-bfsi-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf',
           },
@@ -2556,7 +2556,7 @@ export const courseDetailsM = [
               'Global Certification from IBM',
               'Job-ready with interview support',
             ],
-            link1: '/datascience/hr-analytics',
+            link1: '/ai-course-for-hr-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/HR+Analytics+Certification+Program.pdf',
           },
@@ -2577,7 +2577,7 @@ export const courseDetailsM = [
               'Global Certification from IBM',
               '3 Years Flexible Subscription',
             ],
-            link1: '/datascience/marketing-analytics',
+            link1: '/ai-course-for-marketing-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Marketing+Analytics+Certification+Program.pdf',
           },
@@ -2600,7 +2600,7 @@ export const courseDetailsM = [
               'Job-ready with interview support',
             ],
             link1:
-              '/datascience/data-science-and-ai-for-healthcare-professionals',
+              '/ai-course-for-healthcare-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Healthcare-Pharma-and-Clinical-Research-domain.pdf',
           },
@@ -2742,7 +2742,7 @@ export const courseDetailsM = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -2924,7 +2924,7 @@ export const courseDetailsM = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -2990,7 +2990,7 @@ export const courseDetailsM = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -3040,7 +3040,7 @@ export const courseDetailsM = [
               'Project Certification from IBM',
               '3 Domain Electives',
             ],
-            link1: '/datascience/data-science-ai-for-managers',
+            link1: '/genai-agentic-ai-managers-leaders',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Managers+%26+Leaders+Program_compv1.pdf',
           },
@@ -3062,7 +3062,7 @@ export const courseDetailsM = [
               'Global Certification',
               'Designed by industry experts',
             ],
-            link1: '/datascience/data-science-for-bfsi-professional',
+            link1: '/ai-course-for-bfsi-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf',
           },
@@ -3083,7 +3083,7 @@ export const courseDetailsM = [
               'Global Certification from IBM',
               'Job-ready with interview support',
             ],
-            link1: '/datascience/hr-analytics',
+            link1: '/ai-course-for-hr-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/HR+Analytics+Certification+Program.pdf',
           },
@@ -3104,7 +3104,7 @@ export const courseDetailsM = [
               'Global Certification from IBM',
               '3 Years Flexible Subscription',
             ],
-            link1: '/datascience/marketing-analytics',
+            link1: '/ai-course-for-marketing-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Marketing+Analytics+Certification+Program.pdf',
           },
@@ -3127,7 +3127,7 @@ export const courseDetailsM = [
               'Job-ready with interview support',
             ],
             link1:
-              '/datascience/data-science-and-ai-for-healthcare-professionals',
+              '/ai-course-for-healthcare-professionals',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Healthcare-Pharma-and-Clinical-Research-domain.pdf',
           },
@@ -3341,7 +3341,7 @@ export const courseDetailsM = [
             ],
             newDesign: true,
             newDesignOrange: true,
-            link1: '/datascience/data-science-ai-for-freshers',
+            link1: '/artificial-intelligence/generative-ai-analytics-course',
             link2:
               'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf',
           },
@@ -3407,7 +3407,7 @@ export const courseDetailsM = [
           //     "E&ICT Academy IIT Guwahati Certification",
           //     "Job-readiness with interview support",
           //   ],
-          //   link1: "/datascience/advance-data-analytics-program-iit-guwahati",
+          //   link1: "/artificial-intelligence/generative-ai-analytics-course",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
           // },
@@ -3480,7 +3480,7 @@ export const courseDetailsM = [
           //     "2 days Campus Immersion at IIT",
           //   ],
           //   link1:
-          //     "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+          //     "/datascience/data-science-and-ai-master-certification-program",
           //   link2:
           //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
           // },

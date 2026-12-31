@@ -92,27 +92,27 @@ export const TabData = [
       {
         CName: 'Data Science & Generative AI Program For Managers and Leaders',
         hours: '11 Months',
-        url: '/datascience/data-science-ai-for-managers',
+        url: '/genai-agentic-ai-managers-leaders',
       },
       {
         CName: 'HR Analytics Certification Program',
         hours: '5 Months',
-        url: '/datascience/hr-analytics',
+        url: '/ai-course-for-hr-professionals',
       },
       {
         CName: 'Data Science & Generative AI for BFSI Professionals',
         hours: '7 Months',
-        url: '/datascience/data-science-for-bfsi-professional',
+        url: '/ai-course-for-bfsi-professionals',
       },
       {
         CName: 'Marketing Analytics Certification Program',
         hours: '5 Months',
-        url: '/datascience/marketing-analytics',
+        url: '/ai-course-for-marketing-professionals',
       },
       {
         CName: 'Data Science & Generative AI for Healthcare Professionals',
         hours: '5 Months',
-        url: '/datascience/data-science-and-ai-for-healthcare-professionals',
+        url: '/ai-course-for-healthcare-professionals',
       },
     ],
   },
@@ -128,7 +128,7 @@ export const TabData = [
       {
         CName: 'Data Science and Generative AI  Program',
         hours: '9 Months',
-        url: '/data-science-genai-program',
+        url: '/datascience/data-science-and-ai-master-certification-program',
       },
       {
         CName: 'Data Analytics and Business Analytics with Generative AI',
@@ -148,7 +148,7 @@ export const TabData = [
       {
         CName: 'Data Science and Generative AI Program for Freshers',
         hours: '6 Months',
-        url: '/datascience/data-science-ai-for-freshers',
+        url: '/artificial-intelligence/generative-ai-analytics-course',
       },
       // {
       //   CName: "Data Analytics Certification Program",
@@ -158,7 +158,7 @@ export const TabData = [
       {
         CName: 'Data Science Foundation Program',
         hours: '4 Months',
-        url: '/datascience/data-science-certification-courses',
+        url: '/datascience/data-science-and-ai-master-certification-program',
       },
       {
         CName: 'Data Analytics and Business Analytics Master Certification',
@@ -243,7 +243,7 @@ export const TabData = [
       // {
       //   CName: "Full Stack Software Development Program For Professionals",
       //   hours: "10 Months",
-      //   url: "/fullstack/dsa-system-design",
+      //   url: "/ai-engineering-master-program",
       // },
 
       {
@@ -254,13 +254,13 @@ export const TabData = [
       {
         CName: 'DSA Course with Placement Prep',
         hours: '3-4 Months',
-        url: '/fullstack/data-structure-algorithm-online-course-training',
+        url: '/ai-engineering-master-program',
       },
 
       {
         CName: "SDE Master's Program in GenAI & Agentic AI ",
         hours: '3 Months',
-        url: '/artificial-intelligence/sde-master-program-genai-agentic-ai ',
+        url: '/ai-engineering-master-program ',
       },
     ],
   },
@@ -271,7 +271,7 @@ export const TabData = [
       {
         CName: "Master's Degree in CS: Data Science and Generative AI",
         hours: '18 Months',
-        url: '/datascience/data-science-and-ai-masters-in-cs',
+        url: '/datascience/data-science-and-ai-master-certification-program',
       },
     ],
   },
@@ -282,12 +282,12 @@ export const TabData = [
   //     {
   //       CName: "Executive program in Data Science & AI ",
   //       hours: "11 Months",
-  //       url: "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+  //       url: "/datascience/data-science-and-ai-master-certification-program",
   //     },
   //     {
   //       CName: "Advance Data Analytics Program",
   //       hours: "6 Months",
-  //       url: "/datascience/advance-data-analytics-program-iit-guwahati",
+  //       url: "/artificial-intelligence/generative-ai-analytics-course",
   //     },
   //     {
   //       CName: "Executive Certification in Cloud and Devops",
@@ -308,7 +308,7 @@ export const TabData = [
       {
         CName: 'Advance Certification in Cyber Security & Ethical Hacking',
         hours: '8 Months',
-        url: '/advanced-cyber-security-course-training',
+        url: '/ai-security-and-governance-course',
       },
 
       ,

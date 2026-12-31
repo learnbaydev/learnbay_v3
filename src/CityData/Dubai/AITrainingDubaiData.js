@@ -977,7 +977,7 @@ export const AIDubaiCourseData = [
     ProgramBot5:
       'Available Artificial Intelligence Certification Courses by Learnbay in Dubai:',
     // Updated URLs
-    Courselink1: '/data-science-genai-program',
+    Courselink1: '/datascience/data-science-and-ai-master-certification-program',
     // Courselink2 removed per instructions
     Courselink3: '/artificial-intelligence/applied-ai-practitioner-program',
     Courselink4: '/genai-and-agentic-ai-master-program',

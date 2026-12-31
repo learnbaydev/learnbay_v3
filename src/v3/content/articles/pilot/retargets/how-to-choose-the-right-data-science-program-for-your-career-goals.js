@@ -34,7 +34,7 @@ const splitParas = (bs) => bs.flatMap((b) => {
 const INDIA_BLOG = "/blogs/best-data-science-course-in-india";
 const FEES = "/blogs/data-science-course-fees-in-india";
 const DS_INDIA = "/datascience/data-science-course-training-in-india";
-const DS_PROGRAM = "/data-science-genai-program";
+const DS_PROGRAM = "/datascience/data-science-and-ai-master-certification-program";
 export function retarget(art) {
     const r = retargeted(art, {
         title: "How to Choose a Data Science Course: 10-Point Checklist",

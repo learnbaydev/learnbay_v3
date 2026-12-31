@@ -20,7 +20,7 @@ import { a, ext, h2, h3, p, quick, readTime, slug, AUTHOR, REVIEWER } from "../f
  */
 const SLUG = "data-science-interview-questions";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
-const DS = "/data-science-genai-program";
+const DS = "/datascience/data-science-and-ai-master-certification-program";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const B = (s) => `/blogs/${s}`;
 const AIM_FLIPKART = "https://analyticsindiamag.com/ai-hiring/data-science-hiring-process-at-flipkart/";

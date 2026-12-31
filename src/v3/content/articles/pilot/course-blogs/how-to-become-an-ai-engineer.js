@@ -266,7 +266,7 @@ const paths = [
         items: [
             "<strong>Start inside your product.</strong> Add one AI feature at work, such as search over internal docs, and then measure it.",
             "<strong>Do Stage 2 lightly, in parallel.</strong> Learn metrics, embeddings and overfitting; skip deep theory for now.",
-            `<strong>Pick a track.</strong> Developers can look at the ${a("/artificial-intelligence/sde-master-program-genai-agentic-ai", "SDE Master Program in GenAI and Agentic AI")} or the ${a("/ai-engineering-master-program", "Master Program in AI Engineering")}.`,
+            `<strong>Pick a track.</strong> Developers can look at the ${a("/ai-engineering-master-program", "SDE Master Program in GenAI and Agentic AI")} or the ${a("/ai-engineering-master-program", "Master Program in AI Engineering")}.`,
         ],
     },
     h3("From Data Analyst to AI Engineer"),

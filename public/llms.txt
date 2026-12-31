@@ -5,7 +5,7 @@ Learnbay is an ed-tech platform for working professionals eager to upskill and g
 Topics Covered: Data Science, Artificial Intelligence, Generative AI, Agentic AI, Forward Deployed Engineering, Cloud Computing & DevOps, Data Analytics & Business Analytics
 Target Audience: Tech and non-technical working professionals, business managers, leaders, freshers, career switchers, and learners eager to take their first career leap.
 Learning Mode: 100% live instructor-led session, hybrid classes, live projects
-Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
+Key Partners: IBM, Microsoft and IIT Patna
  
 ## Platform Overview
 [Home](https://www.learnbay.co/): India's one of the best project-based learning platforms for working professionals in Data Science, AI, GenAI, Agentic AI, and Cloud, DevOps
@@ -17,14 +17,13 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
  
 ## Generative AI & Agentic AI Programs
 ### For Working Professionals
-[GenAI & Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program): 9-month flagship master’s program for working professionals with IBM certification
+[GenAI and Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program): 28-week live program for techno-functional professionals with 1+ years who work with business systems, automation or reporting. Python is taught from the start, then GenAI, RAG, AI agents and LLMOps, with one of five industry specialisations, Microsoft certification and 2 AI Co-Lab project certificates; ₹1,59,000 + GST.
 [AI Course in India](https://www.learnbay.co/datascience/india/artificial-intelligence-ai-course-training-india): 9-month live online AI course for working professionals and graduates across India, covering Python, ML, GenAI, AI agents, and LLMOps, with projects and placement assistance
 [GenAI & Agentic AI Certification Program](https://www.learnbay.co/genai-agentic-ai-program): Live classes on LLMs, AI agents, and real-world AI projects with IBM certification
  
 ### For Software Developers & Tech Professionals
 [GenAI & Agentic AI for Software Developers](https://www.learnbay.co/artificial-intelligence/genai-software-developers): Designed for software engineers — build LLM-powered applications, autonomous AI agents, RAG pipelines, and production-grade AI systems
-[SDE Master Program in GenAI & Agentic AI](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai): Designed for SDEs and senior IT professionals – build autonomous AI agents, learn LLMOps, and automation with IBM certification
-[AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program): A master’s program for tech professionals to learn LLMOps and Agentic AI, automation & AI system architecture
+[AI Engineering with GenAI & Agentic AI](https://www.learnbay.co/ai-engineering-master-program): 32-week live program for developers, Cloud, DevOps and QA professionals with 1+ years and basic coding: Python for AI, LLM apps and RAG, AI agents, LLMOps and guardrails, AI system design and DSA. 12 projects, 3 career tracks (Developer, Cloud & DevOps, QA), a capstone and Microsoft certification; ₹1,59,000 + GST.
 [Generative AI & Machine Learning Program](https://www.learnbay.co/datascience/artificial-intelligence-certification-course): Program for tech professionals to gain hands-on skills in AI, machine learning, and generative AI
  
 ### For Cloud & DevOps Professionals
@@ -33,11 +32,17 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 [AI-Powered Cloud and DevOps Engineering Masters Certification Program](https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification): 9-month live AI DevOps and cloud engineer course for IT professionals, 360+ hours and 12 modules on AWS, Azure, DevSecOps, GenAI, MLOps and AI platform engineering, optional Google Cloud, 10+ projects, Microsoft and AWS certification, and placement support
  
 ### For Managers & Leaders
-[GenAI & Agentic AI Program for Managers & Leaders](https://www.learnbay.co/genai-agentic-ai-managers-leaders): IBM-certified course tailored for managers, leaders, and CXOs to lead AI strategy and manage AI teams
-[Data Science & Generative AI Program for Managers & Leaders](https://www.learnbay.co/datascience/data-science-ai-for-managers): Certification program for managers and leaders to make data-driven decisions with data science and AI
+[AI for Managers & Leaders](https://www.learnbay.co/genai-agentic-ai-managers-leaders): 16-week live generative AI and agentic AI program for managers and leaders with 5+ years, no coding: how AI works, AI on your own documents, AI strategy, readiness and compliance, AI agents for your function, 4 projects and IIT Patna certification; ₹90,000 + GST.
  
 ### For Non-tech Professionals
-[Applied AI Practitioner Program](https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program): Designed for non-programmers to gain hands-on applied AI skills without deep coding | IIT Patna certification.
+[AI Practitioner Master Certification](https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program): the Applied AI Practitioner Program: 24 weeks live for tech and non-tech professionals with 1+ years (5+ for leaders and entrepreneurs). You build chatbots, agents, voice agents and a full website by describing them to AI tools, with no code written by hand. 6 career tracks, a project every term, IIT Patna and Microsoft certification; ₹1,20,000 + GST.
+
+### AI for Your Field (no coding)
+[AI for HR Professionals](https://www.learnbay.co/ai-course-for-hr-professionals): 16-week live AI course for HR professionals with 1+ years, no coding: a policy helpdesk, a screening voice agent and a shortlisting agent team. IIT Patna certification; ₹90,000 + GST.
+[AI for Marketing Professionals](https://www.learnbay.co/ai-course-for-marketing-professionals): 16-week live AI course for marketing professionals with 1+ years, no coding: a brand assistant, campaign visuals and ad-copy AI agents. IIT Patna certification; ₹90,000 + GST.
+[AI for Banking and Finance](https://www.learnbay.co/ai-course-for-bfsi-professionals): 16-week live AI course for banking, financial services and insurance (BFSI) professionals with 1+ years, no coding: a loan policy assistant and an underwriter brief agent team. IIT Patna certification; ₹90,000 + GST.
+[AI for Manufacturing & Supply Chain](https://www.learnbay.co/ai-course-for-manufacturing-and-supply-chain): 16-week live AI course for manufacturing and supply chain professionals with 1+ years, no coding: an SOP assistant and purchasing AI agents. IIT Patna certification; ₹90,000 + GST.
+[AI for Healthcare Professionals](https://www.learnbay.co/ai-course-for-healthcare-professionals): 16-week live AI course for the administrative side of healthcare, no coding: a clinic assistant, a voice agent and appointment reminder agents. IIT Patna certification; ₹90,000 + GST.
  
 ## Forward Deployed Engineer (FDE) Programs
 [Forward Deployed Engineer Course](https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course): 32-week live FDE course for software engineers with 3+ years of experience, covering LLMs, RAG, voice AI, AI agents and MCP, MLOps and LLMOps, with 320+ live hours, 10+ projects (4 for real clients), Microsoft and IIT Patna certificates, and placement support
@@ -52,16 +57,17 @@ Key Partners: IBM, Microsoft, IIT Patna, and Woolf University
 [Cloud & DevOps for IT Support and IT Operations](https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations): Live online Cloud & DevOps course for IT support and IT operations professionals with 1+ years of experience (a cloud support and cloud operations course): alert handling and incident management, root cause analysis, AIOps and automated remediation, SLOs, error budgets and SRE runbooks, AWS and DevOps. 5 months, 150+ live hours, 10+ guided projects and 4 capstones, Microsoft-verified certification, AWS exam preparation, 5 mock interviews and dedicated placement support; ₹1,20,000 + GST with No Cost EMI.
  
 ## Data Science and Generative AI Programs
-[Master's in Data Science and AI](https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs): Woolf University degree & IBM-certified program to step into high-value careers globally as data scientists
-[Advanced Data Science and GenAI Master Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program): A 13-month program for professionals to learn advanced data science, GenAI, Agentic AI, DSA, and big data with projects | IBM certified
-[Data Science and GenAI Program](https://www.learnbay.co/data-science-genai-program): IBM-certified course for professionals to gain blended learning of data science and GenAI
+[Advanced Data Science and GenAI Master Certification Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program): 44-week live data science and AI program with GenAI and agentic AI, for career switchers and data professionals with 1+ years: Python from zero, statistics and machine learning, GenAI, agents and MLOps, 17 projects, a domain capstone, Microsoft certification and 2 AI Co-Lab certificates; ₹1,59,000 + GST.
+[AI for Data Professionals](https://www.learnbay.co/datascience/advance-data-science-certification-courses): 32-week live advanced data science course for analysts, BI developers, data engineers and data scientists with basic Python and SQL: AI assistants, AI agents and machine learning models on company data, 13 projects, Microsoft and IIT Patna certification; ₹1,59,000 + GST.
 [Data Science Courses](https://www.learnbay.co/data-science-courses): Overview of all Learnbay data science courses, from foundation to advanced and GenAI programs
 [Data Science Course in India](https://www.learnbay.co/datascience/data-science-course-training-in-india): Live classes on Python, statistics, machine learning, and GenAI with IBM certification and job support
-[Data Science Foundation Program](https://www.learnbay.co/datascience/data-science-certification-courses): Online foundation program in data science and AI
  
 ## Other Popular Courses
-[Data Analytics & Business Analytics with GenAI](https://www.learnbay.co/artificial-intelligence/generative-ai-analytics-course): IBM-certified course for professionals to improve business decisions with analytics
+[Data & Business Analytics with GenAI](https://www.learnbay.co/artificial-intelligence/generative-ai-analytics-course): 28-week live data analytics course with generative AI for people from any background with 6+ months of work experience, no coding to start: AI first, then Excel, SQL, Power BI, Tableau, Python and business analysis. 14 projects and IIT Patna certification; ₹1,59,000 + GST.
 [Data Analytics Certification Program](https://www.learnbay.co/datascience/data-analytics-certification-course): For non-tech professionals to learn Excel, SQL, Power BI, Tableau, and GenAI in live classes with real projects and IBM certification
+
+## AI Security & Governance
+[AI Security & Governance](https://www.learnbay.co/ai-security-and-governance-course): 24-week live course in AI security and AI governance, with a Security track (1+ years, basic scripting) and a Governance track (2+ years, no coding): AI red teaming, ISO/IEC 42001 and AIGP exam preparation, 7 projects and Microsoft certification; ₹1,59,000 + GST.
  
 ## City-wise Course Pages
 [Data Science Course in Bangalore](https://www.learnbay.co/datascience/bangalore/data-science-course-training-in-bangalore)
@@ -121,13 +127,14 @@ For learners in full-time employment, just getting started, or seeking to change
 
 
 ### Generative AI & Agentic AI Programs
-- GenAI & Agentic AI Master Program — Duration: 9 Months
+- GenAI and Agentic AI Master Program — Duration: 28 weeks
 - GenAI & Agentic AI for Software Developers — Duration: 5 Months
-- SDE Master Program in GenAI & Agentic AI — Duration: 7–8 Months
-- AI Engineering Master Program — Duration: 9 Months
+- AI Engineering with GenAI & Agentic AI — Duration: 32 weeks
 - GenAI & Agentic AI for Cloud & DevOps — Duration: 5 Months
-- GenAI & Agentic AI Program for Managers & Leaders — Duration: 5 Months
-- Applied AI Practitioner Program — Duration: 4 Months
+- AI for Managers & Leaders — Duration: 16 weeks
+- AI Practitioner Master Certification (Applied AI Practitioner Program) — Duration: 24 weeks
+- AI for HR, Marketing, Banking and Finance, Manufacturing & Supply Chain, and Healthcare Professionals — Duration: 16 weeks each
+- AI Security & Governance — Duration: 24 weeks
 
 
 ### Forward Deployed Engineer Programs
@@ -135,10 +142,9 @@ For learners in full-time employment, just getting started, or seeking to change
 
 
 ### Data Science & Analytics Programs
-- Master’s in Data Science and AI — Duration: 18 Months
-- Data Science and GenAI Program — Duration: 9 Months
-- Advanced Data Science and GenAI Master Program — Duration: 13 Months
-- Data Analytics & Business Analytics with GenAI — Duration: 6 Months
+- AI for Data Professionals — Duration: 32 weeks
+- Advanced Data Science and GenAI Master Certification Program — Duration: 44 weeks
+- Data & Business Analytics with GenAI — Duration: 28 weeks
 
 
 ### Cloud & DevOps Programs
@@ -233,8 +239,7 @@ Learners may receive certifications in collaboration with:
 - IBM
 - Microsoft
 - IIT Patna
-- Woolf University 
-Learnbay provides all the certifications in alliance with globally recognized institutions or industries, such as IBM, Microsoft, Woolf University, and IIT Patna. Depending upon the course eligibility, the certifications may vary.
+Learnbay provides all the certifications in alliance with globally recognized institutions or industries, such as IBM, Microsoft and IIT Patna. Depending upon the course eligibility, the certifications may vary.
 
 ## Compare Competitors 
 - Instructor-Supervised Classroom Training
@@ -328,6 +333,15 @@ Research each program individually to understand its curriculum, mentorship opti
 [DBA to Cloud Engineer](https://www.learnbay.co/blogs/dba-to-cloud-engineer): How a DBA becomes a cloud DBA or cloud database engineer: AWS for DBAs, database DevOps, certifications in order and job titles
 [Sysadmin to DevOps Engineer](https://www.learnbay.co/blogs/sysadmin-to-devops-engineer): A step-by-step sysadmin to DevOps roadmap: skills that carry over, the DevOps toolchain, certifications in order, SRE and cloud job titles
 [IT Support to Cloud Engineer](https://www.learnbay.co/blogs/it-support-to-cloud-engineer): How to move from IT support to cloud support or cloud operations engineer: skills, a 5-step roadmap, AWS and Azure certifications and roles
+
+### Course Guides: 2027 Programs
+[HR Analytics Course or AI for HR? How to Choose (2027)](https://www.learnbay.co/blogs/hr-analytics-course-vs-ai-course-for-hr-professionals): HR analytics course or AI course for HR professionals? What each teaches, certification and placement, fees, and which one fits your HR career in 2027.
+[Marketing Analytics Course or AI for Marketing? (2027)](https://www.learnbay.co/blogs/marketing-analytics-course-vs-ai-course-for-marketing): Marketing analytics course or AI for marketing? Compare skills, projects, cost and roles, and see why AI is the modern next step for marketers in India.
+[BFSI Analytics or AI for Banking and Finance? Guide (2027)](https://www.learnbay.co/blogs/bfsi-analytics-vs-ai-course-for-banking-and-finance): What BFSI analytics covers, from credit risk to fraud, how banks now use AI assistants and agents, and which course suits finance professionals in 2027.
+[Advanced Cyber Security Course vs AI Security Course (2027)](https://www.learnbay.co/blogs/advanced-cyber-security-course-vs-ai-security-course): What an advanced cyber security course covers, the new AI risks it must now handle, and how an AI security and governance course is the next step up.
+[Masters in Generative AI or a Master Certification? (2027)](https://www.learnbay.co/blogs/masters-in-generative-ai-vs-genai-master-certification): Masters in generative AI or a live master certification? Compare duration, cost, syllabus and agentic AI skills, and pick the route that fits your career.
+[Best DSA Course in India for AI Engineers (2027)](https://www.learnbay.co/blogs/best-dsa-course-for-ai-engineers-in-india): How to pick the best DSA course in India as a working professional: live practice, problem patterns, system design and mock interviews for AI roles.
+[IIT Patna AI Course: What to Check Before You Join (2027)](https://www.learnbay.co/blogs/iit-patna-ai-course-guide): Joining an IIT Patna AI course? Check who issues the certificate, live classes, projects, duration, eligibility and support, and see one program meet each.
 
 ## Legal & Policies
 [Terms and Conditions](https://www.learnbay.co/terms-conditions): Regulations for visitors to adhere to before connecting with Learnbay or enrolling in a course

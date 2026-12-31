@@ -222,7 +222,7 @@ const COPY = {
         ],
         whoMore: [
             "Lead a team already? The ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             " program is built for that role. Want analytics with less coding? See ",
             link("Data Analytics with Generative AI", "/artificial-intelligence/generative-ai-analytics-course"),
             ".",

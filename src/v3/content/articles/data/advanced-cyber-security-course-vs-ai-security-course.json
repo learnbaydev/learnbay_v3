@@ -1,0 +1,476 @@
+{
+  "slug": "advanced-cyber-security-course-vs-ai-security-course",
+  "layout": "v2",
+  "title": "Advanced Cyber Security Course vs AI Security Course (2027)",
+  "description": "What an advanced cyber security course covers, the new AI risks it must now handle, and how an AI security and governance course is the next step up.",
+  "canonical": "https://www.learnbay.co/blogs/advanced-cyber-security-course-vs-ai-security-course",
+  "ogImage": "https://www.learnbay.co/adlearnbay/v3/images/share/p27-security.jpg",
+  "keywords": "advanced cyber security course, ai security course, ai governance course, agentic ai security course",
+  "h1": "Advanced Cyber Security Course vs AI Security Course: Which Should You Take Next?",
+  "h1Highlight": "Advanced Cyber Security Course",
+  "eyebrow": null,
+  "category": "Course guides",
+  "standfirst": "What a classic advanced cyber security course teaches, the AI risks that now sit on top of it, and how AI security and AI governance skills make you the person who can prove a company's AI is safe.",
+  "caption": null,
+  "facts": [
+    {
+      "value": "24 weeks",
+      "label": "100% live online, from AI basics to a joint capstone"
+    },
+    {
+      "value": "2 tracks",
+      "label": "Security or Governance, chosen in Term 4"
+    },
+    {
+      "value": "7",
+      "label": "hands-on projects, plus a joint capstone"
+    }
+  ],
+  "author": {
+    "name": "Sonalisha Mohanty",
+    "url": "/blogs/author/sonalisha-mohanty",
+    "initials": "SM",
+    "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+  },
+  "published": "2026-12-31T00:00:00+05:30",
+  "modified": "2026-12-31T00:00:00+05:30",
+  "readTime": "11 min",
+  "cover": {
+    "src": "/adlearnbay/v3/images/share/p27-security.jpg",
+    "alt": "Advanced cyber security course vs AI security course: securing and auditing LLM apps, RAG assistants and AI agents",
+    "width": 1200,
+    "height": 630
+  },
+  "program": {
+    "source": "live-card",
+    "label": "LEARNBAY PROGRAM",
+    "title": "AI Security & Governance",
+    "meta": "24 weeks · 100% live online · Microsoft certification · ₹1,59,000 + GST",
+    "cta": "Explore the program",
+    "href": "/ai-security-and-governance-course"
+  },
+  "bodyProgramLinks": [
+    {
+      "href": "/ai-security-and-governance-course",
+      "count": 3
+    }
+  ],
+  "finalCta": {
+    "title": "Not sure which track fits your experience?",
+    "text": "Tell a Program Advisor what you work on today and how your company uses AI. You will get a straight answer on the Security or Governance track and how the 24 weeks fit around your job.",
+    "primaryCta": "Talk to a counsellor"
+  },
+  "breadcrumbName": "Advanced Cyber Security vs AI Security",
+  "itemList": null,
+  "liveLdTypes": [],
+  "related": [
+    "bfsi-analytics-vs-ai-course-for-banking-and-finance",
+    "masters-in-generative-ai-vs-genai-master-certification",
+    "best-dsa-course-for-ai-engineers-in-india",
+    "iit-patna-ai-course-guide"
+  ],
+  "next": null,
+  "blocks": [
+    {
+      "type": "p",
+      "html": "An <strong>advanced cyber security course</strong> teaches you to defend networks, cloud systems and applications: ethical hacking, security operations, incident response and compliance. Today most companies also run AI chatbots, assistants and agents, and these bring new risks such as prompt injection, data leakage and agent misuse. An AI security and governance course is the next step up: it builds on the security core and adds the skills to attack, defend and audit AI systems."
+    },
+    {
+      "type": "p",
+      "html": "This guide is for working professionals in India in security, cloud, IT, risk, audit and compliance. It explains what an advanced cyber security course covers, why AI changes the threat picture, how an AI security course and an AI governance course compare, what you learn, what it costs and which path fits your background."
+    },
+    {
+      "type": "h2",
+      "id": "what-is-an-advanced-cyber-security-course",
+      "text": "What Is an Advanced Cyber Security Course?",
+      "live": "What Is an Advanced Cyber Security Course?",
+      "toc": "Advanced cyber security"
+    },
+    {
+      "type": "p",
+      "html": "An advanced cyber security course is for people who already know the basics of IT and want to work on real defence. It goes beyond an entry-level certificate. You learn to think like an attacker, find the weak points and then protect them. Most advanced courses cover six areas:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Network and system security.</strong> Firewalls, network segmentation, hardened servers and secure configuration.",
+        "<strong>Ethical hacking and penetration testing.</strong> Finding weak points with permission, then reporting them so they can be fixed.",
+        "<strong>Cloud security.</strong> Identity and access, least privilege, encryption, secrets and secure setup on AWS or Azure.",
+        "<strong>Security operations.</strong> Logs, SIEM alerts, threat hunting and the daily work of a security operations centre (SOC).",
+        "<strong>Incident response.</strong> What to do in the first hours after a breach, who to inform and how to recover.",
+        "<strong>Governance, risk and compliance.</strong> Security policies, risk registers, audits and the data protection rules a company must follow."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "These skills are still the base of every security team in India. The question for 2027 is what happens when the system you protect is not only a server or a web app, but an AI model that reads documents, answers customers and takes actions on its own."
+    },
+    {
+      "type": "h2",
+      "id": "why-do-ai-systems-bring-new-security-risks",
+      "text": "Why Do AI Systems Bring New Security Risks?",
+      "live": "Why Do AI Systems Bring New Security Risks?",
+      "toc": "New AI risks"
+    },
+    {
+      "type": "p",
+      "html": "Classic security assumes software does what its code says. An AI system does what its inputs persuade it to do. A large language model (LLM) reads prompts, files, web pages and tool results, and any of them can carry hidden instructions. That opens a new class of attacks that firewalls, antivirus and code scanners were never designed to catch."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Prompt injection.</strong> An attacker writes an instruction that makes the AI ignore its rules. In indirect prompt injection, the instruction hides inside a file or web page the AI reads later.",
+        "<strong>Data leakage.</strong> A chatbot connected to company data shares information the user was never allowed to see, or staff paste private data into AI tools nobody approved.",
+        "<strong>Model abuse and poisoning.</strong> Poisoned training or reference data, stolen models, and unsafe AI output that flows straight into other systems.",
+        "<strong>Agent misuse.</strong> An AI agent with access to email, files or business systems can be tricked into acting, and it acts in seconds.",
+        "<strong>AI supply chain risk.</strong> Models and packages downloaded without checking where they came from.",
+        "<strong>Shadow AI.</strong> AI tools used across the company that the security team does not know about."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Each of these has its own testing methods, controls and standards, such as the OWASP Top 10 for LLM Applications and MITRE ATLAS for mapping attack paths. That is why employers now ask for AI security skills on top of classic cyber security, and why an <strong>AI security course</strong> is the modern version of advanced security training."
+    },
+    {
+      "type": "h3",
+      "id": "what-makes-agentic-ai-security-different",
+      "text": "What Makes Agentic AI Security Different?",
+      "live": "What Makes Agentic AI Security Different?",
+      "toc": "Agentic AI security"
+    },
+    {
+      "type": "p",
+      "html": "A chatbot answers. An agent plans, calls tools, reads the results and acts again. Securing it means giving each agent its own identity, limiting which tools it can use, asking a human to approve risky steps and keeping a log of every action. Many agents now reach their tools through MCP (Model Context Protocol) servers, which need their own access rules and logs."
+    },
+    {
+      "type": "p",
+      "html": "An <strong>agentic AI security course</strong> teaches these controls in practice, along with the OWASP Top 10 for Agentic Applications. The goal is simple: if an agent is hijacked, it is blocked before it can do damage."
+    },
+    {
+      "type": "h2",
+      "id": "advanced-cyber-security-course-vs-ai-security-course-what-changes",
+      "text": "Advanced Cyber Security Course vs AI Security Course: What Changes?",
+      "live": "Advanced Cyber Security Course vs AI Security Course: What Changes?",
+      "toc": "Side by side"
+    },
+    {
+      "type": "p",
+      "html": "Both build security skills. The difference is what you protect, how you test it and how you prove it is safe. Here they are side by side:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you look at",
+        "Classic advanced cyber security course",
+        "AI security and governance course"
+      ],
+      "rows": [
+        [
+          "What you protect",
+          "Networks, servers, cloud accounts and applications",
+          "LLM apps, RAG assistants and AI agents, plus the cloud they run on"
+        ],
+        [
+          "Main threats",
+          "Malware, phishing, misconfiguration and known software flaws",
+          "Prompt injection, data leakage, model abuse, agent misuse and shadow AI"
+        ],
+        [
+          "How you test",
+          "Penetration testing and vulnerability scans",
+          "AI red teaming, with tools such as garak and PyRIT"
+        ],
+        [
+          "Defences",
+          "Firewalls, access control, patching and SIEM alerts",
+          "Guardrails, PII masking, agent permissions and SIEM alerts for AI misuse"
+        ],
+        [
+          "Standards",
+          "General security frameworks and audits",
+          "OWASP Top 10 for LLM and Agentic Applications, MITRE ATLAS, NIST AI RMF and ISO/IEC 42001"
+        ],
+        [
+          "Laws",
+          "Data protection and sector rules",
+          "DPDP Act, EU AI Act and what RBI, SEBI and IRDAI expect, applied to AI"
+        ],
+        [
+          "Proof you finish with",
+          "Test reports and lab exercises",
+          "Red team reports, impact assessments and a joint assurance review"
+        ]
+      ],
+      "caption": "AI security column based on the syllabus of Learnbay's AI Security & Governance program."
+    },
+    {
+      "type": "p",
+      "html": "The two work together. AI security builds on habits you already have from classic security: least privilege, logging, testing with permission and clear reports. If you already work in security, cloud or IT, AI security is the advanced step that keeps your skills current. Learnbay's <a href=\"/ai-security-and-governance-course\">AI Security & Governance course</a> is built as exactly that: an advanced cyber security program for LLM apps, RAG and agents."
+    },
+    {
+      "type": "h2",
+      "id": "what-is-an-ai-governance-course",
+      "text": "What Is an AI Governance Course?",
+      "live": "What Is an AI Governance Course?",
+      "toc": "AI governance"
+    },
+    {
+      "type": "p",
+      "html": "Security asks whether an AI system can be attacked. Governance asks whether the company should run it, who owns it and whether it follows the law. An <strong>AI governance course</strong> teaches you to write AI policy, assess fairness and privacy, and lead an AI audit. It covers the rules that matter most to companies in India:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>India's rules for AI and data.</strong> The DPDP Act and Rules on consent, duties and breach reporting, the India AI Governance Guidelines, and what RBI, SEBI and IRDAI expect from regulated companies.",
+        "<strong>The EU AI Act.</strong> Risk levels, banned uses and transparency duties, which matter to Indian exporters, IT services companies and global capability centres.",
+        "<strong>ISO/IEC 42001.</strong> The international standard for an AI management system, and how to prepare for an audit against it.",
+        "<strong>NIST AI Risk Management Framework.</strong> A structured way to find, score and treat AI risk.",
+        "<strong>Fair, explainable and human-led AI.</strong> Bias testing, explanations customers and regulators can understand, and human oversight that is real, not a rubber stamp."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Governance work needs no coding. It suits risk, compliance, audit, legal, privacy and IT managers who already know how their company makes decisions. These are also the topics behind governance credentials such as IAPP AIGP and ISO/IEC 42001, so a governance course doubles as exam preparation."
+    },
+    {
+      "type": "h2",
+      "id": "which-course-should-you-choose",
+      "text": "Which Course Should You Choose?",
+      "live": "Which Course Should You Choose?",
+      "toc": "Which one fits you"
+    },
+    {
+      "type": "p",
+      "html": "Start from the work you do today and the risk your company faces next. Most readers fit one of these four profiles:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>You work in cloud, network, SysAdmin, security or software, with 1+ years of experience.</strong> The AI security path fits you. You attack, harden and monitor AI systems, and you need basic scripting.",
+        "<strong>You work in risk, compliance, audit, legal, privacy or IT management, with 2+ years of experience.</strong> The AI governance path fits you. You write the policy and lead the audit, with no coding.",
+        "<strong>Your company already uses AI and nobody has checked the risks.</strong> Either path makes you the person who can explain AI risk to a board, a client or an auditor.",
+        "<strong>You are early in your IT career.</strong> Build a year of hands-on work in cloud, networks, systems or security, then step into AI security with a strong base."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "You do not have to pick between security and governance on day one. In Learnbay's program, everyone learns the AI risks, laws and frameworks together for 8 weeks, then chooses the Security or Governance track in Term 4. In the last four weeks, both tracks work as one team on the capstone, as they do in real companies."
+    },
+    {
+      "type": "h2",
+      "id": "what-will-you-learn-in-an-ai-security-course",
+      "text": "What Will You Learn in an AI Security Course?",
+      "live": "What Will You Learn in an AI Security Course?",
+      "toc": "What you learn"
+    },
+    {
+      "type": "p",
+      "html": "A strong AI security and governance syllabus moves from how AI works, to the rules, to hands-on defence or audit. Here is how Learnbay's 24-week program is laid out, term by term:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "<strong>Term 1: AI Systems and Their Risks (weeks 1-3).</strong> How LLMs, RAG and agents work, explained without heavy maths, how AI systems fail, and how to build an AI inventory and data flow map.",
+        "<strong>Term 2: Laws, Standards and Frameworks (weeks 4-6).</strong> The DPDP Act and Rules, India AI Governance Guidelines, the EU AI Act, ISO/IEC 42001 and NIST AI RMF, with one control mapped to many rules so work is done once.",
+        "<strong>Term 3: AI Risk Assessment (weeks 7-8).</strong> Threat modelling with the OWASP Top 10 for LLM and Agentic Applications and MITRE ATLAS, risk scoring, and third-party and vendor AI risk.",
+        "<strong>Term 4: Track Foundations (weeks 9-12).</strong> Security track: secure cloud and DevSecOps for AI on AWS or Azure. Governance track: AI policy that works and an AI management system.",
+        "<strong>Term 5: Core Practice (weeks 13-16).</strong> Security track: prompt injection, data poisoning, guardrails, and securing RAG, agents and MCP. Governance track: fair and explainable AI, and impact and privacy assessments.",
+        "<strong>Term 6: Testing and Assurance (weeks 17-20).</strong> Security track: AI red teaming with garak and PyRIT, and detection and response with SIEM alerts. Governance track: auditing AI, incidents and board reporting.",
+        "<strong>Term 7: Joint Capstone and Career Preparation (weeks 21-24).</strong> A mixed team secures and assesses one AI system, plus certification preparation for your track."
+      ]
+    },
+    {
+      "type": "h3",
+      "id": "which-tools-will-you-use",
+      "text": "Which Tools Will You Use?",
+      "live": "Which Tools Will You Use?",
+      "toc": "Tools you use"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Cloud and infrastructure.</strong> AWS, Azure, Microsoft Foundry, Terraform, Docker and Kubernetes, to build and lock down the cloud an AI app runs on.",
+        "<strong>Testing and scanning.</strong> Trivy, garak and PyRIT, to scan releases and run red team tests on AI.",
+        "<strong>Protection and monitoring.</strong> Presidio, NeMo Guardrails and SIEM tools, to mask personal data, block attacks and raise alerts.",
+        "<strong>Risk frameworks.</strong> OWASP Top 10 for LLM Applications, MITRE ATLAS and NIST AI RMF, to find attack paths and score each risk.",
+        "<strong>Governance documents.</strong> ISO/IEC 42001 templates, risk registers and model cards, to record owners, evidence and decisions."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Every module and project is listed in the <a href=\"/ai-security-and-governance-course\">AI Security & Governance syllabus on the program page</a>."
+    },
+    {
+      "type": "h2",
+      "id": "what-projects-and-roles-can-an-ai-security-course-lead-to",
+      "text": "What Projects and Roles Can an AI Security Course Lead To?",
+      "live": "What Projects and Roles Can an AI Security Course Lead To?",
+      "toc": "Projects and roles"
+    },
+    {
+      "type": "p",
+      "html": "Employers trust evidence. In AI security, evidence means reports you can show: a red team report, an impact assessment, an audit file. A good course makes you build them on practice systems. In Learnbay's program you do 7 projects, 4 shared by everyone and 3 on your own track, including these:"
+    },
+    {
+      "type": "checklist",
+      "twoCol": true,
+      "items": [
+        {
+          "title": "The AI X-Ray.",
+          "html": "An AI inventory and data flow map for a sample company, including the tools nobody approved.",
+          "cross": false
+        },
+        {
+          "title": "The Chatbot Risk File.",
+          "html": "A customer chatbot threat-modelled, with each risk scored and given a control and an owner.",
+          "cross": false
+        },
+        {
+          "title": "Attack It, Then Fix It (Security track).",
+          "html": "Break a practice RAG assistant with hidden instructions, then harden it and run the attack again.",
+          "cross": false
+        },
+        {
+          "title": "The Impact Assessment (Governance track).",
+          "html": "Assess a lending or hiring AI for fairness, privacy and human oversight, and give a clear verdict.",
+          "cross": false
+        },
+        {
+          "title": "The Red Team Exercise (Security track).",
+          "html": "Test a practice AI system within an agreed scope, report the findings and handle one live incident.",
+          "cross": false
+        },
+        {
+          "title": "The Joint Assurance Review.",
+          "html": "Work as a mixed team to secure and assess one AI system, then rehearse your panel defence.",
+          "cross": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "html": "For the capstone, you pick one of 12 real AI risks to solve, such as The Agent Permission System, The Poisoned Document Trap, The DPDP Readiness Plan or The ISO/IEC 42001 Mock Audit, and defend your work in front of a panel."
+    },
+    {
+      "type": "h3",
+      "id": "which-roles-use-these-skills",
+      "text": "Which Roles Use These Skills?",
+      "live": "Which Roles Use These Skills?",
+      "toc": "Roles"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>AI security engineer or AI red teamer.</strong> Tests LLM apps, RAG assistants and agents, then hardens them.",
+        "<strong>Cloud or DevSecOps engineer for AI.</strong> Locks down the cloud, pipelines and models an AI app runs on.",
+        "<strong>Security operations analyst.</strong> Watches AI logs, raises alerts on misuse and runs AI incident playbooks.",
+        "<strong>AI governance, risk or compliance lead.</strong> Writes AI policy, runs impact assessments and leads AI audits.",
+        "<strong>AI risk specialist.</strong> Presents AI risk to a board, a client or an auditor, with evidence."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Titles vary by company. You can use your portfolio of reports to grow in your current role, or to move to a new one."
+    },
+    {
+      "type": "h2",
+      "id": "how-much-does-an-ai-security-course-cost-and-how-long-does-it-take",
+      "text": "How Much Does an AI Security Course Cost, and How Long Does It Take?",
+      "live": "How Much Does an AI Security Course Cost, and How Long Does It Take?",
+      "toc": "Fee and duration"
+    },
+    {
+      "type": "p",
+      "html": "Fees vary widely across short self-paced courses, certification bootcamps and university programs. Compare them on what you get, not only on the price. Check these five points before you pay:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Live classes with an instructor, or only recorded videos.",
+        "Hands-on attack-and-defend work on real AI systems, not only theory.",
+        "Projects and reports you can show at work or in an interview.",
+        "India's DPDP Act and sector rules, as well as global standards.",
+        "Whether outside exam fees are part of the price or booked separately."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Learnbay's AI Security & Governance program is ₹1,59,000 + GST, one fee whichever track you choose. You can pay at once, or in no-cost EMIs from ₹7,999/month. The fee covers live, instructor-led classes, 1:1 doubt sessions, 7 hands-on projects, a joint capstone, resume and LinkedIn reviews, mock interviews and panels, and certification exam preparation. Outside certification exams are booked separately."
+    },
+    {
+      "type": "p",
+      "html": "The program runs for 24 weeks, 100% live online: 8 weeks of risks, laws and frameworks, 12 weeks on your track and a 4-week joint capstone. Plan for live classes, plus practice time on your projects. Because classes are live online, you can join from Bangalore or any other city in India."
+    },
+    {
+      "type": "h2",
+      "id": "how-does-the-learnbay-ai-security-course-work",
+      "text": "How Does the Learnbay AI Security Course Work?",
+      "live": "How Does the Learnbay AI Security Course Work?",
+      "toc": "The Learnbay course"
+    },
+    {
+      "type": "p",
+      "html": "Learnbay's <a href=\"/ai-security-and-governance-course\">AI Security & Governance program</a> is a 24-week, 100% live online course in 7 terms. It teaches you to find the risks, secure the systems and pass the audit. Think of it as the advanced cyber security course for the AI era, built for LLM apps, RAG and agents."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Two tracks, one team.</strong> Security, for cloud, network, SysAdmin, security and software professionals with 1+ years and basic scripting. Governance, for risk, compliance, audit, legal, privacy and IT managers with 2+ years and no coding.",
+        "<strong>You attack it, then you fix it.</strong> Break a practice AI system, harden it and run the attack again.",
+        "<strong>India, the EU and global rules.</strong> DPDP Act, EU AI Act, ISO/IEC 42001 and NIST AI RMF, applied to real cases.",
+        "<strong>Built for RAG, agents and MCP.</strong> Agent identity, tool limits, human approval and logs for every action.",
+        "<strong>Certification and exam preparation.</strong> A Microsoft certification, plus guided preparation for Microsoft SC-500 and AWS Certified Security - Specialty topics on the Security track, and IAPP AIGP and ISO/IEC 42001 topics on the Governance track. Outside exams are booked with the bodies that run them.",
+        "<strong>Career support.</strong> A portfolio of your reports, resume and LinkedIn reviews, scenario interviews and mock panels where you defend your decisions out loud."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Before you join, you attend a live demo class and talk to a Program Advisor about your role, your goal and which track fits you. Want to build AI products as well as secure them? The <a href=\"/ai-engineering-master-program\">AI Engineering program with GenAI & Agentic AI</a> is the builder's path."
+    }
+  ],
+  "faq": {
+    "heading": "FAQs",
+    "live": null,
+    "id": "faqs",
+    "items": [
+      {
+        "q": "What is an advanced cyber security course?",
+        "a": "It is a course for people who already know IT basics and want to work on real defence: network and cloud security, ethical hacking, security operations, incident response and compliance. Today the advanced step also includes AI systems. Learnbay's AI Security & Governance program is an advanced cyber security course for LLM apps, RAG and agents."
+      },
+      {
+        "q": "Is AI Security & Governance an advanced cyber security course?",
+        "a": "Yes, for AI systems. It is built for working professionals with 1+ years of experience for the Security track or 2+ years for the Governance track. The Security track covers secure cloud and DevSecOps for AI, prompt injection defence, AI red teaming, and detection and response with SIEM alerts."
+      },
+      {
+        "q": "What does an AI security course teach?",
+        "a": "How LLMs, RAG and agents work and fail, how to threat-model them with the OWASP Top 10 for LLM and Agentic Applications and MITRE ATLAS, and how to defend them against prompt injection, data poisoning and data leakage. On Learnbay's Security track you also run AI red team tests with garak and PyRIT and set up SIEM alerts for AI misuse."
+      },
+      {
+        "q": "What is an AI governance course, and do I need coding?",
+        "a": "An AI governance course teaches AI policy, impact and privacy assessments, and AI audits, using the DPDP Act, the EU AI Act, ISO/IEC 42001 and NIST AI RMF. Learnbay's Governance track needs no coding. It is built for risk, compliance, audit, legal, privacy and IT managers with 2+ years of experience."
+      },
+      {
+        "q": "What does an agentic AI security course cover?",
+        "a": "It covers how to secure AI agents that can act on their own: agent identity, tool limits, human approval and logs for every action, plus secure MCP servers. Learnbay's program teaches these in Term 5 of the Security track, along with the OWASP Top 10 for Agentic Applications in Term 3."
+      },
+      {
+        "q": "Does the course prepare me for AIGP or ISO/IEC 42001?",
+        "a": "Yes. The Governance track gives guided preparation for IAPP AIGP and ISO/IEC 42001 topics, and the Security track for Microsoft SC-500 and AWS Certified Security - Specialty topics. The outside exams are booked separately with the bodies that run them."
+      },
+      {
+        "q": "Which certificate do I get from Learnbay's AI security course?",
+        "a": "You get a Microsoft certification, along with 7 projects and a joint capstone defended in front of a panel. Guided preparation for outside certification exams is included, and you book those exams yourself."
+      },
+      {
+        "q": "How much does the AI Security & Governance course cost?",
+        "a": "The fee is ₹1,59,000 + GST, whichever track you choose. You can pay at once, or in no-cost EMIs from ₹7,999/month. Outside certification exams are booked separately."
+      },
+      {
+        "q": "How long is the course, and is it live?",
+        "a": "It runs for 24 weeks, 100% live online with an instructor and 1:1 doubt sessions: 8 weeks of risks, laws and frameworks, 12 weeks on your track and a 4-week joint capstone. You can join from Bangalore or any other city in India."
+      }
+    ],
+    "source": ""
+  }
+}

@@ -46,7 +46,7 @@ const SIDBI = "https://sidbi.in/en/contact-us";
 const UP_FMCG = "https://invest.up.gov.in/wp-content/uploads/2026/11/3-Eng_PressRelease_FoodProcessing_Delhi_18Nov-2026_191126.pdf";
 const TATA_LKO = "https://www.autocarpro.in/news/tata-motors-rolls-out-10-lakh-commercial-vehicles-from-lucknow-plant-132120";
 const NOIDA = "/datascience/india/data-science-course-training-in-noida";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_LUCKNOW_CITY = {
     course: "ds",
     place: "india",

@@ -2,14 +2,16 @@
  * learnbay_v3 port of the source's app/blogs/[slug]/page.tsx generateMetadata (Next app-router Metadata
  * object; rendered to <Head> by lib/meta-head.jsx).
  */
-import { BLOG_SLUG, CLOUD_GUIDE_SLUGS, COURSE_BLOG_SLUGS, FDE_BLOG_SLUG, FDE_MORE_BLOG_SLUGS, RELEASE_1211_BLOG_SLUGS } from "@/v3/content/articles/slugs";
+import { BLOG_SLUG, CLOUD_GUIDE_SLUGS, P27_GUIDE_SLUGS, COURSE_BLOG_SLUGS, FDE_BLOG_SLUG, FDE_MORE_BLOG_SLUGS, RELEASE_1211_BLOG_SLUGS } from "@/v3/content/articles/slugs";
 
 const LIVE = "https://www.learnbay.co";
 /** blogs the client approved for indexing (3 Dec 2026), and the India and Hyderabad FDE blogs (7 Dec 2026) */
 // + the live blogs moved to the redesigned template in release 2026-12-11 (they stay indexable, as they are today)
 const INDEXABLE_SLUGS = new Set([BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS,
     // the Cloud & DevOps career guides (client, 22 Dec 2026: "All these pages shall be indexable")
-    ...CLOUD_GUIDE_SLUGS]);
+    ...CLOUD_GUIDE_SLUGS,
+    // the 2027 program guides (client, 31 Dec 2026: every page of the release indexable)
+    ...P27_GUIDE_SLUGS]);
 
 /** The share image: the cover's size when it is the cover, else our own 1200x630 card; its type when WebP. */
 function ogImage(a) {

@@ -71,7 +71,7 @@ const SKILLS_GAP = "https://www.gov.uk/government/publications/quantifying-the-u
 // graduates in 2022; 22% of people in AI and data science are women; AI could add £400 billion to the economy by 2030
 const AI_PLAN = "https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_UK_COUNTRY = {
     course: "ds",
     place: "uk",

@@ -21,7 +21,7 @@ export const courses = {
     //   description: "2 days Campus Immersion at IIT",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/IIt_cardss.webp",
-    //   link: "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+    //   link: "/datascience/data-science-and-ai-master-certification-program",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
     //   brochurePdfs:
@@ -50,7 +50,7 @@ export const courses = {
     //   description: "For Manager & Team leaderS",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cardss.webp",
-    //   link: "/datascience/data-science-ai-for-managers",
+    //   link: "/genai-agentic-ai-managers-leaders",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Managers+%26+Leaders+Program_compv1.pdf",
     //   brochurePdfs:
@@ -104,7 +104,7 @@ export const courses = {
     //     description: "For Working Professional",
     //     image:
     //       "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ada_cards.webp",
-    //     link: "/fullstack/dsa-system-design",
+    //     link: "/ai-engineering-master-program",
     //     brochureLinks:
     //       "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/DSA.pdf",
     //     brochurePdfs: "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/downloadBrochure/data-dtructure-system-design.pdf",
@@ -156,7 +156,7 @@ export const courses = {
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
-    //   link: "/datascience/data-science-for-bfsi-professional",
+    //   link: "/ai-course-for-bfsi-professionals",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf",
     //   brochurePdfs: "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_compr.pdf",
@@ -196,7 +196,7 @@ export const courses = {
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
-    //   link: "/datascience/data-science-for-bfsi-professional",
+    //   link: "/ai-course-for-bfsi-professionals",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf",
     //   brochurePdfs: "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_compr.pdf",
@@ -236,7 +236,7 @@ export const courses = {
     //   description: "For Manager & Team leaderS",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cardss.webp",
-    //   link: "/datascience/data-science-ai-for-managers",
+    //   link: "/genai-agentic-ai-managers-leaders",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Managers+%26+Leaders+Program_compv1.pdf",
     //   brochurePdfs:
@@ -262,7 +262,7 @@ export const courses = {
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
-    //   link: "/datascience/data-science-for-bfsi-professional",
+    //   link: "/ai-course-for-bfsi-professionals",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf",
     //   brochurePdfs:
@@ -278,7 +278,7 @@ export const courses = {
     //   description: "with Gen-AI for Software Developers",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/DSA-card_imgs.webp",
-    //   link: "/fullstack/dsa-system-design",
+    //   link: "/ai-engineering-master-program",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/DSA.pdf",
     //   brochurePdfs:
@@ -384,7 +384,7 @@ export const courses = {
       description: 'Designed For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV32026.webp',
-      link: '/artificial-intelligence/sde-master-program-genai-agentic-ai ',
+      link: '/ai-engineering-master-program ',
       brochureLinks:
         'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data+Science+%26+AI+Master+Program.pdf',
       brochurePdfs:
@@ -423,7 +423,7 @@ export const courses = {
     //   description: "for fresher",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/freshers_card.webp",
-    //   link: "/datascience/data-science-ai-for-freshers",
+    //   link: "/artificial-intelligence/generative-ai-analytics-course",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf",
     //   brochurePdfs: "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/downloadBrochure/AI-For-Freshers.pdf",
@@ -435,7 +435,7 @@ export const courses = {
     //   description: "For Marketing Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/demo_card.webp",
-    //   link: "/datascience/data-science-and-ai-for-healthcare-professionals",
+    //   link: "/ai-course-for-healthcare-professionals",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Healthcare-Pharma-and-Clinical-Research-domain.pdf",
     //   brochurePdfs:
@@ -448,7 +448,7 @@ export const courses = {
     //   description: "For Marketing Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/marketing_anaC.webp",
-    //   link: "/datascience/marketing-analytics ",
+    //   link: "/ai-course-for-marketing-professionals ",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Marketing+Analytics+Certification+Program.pdf",
     //   brochurePdfs:
@@ -463,7 +463,7 @@ export const courses = {
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/IIt_cardss.webp",
 
-    //   link: "/datascience/advance-data-analytics-program-iit-guwahati",
+    //   link: "/artificial-intelligence/generative-ai-analytics-course",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Copy+of+Data+Analytics+Certification+Program_compress.pdf",
     //   brochurePdfs: "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/DABA_2026.pdf",
@@ -476,7 +476,7 @@ export const courses = {
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/Foundation_cards.webp",
 
-    //   link: "/datascience/data-science-certification-courses",
+    //   link: "/datascience/data-science-and-ai-master-certification-program",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/Data+Science+Foundation+Program.pdf",
     //   brochurePdfs: "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Data_Science_and_GenAI_Program.pdf",
@@ -515,7 +515,7 @@ export const courses = {
     //   description: "2 days Campus Immersion at IIT",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/IIt_cardss.webp",
-    //   link: "/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati",
+    //   link: "/datascience/data-science-and-ai-master-certification-program",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/iit-Guwahati/Executive+program+in+Data+Science+%26+AI-+IIT_compress.pdf",
     //   brochurePdfs:
@@ -544,7 +544,7 @@ export const courses = {
     //   description: "For Manager & Team leader",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cardss.webp",
-    //   link: "/datascience/data-science-ai-for-managers",
+    //   link: "/genai-agentic-ai-managers-leaders",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Managers+%26+Leaders+Program_compv1.pdf",
     //   brochurePdfs:
@@ -650,7 +650,7 @@ export const courses = {
     //   description: "For BFSI Professional",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/managers_cards.webp",
-    //   link: "/datascience/data-science-for-bfsi-professional",
+    //   link: "/ai-course-for-bfsi-professionals",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf",
     //   brochurePdfs:
@@ -723,7 +723,7 @@ export const courses = {
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV32026.webp',
-      link: '/artificial-intelligence/sde-master-program-genai-agentic-ai ',
+      link: '/ai-engineering-master-program ',
       brochureLinks:
         'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Science+and+Generative+AI+for+BFSI+Professionals_comprv1.pdf',
       brochurePdfs:
@@ -913,7 +913,7 @@ export const courses = {
     //   description: "for fresher",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/freshers_card.webp",
-    //   link: "/datascience/data-science-ai-for-freshers",
+    //   link: "/artificial-intelligence/generative-ai-analytics-course",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Data_Science_%26_AI_For_Freshers.pdf",
     //   brochurePdfs: "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/downloadBrochure/AI-For-Freshers.pdf",
@@ -940,7 +940,7 @@ export const courses = {
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/Foundation_cards.webp",
 
-    //   link: "/datascience/data-science-certification-courses",
+    //   link: "/datascience/data-science-and-ai-master-certification-program",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/Data+Science+Foundation+Program.pdf",
     //   brochurePdfs:
@@ -970,7 +970,7 @@ export const courses = {
       description: 'For Non Programmers',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENIBM4.webp',
-      link: '/data-science-genai-program',
+      link: '/datascience/data-science-and-ai-master-certification-program',
       brochureLinks:
         'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Masters%2Bin%2BCS%2BData%2BScience%2B%2526%2BAI.pdf',
       brochurePdfs:
@@ -1183,7 +1183,7 @@ export const courses = {
       description: 'For Tech Professionals',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/GENV32026.webp',
-      link: '/artificial-intelligence/sde-master-program-genai-agentic-ai ',
+      link: '/ai-engineering-master-program ',
       brochureLinks: '',
       brochurePdfs:
         'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/SDE_Master_Program_for_Tech_Professionals.pdf',
@@ -1305,7 +1305,7 @@ export const courses = {
       description: 'For Global opportunity Seekers',
       image:
         'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/woolf+2026.webp',
-      link: '/datascience/data-science-and-ai-masters-in-cs',
+      link: '/datascience/data-science-and-ai-master-certification-program',
       brochureLinks:
         'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Cyber-Security-IIT.pdf',
       brochurePdfs:
@@ -1321,7 +1321,7 @@ export const courses = {
     //   description: "For Manager & Team leader",
     //   image:
     //     "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/Manager_cards.webp",
-    //   link: "/datascience/data-science-ai-for-managers",
+    //   link: "/genai-agentic-ai-managers-leaders",
     //   brochureLinks:
     //     "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/UpdateBrochure/DSAI_for_Managers_and_Leaders.pdf",
     //   brochurePdfs: "/Brochure/DSAI_for_Managers_and_Leaders.pdf",
@@ -1338,7 +1338,7 @@ export const masterCourse = {
     'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/master_card_longm.webp',
   mImage:
     'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/master_card_Mblss.webp',
-  link: '/datascience/data-science-and-ai-masters-in-cs',
+  link: '/datascience/data-science-and-ai-master-certification-program',
   brochureLinks:
     'https://brochureslearnbay.s3.ap-south-1.amazonaws.com/NewCourseBrochure/Masters%2Bin%2BCS%2BData%2BScience%2B%2526%2BAI.pdf',
   brochurePdfs:

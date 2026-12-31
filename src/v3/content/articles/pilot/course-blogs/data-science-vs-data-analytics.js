@@ -6,7 +6,7 @@ import { AUTHOR, REVIEWER, a, ext, h2, h3, note, p, quick, readTime } from "../f
  * Keywords this URL owns (Keyword Owners sheet): "data science vs data analytics" (2,400) and "data science vs machine
  * learning" (390). It never targets "data scientist salary in india" (the salary guide), "data science course fees"
  * (the fees guide), "data science roadmap" (the roadmap) or any city term. Program: Data Science and GenAI Program
- * (facts from locations/course-city/course-ds.ts and the /data-science-genai-program page).
+ * (facts from locations/course-city/course-ds.ts and the /datascience/data-science-and-ai-master-certification-program page).
  *
  * Sources, all read 9 Dec 2026:
  * - Indeed India salary pages (data scientist, data analyst, machine learning engineer, data engineer, business analyst)
@@ -17,7 +17,7 @@ import { AUTHOR, REVIEWER, a, ext, h2, h3, note, p, quick, readTime } from "../f
  */
 const SLUG = "data-science-vs-data-analytics";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
-const PROGRAM = "/data-science-genai-program";
+const PROGRAM = "/datascience/data-science-and-ai-master-certification-program";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const DA_PROGRAM = "/artificial-intelligence/generative-ai-analytics-course";
 const COVER = `${ASSET}/images/blog/data-science-vs-data-analytics-cover-1200.webp`;
