@@ -314,7 +314,7 @@ export const IITCyberSecurityData = [
                 desc: [
                   "System Hacking Techniques and Privilege Escalation",
                   "Password Cracking Tools (Hydra, John the Ripper)",
-                  "Evading Security Measures: Bypassing IDS, Firewalls,and Honeypots",
+                  "Evading Security Measures: Bypassing IDS, Firewalls, and Honeypots",
                 ],
               },
             },
@@ -570,7 +570,7 @@ export const IITCyberSecurityData = [
               chap: {
                 title: "Module 4: CISSP Exam Strategy & Mock Test",
                 desc: [
-                  "CISSP domain breakdown, question formats, testtaking strategies.",
+                  "CISSP domain breakdown, question formats, test-taking strategies.",
                   "Case study analysis & real-world application of CISSP concepts.",
                   "Hands-on: Attempt a full-length CISSP mock test & review key topics",
                 ],
@@ -650,9 +650,9 @@ export const IITCyberSecurityData = [
       projectCertificate: {
         id: 3,
         img: "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
-        title: "Capstone Project Certificate from Renowened Industry",
+        title: "Capstone Project Certificate from Renowned Industry",
         para: [
-          "Globally recognized Renowened Industry certification based on industrial-level projects.",
+          "Globally recognized Renowned Industry certification based on industrial-level projects.",
           "Earn 1 capstone project certification from IBM.",
           "Individualized project experience with easy access to premium job opportunities.",
         ],

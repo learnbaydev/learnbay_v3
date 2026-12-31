@@ -836,7 +836,7 @@ The fees of this artificial intelligence course in Mumbai is 1,59,000 INR exclud
       'Data Science and AI Foundation Program with industry-specific training',
     Course2: 'Advanced Data Science and AI Program with domain specialization',
     Course3: 'AI & ML Program for tech professionals',
-    Course4: 'Data Science and AI Program For Manager & Leaders',
+    Course4: 'Data Science and AI Program For Managers & Leaders',
     Course5: 'Data Science and AI master program',
     Course6: 'AI Engineering Master Program',
     DomainHead1: 'Why Domain Specialization?',

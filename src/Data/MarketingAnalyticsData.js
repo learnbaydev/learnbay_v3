@@ -257,9 +257,9 @@ export const MarketingDataScienceCourseData = [
       projectCertificate: {
         id: 3,
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp',
-        title: 'Capstone Project Certificate from Renowened Industry',
+        title: 'Capstone Project Certificate from Renowned Industry',
         para: [
-          'Globally recognized Renowened Industry certification based on industrial-level projects.',
+          'Globally recognized Renowned Industry certification based on industrial-level projects.',
           'Earn 1 capstone project certification from IBM.',
           'Individualized project experience with easy access to premium job opportunities.',
         ],
@@ -633,8 +633,8 @@ export const MarketingDataScienceCourseData = [
         data: [
           {
             id: 0,
-            ques: 'What are the prerequisites for the Markering Program?',
-            ans: 'There are no prerequisites for this Markering certification course as all modules are beginner-friendly and are taught from scratch. We provide special classes and assistance for Non-IT/Non-programmers. However, basic knowledge of applied Mathematics/Statistics is a must.',
+            ques: 'What are the prerequisites for the Marketing Program?',
+            ans: 'There are no prerequisites for this Marketing certification course as all modules are beginner-friendly and are taught from scratch. We provide special classes and assistance for Non-IT/Non-programmers. However, basic knowledge of applied Mathematics/Statistics is a must.',
             open: true,
           },
           {
@@ -645,14 +645,14 @@ export const MarketingDataScienceCourseData = [
           },
           {
             id: 2,
-            ques: 'What is a Flexi Subscription in the Markering Program?',
-            ans: `Those who enroll for Markering live classroom training are eligible for a Flexi Pass. With this option, we will share access to all the ongoing batch details for a period of 1.5 year, so that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends.`,
+            ques: 'What is a Flexi Subscription in the Marketing Program?',
+            ans: `Those who enroll for Marketing live classroom training are eligible for a Flexi Pass. With this option, we will share access to all the ongoing batch details for a period of 1.5 year, so that you can attend live sessions from any batch and learn at your own pace. This option is best for people working in shifts or on weekends.`,
             open: false,
           },
           {
             id: 3,
-            ques: 'What’s the duration of the Markering Program?',
-            ans: `The duration of this Markering Course is about 6 months (180 hours) which includes live lectures, hands-on practical training on live projects, and interview preparations.
+            ques: 'What’s the duration of the Marketing Program?',
+            ans: `The duration of this Marketing Course is about 6 months (180 hours) which includes live lectures, hands-on practical training on live projects, and interview preparations.
         
             Classes will be conducted on weekdays and weekend batches.
             Weekday batch – 5 months, Monday to Friday – 2 hours/day,
@@ -661,8 +661,8 @@ export const MarketingDataScienceCourseData = [
           },
           {
             id: 4,
-            ques: 'What is the mode of Markering training at Learnbay?',
-            ans: 'We provide both classroom and online Markering training modes. Based on your requirement, you can choose your preferred mode.',
+            ques: 'What is the mode of Marketing training at Learnbay?',
+            ans: 'We provide both classroom and online Marketing training modes. Based on your requirement, you can choose your preferred mode.',
             open: false,
           },
           {
@@ -679,8 +679,8 @@ export const MarketingDataScienceCourseData = [
         data: [
           {
             id: 0,
-            ques: 'What is the total fee for the Markering Program?',
-            ans: 'We offer industry-specific full-stack Markering modules, via which you learn the respective industry’s best practices.The total program fee for the Markering Program is INR 1,20,000 + 18% GST.',
+            ques: 'What is the total fee for the Marketing Program?',
+            ans: 'We offer industry-specific full-stack Marketing modules, via which you learn the respective industry’s best practices. The total program fee for the Marketing Program is INR 1,20,000 + 18% GST.',
             open: true,
           },
           {
@@ -694,7 +694,7 @@ export const MarketingDataScienceCourseData = [
           },
           {
             id: 2,
-            ques: 'Is there any scholarship/discount available for the Markering Program? What is Group Discount?',
+            ques: 'Is there any scholarship/discount available for the Marketing Program? What is Group Discount?',
             ans: `Learnbay offers a 15 – 20% scholarship for early birds occasionally.
             Please check our websites or contact our sales team to know more about the applicable discounts.
             
@@ -707,7 +707,7 @@ export const MarketingDataScienceCourseData = [
           },
           {
             id: 3,
-            ques: 'What is the refund policy for the Markering Program at Learnbay?',
+            ques: 'What is the refund policy for the Marketing Program at Learnbay?',
             ans: 'Candidates are advised to read  ',
             linkText1: 'Learnbay’s Refund/Cancellation Policy',
             link1: '/refund-cancellation-policy',
@@ -748,7 +748,7 @@ export const MarketingDataScienceCourseData = [
           {
             id: 0,
             ques: 'Is there any accredited certification after course completion?',
-            ans: 'Yes, you will be awarded IBM accredited Markering Certificate on successful course completion.',
+            ans: 'Yes, you will be awarded IBM accredited Marketing Certificate on successful course completion.',
             open: true,
           },
         ],
@@ -799,7 +799,7 @@ export const MarketingDataScienceCourseData = [
             id: 0,
             ques: 'Until when will the students get the facility of mentorship?',
 
-            ans: 'Our Mentors will provide Markering training to the students until the completion of the course.',
+            ans: 'Our Mentors will provide Marketing training to the students until the completion of the course.',
             open: true,
           },
           {

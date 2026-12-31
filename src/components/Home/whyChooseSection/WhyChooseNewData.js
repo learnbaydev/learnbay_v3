@@ -79,7 +79,7 @@ const whyChooseData = [
       {
         // ibmLogo:
         // "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/IBM_c+(1).webp",
-        newTxt: 'Renowened Industry',
+        newTxt: 'Renowned Industry',
         text: 'Get project Certification from:',
         width: '70',
         height: '40',

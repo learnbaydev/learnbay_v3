@@ -150,7 +150,7 @@ export const AwsAndDevOpsCourseData = [
         heading:
           'Learn and develop classification techniques for the digital transformation of banking',
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/image+675+(1)-min.png',
-        para: 'JPMorgan offers tax-friendly insurance choices. You can help them forecastinsurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.',
+        para: 'JPMorgan offers tax-friendly insurance choices. You can help them forecast insurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.',
         toolImg:
           'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/morgan-strip.webp',
         learnMore: 'Learn more',
@@ -174,7 +174,7 @@ export const AwsAndDevOpsCourseData = [
         heading:
           'Understanding in-depth about logging while drilling (LWD) technique',
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/image+683-min.png',
-        para: 'Saudi Aramco company is working onthe development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.',
+        para: 'Saudi Aramco company is working on the development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.',
         toolImg:
           'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/saudi-aramco-strip.webp',
         learnMore: 'Learn more',
@@ -783,7 +783,7 @@ export const AwsAndDevOpsCourseData = [
           {
             id: 2,
             ques: 'What type of certification do I receive upon course completion?            ',
-            ans: ` Upon course completion, you will receive two certificates from IBM & Microsoft and a Capstone Project Certificate from Renowened Industry.               `,
+            ans: ` Upon course completion, you will receive two certificates from IBM & Microsoft and a Capstone Project Certificate from Renowned Industry.               `,
             open: false,
           },
           {

@@ -897,7 +897,7 @@ export const DAnalystPuneCourseData = [
     JobBot41:
       'Many elements influence the average salary of a data analyst in the vibrant city of Pune. It consists of your experiences, expertise level, hands-on training, job location, company size, and skill level. Skilled experts generally enroll in data analyst training in Pune to upgrade their careers to senior roles.',
     JobBot42:
-      'The reclination of business is towards data-driven decision-making. So, it becomes very important to recruit data analysts. Sometimes the data analyst course in Pune with placement offers learners direct employment opportunities, after completing the exercise.',
+      'The inclination of business is towards data-driven decision-making. So, it becomes very important to recruit data analysts. Sometimes the data analyst course in Pune with placement offers learners direct employment opportunities, after completing the exercise.',
     JobBot43:
       'Plus, obtaining education from these institutes also validates the received knowledge. This ensures your detailed knowledge and capability to deal with complete real-world challenges.',
     JobBot44:

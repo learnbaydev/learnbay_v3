@@ -39,7 +39,7 @@ export const platformReviews = [
     {
         id: "linkedin",
         label: "LinkedIn",
-        heading: "Linkedin Reviews",
+        heading: "LinkedIn Reviews",
         level: "h2",
         shots: [
             { src: cp("linked-in-1.webp"), alt: "LinkedIn post by a Learnbay learner about completing the Python module", w: 1054, h: 544 },

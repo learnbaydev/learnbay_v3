@@ -510,7 +510,7 @@ export default function Home() {
           firstToparaImg="To Achieve Your Dream Job"
           firstHeading="Full-Stack Software Developer Course In Delhi"
           firstTopPara="Job-oriented Data Science Training for working professionals"
-          cityParaCont="Enroll in the best Job-ready full-stack software development course in Delhi. Take a 10-step step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve. "
+          cityParaCont="Enroll in the best Job-ready full-stack software development course in Delhi. Take a 10-step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve. "
           ibmandms={true}
         />
         <SecondSection SecondSectionData={FSDelhiCourseData[0].secondSection} />
@@ -543,7 +543,7 @@ export default function Home() {
             duration1="18 Months"
             totalAmount1="₹1,15,000"
             monthlyPayment1="₹7,538"
-            greenDown1="Standard Intrest rate Applicable"
+            greenDown1="Standard Interest rate Applicable"
             duration2="12 Months"
             totalAmount2="₹1,15,000"
             monthlyPayment2="₹11,308"

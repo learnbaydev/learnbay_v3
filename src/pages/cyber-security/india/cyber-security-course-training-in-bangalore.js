@@ -46,7 +46,7 @@ export default function Home() {
         />
         <meta
           name="keywords"
-          content="cyber security course in bangalore, cyber security course in bangalore with placement, cyber security course in bangalore fees, cyber security course fees in bangalore, cyber security course with placement in bangalore, cyber security and ethical hacking course in bangalore, yber security, cyber security course, cyber security jobs, cyber security certifications, cyber security threats, cyber security courses online, cyber security training, cyber security certification course"
+          content="cyber security course in bangalore, cyber security course in bangalore with placement, cyber security course in bangalore fees, cyber security course fees in bangalore, cyber security course with placement in bangalore, cyber security and ethical hacking course in bangalore, cyber security, cyber security course, cyber security jobs, cyber security certifications, cyber security threats, cyber security courses online, cyber security training, cyber security certification course"
         />
 
         <meta
@@ -155,7 +155,7 @@ export default function Home() {
             duration1="18 Months"
             totalAmount1="₹70,000"
             monthlyPayment1="₹6,883/month"
-            greenDown1="Standard Intrest rate Applicable"
+            greenDown1="Standard Interest rate Applicable"
             duration2="12 Months"
             totalAmount2="₹70,000"
             monthlyPayment2="₹13,275"

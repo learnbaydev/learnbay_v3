@@ -43,7 +43,7 @@ const FullStackSoftwareDevelopmentFirstPart = ({
         imgAlt: 'image',
         title: 'Live Interactive Sessions',
         description:
-          'Hands-on coding sessions and Companywise Interview Preparation.',
+          'Hands-on coding sessions and Company-wise Interview Preparation.',
       },
       {
         imgSrc:

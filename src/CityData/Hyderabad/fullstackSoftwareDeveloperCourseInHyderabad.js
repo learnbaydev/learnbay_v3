@@ -687,13 +687,13 @@ export const FullStackHyderabadCourseData = [
 
       {
         id: 5,
-        sectionName: "Eligiblity Criteria",
+        sectionName: "Eligibility Criteria",
         data: [
           {
             id: 0,
             ques: 'Can I still apply for a full stack developer course even though I do not hold a Bachelor of Technology or Bachelor of Engineering degree?',
 
-            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or Btech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
+            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or BTech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
             open: true,
           },
           {
@@ -819,7 +819,7 @@ export const FullStackHyderabadCourseData = [
     ProgramHead14:
       'Students can take part in webinars and hackathons on trending topics and tools.',
     ProgramBot10:
-      'Students can get three years of flexible subscriptions to the enrolled courses. During this period, they can alter their batches and trainers as per their convenience. So, no need to leave your current job even if you get a university-like live learning facility.Students can get three years of flexible subscriptions to the enrolled courses. During this period, they can alter their batches and trainers as per their convenience. So, no need to leave your current job even if you get a university-like live learning facility.',
+      'Students can get three years of flexible subscriptions to the enrolled courses. During this period, they can alter their batches and trainers as per their convenience. So, no need to leave your current job even if you get a university-like live learning facility. Students can get three years of flexible subscriptions to the enrolled courses. During this period, they can alter their batches and trainers as per their convenience. So, no need to leave your current job even if you get a university-like live learning facility.',
     ProgramHead8: 'Learnbay full stack software course features are :',
     ProgramHead9: '> Live online courses.',
     ProgramHead10: '> Real-world capstone project.',
@@ -836,7 +836,7 @@ export const FullStackHyderabadCourseData = [
     DomainHead6: 'd. Web 3.0 developer',
     DomainHead7: 'e. DevOps and clouds',
     ModuleBot1:
-      "Our trainers are full-stack software developers from PRODUCT Based Companies/MNCs. They have been working for more than eight years in this industry. Learnbay has designed the course per Hyderabad's industry standards and organizational requirements. Infact they also customized their training strategies in case any learner needs overseas job market assistance.",
+      "Our trainers are full-stack software developers from PRODUCT Based Companies/MNCs. They have been working for more than eight years in this industry. Learnbay has designed the course per Hyderabad's industry standards and organizational requirements. In fact they also customized their training strategies in case any learner needs overseas job market assistance.",
     ModuleHead2: 'Become a professional MEAN and MERN stack developer.',
     ModuleBot3:
       "Learnbay's full-stack courses in Hyderabad include tools like String, Stack, array overview, binary research, Best, average, and worst case complexities hierarchy, Complexity classes (P vs NP problem), AVL tree, backtracking algorithm, recursion and graph, and many more trending tools.",
@@ -845,7 +845,7 @@ export const FullStackHyderabadCourseData = [
     JobHead1:
       "'mock interview sessions, preparing Learnbay alumni for their dream interviews.'",
     JobBot1:
-      'The Full stack software developer course by Learnbay helps students prepare to resume with all the skills and tools they have learned and re-skilled by Learnbay. We even have an entire team of professionals dedicated only to job referrals for our alumni. Based on the targeted company requirements, you get custom-fit mock interview sessions. Infact, at the very beginning of the course, you undergo expert career counseling to identify your best-fit learning path for landing a lucrative software developer career.',
+      'The Full stack software developer course by Learnbay helps students prepare to resume with all the skills and tools they have learned and re-skilled by Learnbay. We even have an entire team of professionals dedicated only to job referrals for our alumni. Based on the targeted company requirements, you get custom-fit mock interview sessions. In fact, at the very beginning of the course, you undergo expert career counseling to identify your best-fit learning path for landing a lucrative software developer career.',
     ProjectsBot1:
       "Learnbay's full-stack developer course includes real-world capstone projects via an offline project innovation lab in Hyderabad. Candidates get to work on real-world problems and gain experience with tools even before recruitment.",
     ProjectsBot2:
@@ -862,7 +862,7 @@ export const FullStackHyderabadCourseData = [
     src3: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/5.png',
     alt4: 'Expedia Logo',
     Projectsp3:
-      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, a order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
+      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, an order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
     src4: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/6.png',
     alt5: 'Zoom Logo',
     Projectsp4:

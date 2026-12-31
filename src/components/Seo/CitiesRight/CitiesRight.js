@@ -603,7 +603,7 @@ const CitiesRight = ({
               <br />
               <b>Note:</b> This is a draft module. Our modules keep changing as
               per the trending job market demand. For the latest and updated
-              Syllebus, check the brochure in the detailed Module Section. (link
+              Syllabus, check the brochure in the detailed Module Section. (link
               to the module section)
             </p>
             <b>Module 0: Preparatory Session </b>
@@ -1363,7 +1363,7 @@ const CitiesRight = ({
               <b>Module 3 - Model Training and Deployment using ( AWS GCP) </b>
               <br />
               Note: This is a draft module. Our modules keep changing in line
-              with the current job market demand. For the latest Syllebus, check
+              with the current job market demand. For the latest Syllabus, check
               the detailed Module Section for the brochure. (link to the module
               section)
             </p>
@@ -1535,7 +1535,7 @@ const CitiesRight = ({
                 Analytics, and the basics.{' '}
               </li>
               <li>
-                To make your experience relevant, Leanbay’s Data Science Course
+                To make your experience relevant, Learnbay’s Data Science Course
                 helps you work on domain-specific industrial projects.
               </li>
               <li>
@@ -2415,7 +2415,7 @@ const CitiesRight = ({
                   for further improvement. Our mentors will provide guidance and
                   supervision during the interview preparation phase until the
                   candidate is placed in the desired position. In addition,
-                  mentorship is provided on Linkedin profile building and
+                  mentorship is provided on LinkedIn profile building and
                   insider tips for enhancing the marketability of a resume.{' '}
                 </p>
               </>
@@ -4683,7 +4683,7 @@ const CitiesRight = ({
             </p>
 
             <p>
-              <b>Why choose Learbay for data science courses in Jaipur?</b>
+              <b>Why choose Learnbay for data science courses in Jaipur?</b>
             </p>
             <br />
             <ul>
@@ -6120,7 +6120,7 @@ const CitiesRight = ({
               <br />
               <b> Note:</b>
               This is a draft module. Our modules keep changing as per the
-              trending job market demand. For the latest and updated Syllebus,
+              trending job market demand. For the latest and updated Syllabus,
               check the brochure in the detailed Module Section. (link to the
               module section)
             </p>

@@ -116,7 +116,7 @@ While the dispute over the Metaverse's limits and regulations continues, busines
 
 ### Trend 8: Agentic AI
 
-The era of autonomous operations and mult-agent collaboration focuses on Agentic AI. The latest buzzing <b>AI trends</b> bring Agentic AI into the spotlight, creating a space for a collaborative workspace.
+The era of autonomous operations and multi-agent collaboration focuses on Agentic AI. The latest buzzing <b>AI trends</b> bring Agentic AI into the spotlight, creating a space for a collaborative workspace.
 
 Agentic AI introduces multi-agent functioning to work with diverse teams and drive higher productivity. Its integration with <b>Generative AI</b> aims to automate workflows and work independently.
 

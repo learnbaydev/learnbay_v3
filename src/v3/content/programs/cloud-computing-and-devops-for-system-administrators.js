@@ -365,7 +365,7 @@ export const cloudComputingAndDevopsForSystemAdministrators = {
             {
                 "rank": "#4",
                 "title": "Serverless Application Deployment with DevOps",
-                "description": "Build and deploy a serverless application using cloud functions, ensuring that the entire process follows a DevOps workflow. · Tools: AWS Lambda, Azure Functions, Google Cloud Functions, GitHub Actions · Outcome: Develop and deploy ascalable serverless application.",
+                "description": "Build and deploy a serverless application using cloud functions, ensuring that the entire process follows a DevOps workflow. · Tools: AWS Lambda, Azure Functions, Google Cloud Functions, GitHub Actions · Outcome: Develop and deploy a scalable serverless application.",
                 "duration": "",
                 "icon": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/project-41.webp"
             }

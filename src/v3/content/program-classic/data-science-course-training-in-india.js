@@ -83,7 +83,7 @@ export const dataScienceCourseTrainingInIndia = {
             "emi": "",
             "scholarship": {
                 "title": "Scholarship Details",
-                "body": "Scholarships are awarded based on profile review. Eligible candidates can avail upto 25% scholarship on desired program. Click the button below to apply.",
+                "body": "Scholarships are awarded based on profile review. Eligible candidates can avail up to 25% scholarship on desired program. Click the button below to apply.",
                 "cta": "Check Scholarship Eligibility"
             },
             "ctas": [],
@@ -436,7 +436,7 @@ export const dataScienceCourseTrainingInIndia = {
                 },
                 {
                     "tag": "p",
-                    "html": "We have emplaced numerous candidates in top global companies and startups. More than 1000+ Learnbay alumni have already started working as soon as they completed the course. Rest got recruited in a few months. Even 300+ candidates have directly joined data science project leadership or manager designation after completing the Data Science and AI program for Managers and leaders. Here are some of our alumni sharing their hard work and success:"
+                    "html": "We have placed numerous candidates in top global companies and startups. More than 1000+ Learnbay alumni have already started working as soon as they completed the course. Rest got recruited in a few months. Even 300+ candidates have directly joined data science project leadership or manager designation after completing the Data Science and AI program for Managers and leaders. Here are some of our alumni sharing their hard work and success:"
                 },
                 {
                     "tag": "p",

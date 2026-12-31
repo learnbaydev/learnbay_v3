@@ -554,7 +554,7 @@ export const BADubaiCourseData = [
           {
             id: 1,
             ques: 'Can I pay in installments for INR 1,20,000/-?',
-            ans: `Yes, you can pay in instalments using a credit card with a no-cost EMI option for up upto 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.`,
+            ans: `Yes, you can pay in instalments using a credit card with a no-cost EMI option for up up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.`,
             open: false,
           },
           {

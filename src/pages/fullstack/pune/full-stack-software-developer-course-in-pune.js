@@ -460,7 +460,7 @@ export default function Home() {
     "name": "Can I still apply for a full stack developer course even though I do not hold a Bachelor of Technology or Bachelor of Engineering degree?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or Btech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding."
+      "text": "A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or BTech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding."
     }
   },{
     "@type": "Question",
@@ -549,7 +549,7 @@ export default function Home() {
           firstToparaImg=" To Achieve Your Dream Job"
           firstHeading="Full-Stack Software Developer Course In Pune "
           firstTopPara="Ace Your Coding Interview at PRODUCT Based Companies"
-          cityParaCont="Enroll in the best Job-ready full-stack software development course in Pune. Take a 10-step step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve."
+          cityParaCont="Enroll in the best Job-ready full-stack software development course in Pune. Take a 10-step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve."
           ibmandms={true}
         />
         <SecondSection SecondSectionData={FSDPuneCourseData[0].secondSection} />
@@ -582,7 +582,7 @@ export default function Home() {
             duration1="18 Months"
             totalAmount1="₹1,15,000"
             monthlyPayment1="₹7,538"
-            greenDown1="Standard Intrest rate Applicable"
+            greenDown1="Standard Interest rate Applicable"
             duration2="12 Months"
             totalAmount2="₹1,15,000"
             monthlyPayment2="₹11,308"

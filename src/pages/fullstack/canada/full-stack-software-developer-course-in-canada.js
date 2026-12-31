@@ -331,7 +331,7 @@ export default function Home() {
     "name": "Is there any Installment / EMI option available for this course in Canada?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes, you can pay in instalments using a credit card with a no-cost EMI option for up upto 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip."
+      "text": "Yes, you can pay in instalments using a credit card with a no-cost EMI option for up up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip."
     }
   },{
     "@type": "Question",
@@ -520,7 +520,7 @@ export default function Home() {
           firstToparaImg="To Achieve Your Dream Job"
           firstHeading="Full-Stack Software Developer Course In Canada"
           firstTopPara="Ace Your Coding Interview at PRODUCT Based Companies"
-          cityParaCont="Enroll in the best Job-ready full-stack software development course in Canada. Take a 10-step step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve. "
+          cityParaCont="Enroll in the best Job-ready full-stack software development course in Canada. Take a 10-step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve. "
           ibmandms={true}
         />
         <SecondSection
@@ -555,7 +555,7 @@ export default function Home() {
             duration1="18 Months"
             totalAmount1="₹1,15,000"
             monthlyPayment1="₹7,538"
-            greenDown1="Standard Intrest rate Applicable"
+            greenDown1="Standard Interest rate Applicable"
             duration2="12 Months"
             totalAmount2="₹1,15,000"
             monthlyPayment2="₹11,308"

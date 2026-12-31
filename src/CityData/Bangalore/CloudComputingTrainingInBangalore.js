@@ -619,7 +619,7 @@ sensitive financial data.`,
     ProjectsH2: 'Event Management Serverless Solution:',
     Projectsp2: `Creating a serverless architecture for
 event management, this project
-aims to improve scalability and costefficiency, focusing on automated
+aims to improve scalability and cost efficiency, focusing on automated
 event scheduling and attendee
 management.`,
     alt2: 'Samsung',
@@ -642,7 +642,7 @@ efficiency, ensuring security
 compliance, and improving patient
 data accessibility.`,
     AlumniBot1:
-      'Learnbay has emplaced thousands of Cloud aspirants in top Startups and MNCs. Students have started working in their careers as Cloud Engineer and have completed their course from Learnbay Cloud training in Bangalore.',
+      'Learnbay has placed thousands of Cloud aspirants in top Startups and MNCs. Students have started working in their careers as Cloud Engineer and have completed their course from Learnbay Cloud training in Bangalore.',
 
     Asrc1:
       'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/NewDesignImage/Alumni+Images/Abhishek+Pakhide.png',

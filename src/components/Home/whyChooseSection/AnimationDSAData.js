@@ -58,7 +58,7 @@ const whyChooseData = [
     {
       image:
         "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/green_light+(1).webp",
-      title: "Companywise Interview preparation",
+      title: "Company-wise Interview preparation",
       description:
       "Prepare with problems from top tech companies like <IBMLogo />, <GoogleLogo />, and <AmazonLogo /> covering coding, system design, and machine coding rounds.",
       subItems: [

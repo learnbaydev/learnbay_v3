@@ -76,7 +76,7 @@ const HealthCareCourseData = [
 
 const HRCourseData = [
   { title: "HR Data Scientist", imgSrc: "secondimg.webp", imgWidth: 450 },
-  { title: "Retantion Specialist", imgSrc: "thirdimg.webp", imgWidth: 400 },
+  { title: "Retention Specialist", imgSrc: "thirdimg.webp", imgWidth: 400 },
   { title: "HR Analyst", imgSrc: "secondimg.webp", imgWidth: 400 },
   {
     title: "Talent Acquisition Analyst",
@@ -121,7 +121,7 @@ const DevopsData = [
   { title: "Cloud Architect", imgSrc: "thirdimg.webp", imgWidth: 400 },
   { title: "Automation Engineer", imgSrc: "secondimg.webp", imgWidth: 400 },
   { title: "Infrastructure Engineer", imgSrc: "thirdimg.webp", imgWidth: 400 },
-  { title: "Solutions Architecht", imgSrc: "secondimg.webp", imgWidth: 400 },
+  { title: "Solutions Architect", imgSrc: "secondimg.webp", imgWidth: 400 },
   {
     title: "Cloud Security Specialist",
     imgSrc: "thirdimg.webp",
@@ -188,7 +188,7 @@ const PlacementCall = ({
               height={200}
               loading="lazy"
               quality={40}
-              alt="Deidicated Placement Cell"
+              alt="Dedicated Placement Cell"
             />
           </div>
           <div className={styles.stttt}>
@@ -326,7 +326,7 @@ const PlacementCall = ({
                       height={200}
                       loading="lazy"
                       quality={40}
-                      alt="Deidicated Placement Cell"
+                      alt="Dedicated Placement Cell"
                     />
                   </div>
                   <div className={styles.stttt}>
@@ -395,7 +395,7 @@ const PlacementCall = ({
                           height={200}
                           loading="lazy"
                           quality={40}
-                          alt="Deidicated Placement Cell"
+                          alt="Dedicated Placement Cell"
                         />
                       </div>
                       <div className={styles.stttt}>
@@ -464,7 +464,7 @@ const PlacementCall = ({
                               height={200}
                               loading="lazy"
                               quality={40}
-                              alt="Deidicated Placement Cell"
+                              alt="Dedicated Placement Cell"
                             />
                           </div>
                           <div className={styles.stttt}>
@@ -536,7 +536,7 @@ const PlacementCall = ({
                                   height={200}
                                   loading="lazy"
                                   quality={40}
-                                  alt="Deidicated Placement Cell"
+                                  alt="Dedicated Placement Cell"
                                 />
                               </div>
                               <div className={styles.stttt}>
@@ -606,7 +606,7 @@ const PlacementCall = ({
                                   height={200}
                                   loading="lazy"
                                   quality={40}
-                                  alt="Deidicated Placement Cell"
+                                  alt="Dedicated Placement Cell"
                                 />
                               </div>
                               <div className={styles.stttt}>

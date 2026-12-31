@@ -365,7 +365,7 @@ export const cloudComputingAndDevopsForDatabaseAdministrators = {
             {
                 "rank": "#4",
                 "title": "Serverless Application Deployment with DevOps",
-                "description": "Build and deploy a serverless application using cloud functions, ensuring that the entire process follows a DevOps workflow. · Tools: AWS Lambda, Azure Functions, Google Cloud Functions, GitHub Actions · Outcome: Develop and deploy ascalable serverless application.",
+                "description": "Build and deploy a serverless application using cloud functions, ensuring that the entire process follows a DevOps workflow. · Tools: AWS Lambda, Azure Functions, Google Cloud Functions, GitHub Actions · Outcome: Develop and deploy a scalable serverless application.",
                 "duration": "",
                 "icon": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/project-41.webp"
             }
@@ -523,7 +523,7 @@ export const cloudComputingAndDevopsForDatabaseAdministrators = {
                             "(Added) Blue–green migration flows, downtime minimisation patterns, and heterogeneous DB migration approaches.",
                             "Week 5: Advanced performance engineering, slow query analytics, workload analysis, partitioning, caching strategies, and bottleneck elimination.",
                             "Database profiling tools, IOPS tuning, memory optimisation, and read/write separation design.",
-                            "Week 6: CDevOps for DBAs: automation pipelines, IaC for database provisioning, policy enforcement, auditing, and complianceready database operations.",
+                            "Week 6: CDevOps for DBAs: automation pipelines, IaC for database provisioning, policy enforcement, auditing, and compliance-ready database operations.",
                             "Terraform for RDS/Aurora, automated DB lifecycle workflows, Git-based change control for schemas, and database CI/CD patterns (Liquibase/Flyway concepts)."
                         ]
                     }

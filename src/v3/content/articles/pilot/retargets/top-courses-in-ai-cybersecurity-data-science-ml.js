@@ -110,7 +110,7 @@ export function retarget(art) {
     // Woolf wording guide (Woolf to Learnbay, 31 Oct 2026; client, 10 Dec 2026): Woolf awards the MSc; never "accredited" or "Woolf University"
     const woolf = scrub(r, [[/a globally accredited master[’']s degree \(Woolf University\)/g, "an online MSc awarded by Woolf"],
         // readability (10 Dec 2026 final audit): two live sentences split into plain words, same meaning
-        ["Yet, our skill gaps are dragging us back from the success point of the current competitive digital age.Thus, upskilling or re-skilling becomes vital for redefining a slow-paced career.", "Yet skill gaps hold many of us back in a fast, competitive job market. So upskilling or reskilling is vital to restart a slow career."],
+        ["Yet, our skill gaps are dragging us back from the success point of the current competitive digital age. Thus, upskilling or re-skilling becomes vital for redefining a slow-paced career.", "Yet skill gaps hold many of us back in a fast, competitive job market. So upskilling or reskilling is vital to restart a slow career."],
         ["Emerging digital creations trigger hacking and breaching-like unethical activities.", "New digital tools also bring more hacking and data breaches."],
         // final audit (10 Dec 2026): live typo
         ["that one can master to one increase growth chances", "that one can master to increase growth chances"],

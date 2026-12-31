@@ -374,8 +374,8 @@ const getFormFields = (radio, google, referrals, Domain, interstedInHide) => {
           label: 'Banking and Finance (BFSI) and IT',
         },
         {
-          value: 'Supplychain, Retail and Ecommerce',
-          label: 'Supplychain, Retail and Ecommerce',
+          value: 'Supply chain, Retail and Ecommerce',
+          label: 'Supply chain, Retail and Ecommerce',
         },
         {
           value: 'Healthcare and Pharma',

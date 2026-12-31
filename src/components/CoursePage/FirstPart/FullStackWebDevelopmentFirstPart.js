@@ -55,7 +55,7 @@ const FullStackSWebDevelopmentFirstPart = ({ SecondSectionData }) => {
         imgAlt: 'image',
         title: 'Practice Real-time projects in industry setting        ',
         description:
-          'Dive into realt-time projects that solve real-world problems.         ',
+          'Dive into real-time projects that solve real-world problems.         ',
       },
       {
         imgSrc:

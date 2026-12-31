@@ -1,7 +1,7 @@
 export const CareerHomeData = [
     {
         id: 1,
-        jobH1: "Sotware Developer",
+        jobH1: "Software Developer",
         jobD1: "The ideal candidate will be responsible for developing high-quality applications. They will also be responsible for designing and implementing testable and scalable code.",
         jobR: "Responsibilities",
         jobR1: ["Develop quality software and web applications", "Analyze and maintain existing software applications", "Design highly scalable, testable code", "Discover and fix programming bugs"],

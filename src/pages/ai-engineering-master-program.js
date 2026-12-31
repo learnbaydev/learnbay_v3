@@ -415,7 +415,7 @@ const NewDSA = ({ DSADataJson }) => {
     "name": "Is this a live training Program or recorded sessions?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Learbay’s AI Engineering Program is a 100% live instructor-led program. In all the sessions, you get direct interaction with your trainers, who are highly experienced industry experts from top tech companies. This kind of learning scope helps you experience real-time debugging and AI system design."
+      "text": "Learnbay’s AI Engineering Program is a 100% live instructor-led program. In all the sessions, you get direct interaction with your trainers, who are highly experienced industry experts from top tech companies. This kind of learning scope helps you experience real-time debugging and AI system design."
     }
   },{
     "@type": "Question",
@@ -436,7 +436,7 @@ const NewDSA = ({ DSADataJson }) => {
     "name": "Who is the ideal candidate for this AI engineering course?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "This course is custom-built for tech professionals. That means software Developers, Solution Architects, System Admins, and Support Enigeers looking to lead the shift into AI Enigeering are perfect for this course."
+      "text": "This course is custom-built for tech professionals. That means software Developers, Solution Architects, System Admins, and Support Engineers looking to lead the shift into AI Engineering are perfect for this course."
     }
   },{
     "@type": "Question",
@@ -552,7 +552,7 @@ const NewDSA = ({ DSADataJson }) => {
     }
   },{
     "@type": "Question",
-    "name": "How does Learnbay’s Job Referals and Career Acceleration Services support my job search?",
+    "name": "How does Learnbay’s Job Referrals and Career Acceleration Services support my job search?",
     "acceptedAnswer": {
       "@type": "Answer",
       "text": "Under this feature, you will get – Unlimited job referrals. Direct access to hiring managers in top MNC’s. ATS-Optimized resume building."

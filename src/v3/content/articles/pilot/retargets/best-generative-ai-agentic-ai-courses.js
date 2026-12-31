@@ -21,9 +21,9 @@ import { h2, p, quick, table } from "./kit";
  */
 const TITLE = "Best Generative AI & Agentic AI Courses in 2027: Compared";
 const ALT = [
-    ["An image a professional revieweing Best Generative AI & Agentic AI Courses in 2026", "A professional comparing generative AI and agentic AI courses for 2027"],
-    ["An image show 5 best best gen ai courses online.", "The five GenAI and agentic AI courses that passed, each matched to a learner profile"],
-    ["A quick descion framework for best gen ai courses online.", "A quick decision framework for choosing a GenAI or agentic AI course"],
+    ["An image a professional reviewing Best Generative AI & Agentic AI Courses in 2026", "A professional comparing generative AI and agentic AI courses for 2027"],
+    ["An image show 5 best gen ai courses online.", "The five GenAI and agentic AI courses that passed, each matched to a learner profile"],
+    ["A quick decision framework for best gen ai courses online.", "A quick decision framework for choosing a GenAI or agentic AI course"],
 ];
 const COPY = [
     // naming (AI blog) and proof over adjectives

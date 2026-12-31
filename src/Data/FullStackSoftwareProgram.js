@@ -53,7 +53,7 @@ export const FSSPDataScienceCourseData = [
                 desc: [
                   "Why Programming",
                   "Simple use case where programming is required",
-                  "How to Write simple psuedo code",
+                  "How to Write simple pseudo code",
                   "Difference in different programming languages",
                   "Intro to Java and Development setup",
                 ],
@@ -182,7 +182,7 @@ export const FSSPDataScienceCourseData = [
                 title:
                   "Topic 7 :- Sorting using Divide and Conquer and implementation",
                 desc: [
-                  "Sortings",
+                  "Sorting",
                   "Divide and Conquer",
                   "Merge Sort",
                   "Quick Sort",
@@ -193,7 +193,7 @@ export const FSSPDataScienceCourseData = [
             {
               chap: {
                 title: "Topic 8 :- Simple Array Sorting and its implementation",
-                desc: ["Sortings", "Bubble sort", "Insertion Sort"],
+                desc: ["Sorting", "Bubble sort", "Insertion Sort"],
               },
             },
             {
@@ -260,7 +260,7 @@ export const FSSPDataScienceCourseData = [
               chap: {
                 title: "Topic 12 :- Linked List - 3",
                 desc: [
-                  "Circular Linked list (Circular Linked list creation,iteration in Circular Linked List, insertion at positions in Circular Linked List, Deletion in Circular Linked List",
+                  "Circular Linked list (Circular Linked list creation, iteration in Circular Linked List, insertion at positions in Circular Linked List, Deletion in Circular Linked List",
                 ],
               },
             },
@@ -301,7 +301,7 @@ export const FSSPDataScienceCourseData = [
                 title: "Topic 17 :- Maths",
                 desc: [
                   "Modular Arithmetic, Modular Exponentiation, GCD, Modular Multiplicative Inverse",
-                  " GCD, Primality Testing, Seive of Eratosthenes",
+                  " GCD, Primality Testing, Sieve of Eratosthenes",
                 ],
               },
             },
@@ -572,7 +572,7 @@ export const FSSPDataScienceCourseData = [
                   "Spring WEB & WEB MVC Module",
                   "Spring Security Module",
                   "Maven",
-                  "Springboot",
+                  "Spring Boot",
                   "Advance Java (Servlet + JSP)",
                   "Other Technologies",
                 ],
@@ -725,7 +725,7 @@ export const FSSPDataScienceCourseData = [
           {
             id: 1,
             ques: "What if I miss a few classes due to an emergency?",
-            ans: "You will be given substitute classes in other batches if you miss a few classes.But if you were unable to attend more classes, you could choose to switch batches and enroll in the next batch.",
+            ans: "You will be given substitute classes in other batches if you miss a few classes. But if you were unable to attend more classes, you could choose to switch batches and enroll in the next batch.",
             open: false,
           },
           {
@@ -751,7 +751,7 @@ export const FSSPDataScienceCourseData = [
             //Check how to do this 5th Question
             id: 4,
             ques: "What is the mode of training for this Software Development Master Program with Domain Specialization at Learnbay?",
-            ans: "We offer both online and hybrid modes of training. You can select your preferred mode based on your needs.Online Mode: You can only participate in live, interactive classes online (no recorded video-based session is available),Hybrid Mode: For all theoretical sessions, you must participate in live, interactive online lectures. However, for practical sessions, which are typically project-based, you must travel to one of our approved training sites within your city.The following Indian cities have authorized training facilities: Bangalore, Mumbai, Chennai, Hyderabad, Delhi, Kolkata, and Pune. India, the US, and Canada all have access to the live online mode.", // Do this
+            ans: "We offer both online and hybrid modes of training. You can select your preferred mode based on your needs. Online Mode: You can only participate in live, interactive classes online (no recorded video-based session is available),Hybrid Mode: For all theoretical sessions, you must participate in live, interactive online lectures. However, for practical sessions, which are typically project-based, you must travel to one of our approved training sites within your city. The following Indian cities have authorized training facilities: Bangalore, Mumbai, Chennai, Hyderabad, Delhi, Kolkata, and Pune. India, the US, and Canada all have access to the live online mode.", // Do this
             open: false,
           },
           {

@@ -198,7 +198,7 @@ Because AI can give you the best answers. But it requires human experts and anal
 
 <p style="font-size:  1.2rem;margin: 0; padding: 0;">• <i>Making strategic business decisions.</i></p>
 
-<p style="font-size:  1.2rem;margin: 0; padding: 0;">• <i>nalysing market trends and acting proactively.</i></p>
+<p style="font-size:  1.2rem;margin: 0; padding: 0;">• <i>analysing market trends and acting proactively.</i></p>
 
 <p style="font-size:  1.2rem;margin: 0; padding: 0;">• <i>Developing cross-functional hold over industries.</i></p>
 

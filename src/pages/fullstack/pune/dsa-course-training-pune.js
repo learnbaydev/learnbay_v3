@@ -198,7 +198,7 @@ export default function Home() {
             duration1="18 Months"
             totalAmount1="₹70,000"
             monthlyPayment1="₹6,228"
-            greenDown1="Standard Intrest rate Applicable"
+            greenDown1="Standard Interest rate Applicable"
             duration2="12 Months"
             totalAmount2="₹70,000"
             monthlyPayment2="₹9,342"

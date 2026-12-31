@@ -58,7 +58,7 @@ function terms() {
 <li className={styles.bot1}>Users will not share, transfer any information from the Learnbay website or produce work that could be displayed, distributed, or transmitted.</li>
 
 <h3 className={styles.top}>*Copyright License</h3>
-<p className={styles.bot}>Non-commercial and private use only means that you are only allowed to download or copy the Learnbay Content. The terms do not allow anyone to resell, reproduce, modify, retransmit, distribute, gain any commercial advantage from using Readbay programs or content, or create derivative work from them.</p>
+<p className={styles.bot}>Non-commercial and private use only means that you are only allowed to download or copy the Learnbay Content. The terms do not allow anyone to resell, reproduce, modify, retransmit, distribute, gain any commercial advantage from using Learnbay programs or content, or create derivative work from them.</p>
 
 
 <h2 className={styles.top}># It is unlawful and plagiarism is an offense.</h2>
@@ -108,7 +108,7 @@ function terms() {
 <li className={styles.bot1}>Learnbay has the right to modify, or change without prior notice and at its sole discretion, to limit the number of orders on any item or refuse services to anyone</li>
 
 
-<h3 className={styles.top}>*I-llegitimate link voiding</h3>
+<h3 className={styles.top}>*Illegitimate link voiding</h3>
 
 <p className={styles.bot}>You can reach out to us at any moment if you discover any offensive links on our website. We will be happy to remove the link, but we aren't required to or obligated to respond to emails.</p>
 <p className={styles.bot}>All website authorities never guarantee to be accurate in any situation or to be up to date.</p>

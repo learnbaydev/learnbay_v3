@@ -61,7 +61,7 @@ function ContactUs() {
             >
               <FaWhatsapp className={styles.tick} />
             </a>
-            <h3>Whatsapp</h3>
+            <h3>WhatsApp</h3>
             <a
               href="https://api.whatsapp.com/send?phone=916366841343"
               target="_blank"

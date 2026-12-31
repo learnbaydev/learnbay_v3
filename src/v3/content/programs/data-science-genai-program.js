@@ -710,7 +710,7 @@ export const dataScienceGenaiProgram = {
                         ]
                     },
                     {
-                        "title": "Stable Defusion",
+                        "title": "Stable Diffusion",
                         "topics": [
                             "Diffusion Model Fundamentals",
                             "Text-to-Image Generation Pipelines",
@@ -869,7 +869,7 @@ export const dataScienceGenaiProgram = {
                             "Difference between population and sample in real-world studies.",
                             "Importance of sample size and its effect on confidence.",
                             "Sampling methods: simple random, systematic, cluster, stratified.",
-                            "Non-probability sampling: convenience, quota, snowball, judgment ssampling."
+                            "Non-probability sampling: convenience, quota, snowball, judgment sampling."
                         ]
                     },
                     {
@@ -1087,8 +1087,8 @@ export const dataScienceGenaiProgram = {
                     {
                         "title": "Power BI Essentials",
                         "topics": [
-                            "Data Prep with Power Query: Clean, transform, merge, unpivot,format text/date/number fields.",
-                            "Data Modeling: Relationships, granularity, aggregations, timeseries basics, calculated columns.",
+                            "Data Prep with Power Query: Clean, transform, merge, unpivot, format text/date/number fields.",
+                            "Data Modeling: Relationships, granularity, aggregations, time series basics, calculated columns.",
                             "Core Visuals & Interactivity: Bar, pie, line, maps, cards, slicers, filters, drill-down, bookmarks.",
                             "Connecting & Working with Data: Load from Excel/SQL, model views, query editor, BI best practices."
                         ]
@@ -1130,10 +1130,10 @@ export const dataScienceGenaiProgram = {
                     {
                         "title": "SQL Fundamentals",
                         "topics": [
-                            "Core SQL & RDBMS Basics: Syntax, data types, tables, CRUD operations,querying single tables.",
+                            "Core SQL & RDBMS Basics: Syntax, data types, tables, CRUD operations, querying single tables.",
                             "Filtering & Retrieval: WHERE, ORDER BY, DISTINCT, logical operators, formatting results.",
                             "Joins & Multi-Table Queries: INNER, LEFT, RIGHT, FULL, CROSS joins, UNION, subqueries, nested queries.",
-                            "Aggregations & Analytics: GROUP BY, HAVING, summary stats,ranking functions, Top-N analysis."
+                            "Aggregations & Analytics: GROUP BY, HAVING, summary stats, ranking functions, Top-N analysis."
                         ]
                     },
                     {
@@ -1220,10 +1220,10 @@ export const dataScienceGenaiProgram = {
         ],
         "others": [
             {
-                "title": "Capstone Project Certificate from Renowened Industry",
+                "title": "Capstone Project Certificate from Renowned Industry",
                 "points": [
-                    "Globally recognized Renowened Industry certification based on industrial-level projects.",
-                    "Earn an industry recognized Capstone project certification from Renowened Industry.",
+                    "Globally recognized Renowned Industry certification based on industrial-level projects.",
+                    "Earn an industry recognized Capstone project certification from Renowned Industry.",
                     "Individualized project experience with easy access to premium job opportunities."
                 ]
             },
@@ -1251,7 +1251,7 @@ export const dataScienceGenaiProgram = {
             },
             {
                 "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
-                "alt": "Sample certificate: Capstone Project Certificate from Renowened Industry",
+                "alt": "Sample certificate: Capstone Project Certificate from Renowned Industry",
                 "width": 300,
                 "height": 270
             },

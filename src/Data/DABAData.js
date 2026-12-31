@@ -151,7 +151,7 @@ export const DABAData = [
         heading:
           'Learn and develop classification techniques for the digital transformation of banking',
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/image+675+(1)-min.png',
-        para: 'JPMorgan offers tax-friendly insurance choices. You can help them forecastinsurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.',
+        para: 'JPMorgan offers tax-friendly insurance choices. You can help them forecast insurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.',
         toolImg:
           'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/morgan-strip.webp',
         learnMore: 'Learn more',
@@ -175,7 +175,7 @@ export const DABAData = [
         heading:
           'Understanding in-depth about logging while drilling (LWD) technique',
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/image+683-min.png',
-        para: 'Saudi Aramco company is working onthe development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.',
+        para: 'Saudi Aramco company is working on the development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.',
         toolImg:
           'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/saudi-aramco-strip.webp',
         learnMore: 'Learn more',
@@ -227,10 +227,10 @@ export const DABAData = [
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp',
         width: 300,
         height: 270,
-        title: 'Capstone Project Certificate from Renowened Industry',
+        title: 'Capstone Project Certificate from Renowned Industry',
         para: [
-          'Globally recognized Renowened Industry certification based on industrial-level projects.',
-          'Earn an industry recognized Capstone project certification from Renowened Industry.',
+          'Globally recognized Renowned Industry certification based on industrial-level projects.',
+          'Earn an industry recognized Capstone project certification from Renowned Industry.',
           'Individualized project experience with easy access to premium job opportunities.',
         ],
       },
@@ -285,10 +285,10 @@ export const DABAData = [
               chap: {
                 title: 'Generative & Multimodal AI for Real-World Content',
                 desc: [
-                  'Text-to-image, text-to-video, and text-to-audiogeneration',
+                  'Text-to-image, text-to-video, and text-to-audio generation',
                   'Understanding diffusion and multimodal creativity',
                   'Building content workflows: ideation → generation→ feedback → iteration',
-                  'Using AI for brand assets, marketing visuals, andlearning design',
+                  'Using AI for brand assets, marketing visuals, and learning design',
                   'Applying AI ethics in synthetic media and responsible creation',
                 ],
               },
@@ -376,7 +376,7 @@ export const DABAData = [
               chap: {
                 title: 'AIOps, Optimization & Observability',
                 desc: [
-                  'AIOps essentials: monitoring, observability, and selfhealing pipelines.',
+                  'AIOps essentials: monitoring, observability, and self-healing pipelines.',
                   'Defining KPIs for AI performance (accuracy, latency, cost, drift).',
                   'Automating alerts, testing, and continuous improvement.',
                   'Visualizing AI usage and cost with BI dashboards.',

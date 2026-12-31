@@ -205,7 +205,7 @@ export function retarget(art) {
                 "</strong> combined with the Internet of Things (IoT) supply the data, and that has made digital twins possible.",
             ],
             [
-                "The era of autonomous operations and mult-agent collaboration focuses on Agentic AI. The latest buzzing <strong>AI trends</strong> bring Agentic AI into the spotlight, creating a space for a collaborative workspace.",
+                "The era of autonomous operations and multi-agent collaboration focuses on Agentic AI. The latest buzzing <strong>AI trends</strong> bring Agentic AI into the spotlight, creating a space for a collaborative workspace.",
                 "The era of autonomous work and multi-agent teamwork centres on Agentic AI. The latest <strong>AI trends</strong> put Agentic AI in the spotlight, and it opens room for shared, collaborative work.",
             ],
             [

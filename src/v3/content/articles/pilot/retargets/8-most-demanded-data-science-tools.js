@@ -180,7 +180,7 @@ export function retarget(art) {
         faqLive: scrub(art.faq?.items ?? [], YEAR),
         faqAdd: FAQ_ADD,
         fix: [
-            ["wider applications.Recent uses", "wider applications. Recent uses"],
+            ["wider applications. Recent uses", "wider applications. Recent uses"],
             // readability (audit target: transition words in 25%+ of sentences): a linking word, wording otherwise unchanged
             ["It can access real-time information", "Also, it can access real-time information"],
             ["Spark processes data using the cluster", "In practice, Spark processes data using the cluster"],

@@ -63,7 +63,7 @@ const BusinessAnalyticsFirstPart = ({ SecondSectionData, TestimonialData }) => {
     image1:
       'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/ds-two.webp',
     points: [
-      'Work in an industry like environment and gain practical hands-on experienc',
+      'Work in an industry like environment and gain practical hands-on experience',
       '12 Real-World + 4 Capstone Projects',
     ],
     image2:
@@ -181,7 +181,7 @@ const BusinessAnalyticsFirstPart = ({ SecondSectionData, TestimonialData }) => {
       <GetHire />
       <ContactConsellor
         dataScience={true}
-        titleCourse="Businesss Analytics Master Certification Program"
+        titleCourse="Business Analytics Master Certification Program"
         interstedInHide={true}
         brochureLink="https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026_live/DABA_2026.pdf"
         brochurePdf={pdfUrl}

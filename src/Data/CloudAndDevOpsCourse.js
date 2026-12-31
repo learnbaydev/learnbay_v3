@@ -148,7 +148,7 @@ export const CloudAndDevOpsCourseData = [
         duration: '7 Hours',
         logo: '',
         heading: 'CI/CD Pipeline for a Microservices Application ',
-        para: 'Create a multistage CI/CD pipeline for deploying a microservicesbased application to a cloud platform like AWS, Azure, or Google Cloud Platform (GCP).',
+        para: 'Create a multistage CI/CD pipeline for deploying a microservices-based application to a cloud platform like AWS, Azure, or Google Cloud Platform (GCP).',
         toolImg:
           'https://d32and0ii3b8oy.cloudfront.net/adlearnbay/azure+aws+git_11zon.webp',
         learnMore:
@@ -281,7 +281,7 @@ export const CloudAndDevOpsCourseData = [
                 title:
                   'Module 3 :- Introduction to Cloud Computing (AWS, Azure, GCP)',
                 desc: [
-                  '      etwork Configuration: Set up static IPs and configure interfaces.',
+                  '      Network Configuration: Set up static IPs and configure interfaces.',
                   'Generate and manage SSH keys with ssh-keygen.',
                   'Shell Scripting Basics: Scripts for automation and tasks.',
                   'Loop Statements: Automate with while and for loops.',
@@ -450,7 +450,7 @@ export const CloudAndDevOpsCourseData = [
                 desc: [
                   'Advanced Networking: Load balancing, VPN, and ExpressRoute setups.',
                   'Data Solutions: Azure SQL, Cosmos DB, and Synapse Analytics.',
-                  'Developing for Cloud: Microservices,containers, and serverless.',
+                  'Developing for Cloud: Microservices, containers, and serverless.',
                 ],
               },
             },
@@ -552,7 +552,7 @@ export const CloudAndDevOpsCourseData = [
                 title: 'Module 1:- Fundamentals of Virtualization',
                 desc: [
                   'Virtualization Basics: Benefits, concepts, and hypervisors (Type 1, Type 2).',
-                  'Full vs. Para-Virtualization: Differences, pros, cons,and use cases.',
+                  'Full vs. Para-Virtualization: Differences, pros, cons, and use cases.',
                   'Hypervisors: Overview of VMware, KVM, Hyper-V.',
                 ],
               },
@@ -571,7 +571,7 @@ export const CloudAndDevOpsCourseData = [
 
             {
               chap: {
-                title: 'Module 3:- Containerization and Orchestrationt',
+                title: 'Module 3:- Containerization and Orchestration',
                 desc: [
                   'VMs vs. Containers: Efficiency, security, and use case scenarios.',
                   'Unikernels: Lightweight virtualization for specific applications.',

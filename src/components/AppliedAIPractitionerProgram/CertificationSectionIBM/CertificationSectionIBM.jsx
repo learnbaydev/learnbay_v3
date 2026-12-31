@@ -27,7 +27,7 @@ export default function CertificationsSectionIBM() {
           <p className={styles.bodyText}>
             Earn an industry-recognized{' '}
             <span className={styles.highlightPrimary}>IBM Certification</span>{' '}
-            validating your expertise in enterprise-grade Data Science adn AI
+            validating your expertise in enterprise-grade Data Science and AI
             systems.
           </p>
         </div>

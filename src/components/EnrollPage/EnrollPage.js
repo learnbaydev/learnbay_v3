@@ -124,7 +124,7 @@ function EnrollPage({ label, ...rest }) {
       }
     }
     if (selectedProduct === null) {
-      alert("please select a prooduct");
+      alert("please select a product");
     } else if (selectedCoupon != " " && selectedProduct) {
       const discountedPrice = selectedProduct.price * (1 - discount / 100);
       setTotalPrice(discountedPrice * 1.18);

@@ -380,7 +380,7 @@ export default function Home() {
     "name": "Can I still apply for a full stack developer course even though I do not hold a Bachelor of Technology or Bachelor of Engineering degree?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or Btech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding."
+      "text": "A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or BTech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding."
     }
   },{
     "@type": "Question",
@@ -472,7 +472,7 @@ export default function Home() {
           FirstTyped="Job-ready with interview support"
           SecondTyped="Capstone Project Certificate"
           ThirdTyped="Live Interactive Classes"
-          cityParaCont=" Enroll in the best Job-ready full-stack software development course in Chennai. Take a 10-step step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve."
+          cityParaCont=" Enroll in the best Job-ready full-stack software development course in Chennai. Take a 10-step ahead of others towards the most lucrative salary package of product-based MNCs, which you deserve."
           titleCourse="Full-Stack Software Developer Course In Chennai To Achieve Your Dream Job"
           dataScience={true}
           interstedInHide={true}
@@ -517,7 +517,7 @@ export default function Home() {
             duration1="18 Months"
             totalAmount1="₹1,15,000"
             monthlyPayment1="₹7,538"
-            greenDown1="Standard Intrest rate Applicable"
+            greenDown1="Standard Interest rate Applicable"
             duration2="12 Months"
             totalAmount2="₹1,15,000"
             monthlyPayment2="₹11,308"

@@ -19,7 +19,7 @@ function LeftSection() {
           </div>
           <div className={styles.boxesGrey}>
             <IoRocketOutline className={styles.greyIcon} />
-            <p className={styles.GreyP}>2 - 4 Capstone Projetcs</p>
+            <p className={styles.GreyP}>2 - 4 Capstone Projects</p>
           </div>
           <div className={styles.boxesGrey}>
             <IoRocketOutline className={styles.greyIcon} />

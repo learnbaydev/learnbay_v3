@@ -6338,10 +6338,10 @@ export const NewDSAData = [
         img: "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
         width: 300,
         height: 270,
-        title: "Capstone Project Certificate from Renowened Industry",
+        title: "Capstone Project Certificate from Renowned Industry",
         para: [
-          "Globally recognized Renowened Industry certification based on industrial-level projects.",
-          "Earn an industry recognized Capstone project certification from Renowened Industry.",
+          "Globally recognized Renowned Industry certification based on industrial-level projects.",
+          "Earn an industry recognized Capstone project certification from Renowned Industry.",
           "Individualized project experience with easy access to premium job opportunities.",
         ],
       },

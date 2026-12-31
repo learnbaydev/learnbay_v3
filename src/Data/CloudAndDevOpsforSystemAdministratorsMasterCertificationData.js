@@ -218,7 +218,7 @@ export const NewDSAData = [
         listItems: [
           "Build and deploy a serverless application using cloud functions, ensuring that the entire process follows a DevOps workflow.",
           "Tools: AWS Lambda, Azure Functions, Google Cloud Functions, GitHub Actions",
-          "outcome: Develop and deploy ascalable serverless application.",
+          "outcome: Develop and deploy a scalable serverless application.",
         ],
         rank: "#4",
         duration: "20 hours",

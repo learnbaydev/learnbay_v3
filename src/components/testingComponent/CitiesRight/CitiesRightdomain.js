@@ -384,7 +384,7 @@ const CitiesRightCopy = ({
                   <tr>
                     <td style={tdStyle}>
                       For them, it is not crucial to have ample coding skills.
-                      Some knowledge of basic codings with Python, SQL, VBA, and
+                      Some knowledge of basic coding with Python, SQL, VBA, and
                       Excel is more than sufficient.
                     </td>
                     <td style={tdStyle}>
@@ -1417,7 +1417,7 @@ const CitiesRightCopy = ({
                       crucial for techies.
                     </p>
                     <p className={styles.pp}>
-                      As per <b>Modor Intelligence reports</b>, the cloud
+                      As per <b>Mordor Intelligence reports</b>, the cloud
                       computing market expects a 16.40% rise by 2029. The rise
                       of leading-edge tools and trends calls for a massive shift
                       toward cloud-based solutions lifting business growth in
@@ -2195,7 +2195,7 @@ const CitiesRightCopy = ({
                               <tbody>
                                 <tr>
                                   <td style={tdStyle}>
-                                    Junior Buisness Analyst
+                                    Junior Business Analyst
                                   </td>
                                   <td style={tdStyle}>Entry, Mid-senior</td>
                                   <td style={tdStyle}>5 to 8 Lakhs</td>
@@ -2207,7 +2207,7 @@ const CitiesRightCopy = ({
                                 </tr>
                                 <tr>
                                   <td style={tdStyle}>
-                                    Senior Buisness Analyst
+                                    Senior Business Analyst
                                   </td>
                                   <td style={tdStyle}>Mid-senior</td>
                                   <td style={tdStyle}>8 to 15 lakhs</td>
@@ -2221,7 +2221,7 @@ const CitiesRightCopy = ({
                                   <td style={tdStyle}>15 to 25 lakhs</td>
                                 </tr>
                                 <tr>
-                                  <td style={tdStyle}>Buisness Consultation</td>
+                                  <td style={tdStyle}>Business Consultation</td>
                                   <td style={tdStyle}>Senior</td>
                                   <td style={tdStyle}>25 to 40 lakhs</td>
                                 </tr>
@@ -2444,7 +2444,7 @@ const CitiesRightCopy = ({
                           </thead>
                           <tbody>
                             <tr>
-                              <td style={tdStyle}>Junior Buisness Analyst</td>
+                              <td style={tdStyle}>Junior Business Analyst</td>
                               <td style={tdStyle}>Entry, Mid-senior</td>
                               <td style={tdStyle}>5 to 8 Lakhs</td>
                             </tr>
@@ -2454,7 +2454,7 @@ const CitiesRightCopy = ({
                               <td style={tdStyle}>3 to 5 Lakhs</td>
                             </tr>
                             <tr>
-                              <td style={tdStyle}>Senior Buisness Analyst</td>
+                              <td style={tdStyle}>Senior Business Analyst</td>
                               <td style={tdStyle}>Mid-senior</td>
                               <td style={tdStyle}>8 to 15 lakhs</td>
                             </tr>
@@ -2465,7 +2465,7 @@ const CitiesRightCopy = ({
                               <td style={tdStyle}>15 to 25 lakhs</td>
                             </tr>
                             <tr>
-                              <td style={tdStyle}>Buisness Consultation</td>
+                              <td style={tdStyle}>Business Consultation</td>
                               <td style={tdStyle}>Senior</td>
                               <td style={tdStyle}>25 to 40 lakhs</td>
                             </tr>

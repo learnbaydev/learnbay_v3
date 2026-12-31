@@ -26,7 +26,7 @@ faqs:
 
 ## Learn to Add AI, Cybersecurity, Data Science, or Machine Learning Certification to Your Career
 
-At present, we are undergoing the transformative impact of digitization that is reshaping our lives. Emerging tech creations like AI, ML, automation, data science, etc., turn up to change the business and job outlook. Yet, our skill gaps are dragging us back from the success point of the current competitive digital age.Thus, upskilling or re-skilling becomes vital for redefining a slow-paced career. Constant upskilling with a <b>machine learning certification</b> or a master’s program in data science & AI is helpful. Yet, many ask – _‘<b>Why is upskilling important for a career?’</b>_ No wonder, upskilling with the right course unlocks a career transition with better offers.<br/>
+At present, we are undergoing the transformative impact of digitization that is reshaping our lives. Emerging tech creations like AI, ML, automation, data science, etc., turn up to change the business and job outlook. Yet, our skill gaps are dragging us back from the success point of the current competitive digital age. Thus, upskilling or re-skilling becomes vital for redefining a slow-paced career. Constant upskilling with a <b>machine learning certification</b> or a master’s program in data science & AI is helpful. Yet, many ask – _‘<b>Why is upskilling important for a career?’</b>_ No wonder, upskilling with the right course unlocks a career transition with better offers.<br/>
 
 In this blog, I’ll reflect on the top four courses to master (_<b>AI, Cybersecurity, Data Science, & Machine Learning</b>_), helping you elevate your career growth scope.<br/><br/>
 
@@ -174,7 +174,7 @@ Upskilling with an industry-led <b>AI and ML program</b> elevates career growth 
 
 Technology has a significant impact on business and job landscapes, bringing certain changes in roles and duties. At present, employers from start-ups to MNCs look for technically skilled experts to face the digital shifts. This blog discusses four exclusive courses that one can master to one increase growth chances. With the growing reliance on digital tools, developing expertise to handle them has become a need of the hour. One must be skilled enough to overcome its pitfalls and leap toward career excellence. Undoubtedly, it's hard to go for four courses for upskilling as it may drain your time, effort, and money.<br/>
 
-Yet, a _<b><a href="https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs" target="_blank">Master’s in Computer Science: Data Science and AI</a></b>_ Program is a one-stop solution for you. Professionals can enroll in the master’s program,where they will get an inclusive learning of ‘AI, data science, ML, and Cybersecurity practices’. Upskilling with live projects future-proofs your career with alluring job offers overseas.<br/>
+Yet, a _<b><a href="https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs" target="_blank">Master’s in Computer Science: Data Science and AI</a></b>_ Program is a one-stop solution for you. Professionals can enroll in the master’s program, where they will get an inclusive learning of ‘AI, data science, ML, and Cybersecurity practices’. Upskilling with live projects future-proofs your career with alluring job offers overseas.<br/>
 
 Having a proven AI and <b>Machine Learning Certification</b> validated by IBM with a globally accredited master’s degree (Woolf University) is useful.<br/>
 

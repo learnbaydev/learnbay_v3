@@ -7205,7 +7205,7 @@ export const NewDSAData = [
             },
             {
               chap: {
-                title: 'Stable Defusion',
+                title: 'Stable Diffusion',
                 desc: [
                   'Diffusion Model Fundamentals',
                   'Text-to-Image Generation Pipelines',
@@ -7470,7 +7470,7 @@ export const NewDSAData = [
                 desc: [
                   'Packaging GenAI applications for consistent deployment.',
                   'Serving LLM-powered APIs using containers.',
-                  'Localand cloud-ready inference setups.',
+                  'Local and cloud-ready inference setups.',
                 ],
               },
             },
@@ -7621,7 +7621,7 @@ export const NewDSAData = [
         height: 260,
         title: 'Certification in Collaboration with Microsoft',
         para: [
-          'Earn an Industry-certified Microsoft certificate , validating your skills',
+          'Earn an Industry-certified Microsoft certificate, validating your skills',
           'Showcase your expertise & enhance your resume highlighting job ready skills',
           'Boost job opportunities and earnings with Microsoft’s certification',
         ],
@@ -7632,10 +7632,10 @@ export const NewDSAData = [
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp',
         width: 300,
         height: 270,
-        title: 'Capstone Project Certificate from Renowened Industry',
+        title: 'Capstone Project Certificate from Renowned Industry',
         para: [
-          'Globally recognized Renowened Industry certification based on industrial-level projects.',
-          'Earn an industry recognized Capstone project certification from Renowened Industry.',
+          'Globally recognized Renowned Industry certification based on industrial-level projects.',
+          'Earn an industry recognized Capstone project certification from Renowned Industry.',
           'Individualized project experience with easy access to premium job opportunities.',
         ],
       },

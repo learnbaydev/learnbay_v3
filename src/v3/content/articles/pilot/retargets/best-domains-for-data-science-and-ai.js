@@ -64,7 +64,7 @@ export function retarget(art) {
         ],
         fix: [
             ['href="/blogs/best-ai-courses-in-india"', 'href="/blogs/best-ai-courses-in-india-compared"'],
-            ["Two professionals working on Clound & DevOps domain.", "Two professionals working in the cloud and DevOps domain."],
+            ["Two professionals working on Cloud & DevOps domain.", "Two professionals working in the cloud and DevOps domain."],
             // readability: the same facts in shorter sentences and plainer words
             [
                 "Working professionals look for factual ways to use massive datasets for decision-making.",

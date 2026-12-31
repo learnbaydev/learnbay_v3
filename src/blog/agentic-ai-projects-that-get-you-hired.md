@@ -6,7 +6,7 @@ layout: v3
 title: 'Agentic AI Projects That Get You Hired: Portfolio Guide'
 Stitle: 'Agentic AI Projects That Get You Hired: Portfolio Guide'
 description: 'Agentic AI projects that get you hired: 5 project ideas by level, a portfolio structure, a 5-layer write-up and a 90-day plan to build and publish them.'
-keywords: 'agentic ai projects, agentic ai courses, agentic ai use cases, agentic ai roadmap, agentic ai platforms, agentic ai certification, what is agentic ai, agentic ai frameworks, agentic ai vs generative ai, agentic ai tools, agentic ai jobs, agentic ai de6inition'
+keywords: 'agentic ai projects, agentic ai courses, agentic ai use cases, agentic ai roadmap, agentic ai platforms, agentic ai certification, what is agentic ai, agentic ai frameworks, agentic ai vs generative ai, agentic ai tools, agentic ai jobs, agentic ai definition'
 date: '29/06/2026'
 author: 'Sonalisha Mohanty'
 readTime: '8 min'

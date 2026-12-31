@@ -346,13 +346,13 @@ export const FullStackBangaloreCourseData = [
       },
       {
         id: 8,
-        sectionName: 'Eligiblity Criteria',
+        sectionName: 'Eligibility Criteria',
         data: [
           {
             id: 0,
             ques: 'Can I still apply for a full stack developer course even though I do not hold a Bachelor of Technology or Bachelor of Engineering degree?',
 
-            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or Btech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
+            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or BTech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
             open: true,
           },
           {
@@ -478,7 +478,7 @@ export const FullStackBangaloreCourseData = [
     src3: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/5.png',
     alt4: 'Expedia Logo',
     Projectsp3:
-      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, a order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
+      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, an order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
     src4: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/6.png',
     alt5: 'Zoom Logo',
     Projectsp4:

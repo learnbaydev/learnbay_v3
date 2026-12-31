@@ -719,7 +719,7 @@ export const FSDelhiCourseData = [
     ProgramBot1:
       'Learnbay provides the best full-stack software developer course in Delhi with domain specialization. Our full-stack developer course is a complete job-ready solution for those who are dreaming of a lucrative and ever-growing tech career. ',
     ProgramBot2:
-      'Learnbays full stack developer course in Delhi enables students to learn all the latest skills of full stack software development that are in demand across the world.',
+      'Learnbay’s full stack developer course in Delhi enables students to learn all the latest skills of full stack software development that are in demand across the world.',
     ProgramBot3:
       'Our full-stack software developer course in Delhi is to help professionals through the right career track that leads to the ultimate peak of success. Transitioning to a career as a full-stack software developer in Delhi is not that hard anymore.',
     ProgramHead4:
@@ -798,13 +798,13 @@ export const FSDelhiCourseData = [
     src3: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/5.png',
     alt4: 'Expedia Logo',
     Projectsp3:
-      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, a order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
+      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, an order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
     src4: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/6.png',
     alt5: 'Zoom Logo',
     Projectsp4:
       'This is a full-stack web development project at the advanced level that includes seamless audio-video call management services.',
     AlumniBot1:
-      'Almost all our alumni got emplaced within 3 months of full-stack development course completion and others in following few following months. We have to recond that 30% of our alumni got the job even before the final test associated.',
+      'Almost all our alumni got placed within 3 months of full-stack development course completion and others in the following few months. We have to say that 30% of our alumni got the job even before the final test associated.',
     AlumniHead1:
       'Few Our Alumni sharing their success and learning experiences:',
     Asrc1: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/akanksha.jpg',

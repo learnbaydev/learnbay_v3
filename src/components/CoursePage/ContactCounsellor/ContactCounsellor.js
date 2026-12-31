@@ -126,7 +126,7 @@ const ContactCounsellor = ({
             src="https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/contact_man+(1).webp"
             width={450}
             height={265}
-            alt="contact-counseller"
+            alt="Contact a counsellor"
             loading="lazy"
           />
         ) : (
@@ -134,7 +134,7 @@ const ContactCounsellor = ({
             src="https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/fee-newboy.webp"
             width={320}
             height={380}
-            alt="contact-counseller"
+            alt="Contact a counsellor"
             loading="lazy"
           />
         )}

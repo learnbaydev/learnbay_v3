@@ -30,7 +30,7 @@ export const ThirdSectionData = [
     id: 1,
     icon: <FaTruckRampBox />,
     heading: "Supply Chain",
-    para: " For retail, e-commerce & supplychain professionals.",
+    para: " For retail, e-commerce & supply chain professionals.",
     brochureLink:
       "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/domain/Retail%2C+Ecommerce+and+Supply+chain+Domain.pdf",
     brochurePdf:
