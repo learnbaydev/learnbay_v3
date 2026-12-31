@@ -9,7 +9,8 @@ import { advancedSyllabus } from "./syllabus/advanced-program";
  * NOT on this page, because its brochure does not have them: MLOps, BYOP, the AI Co-Lab and "pause and resume".
  * Left as they were, on purpose, as on the role pages: the hybrid mode, the AWS certification mark and the placement claims.
  */
-const FEE = "₹ 70,000";
+// 31 Dec 2026: 1,20,000 + GST (was 70,000, the fee printed in the 22 Dec brochure)
+const FEE = "₹ 1,20,000";
 /** old wording in the live answers: learners are working professionals, not "students" (brochure p5), and no long dash */
 const WORDS = [
     [/\bstudents\b/g, "learners"],
@@ -27,7 +28,7 @@ const ANSWERS = [
     [/suitable for beginners in IT/, (it) => ({ ...it, a: "Yes, if you already work. The program is for entry to mid-level professionals with 1+ years of work experience, in tech and non-tech roles, and it starts with Linux and Python basics. It is not for freshers, fresh graduates or students." })],
     [/^What cloud platforms/, (it) => ({ ...it, a: `${it.a} You learn AWS up to Solutions Architect level, Microsoft Azure in an optional module, and how to run one application across AWS, Azure and GCP.` })],
     [/^Are there any real-world projects/, (it) => ({ ...it, a: it.a.replace("ten real-time projects", "10+ guided projects") })],
-    [/^How much does/, (it) => ({ ...it, a: "The DevOps & Cloud Computing course fee is INR 70,000 plus 18% GST." })],
+    [/^How much does/, (it) => ({ ...it, a: "The DevOps & Cloud Computing course fee is INR 1,20,000 plus 18% GST." })],
     [/^Are there any installment options/, (it) => ({ ...it, a: `${it.a} Interest-free loan options are also available.` })],
     [/^How will the project be executed/, (it) => ({ ...it, a: "You work on real-time projects inside the modules, with a dedicated project mentor from the industry, and then on capstone projects. In hybrid mode, mentors also guide you at offline project innovation labs." })],
     [/preparing for DevOps certification exams/, (it) => ({ ...it, a: `You get hands-on labs and practice scenarios for AWS Solutions Architect (Associate) inside the program. ${it.a}` })],
@@ -104,7 +105,7 @@ export function advancedData(live) {
         },
         jsonLd: {
             ...d.jsonLd,
-            price: "70000",
+            price: "120000",
             prerequisites: "For tech and non-tech professionals with 1+ years of work experience. Not for freshers, fresh graduates or students.",
             audience: "Working professionals with 1+ years of work experience",
             teaches: ["Linux administration", "Python for cloud and DevOps", "AWS up to Solutions Architect level", "Microsoft Azure", "CI/CD with Jenkins and GitLab CI", "Docker and Kubernetes", "Infrastructure as Code with Terraform and Ansible", "Multicloud architecture"],
