@@ -52,7 +52,7 @@ const NAIS = "https://file.go.gov.sg/nais2023.pdf";
 // Wikipedia, Workweek and weekend: Singapore's common working week runs Monday to Friday
 const WEEK = "https://en.wikipedia.org/wiki/Workweek_and_weekend";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_SINGAPORE_COUNTRY = {
     course: "ds",
     place: "singapore",

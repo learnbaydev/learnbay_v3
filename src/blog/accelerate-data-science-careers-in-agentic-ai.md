@@ -192,7 +192,7 @@ SaaS providers, such as Microsoft, Salesforce, and Oracle, adopt agentic tools t
 
 <Image src="https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/A+Career+Guide+for+Data+Scientists+in+the+Agentic+AI+Era+_+From+Learnbay%E2%80%99s+Perspective.webp" style="width:100%" class="img" alt="Robots and humans collaborating on a futuristic digital data science dashboard."/></br>
 
-If you’re a data scientist willing to redefine your career in the Agentic AI era, upskilling is the ultimate solution. In short, data science experts must upskill and reskill to stay aligned with the latest trends. The trending <a href="https://www.learnbay.co/data-science-genai-program" target="_blank" >data science careers</a> need to evolve with the times to grab alluring job offers.
+If you’re a data scientist willing to redefine your career in the Agentic AI era, upskilling is the ultimate solution. In short, data science experts must upskill and reskill to stay aligned with the latest trends. The trending <a href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program" target="_blank" >data science careers</a> need to evolve with the times to grab alluring job offers.
 
 This career acceleration guide will focus on learning essentials to keep you ahead of the curve. Continuous learning can help data scientists keep up with the latest trends. <b>Let us dive deeper into the guide.</b>
 

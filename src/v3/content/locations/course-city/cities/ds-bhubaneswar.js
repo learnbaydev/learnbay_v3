@@ -85,7 +85,7 @@ const MANIPAL = "https://www.orissapost.com/manipal-hospitals-takes-over-amri-bh
 const PARADIP = "https://newsable.asianetnews.com/india/paradip-port-joins-155-mmt-club-with-record-15645-mmt-cargo-haul-articleshow-siknnbt";
 // Republic World (company release), 17 Feb 2026: Bhubaneswar-based Annapurna Finance secured a USD 100 million social loan
 const ANNAPURNA = "https://www.republicworld.com/initiatives/annapurna-finance-raises-usd-100-million-through-syndicated-multi-currency-social-loan-facility";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 const ANALYTICS = "/artificial-intelligence/generative-ai-analytics-course";
 const DS_INDIA_BLOG = "/blogs/best-data-science-course-in-india";
 export const DS_BHUBANESWAR_CITY = {

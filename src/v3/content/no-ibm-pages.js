@@ -1,5 +1,12 @@
 /** Pages that name no IBM anywhere (client, 21 Dec 2026): the shared counselling popup leaves its IBM mark out on these. */
 export const NO_IBM_PAGES = new Set([
+    "/blogs/hr-analytics-course-vs-ai-course-for-hr-professionals",
+    "/blogs/marketing-analytics-course-vs-ai-course-for-marketing",
+    "/blogs/bfsi-analytics-vs-ai-course-for-banking-and-finance",
+    "/blogs/advanced-cyber-security-course-vs-ai-security-course",
+    "/blogs/masters-in-generative-ai-vs-genai-master-certification",
+    "/blogs/best-dsa-course-for-ai-engineers-in-india",
+    "/blogs/iit-patna-ai-course-guide",
     "/datascience/india/artificial-intelligence-ai-course-training-india",
     "/datascience/india/artificial-intelligence-ai-course-training-kolkata",
     "/datascience/india/data-science-course-training-in-lucknow",

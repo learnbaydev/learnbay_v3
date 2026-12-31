@@ -115,6 +115,16 @@ import j_sysadmin_to_devops_engineer from "./data/sysadmin-to-devops-engineer.js
 import j_it_support_to_cloud_engineer from "./data/it-support-to-cloud-engineer.json";
 import { CLOUD_GUIDES } from "./pilot/cloud-guides";
 
+// 31 Dec 2026, reference branch A2P2-31-Dec: seven course guides for the 2027 program pages
+import j_hr_analytics_course_vs_ai_course_for_hr_professionals from "./data/hr-analytics-course-vs-ai-course-for-hr-professionals.json";
+import j_marketing_analytics_course_vs_ai_course_for_marketing from "./data/marketing-analytics-course-vs-ai-course-for-marketing.json";
+import j_bfsi_analytics_vs_ai_course_for_banking_and_finance from "./data/bfsi-analytics-vs-ai-course-for-banking-and-finance.json";
+import j_advanced_cyber_security_course_vs_ai_security_course from "./data/advanced-cyber-security-course-vs-ai-security-course.json";
+import j_masters_in_generative_ai_vs_genai_master_certification from "./data/masters-in-generative-ai-vs-genai-master-certification.json";
+import j_best_dsa_course_for_ai_engineers_in_india from "./data/best-dsa-course-for-ai-engineers-in-india.json";
+import j_iit_patna_ai_course_guide from "./data/iit-patna-ai-course-guide.json";
+import { P27_GUIDE_CONFIGS } from "./pilot/p27-guides";
+
 import { applyYear2027 } from "./year-2027";
 
 export * from "./slugs";
@@ -187,6 +197,14 @@ const sources = {
     "dba-to-cloud-engineer": j_dba_to_cloud_engineer,
     "sysadmin-to-devops-engineer": j_sysadmin_to_devops_engineer,
     "it-support-to-cloud-engineer": j_it_support_to_cloud_engineer,
+    // ---- 31 Dec 2026: the 2027 program guides ----
+    "hr-analytics-course-vs-ai-course-for-hr-professionals": j_hr_analytics_course_vs_ai_course_for_hr_professionals,
+    "marketing-analytics-course-vs-ai-course-for-marketing": j_marketing_analytics_course_vs_ai_course_for_marketing,
+    "bfsi-analytics-vs-ai-course-for-banking-and-finance": j_bfsi_analytics_vs_ai_course_for_banking_and_finance,
+    "advanced-cyber-security-course-vs-ai-security-course": j_advanced_cyber_security_course_vs_ai_security_course,
+    "masters-in-generative-ai-vs-genai-master-certification": j_masters_in_generative_ai_vs_genai_master_certification,
+    "best-dsa-course-for-ai-engineers-in-india": j_best_dsa_course_for_ai_engineers_in_india,
+    "iit-patna-ai-course-guide": j_iit_patna_ai_course_guide,
 };
 
 /** release 2026-12-11: the comparison blogs' configs (pilot/comparison-blog-kit.js upgrades the live article) */
@@ -207,6 +225,8 @@ const COMPARE_CONFIGS = {
     "dba-to-cloud-engineer": CLOUD_GUIDES["dba-to-cloud-engineer"],
     "sysadmin-to-devops-engineer": CLOUD_GUIDES["sysadmin-to-devops-engineer"],
     "it-support-to-cloud-engineer": CLOUD_GUIDES["it-support-to-cloud-engineer"],
+    // the 2027 program guides, same template (31 Dec 2026)
+    ...P27_GUIDE_CONFIGS,
 };
 
 /** release 2026-12-11: retargets of live blogs, applied after the comparison upgrade (as in the source's getArticle) */

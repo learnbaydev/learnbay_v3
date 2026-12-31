@@ -8,15 +8,15 @@ import { a, at, checklist, cite, ext, h2, h3, p, quick, retargeted, scrub, table
  * Every published block and FAQ stays; the generic "2026" in the published text becomes "2027" (dated facts in the new
  * opening keep their own dates). Partner naming (client, 10 Dec 2026): the DS program is IBM only; the published
  * "IITs" in the certificate list is dropped so nothing ties a data science program to an IIT.
- * Syllabus facts: /data-science-genai-program (content/programs/data-science-genai-program.ts) and
+ * Syllabus facts: /datascience/data-science-and-ai-master-certification-program (content/programs/data-science-genai-program.ts) and
  * content/locations/course-city/course-ds.ts, read 10 Dec 2026.
  * Sources read 10 Dec 2026: US BLS Occupational Outlook Handbook, data scientists (modified 30 Nov 2026); Naukri JobSpeak
  * October 2026 (as reported by Staffing Industry Analysts, 3 Nov 2026); Naukri World AI Day Report 2026 (PTI via
  * Telangana Today, 17 Jul 2026); Stack Overflow 2026 Developer Survey (6 Oct 2026); Gartner top strategic technology
  * trends for 2027 (CXOtoday, 21 Oct 2026). Kit sources (read 9 Dec 2026): World Economic Forum Future of Jobs 2025.
  */
-const DS = "/data-science-genai-program";
-const SYLLABUS = "/data-science-genai-program#curriculum";
+const DS = "/datascience/data-science-and-ai-master-certification-program";
+const SYLLABUS = "/datascience/data-science-and-ai-master-certification-program#curriculum";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const MASTER = "/datascience/data-science-and-ai-master-certification-program";
 const B = (s) => `/blogs/${s}`;

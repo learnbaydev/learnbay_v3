@@ -978,7 +978,7 @@ const role = [
         head: ["Where you are", "Learnbay program", "Length"],
         rows: [
             ["Working professional or career switcher", a(PROGRAM, "GenAI and Agentic AI Master Program"), "9 months"],
-            ["Software developer or SDE", a("/artificial-intelligence/sde-master-program-genai-agentic-ai", "SDE Master Program, GenAI and Agentic AI"), "7 to 8 months"],
+            ["Software developer or SDE", a("/ai-engineering-master-program", "SDE Master Program, GenAI and Agentic AI"), "7 to 8 months"],
             ["Platform or AI systems engineer", a("/ai-engineering-master-program", "AI Engineering Master Program"), "See program page"],
             ["IT professional moving into client-facing AI delivery", a("/artificial-intelligence/forward-deployed-engineer-course", "Forward Deployed AI Engineer Program"), "12 months"],
             ["Manager or team lead", "GenAI and Agentic AI for Managers and Leaders", "6 to 7 months"],
@@ -1024,7 +1024,7 @@ const role = [
                 accent: "#048aca",
             },
             {
-                href: "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+                href: "/ai-engineering-master-program",
                 cohort: "Live Cohort",
                 name: "SDE Master Program, GenAI & Agentic AI",
                 certified: "MICROSOFT CERTIFIED",

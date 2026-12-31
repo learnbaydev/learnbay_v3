@@ -612,17 +612,6 @@ export const CityFooterData = [
         ],
       },
       {
-        id: 'Germany',
-        city: 'Germany',
-        cityData: [
-          {
-            id: 1,
-            name: "Master's Degree in Data Science in germany",
-            url: '/datascience/germany/master-degree-in-data-science-in-germany',
-          },
-        ],
-      },
-      {
         id: 'Austin',
         city: 'Austin',
         cityData: [
@@ -657,17 +646,6 @@ export const CityFooterData = [
             id: 1,
             name: 'Data Science Course Training in UK',
             url: '/datascience/uk/data-science-course-training-in-uk',
-          },
-        ],
-      },
-      {
-        id: 'Australia',
-        city: 'Australia',
-        cityData: [
-          {
-            id: 2,
-            name: "Master's Degree in Data Science in Australia ",
-            url: '/datascience/australia/masters-degree-in-data-science-in-australia',
           },
         ],
       },
@@ -726,6 +704,36 @@ export const HeadData = [
         id: 4,
         url: '/blogs',
         name: 'Blogs',
+      },
+      {
+        id: '/ai-co-lab',
+        url: '/ai-co-lab',
+        name: 'AI Co-Lab',
+      },
+      {
+        id: '/reviews',
+        url: '/reviews',
+        name: 'Alumni Reviews',
+      },
+      {
+        id: '/#comparison',
+        url: '/#comparison',
+        name: 'Program Comparison',
+      },
+      {
+        id: '/#placement-support',
+        url: '/#placement-support',
+        name: 'Placement Support',
+      },
+      {
+        id: '/#track-finder',
+        url: '/#track-finder',
+        name: 'Find your track',
+      },
+      {
+        id: '/submit-info',
+        url: '/submit-info',
+        name: 'Apply for counselling',
       },
     ],
   },
@@ -801,125 +809,146 @@ export const genHeadData = [
   },
 ];
 
+// links of the 2027 footer (reference branch A2P2-31-Dec, 31 Dec 2026); the footer's design is unchanged
 export const CourseData = [
   {
     id: 'Courses',
     Head: 'Courses',
     Courses: [
       {
-        id: 7,
-        name: 'Generative AI and Agentic AI Master Program for Working Professionals',
+        id: 1,
+        name: 'GenAI and Agentic AI Master Program',
         url: 'https://www.learnbay.co/genai-and-agentic-ai-master-program',
       },
       {
-        id: 7,
-        name: 'GenAI & Agentic AI Course for Managers & Leaders',
-        url: 'https://www.learnbay.co/genai-agentic-ai-managers-leaders',
+        id: 2,
+        name: 'AI Engineering with GenAI & Agentic AI',
+        url: 'https://www.learnbay.co/ai-engineering-master-program',
       },
       {
-        id: 7,
-        name: 'GenAI and Agentic AI Program for Cloud & DevOps',
-        url: 'https://www.learnbay.co/genai-agentic-ai-for-cloud-devops',
-      },
-      {
-        id: 7,
-        name: 'GenAI & Agentic AI Course for Software Developers',
-        url: 'https://www.learnbay.co/artificial-intelligence/genai-software-developers',
-      },
-      {
-        id: 77,
+        id: 3,
         name: 'Forward Deployed Engineer Course for Working Professionals',
         url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course',
       },
       {
-        // FDE release, 7 Dec 2026: footer link to the India FDE page
-        id: 78,
+        id: 4,
         name: 'Forward Deployed Engineer Course in India',
         url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-in-india',
       },
       {
-        // SEO check, 24 Dec 2026: the home page links to the Career Transition page here
-        id: 83,
+        id: 5,
         name: 'FDE Career Transition Program for Beginners',
         url: 'https://www.learnbay.co/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition',
       },
       {
-        // AI India release, 21 Dec 2026: footer link to the India AI page
-        id: 79,
-        name: 'AI Course in India',
-        url: 'https://www.learnbay.co/datascience/india/artificial-intelligence-ai-course-training-india',
+        id: 6,
+        name: 'AI Practitioner Master Certification',
+        url: 'https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program',
+      },
+      {
+        id: 7,
+        name: 'AI for Managers & Leaders',
+        url: 'https://www.learnbay.co/genai-agentic-ai-managers-leaders',
       },
       {
         id: 8,
+        name: 'AI for HR Professionals',
+        url: 'https://www.learnbay.co/ai-course-for-hr-professionals',
+      },
+      {
+        id: 9,
+        name: 'AI for Marketing Professionals',
+        url: 'https://www.learnbay.co/ai-course-for-marketing-professionals',
+      },
+      {
+        id: 10,
+        name: 'AI for Banking and Finance',
+        url: 'https://www.learnbay.co/ai-course-for-bfsi-professionals',
+      },
+      {
+        id: 11,
+        name: 'AI for Manufacturing & Supply Chain',
+        url: 'https://www.learnbay.co/ai-course-for-manufacturing-and-supply-chain',
+      },
+      {
+        id: 12,
+        name: 'AI for Healthcare Professionals',
+        url: 'https://www.learnbay.co/ai-course-for-healthcare-professionals',
+      },
+      {
+        id: 13,
+        name: 'AI Security & Governance',
+        url: 'https://www.learnbay.co/ai-security-and-governance-course',
+      },
+      {
+        id: 14,
+        name: 'GenAI and Agentic AI Program for Cloud & DevOps',
+        url: 'https://www.learnbay.co/genai-agentic-ai-for-cloud-devops',
+      },
+      {
+        id: 15,
+        name: 'GenAI & Agentic AI Course for Software Developers',
+        url: 'https://www.learnbay.co/artificial-intelligence/genai-software-developers',
+      },
+      {
+        id: 16,
         name: 'Gen AI and Agentic AI Certification Program',
         url: 'https://www.learnbay.co/genai-agentic-ai-program',
       },
       {
-        id: 7,
-        name: 'Applied AI Practitioner Program ',
-        url: 'https://www.learnbay.co/artificial-intelligence/applied-ai-practitioner-program',
-      },
-
-      {
-        id: 1,
-        url: 'https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
-        name: 'AI-Powered Cloud And DevOps Engineering Course',
+        id: 17,
+        name: 'AI Course in India',
+        url: 'https://www.learnbay.co/datascience/india/artificial-intelligence-ai-course-training-india',
       },
       {
-        id: 2,
-        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-network-professionals',
-        name: 'Cloud & DevOps training for Network Professionals',
-      },
-      {
-        id: 22,
-        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-qa-and-software-test-engineers',
-        name: 'Cloud & DevOps for QA and Software Test Engineers',
-      },
-      {
-        id: 3,
-        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-system-administrators',
-        name: 'Cloud & DevOps Program For System Administrators',
-      },
-      {
-        id: 4,
-        url: 'https://www.learnbay.co/cloud-and-devops/advanced-cloud-computing-and-devops-program',
-        name: 'Advanced Cloud and DevOps Training Program',
-      },
-      {
-        id: 5,
-        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations',
-        name: 'Cloud & DevOps Course for IT Support & Operations',
-      },
-      {
-        id: 6,
-        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-database-administrators',
-        name: 'Cloud & DevOps Certification for Database Admins',
-      },
-      {
-        id: 7,
-        url: 'https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai',
-        name: 'SDE Master Program For Software Developers',
-      },
-      {
-        id: 8,
+        id: 18,
+        name: 'Advanced Data Science and GenAI Master Certification',
         url: 'https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program',
-        name: 'Data Science and GenAI Master Certification Program',
       },
       {
-        id: 7,
-        name: 'Data Science and GenAI Program',
-        url: 'https://www.learnbay.co/data-science-genai-program',
+        id: 19,
+        name: 'AI for Data Professionals',
+        url: 'https://www.learnbay.co/datascience/advance-data-science-certification-courses',
       },
-
       {
-        id: 8,
-        name: 'Data Analytics & Business Analytics Course with Gen AI ',
+        id: 20,
+        name: 'Data & Business Analytics with GenAI',
         url: 'https://www.learnbay.co/artificial-intelligence/generative-ai-analytics-course',
       },
       {
-        id: 9,
-        name: 'Master of Science in Computer Science with a Specialisation Certificate in Data Science and AI',
-        url: 'https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs',
+        id: 21,
+        name: 'AI-Powered Cloud And DevOps Engineering Course',
+        url: 'https://www.learnbay.co/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
+      },
+      {
+        id: 22,
+        name: 'Cloud & DevOps training for Network Professionals',
+        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-network-professionals',
+      },
+      {
+        id: 23,
+        name: 'Cloud & DevOps for QA and Software Test Engineers',
+        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-qa-and-software-test-engineers',
+      },
+      {
+        id: 24,
+        name: 'Cloud & DevOps Program For System Administrators',
+        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-system-administrators',
+      },
+      {
+        id: 25,
+        name: 'Advanced Cloud and DevOps Training Program',
+        url: 'https://www.learnbay.co/cloud-and-devops/advanced-cloud-computing-and-devops-program',
+      },
+      {
+        id: 26,
+        name: 'Cloud & DevOps Course for IT Support & Operations',
+        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-it-support-and-it-operations',
+      },
+      {
+        id: 27,
+        name: 'Cloud & DevOps Certification for Database Admins',
+        url: 'https://www.learnbay.co/cloud-and-devops/cloud-computing-and-devops-for-database-administrators',
       },
     ],
   },

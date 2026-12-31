@@ -204,7 +204,7 @@ function AboutUs() {
             <p className={styles.cardText}>
               Learnbay Excelversity is a college of Woolf, and Woolf awards the MSc. Our{" "}
               <Link
-                href="/datascience/data-science-and-ai-masters-in-cs"
+                href="/datascience/data-science-and-ai-master-certification-program"
                 className={styles.inlineLink}
               >
                 Master of Science in Computer Science

@@ -1270,7 +1270,7 @@ function DataAnalytics({
                 a solid career in AI, enroll in Learnbay's{' '}
                 <b className={styles.links}>
                   <Link
-                    href="https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs"
+                    href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program"
                     target="_blank"
                   >
                     master's in artificial intelligence
@@ -2907,7 +2907,7 @@ function DataAnalytics({
                     </a>
                     ,{' '}
                     <a
-                      href="https://www.learnbay.co/datascience/hr-analytics"
+                      href="https://www.learnbay.co/ai-course-for-hr-professionals"
                       target="_blank"
                     >
                       Marketing analytics course
@@ -3920,7 +3920,7 @@ function DataAnalytics({
               <p>
                 Learnbay’s{' '}
                 <a
-                  href="https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs"
+                  href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program"
                   target="_blank"
                 >
                   Master’s in Computer Science Data Science{' '}
@@ -4325,7 +4325,7 @@ function DataAnalytics({
               <p>
                 Learnbay’s{' '}
                 <a
-                  href="https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs"
+                  href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program"
                   target="_blank"
                 >
                   Master’s in Computer Science Data Science{' '}
@@ -5218,7 +5218,7 @@ function DataAnalytics({
                       Online DSA Training in Pune ,
                     </a>
                     <a
-                      href="https://www.learnbay.co/datascience/hr-analytics"
+                      href="https://www.learnbay.co/ai-course-for-hr-professionals"
                       target="_blank"
                     >
                       HR Analytics Course .

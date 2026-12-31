@@ -1,0 +1,479 @@
+{
+  "slug": "bfsi-analytics-vs-ai-course-for-banking-and-finance",
+  "layout": "v2",
+  "title": "BFSI Analytics or AI for Banking and Finance? Guide (2027)",
+  "description": "What BFSI analytics covers, from credit risk to fraud, how banks now use AI assistants and agents, and which course suits finance professionals in 2027.",
+  "canonical": "https://www.learnbay.co/blogs/bfsi-analytics-vs-ai-course-for-banking-and-finance",
+  "ogImage": "https://www.learnbay.co/adlearnbay/v3/images/share/p27-finance.jpg",
+  "keywords": "bfsi analytics, bfsi analytics course, ai course for finance professionals, ai course for banking and finance",
+  "h1": "BFSI Analytics or AI for Banking and Finance: Which Course Should You Take?",
+  "h1Highlight": "BFSI Analytics",
+  "eyebrow": null,
+  "category": "Course guides",
+  "standfirst": "What BFSI analytics means for risk, credit, fraud and customer data, how banks and insurers now put AI assistants and agent teams to work, and how to pick the course that moves your career forward.",
+  "caption": null,
+  "facts": [
+    {
+      "value": "6",
+      "label": "areas of BFSI analytics, from credit risk to claims"
+    },
+    {
+      "value": "4",
+      "label": "BFSI projects in AI for Banking and Finance"
+    },
+    {
+      "value": "16 weeks",
+      "label": "100% live online, with no coding needed"
+    }
+  ],
+  "author": {
+    "name": "Sonalisha Mohanty",
+    "url": "/blogs/author/sonalisha-mohanty",
+    "initials": "SM",
+    "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+  },
+  "published": "2026-12-31T00:00:00+05:30",
+  "modified": "2026-12-31T00:00:00+05:30",
+  "readTime": "12 min",
+  "cover": {
+    "src": "/adlearnbay/v3/images/share/p27-finance.jpg",
+    "alt": "BFSI analytics and AI for banking and finance: from credit, fraud and customer data to a loan policy assistant and an underwriter brief",
+    "width": 1200,
+    "height": 630
+  },
+  "program": {
+    "source": "live-card",
+    "label": "LEARNBAY PROGRAM",
+    "title": "AI for Banking and Finance",
+    "meta": "16 weeks · 100% live online · IIT Patna certification · ₹90,000 + GST",
+    "cta": "Explore the program",
+    "href": "/ai-course-for-bfsi-professionals"
+  },
+  "bodyProgramLinks": [
+    {
+      "href": "/ai-course-for-bfsi-professionals",
+      "count": 3
+    }
+  ],
+  "finalCta": {
+    "title": "Not sure which route fits your BFSI role?",
+    "text": "Tell a Program Advisor what you do today in banking, financial services or insurance. You will get a straight answer on how AI for Banking and Finance fits your background and your goal.",
+    "primaryCta": "Talk to a counsellor"
+  },
+  "breadcrumbName": "BFSI Analytics or AI for Banking and Finance",
+  "itemList": null,
+  "liveLdTypes": [],
+  "related": [
+    "hr-analytics-course-vs-ai-course-for-hr-professionals",
+    "marketing-analytics-course-vs-ai-course-for-marketing",
+    "iit-patna-ai-course-guide",
+    "masters-in-generative-ai-vs-genai-master-certification"
+  ],
+  "next": null,
+  "blocks": [
+    {
+      "type": "p",
+      "html": "<strong>BFSI analytics</strong> is the use of data to manage risk, credit, fraud and customers in banking, financial services and insurance (BFSI). It tells a bank whom to lend to, which transactions look suspicious and which customers may leave. Banks and insurers are now adding AI on top of that data, with assistants that answer from policy documents and agent teams that prepare work for a human decision, so an AI course for banking and finance is the next step up for many working professionals."
+    },
+    {
+      "type": "p",
+      "html": "This guide is for people who already work in a bank, an NBFC, an insurer or a fintech. It explains what BFSI analytics covers, how AI is changing that work, how a BFSI analytics course compares with an AI course for finance professionals, what each one teaches, what it costs and how to choose."
+    },
+    {
+      "type": "h2",
+      "id": "what-is-bfsi-analytics",
+      "text": "What Is BFSI Analytics?",
+      "live": "What Is BFSI Analytics?",
+      "toc": "What BFSI analytics is"
+    },
+    {
+      "type": "p",
+      "html": "BFSI analytics turns the data a financial firm already holds into decisions. That data includes loan files, transactions, policies, claims and customer records. The work usually falls into six areas:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Credit risk.</strong> Scoring loan applicants, setting limits and watching for accounts that may default.",
+        "<strong>Fraud detection.</strong> Spotting unusual card, UPI or account activity before the money is lost.",
+        "<strong>Customer analytics.</strong> Grouping customers, predicting who may leave and choosing the next product to offer.",
+        "<strong>Collections.</strong> Deciding which overdue accounts to contact first, and how.",
+        "<strong>Compliance and reporting.</strong> Watching for money laundering and preparing the reports regulators ask for.",
+        "<strong>Insurance analytics.</strong> Pricing policies, checking claims and finding patterns in losses."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "The classic toolkit is Excel, SQL, a BI tool for dashboards, and often Python or R for statistical models. A typical BFSI analytics role sits in a risk, finance or business intelligence team. It answers questions with numbers: how many, how much and how likely."
+    },
+    {
+      "type": "p",
+      "html": "That work still matters. Every lending decision rests on it. What has changed is the work that now sits next to it."
+    },
+    {
+      "type": "h2",
+      "id": "how-are-banks-and-insurers-using-ai-now",
+      "text": "How Are Banks and Insurers Using AI Now?",
+      "live": "How Are Banks and Insurers Using AI Now?",
+      "toc": "How BFSI uses AI now"
+    },
+    {
+      "type": "p",
+      "html": "Analytics answers questions about numbers. Much of a bank's daily work, though, sits in documents: loan policies, product notes, circulars, application forms and underwriting guidelines. Staff spend hours finding the right clause, checking that a file is complete and writing up a case for the person who decides. This is where generative AI and agentic AI now come in."
+    },
+    {
+      "type": "h3",
+      "id": "ai-assistants-that-answer-from-your-own-documents",
+      "text": "AI Assistants That Answer From Your Own Documents",
+      "live": "AI Assistants That Answer From Your Own Documents"
+    },
+    {
+      "type": "p",
+      "html": "A loan policy assistant is a chatbot that reads your policy documents and answers staff questions in plain language, such as \"What documents does a salaried applicant need?\" A good one shows the policy section beside every answer, so the person asking can check it. The method behind it is called retrieval-augmented generation (RAG): the AI finds the right passage first, then answers from it. When the documents have no answer, it should say \"I don't know\" instead of guessing."
+    },
+    {
+      "type": "h3",
+      "id": "ai-agent-teams-that-prepare-the-work",
+      "text": "AI Agent Teams That Prepare the Work",
+      "live": "AI Agent Teams That Prepare the Work"
+    },
+    {
+      "type": "p",
+      "html": "An AI agent does more than answer a prompt. It completes a goal, step by step. A team of agents can split a task the way colleagues would. One checks that a loan application is complete, one works out an estimate from the loan policy, and one checks the wording. The result is a brief for the underwriter, always worded as an estimate."
+    },
+    {
+      "type": "h3",
+      "id": "a-person-still-makes-the-decision",
+      "text": "A Person Still Makes the Decision",
+      "live": "A Person Still Makes the Decision"
+    },
+    {
+      "type": "p",
+      "html": "In a regulated sector, AI does the groundwork and a person decides. Banks and insurers in India have to think about personal data under the Digital Personal Data Protection (DPDP) Act, and follow sector guidance from regulators such as the RBI. So the skill that matters is knowing where AI fits, which rules apply and how to keep a human in control of the final step, as well as how to build it."
+    },
+    {
+      "type": "h2",
+      "id": "bfsi-analytics-vs-ai-for-banking-and-finance-what-is-the-difference",
+      "text": "BFSI Analytics vs AI for Banking and Finance: What Is the Difference?",
+      "live": "BFSI Analytics vs AI for Banking and Finance: What Is the Difference?",
+      "toc": "Side by side"
+    },
+    {
+      "type": "p",
+      "html": "Both routes build on the same domain knowledge. They differ in the problem they solve and in the work you do every day. Here they are side by side:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you compare",
+        "BFSI analytics course",
+        "AI for Banking and Finance"
+      ],
+      "rows": [
+        [
+          "Main question",
+          "What does the data say about risk, credit, fraud and customers?",
+          "How can AI handle the document and case work, with a person in control?"
+        ],
+        [
+          "What you work on",
+          "Tables of transactions, loans, policies and claims",
+          "Loan policies, a loan application and the underwriter's brief"
+        ],
+        [
+          "Coding",
+          "Usually SQL, and often Python or R",
+          "No coding needed: you work in natural language and build agents in a no-code tool"
+        ],
+        [
+          "What you build",
+          "Dashboards, reports and scoring models",
+          "A loan policy chat assistant, an AI pilot brief, an underwriter brief agent team and a quality review"
+        ],
+        [
+          "Tools",
+          "Excel, SQL, BI dashboards and statistics packages",
+          "GPT, Claude, Gemini, Llama, Perplexity, LangChain, LangGraph, LangSmith, Pinecone and a no-code agent tool"
+        ],
+        [
+          "Rules and risk",
+          "Data quality and model checks",
+          "The DPDP Act, RBI's guidance on responsible AI and a human at the final step"
+        ],
+        [
+          "Best for",
+          "People moving into a risk, MIS or analyst role",
+          "BFSI professionals with 1+ years of experience who want AI in their daily work"
+        ]
+      ],
+      "caption": "The AI for Banking and Finance column is taken from Learnbay's 2027 program page."
+    },
+    {
+      "type": "p",
+      "html": "Put simply, a BFSI analytics course makes you better at reading the data. An <a href=\"/ai-course-for-bfsi-professionals\">AI course for banking and finance</a> teaches you to put AI to work on the documents and decisions around that data, which is what more and more BFSI teams now ask for."
+    },
+    {
+      "type": "h2",
+      "id": "which-one-fits-you",
+      "text": "Which One Fits You?",
+      "live": "Which One Fits You?",
+      "toc": "Which one fits you"
+    },
+    {
+      "type": "p",
+      "html": "Start from your goal, not from the course title. These two lists help you see where you stand."
+    },
+    {
+      "type": "h3",
+      "id": "choose-a-bfsi-analytics-course-if",
+      "text": "Choose a BFSI Analytics Course If",
+      "live": "Choose a BFSI Analytics Course If"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "You want to move into a data analyst, risk analyst or MIS role, and you enjoy working with numbers.",
+        "You are ready to learn SQL and Python and to spend time on statistics.",
+        "Your team's main need is dashboards, reports and scoring models."
+      ]
+    },
+    {
+      "type": "h3",
+      "id": "choose-ai-for-banking-and-finance-if",
+      "text": "Choose AI for Banking and Finance If",
+      "live": "Choose AI for Banking and Finance If"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "You already work in banking, financial services or insurance, with 1+ years of experience.",
+        "Your day is full of policies, applications, customer questions and case notes.",
+        "You want to use AI in the role you have now, or take an AI pilot to your management.",
+        "You have never written code. None is needed."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Many readers fit both lists. If you already work with data and also deal with policies and cases, AI for Banking and Finance builds on what you know. The AI pilot brief and the quality review both use the analyst's habit of measuring before you decide. If you want the hands-on analytics route with code as well, look at Learnbay's <a href=\"/artificial-intelligence/generative-ai-analytics-course\">Data &amp; Business Analytics with GenAI</a> program."
+    },
+    {
+      "type": "h2",
+      "id": "what-do-you-learn-in-an-ai-course-for-banking-and-finance",
+      "text": "What Do You Learn in an AI Course for Banking and Finance?",
+      "live": "What Do You Learn in an AI Course for Banking and Finance?",
+      "toc": "What you learn"
+    },
+    {
+      "type": "p",
+      "html": "A good BFSI analytics course teaches statistics, SQL, data cleaning, dashboards and a few predictive models, such as credit scoring or churn. An AI course for finance professionals starts where that leaves off. Learnbay's <a href=\"/ai-course-for-bfsi-professionals\">AI for Banking and Finance</a> program runs in 5 modules over 16 weeks, each one built around BFSI work:"
+    },
+    {
+      "type": "h3",
+      "id": "module-1-how-ai-works-and-prompting-weeks-1-2",
+      "text": "Module 1: How AI Works and Prompting (Weeks 1-2)",
+      "live": "Module 1: How AI Works and Prompting (Weeks 1-2)"
+    },
+    {
+      "type": "p",
+      "html": "How modern AI models process, predict and reason, what tokens are and why they drive cost, and the controls that change an answer. You compare GPT, Claude, Gemini, Llama and Perplexity, learn prompt frameworks, then write, test and improve prompts for everyday banking and lending tasks."
+    },
+    {
+      "type": "h3",
+      "id": "module-2-ai-on-your-own-documents-weeks-3-6",
+      "text": "Module 2: AI on Your Own Documents (Weeks 3-6)",
+      "live": "Module 2: AI on Your Own Documents (Weeks 3-6)"
+    },
+    {
+      "type": "p",
+      "html": "How AI finds the right passage, how to prepare documents and split them into chunks, and a RAG pipeline built in Google Colab with LangChain, LangGraph, LangSmith, Hugging Face, Pinecone and Groq. You write test questions with their correct answers, including some the loan policy cannot answer. <strong>Project:</strong> a loan policy chat assistant."
+    },
+    {
+      "type": "h3",
+      "id": "module-3-ai-strategy-readiness-compliance-weeks-7-8",
+      "text": "Module 3: AI Strategy, Readiness & Compliance (Weeks 7-8)",
+      "live": "Module 3: AI Strategy, Readiness & Compliance (Weeks 7-8)"
+    },
+    {
+      "type": "p",
+      "html": "Breaking a team's work into tasks, scoring ideas on value, effort and risk, and checking whether the data, the process and the people are ready. You cover what the DPDP Act means when a team puts personal data into an AI tool, and RBI's 2026 guidance on responsible AI adoption in financial services. <strong>Project:</strong> an AI pilot brief for your organisation."
+    },
+    {
+      "type": "h3",
+      "id": "module-4-ai-agents-for-your-function-weeks-9-12",
+      "text": "Module 4: AI Agents for Your Function (Weeks 9-12)",
+      "live": "Module 4: AI Agents for Your Function (Weeks 9-12)"
+    },
+    {
+      "type": "p",
+      "html": "How agentic AI goes beyond generative AI, from answering a prompt to completing a goal. You build your first AI agent in a no-code tool, then a safe agent team with human approval, connected to CRMs and spreadsheets. <strong>Project:</strong> an underwriter brief agent team."
+    },
+    {
+      "type": "h3",
+      "id": "module-5-aiops-keeping-ai-reliable-weeks-13-16",
+      "text": "Module 5: AIOps: Keeping AI Reliable (Weeks 13-16)",
+      "live": "Module 5: AIOps: Keeping AI Reliable (Weeks 13-16)"
+    },
+    {
+      "type": "p",
+      "html": "What can go wrong after launch, the KPIs to watch (accuracy, latency, cost and drift), logs and traces in LangSmith, and BI dashboards for AI usage and cost. <strong>Project:</strong> a quality review of your loan policy chat assistant."
+    },
+    {
+      "type": "p",
+      "html": "Notice how much of an analyst's thinking carries over: test sets, measuring correctness and reading a dashboard to find the day quality dropped. The difference is that you apply it to AI your team uses every day."
+    },
+    {
+      "type": "h2",
+      "id": "what-projects-do-you-build-and-where-do-they-take-you",
+      "text": "What Projects Do You Build, and Where Do They Take You?",
+      "live": "What Projects Do You Build, and Where Do They Take You?",
+      "toc": "Projects and roles"
+    },
+    {
+      "type": "p",
+      "html": "Projects are what you show at work or in an interview. AI for Banking and Finance has 4 of them, one at the end of each module after the first. Module 1 has hands-on prompt exercises in class."
+    },
+    {
+      "type": "checklist",
+      "twoCol": true,
+      "items": [
+        {
+          "title": "Loan policy chat assistant.",
+          "html": "Staff ask about loan rules and see the policy section beside every answer. Sample documents are provided.",
+          "cross": false
+        },
+        {
+          "title": "AI pilot brief for your organisation.",
+          "html": "A research project with nothing to build: score at least 10 team tasks, pick one pilot, check readiness and the rules, then present a one-page brief in five minutes.",
+          "cross": false
+        },
+        {
+          "title": "Underwriter brief agent team.",
+          "html": "A document checker, an eligibility analyst and a compliance reviewer prepare the brief. A human underwriter makes the decision.",
+          "cross": false
+        },
+        {
+          "title": "Quality review of your assistant.",
+          "html": "A second AI scores every answer your loan policy assistant gives, so you see how often it is right and which questions it gets wrong.",
+          "cross": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Where does that take you? The program is built for BFSI professionals who want to grow in their current role or move to a new one as an AI-ready BFSI professional. Your portfolio of 4 projects includes an AI pilot brief your management could approve, which gives you something concrete to bring to a review or a promotion talk."
+    },
+    {
+      "type": "p",
+      "html": "For a move, you get 1 year of job and placement support with unlimited job access, profile review and 1:1 career counselling, plus resume and LinkedIn reviews and 3 mock interviews with industry leaders."
+    },
+    {
+      "type": "p",
+      "html": "A BFSI analytics course usually leads to analyst roles in risk, credit, fraud or business intelligence teams. Both paths value domain knowledge. The AI path adds the skills that now sit beside the numbers: AI on your own documents, AI pilots that pass a compliance check and agent teams that keep a person in control."
+    },
+    {
+      "type": "h2",
+      "id": "how-much-does-a-bfsi-analytics-or-ai-course-cost-and-how-long-does-it-take",
+      "text": "How Much Does a BFSI Analytics or AI Course Cost, and How Long Does It Take?",
+      "live": "How Much Does a BFSI Analytics or AI Course Cost, and How Long Does It Take?",
+      "toc": "Fee and duration"
+    },
+    {
+      "type": "p",
+      "html": "Fees and duration vary widely. Short self-paced analytics courses are quick to start, but you learn alone and the projects are often generic. University master's degrees take years and ask for a much larger commitment. Live programs for working professionals sit in between, with a fixed plan and support along the way."
+    },
+    {
+      "type": "p",
+      "html": "AI for Banking and Finance is ₹90,000 + GST. It is one fee with everything included: live, instructor-led classes, 5 modules in 16 weeks, 4 BFSI projects, 1:1 mentorship and doubt sessions, resume and LinkedIn reviews, 3 mock interviews, 1 year of job support and IIT Patna certification. You can pay at once, or in no-cost EMIs over 6, 9 or 12 months."
+    },
+    {
+      "type": "p",
+      "html": "On time, plan for 16 weeks of live classes plus practice time on your projects. The classes are 100% live online, so you can join from anywhere in India, and the program is built for people who are already working."
+    },
+    {
+      "type": "h2",
+      "id": "how-do-you-choose-an-ai-course-for-finance-professionals",
+      "text": "How Do You Choose an AI Course for Finance Professionals?",
+      "live": "How Do You Choose an AI Course for Finance Professionals?",
+      "toc": "How to choose"
+    },
+    {
+      "type": "p",
+      "html": "Whichever route you pick, check these points before you pay:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "<strong>Live classes.</strong> Recorded videos are easy to start and easy to drop. Live classes with doubt sessions keep you going.",
+        "<strong>BFSI projects.</strong> A loan policy assistant or an underwriter brief is easier to explain at work than a sample dataset from another industry.",
+        "<strong>Rules built in.</strong> Any AI course for banking and finance should cover personal data and sector rules as part of the syllabus.",
+        "<strong>A person in control.</strong> Look for projects where AI prepares the work and a human decides. That is how regulated firms use it.",
+        "<strong>A recognised certificate.</strong> A certificate from a known institution, such as IIT Patna, helps your profile stand out.",
+        "<strong>Support after the course.</strong> Mock interviews, resume reviews and career counselling matter if you plan to move.",
+        "<strong>A fit check before you join.</strong> A good program checks your background and goal with you first."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "why-is-ai-for-banking-and-finance-the-next-step-up",
+      "text": "Why Is AI for Banking and Finance the Next Step Up?",
+      "live": "Why Is AI for Banking and Finance the Next Step Up?",
+      "toc": "The Learnbay program"
+    },
+    {
+      "type": "p",
+      "html": "BFSI analytics taught finance teams to trust the data. The next step is putting AI to work, safely, on the documents, cases and decisions around it. Learnbay's <a href=\"/ai-course-for-bfsi-professionals\">AI for Banking and Finance program</a> is built for exactly that: a 16-week, 100% live online AI course for banking, financial services and insurance professionals with 1+ years of experience, with no coding needed."
+    },
+    {
+      "type": "p",
+      "html": "In 5 modules you build a loan policy chat assistant that shows the policy section behind every answer, plan an AI pilot with the DPDP Act and RBI guidance in mind, create a team of three AI agents that briefs the underwriter, and score how often your assistant answers correctly. You earn IIT Patna certification from Vishlesan i-Hub Foundation, IIT Patna, and leave with a portfolio of 4 projects to show employers."
+    },
+    {
+      "type": "p",
+      "html": "Learnbay has upskilled 40,000+ professionals, with 9,000+ career transitions and learners at 350+ companies. Before you join, your Program Advisor checks that the program fits your background and goal. Start with a live demo class, see how it is taught, then decide."
+    }
+  ],
+  "faq": {
+    "heading": "FAQs",
+    "live": null,
+    "id": "faqs",
+    "items": [
+      {
+        "q": "What is BFSI analytics?",
+        "a": "BFSI analytics is the use of data to manage risk, credit, fraud, customers and claims in banking, financial services and insurance. Analysts score loan applicants, flag suspicious transactions, group customers and prepare reports for regulators. The usual tools are Excel, SQL, BI dashboards and often Python or R."
+      },
+      {
+        "q": "Is a BFSI analytics course worth it in 2027?",
+        "a": "It is useful if you want an analyst role and enjoy working with numbers and code. BFSI teams now also want people who can put AI to work on policies, applications and case notes. For working professionals who want that, an AI course for banking and finance such as Learnbay's AI for Banking and Finance is the next step up."
+      },
+      {
+        "q": "Which is the best AI course for finance professionals in India?",
+        "a": "Look for live classes, real BFSI projects and a recognised certificate. Learnbay's AI for Banking and Finance gives you all three: 16 weeks of 100% live online classes, 4 BFSI projects and IIT Patna certification from Vishlesan i-Hub Foundation. No coding is needed."
+      },
+      {
+        "q": "Do I need coding for an AI course for banking and finance?",
+        "a": "Not for Learnbay's AI for Banking and Finance. You work in natural language, and you build your AI agents in a no-code tool. A BFSI analytics course, by contrast, usually asks for SQL and often Python."
+      },
+      {
+        "q": "Who can join AI for Banking and Finance?",
+        "a": "It is for banking, financial services and insurance professionals with 1+ years of experience who want to use AI in their daily work. Your Program Advisor checks your background and goal with you before you join."
+      },
+      {
+        "q": "What will I build in the AI for Banking and Finance course?",
+        "a": "4 projects: a loan policy chat assistant, an AI pilot brief for your organisation, an underwriter brief agent team, and a quality review of your chat assistant. Sample loan policy documents and a sample loan application are provided, and you can use a sample company case for the pilot brief."
+      },
+      {
+        "q": "Does the AI decide on loan applications?",
+        "a": "No. The agent team prepares a brief for the underwriter, always worded as an estimate. A human underwriter makes the decision."
+      },
+      {
+        "q": "Does the course cover the DPDP Act and RBI rules?",
+        "a": "Yes, in Module 3. You learn what the Digital Personal Data Protection (DPDP) Act means when a team puts personal data into an AI tool, and you cover RBI's 2026 guidance on responsible AI adoption in financial services. You also learn how to find the rules for your own sector."
+      },
+      {
+        "q": "What is the fee for the AI course for banking and finance, and can I pay in EMIs?",
+        "a": "The program fee is ₹90,000 + GST, with everything included. You can pay at once, or in no-cost EMIs over 6, 9 or 12 months. Ask your Program Advisor for the plan that fits you."
+      }
+    ],
+    "source": ""
+  }
+}

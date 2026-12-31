@@ -91,7 +91,7 @@ const IGIMS = "https://www.igims.org/";
 const PARAS = "https://www.parashospitals.com/hospitals/paras-hmri-hospital-patna";
 // Taggd, 25 Nov 2025: the national data science salary table in course-ds.ts
 const TAGGD = "https://taggd.in/blogs/data-science-jobs/";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 const MASTER = "/datascience/data-science-and-ai-master-certification-program";
 const DS_INDIA_BLOG = "/blogs/best-data-science-course-in-india";
 export const DS_PATNA_CITY = {

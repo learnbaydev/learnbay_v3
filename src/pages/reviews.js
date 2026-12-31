@@ -1,80 +1,40 @@
-import dynamic from 'next/dynamic';
-import Head from 'next/head';
-import { DataScienceCourseData } from '../Data/AdvanceDataScienceCourse';
-import BottomBar from '../components/Global/BottomBar/BottomBar';
-import Footer from '../components/Global/Footer/Footer';
-import Navbar from '../components/Global/Navbar/Navbar';
-const Button = dynamic(() => import('../components/Global/Button/Button'));
-const GoogleReview = dynamic(
-  () =>
-    import('../components/StaticPage/SuccessStory/GoogleReview/GoogleReview')
-);
-const LinkedinReview = dynamic(
-  () =>
-    import('../components/StaticPage/SuccessStory/LinkedinReview/LinkedinReview')
-);
-const ReviewCourse = dynamic(
-  () =>
-    import('../components/StaticPage/SuccessStory/ReviewCourse/ReviewCourse')
-);
-const ReviewSwitch = dynamic(
-  () =>
-    import('../components/StaticPage/SuccessStory/ReviewSwitch/ReviewSwitch')
-);
-const ReviewSlider = dynamic(
-  () => import('@/components/Home/newUI/reviewSlider/reviewSlider')
-);
-const Header = dynamic(() => import('../components/Home/Header/Header'));
-const Review = dynamic(() => import('../components/StaticPage/Review/Review'));
-const ContactUs = dynamic(
-  () => import('@/components/Home/newUI/ContactUs/ContactUs')
-);
+import { PageShell } from "@/v3/a2p2-pages/page-shell";
+import { AlumniWallSection, PlatformReviews, ReviewsCounsel, ReviewsHero, WordsFromAlumni } from "@/v3/a2p2/components/company/reviews";
+import { reviewsMeta } from "@/v3/a2p2/content/company/reviews";
+import { organizationLd, pageMetadata, SITE } from "@/v3/a2p2/content/company/org";
+import { p27Metadata } from "@/v3/a2p2/components/program-2027/seo";
+import styles from "@/v3/styles/p27-reviews.module.css";
 
-export default function Home() {
+// indexable, with its own share picture (client, 31 Dec 2026; components/program-2027/seo.ts)
+const metadata = p27Metadata(pageMetadata(reviewsMeta), "reviews");
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${reviewsMeta.canonical}#page`,
+      url: reviewsMeta.canonical,
+      name: reviewsMeta.title,
+      description: reviewsMeta.description,
+      inLanguage: "en-IN",
+      isPartOf: { "@type": "WebSite", name: "Learnbay", url: `${SITE}/` },
+      publisher: { "@id": `${SITE}/#organization` },
+    },
+    organizationLd,
+  ],
+};
+
+/** /reviews: live stats and platform ratings, the real alumni wall, counselling, platform reviews, alumni words.
+ *  No skill-gap animation band above the footer (client, 31 Dec 2026). */
+export default function ReviewsPage() {
   return (
-    <div>
-      <Head>
-        <title> Learnbay Reviews 2027: The Real Stories of Success</title>
-        <meta name="robots" content="index, follow" />
-        <meta
-          name="description"
-          content=" Explore 1000+ Learnbay reviews from working professionals. Learn about our Data Science and Gen AI course outcomes, salary hikes, and placement success. Apply today!"
-        />
-        <link rel="canonical" href="https://www.learnbay.co/reviews" />
-        <link
-          rel="icon"
-          href="https://d32and0ii3b8oy.cloudfront.net/web/s3_main/cloud-computing/website-icon.webp"
-        />
-        <meta
-          name="keywords"
-          content="Learnbay reviews, Learnbay data science reviews, Learnbay placement reviews, Learnbay student testimonials, Learnbay alumni success stories, is Learnbay good for data science, Learnbay honest reviews. Learnbay GenAI Course Review"
-        />
-      </Head>
-      <main>
-        {' '}
-        <Navbar
-          popup={true}
-          dataScienceCounselling={true}
-          radio={true}
-          interstedInHide={true}
-        />
-        {/* <TrainerSection idss="eautK0odE7Q" /> */}
-        <Header />
-        <ReviewSlider idss="eautK0odE7Q" showRealStories={true} />
-        <ContactUs dataScienceCounselling={true} radio={true} />
-        <LinkedinReview />
-        <GoogleReview />
-        {/* <VideoReview idss="YWxTtvb3x-U" /> */}
-        <ReviewCourse />
-        <ReviewSwitch />
-        <Review />
-        <Footer />
-        <BottomBar
-          dataScienceGeneric={true}
-          interstedInHide={true}
-          radio={true}
-        />
-      </main>
-    </div>
+    <PageShell metadata={metadata} themeColor="#ebebe6" styles={styles} jsonLd={[jsonLd]} mainClassName="pb-[var(--v9-edge)]">
+        <ReviewsHero />
+        <AlumniWallSection />
+        <ReviewsCounsel />
+        <PlatformReviews />
+        <WordsFromAlumni />
+    </PageShell>
   );
 }

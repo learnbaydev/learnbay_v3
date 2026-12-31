@@ -1,0 +1,511 @@
+{
+  "slug": "iit-patna-ai-course-guide",
+  "layout": "v2",
+  "title": "IIT Patna AI Course: What to Check Before You Join (2027)",
+  "description": "Joining an IIT Patna AI course? Check who issues the certificate, live classes, projects, duration, eligibility and support, and see one program meet each.",
+  "canonical": "https://www.learnbay.co/blogs/iit-patna-ai-course-guide",
+  "ogImage": "https://www.learnbay.co/adlearnbay/v3/images/share/p27-applied-ai.jpg",
+  "keywords": "iit patna ai course, iit patna ai ml course, iit patna ai certification, iit patna ai course for working professionals",
+  "h1": "IIT Patna AI Course: Six Checks Before You Join, and the Program That Meets Every One",
+  "h1Highlight": "IIT Patna AI Course",
+  "eyebrow": null,
+  "category": "Course guides",
+  "standfirst": "Who issues the certificate, live or recorded, projects, duration, eligibility and support: what to check in any AI course with an IIT Patna certificate, and how a 24-week live program answers each check.",
+  "caption": null,
+  "facts": [
+    {
+      "value": "24",
+      "label": "weeks of live, mentor-led classes in eight terms"
+    },
+    {
+      "value": "6",
+      "label": "career tracks, each with its own projects and capstone"
+    },
+    {
+      "value": "3",
+      "label": "certificates: IIT Patna, Microsoft and Industry Project"
+    }
+  ],
+  "author": {
+    "name": "Sonalisha Mohanty",
+    "url": "/blogs/author/sonalisha-mohanty",
+    "initials": "SM",
+    "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+  },
+  "published": "2026-12-31T00:00:00+05:30",
+  "modified": "2026-12-31T00:00:00+05:30",
+  "readTime": "11 min",
+  "cover": {
+    "src": "/adlearnbay/v3/images/share/p27-applied-ai.jpg",
+    "alt": "IIT Patna AI course guide: checking the certificate, live classes, projects and duration of an applied AI program",
+    "width": 1200,
+    "height": 630
+  },
+  "program": {
+    "source": "live-card",
+    "label": "LEARNBAY PROGRAM",
+    "title": "AI Practitioner Master Certification",
+    "meta": "24 weeks · Live, mentor-led · IIT Patna, Microsoft and Industry Project certificates · ₹1,20,000 + GST",
+    "cta": "Explore the program",
+    "href": "/artificial-intelligence/applied-ai-practitioner-program"
+  },
+  "bodyProgramLinks": [
+    {
+      "href": "/artificial-intelligence/applied-ai-practitioner-program",
+      "count": 3
+    }
+  ],
+  "finalCta": {
+    "title": "Want a straight answer on which track fits you?",
+    "text": "Tell a Program Advisor your role, your experience and what you want AI to do in your work. You will hear which of the six career tracks fits you and how the 24 weeks fit around your job.",
+    "primaryCta": "Talk to a Program Advisor"
+  },
+  "breadcrumbName": "IIT Patna AI Course Guide",
+  "itemList": null,
+  "liveLdTypes": [],
+  "related": [
+    "masters-in-generative-ai-vs-genai-master-certification",
+    "hr-analytics-course-vs-ai-course-for-hr-professionals",
+    "bfsi-analytics-vs-ai-course-for-banking-and-finance",
+    "marketing-analytics-course-vs-ai-course-for-marketing"
+  ],
+  "next": null,
+  "blocks": [
+    {
+      "type": "p",
+      "html": "An <strong>IIT Patna AI course</strong> is worth joining when you know exactly what it gives you: who issues the certificate, whether classes are live, what you build, how long it takes and who can join. Learnbay's AI Practitioner Master Certification, offered in collaboration with Vishlesan i-Hub Foundation, IIT Patna, answers each of those checks with 24 weeks of live, mentor-led classes, six career tracks, a project in every term and three certificates: IIT Patna, Microsoft and the Industry Project Certification."
+    },
+    {
+      "type": "p",
+      "html": "This guide is for working professionals in India who want an AI certification linked to IIT Patna that also proves they can do the work. It covers what the search term means, how to read a certificate, who the course suits, six checks to make before you pay, the live versus recorded question, what a modern syllabus should teach, the projects and support to expect, and the fee and duration."
+    },
+    {
+      "type": "h2",
+      "id": "what-is-an-iit-patna-ai-course",
+      "text": "What Is an IIT Patna AI Course?",
+      "live": "What Is an IIT Patna AI Course?",
+      "toc": "What the search means"
+    },
+    {
+      "type": "p",
+      "html": "People use the phrase for AI courses that come with a certification linked to IIT Patna. Behind the same search term you can find very different things: short recorded lessons, longer live programs, theory-heavy syllabi and project-led ones. The name on the certificate matters, but it is only one part of what you pay for."
+    },
+    {
+      "type": "p",
+      "html": "For a working professional, the better question is what the course changes in your job. Can you build an assistant your team actually uses? Can you put AI agents to work on a real task, with a person in control of the final step? Can you show a finished product in an interview or a review meeting? An IIT Patna AI course that answers yes to these gives you both the credential and the proof."
+    },
+    {
+      "type": "p",
+      "html": "That is why this guide treats the search as a checklist. A strong course passes every check, not just the certificate one."
+    },
+    {
+      "type": "h2",
+      "id": "who-issues-the-certificate-in-an-iit-patna-ai-course",
+      "text": "Who Issues the Certificate in an IIT Patna AI Course?",
+      "live": "Who Issues the Certificate in an IIT Patna AI Course?",
+      "toc": "Who issues the certificate"
+    },
+    {
+      "type": "p",
+      "html": "Start with the certificate itself, because this is where most confusion begins. Before you join any course, ask three questions:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Which body issues it?</strong> Read the exact name printed on the certificate, not only the logo on the advert.",
+        "<strong>What is the institute's role?</strong> Check whether the course is offered in collaboration with the institute, and what that collaboration brings to your learning.",
+        "<strong>What else do you receive?</strong> A second certificate from an industry name, or a certificate for your project work, can say more about your skills than one line on a resume."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "For Learnbay's AI Practitioner Master Certification, the answer is stated plainly on the program page. The program is offered in collaboration with Vishlesan i-Hub Foundation, IIT Patna, and you receive a certification from IIT Patna. Vishlesan i-Hub Foundation, IIT Patna, enables hands-on innovation exposure and real-world AI problem-solving."
+    },
+    {
+      "type": "p",
+      "html": "You also earn two more certificates. The Microsoft certification gives you globally recognised credentials backed by Microsoft. The Industry Project Certification is your practical experience credential: proof that you can use AI in the real world to solve actual problems. Three certificates, each showing something different, tell a stronger <strong>IIT Patna AI certification</strong> story than one certificate alone."
+    },
+    {
+      "type": "h2",
+      "id": "which-iit-patna-ai-course-fits-you",
+      "text": "Which IIT Patna AI Course Fits You?",
+      "live": "Which IIT Patna AI Course Fits You?",
+      "toc": "Who it fits"
+    },
+    {
+      "type": "p",
+      "html": "The right course depends on your role and your experience, not just the name on the certificate. Most people searching for an <strong>IIT Patna AI course for working professionals</strong> fall into one of three groups:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Leaders and entrepreneurs.</strong> Managers, founders and product owners with 5+ years of experience who want to design AI strategies, evaluate tools and lead AI implementation.",
+        "<strong>Non-tech and business professionals.</strong> Marketing, sales, HR, BFSI, healthcare, manufacturing and operations professionals, and trainers, with 1+ years of experience who want to use AI to automate workflows, generate content and improve decisions.",
+        "<strong>Tech professionals.</strong> Developers, data and ML professionals, QA engineers and analysts with 1+ years of experience who want to build AI-powered tools, copilots and internal applications."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "A course built for working professionals should also fit around your job. Look for weekday or weekend batches, a choice between 100% live online classes and a hybrid mode, and projects drawn from your own field. Use this quick check to see whether a live, project-led program suits you:"
+    },
+    {
+      "type": "checklist",
+      "twoCol": true,
+      "items": [
+        {
+          "title": "You want to use AI in your own field.",
+          "html": "Your projects follow your career track, from HR to manufacturing.",
+          "cross": false
+        },
+        {
+          "title": "You have never written code.",
+          "html": "You build by describing what you want to an AI coding tool.",
+          "cross": false
+        },
+        {
+          "title": "You want proof of your skills.",
+          "html": "You finish with a complete, working AI product you can demonstrate.",
+          "cross": false
+        },
+        {
+          "title": "You only want recorded videos.",
+          "html": "Classes in this program are live, with mentors in every session.",
+          "cross": true
+        },
+        {
+          "title": "You have less than 1 year of work experience.",
+          "html": "The program asks for 1+ years, or 5+ years for leaders and entrepreneurs.",
+          "cross": true
+        },
+        {
+          "title": "You want theory only.",
+          "html": "Here you build something in every term.",
+          "cross": true
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "html": "If the ticks describe you, a live, project-led program is the right kind of IIT Patna AI course for your next step."
+    },
+    {
+      "type": "h2",
+      "id": "what-should-you-check-before-you-join",
+      "text": "What Should You Check Before You Join?",
+      "live": "What Should You Check Before You Join?",
+      "toc": "Six checks before you join"
+    },
+    {
+      "type": "p",
+      "html": "Use these six checks on any AI course with an IIT Patna certificate. Write the answers down before you speak to a counsellor, so you compare like with like."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "<strong>The certificate.</strong> Which body issues it, what the institute's role is, and which other certificates come with it.",
+        "<strong>Live or recorded.</strong> Whether mentors teach you in real time, and whether you can ask questions while you learn.",
+        "<strong>Projects.</strong> Whether you build something in every part of the course, and whether the final project is a complete product you can demonstrate.",
+        "<strong>Duration and pace.</strong> How many weeks it takes, how those weeks are split, and whether the batches fit a full-time job.",
+        "<strong>Eligibility.</strong> How much work experience you need, and whether you have to write code.",
+        "<strong>Support.</strong> Doubt-clearing during the course, access to materials afterwards, and career support once you finish."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "A course that is vague on any of these is hard to judge. A course that answers all six in writing, on its own page, is one you can plan around. The sections below take each check in turn, with how Learnbay's program answers it."
+    },
+    {
+      "type": "h2",
+      "id": "live-or-recorded-which-ai-course-format-should-you-choose",
+      "text": "Live or Recorded: Which AI Course Format Should You Choose?",
+      "live": "Live or Recorded: Which AI Course Format Should You Choose?",
+      "toc": "Live or recorded"
+    },
+    {
+      "type": "p",
+      "html": "This is the biggest difference between AI courses, and it shapes everything else. Recorded lessons let you study at any hour, which suits a quick introduction. But AI tools change fast, and a recorded lesson cannot answer your question about your own documents, your own team or the error on your screen."
+    },
+    {
+      "type": "p",
+      "html": "Live, mentor-led classes keep you on a schedule, put an expert in the room when you get stuck, and make projects realistic because someone reviews them. For working professionals who want a career result, that structure is what turns a course into a skill. Here is how the two formats compare on the checks that matter:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What to check",
+        "Typical recorded AI course",
+        "AI Practitioner Master Certification"
+      ],
+      "rows": [
+        [
+          "Class type",
+          "Mostly recorded sessions",
+          "100% live online, or hybrid"
+        ],
+        [
+          "Access to classes",
+          "Usually limited (6-12 months)",
+          "3-year flexible subscription"
+        ],
+        [
+          "Domain focus",
+          "General courses, no domain specialisation",
+          "6 career tracks, each with its own projects"
+        ],
+        [
+          "Projects",
+          "Practice labs only",
+          "A project in every term, and a complete capstone"
+        ],
+        [
+          "Project certificate",
+          "No project certificate",
+          "Industry Project Certification"
+        ],
+        [
+          "Doubt sessions",
+          "General doubt sessions, or none at all",
+          "1:1 doubt-clearing with mentors"
+        ],
+        [
+          "Certificates",
+          "Check the issuing body",
+          "IIT Patna, Microsoft and Industry Project"
+        ]
+      ],
+      "caption": "The Learnbay column is from the AI Practitioner Master Certification page. The other column describes recorded AI courses in general."
+    },
+    {
+      "type": "p",
+      "html": "If you choose live, check one more thing: whether the live classes come in weekday and weekend batches. Learnbay's program offers both, 100% online or in a hybrid mode with online coursework and offline projects, so you learn without leaving your job."
+    },
+    {
+      "type": "h2",
+      "id": "what-should-an-iit-patna-ai-ml-course-teach-in-2027",
+      "text": "What Should an IIT Patna AI ML Course Teach in 2027?",
+      "live": "What Should an IIT Patna AI ML Course Teach in 2027?",
+      "toc": "What to learn in 2027"
+    },
+    {
+      "type": "p",
+      "html": "Many searchers type <strong>IIT Patna AI ML course</strong> expecting a syllabus of algorithms and model training. That foundation still has its place, but what employers now ask working professionals for is applied AI: using today's large language models, agents and AI tools to get real work done, safely and at a known cost."
+    },
+    {
+      "type": "p",
+      "html": "A modern applied AI syllabus should take you from how AI models reason, through generative and multimodal content, to agents, deployment and quality checks. Learnbay's eight terms follow exactly that path:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Term 1 (weeks 1-5): Foundations of AI Reasoning & LLM Workflows.</strong> How models process and predict, tokens, prompt frameworks, embeddings, vector databases and RAG, built with LangChain, LangGraph and LangSmith.",
+        "<strong>Term 2 (weeks 6-8): Generative & Multimodal AI for Real-World Content.</strong> Text-to-image, image editing, consistent characters, text-to-audio and text-to-video, and ethics in synthetic media.",
+        "<strong>Term 3 (weeks 9-11): Agentic AI & Intelligent Automation.</strong> Autonomous agents, tool calling, the Model Context Protocol (MCP), trust and safety, and vibe coding with Claude Code and Replit.",
+        "<strong>Term 4 (weeks 12-14): Multi-Agent Systems & Voice AI.</strong> Teams of agents with clear roles and a human approval step, and a voice agent built with Ultravox.",
+        "<strong>Term 5 (weeks 15-17): AI-Assisted App Development & AI Deployment.</strong> From prototype to product, secure data handling, and an app on a live web address.",
+        "<strong>Term 6 (weeks 18-20): LLMOps, Optimization & Observability.</strong> KPIs for accuracy, latency, cost and drift, logs and traces with LangSmith, AI evaluators and BI dashboards.",
+        "<strong>Term 7 (week 21): AI Strategy, Readiness & Compliance.</strong> Only for the Managers & leaders track: choosing use cases, judging readiness, the DPDP Act and sector rules.",
+        "<strong>Term 8 (weeks 21-24): Capstone Project.</strong> One complete, working AI product that you build and present."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "The tools are part of the syllabus, not extras. You compare GPT, Claude, Gemini, Llama and Perplexity in Term 1, then use ChatGPT, Gemini and Stable Diffusion tools, Claude Code, Replit, FastAPI, MCP, Ultravox and BI dashboards in later terms. Each tool belongs to a term, so you learn it on a real project."
+    },
+    {
+      "type": "p",
+      "html": "And you write no code by hand. You build by describing what you want to an AI coding tool, the way many teams now build their internal tools. See the <a href=\"/artificial-intelligence/applied-ai-practitioner-program\">full term-by-term syllabus of the AI Practitioner Master Certification</a>."
+    },
+    {
+      "type": "h2",
+      "id": "what-projects-will-you-build-on-your-career-track",
+      "text": "What Projects Will You Build on Your Career Track?",
+      "live": "What Projects Will You Build on Your Career Track?",
+      "toc": "Projects and career tracks"
+    },
+    {
+      "type": "p",
+      "html": "Projects are where a certificate turns into proof. Check two things: whether you build in every part of the course, and whether the projects come from your field."
+    },
+    {
+      "type": "p",
+      "html": "In Learnbay's program you choose one of six career tracks: Managers & leaders, Marketing, HR, BFSI, Healthcare, and Manufacturing & supply chain. Every track covers the same topics in Terms 1 to 6, and each applies them to its own field. Here is how the projects add up:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Term 1: a chatbot</strong> that reads your documents and shows its source, such as an HR policy helpdesk or a loan policy chat assistant.",
+        "<strong>Term 2: pictures and animation</strong> in one matching style with an AI voice-over, such as a festive offer campaign or a shop-floor safety induction.",
+        "<strong>Term 3: a web page with a database</strong>, connected to Claude, so you can ask questions of your own data in plain English.",
+        "<strong>Term 4: an AI agent team and a voice agent.</strong> Three agents work like three colleagues and a person takes the final step, then you build an AI that people can speak with.",
+        "<strong>Term 5: a live app</strong> on a public web link, such as a loan eligibility checker or an appointment booking portal.",
+        "<strong>Term 6: a quality review.</strong> A second AI scores every answer your Term 1 chatbot gives and shows which questions it gets wrong.",
+        "<strong>Capstone: one complete, working website with AI built into it</strong>, for your business, a D2C brand, hiring, an NBFC, a clinic or a manufacturer."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Read the story as an illustration. Priya is an HR manager in Pune with six years of experience and no coding background. In Term 1 she builds an HR policy helpdesk from her company's leave and travel policies. By Term 4, three agents score resumes, prepare interview questions and check that only skills and experience were used, and she approves the shortlist. Her capstone is a company website with careers and application tracking, which she can demonstrate from start to finish."
+    },
+    {
+      "type": "p",
+      "html": "You can also bring your own project from your work or business for any term, and as your capstone. Sample documents are provided for the Term 1 project and the Term 3 database uses sample records, so you do not need your own data to start."
+    },
+    {
+      "type": "h2",
+      "id": "what-support-should-you-expect-during-and-after-the-course",
+      "text": "What Support Should You Expect During and After the Course?",
+      "live": "What Support Should You Expect During and After the Course?",
+      "toc": "Support and careers"
+    },
+    {
+      "type": "p",
+      "html": "Support is the check people forget until they are stuck. Ask what help you get during the course, how long you keep the materials, and what happens when you finish. Here is what Learnbay's program includes:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>1:1 doubt-clearing.</strong> Reach your mentors during the course and in your projects. You can choose your mentors, and ask for a change if you are not satisfied.",
+        "<strong>3-year flexible subscription.</strong> Unlimited access to learning materials and resources, with mentorship covering training sessions, doubt-clearing, project work and placements.",
+        "<strong>Mock interview sessions.</strong> Practise with your own projects before the real interview.",
+        "<strong>Resume optimization.</strong> Put your new AI skills and projects where recruiters look first.",
+        "<strong>Unlimited job calls.</strong> From 350+ partner companies once you score 70% or more in coursework and projects, with job referrals to 350+ industry partners.",
+        "<strong>Learning app and technical support.</strong> Discuss coursework and projects with other learners, and get help with login, sessions, projects, chat and course materials."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Behind the program is a long record with working professionals: Learnbay has trained them since 2015, with 40,000+ professionals upskilled and 9,000+ career transitions."
+    },
+    {
+      "type": "h2",
+      "id": "how-much-does-an-iit-patna-ai-course-cost-and-how-long-is-it",
+      "text": "How Much Does an IIT Patna AI Course Cost, and How Long Is It?",
+      "live": "How Much Does an IIT Patna AI Course Cost, and How Long Is It?",
+      "toc": "Fee and duration"
+    },
+    {
+      "type": "p",
+      "html": "Compare fee and duration together, because two courses at the same fee can give you very different amounts of teaching. Ask what the fee covers, not just the number. Here are the facts for Learnbay's program:"
+    },
+    {
+      "type": "spec",
+      "items": [
+        {
+          "k": "Duration",
+          "v": "24 weeks, in eight terms"
+        },
+        {
+          "k": "Classes",
+          "v": "Live, mentor-led; 100% online or hybrid"
+        },
+        {
+          "k": "Batches",
+          "v": "Weekday or weekend"
+        },
+        {
+          "k": "Fee",
+          "v": "₹1,20,000 + GST"
+        },
+        {
+          "k": "Payment",
+          "v": "Pay at once, or no-cost EMIs over 3, 6 or 9 months"
+        },
+        {
+          "k": "Access",
+          "v": "3-year flexible subscription"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "html": "The one fee covers 24 weeks of live, mentor-led classes, a project in every term on your track, your complete capstone website, the IIT Patna, Microsoft and Industry Project certifications, career support with 1:1 doubt-clearing, and the 3-year flexible subscription."
+    },
+    {
+      "type": "p",
+      "html": "Plan your time as well as your money. Terms 1 to 6 run for three to five weeks each, with live classes plus project work, and the capstone runs in weeks 21 to 24. Pick the weekday or weekend batch that matches your working week, and ask a Program Advisor about the fee, the EMI plans and any scholarship you qualify for."
+    },
+    {
+      "type": "h2",
+      "id": "how-does-learnbays-ai-practitioner-master-certification-meet-every-check",
+      "text": "How Does Learnbay's AI Practitioner Master Certification Meet Every Check?",
+      "live": "How Does Learnbay's AI Practitioner Master Certification Meet Every Check?",
+      "toc": "The Learnbay program"
+    },
+    {
+      "type": "p",
+      "html": "Put the six checks side by side and Learnbay's <a href=\"/artificial-intelligence/applied-ai-practitioner-program\">AI Practitioner Master Certification</a>, also called the Applied AI Practitioner Program, meets each one in writing:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Certificate.</strong> Offered in collaboration with Vishlesan i-Hub Foundation, IIT Patna, with three certificates: IIT Patna, Microsoft and the Industry Project Certification.",
+        "<strong>Live classes.</strong> 24 weeks of live, mentor-led classes, 100% online or hybrid, in weekday or weekend batches.",
+        "<strong>Projects.</strong> A project in every term on your career track, and a complete, working AI product as your capstone.",
+        "<strong>Duration.</strong> 24 weeks in eight terms, with the capstone in weeks 21 to 24.",
+        "<strong>Eligibility.</strong> 1+ years of experience for professionals, 5+ years for leaders and entrepreneurs. You write no code by hand.",
+        "<strong>Support.</strong> 1:1 doubt-clearing, a 3-year flexible subscription, mock interviews, resume optimization and unlimited job calls from 350+ partner companies once you score 70% or more."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "It is the modern version of what people look for when they search for an IIT Patna AI course: an institute-backed certificate, plus live teaching and a finished product that shows what you can do. You go from AI learner to AI practitioner, in your own field. Choose the track closest to your work, or bring your own project, and <a href=\"/artificial-intelligence/applied-ai-practitioner-program\">explore the AI Practitioner Master Certification and its six career tracks</a>."
+    },
+    {
+      "type": "p",
+      "html": "Want AI built around one role in 16 weeks? Learnbay's <a href=\"/genai-agentic-ai-managers-leaders\">AI for Managers & Leaders</a> and <a href=\"/ai-course-for-hr-professionals\">AI for HR Professionals</a> are live programs that also carry IIT Patna certification."
+    }
+  ],
+  "faq": {
+    "heading": "FAQs",
+    "live": null,
+    "id": "faqs",
+    "items": [
+      {
+        "q": "Is the AI Practitioner Master Certification an IIT Patna AI course?",
+        "a": "Yes. It is offered in collaboration with Vishlesan i-Hub Foundation, IIT Patna, and you receive a certification from IIT Patna. You also receive a Microsoft certification and the Industry Project Certification."
+      },
+      {
+        "q": "Which IIT Patna AI course is best for working professionals?",
+        "a": "One that is live, built around your own field and ends in proof of work. The AI Practitioner Master Certification runs for 24 weeks in weekday or weekend batches, has six career tracks from HR to manufacturing, and ends with a complete AI product that you build."
+      },
+      {
+        "q": "What do I get with the IIT Patna AI certification from Learnbay?",
+        "a": "Three certificates: a certification from Vishlesan i-Hub Foundation, IIT Patna, a Microsoft certification, and the Industry Project Certification. The Industry Project Certification is your practical experience credential, showing that you can use AI in the real world to solve actual problems."
+      },
+      {
+        "q": "Is there an IIT Patna AI ML course that needs no coding?",
+        "a": "The AI Practitioner Master Certification is an applied AI program in which you write no code by hand. You build by describing what you want to an AI coding tool. Term 1 starts with how AI models work and how to write prompts, and later terms build up to AI agents, voice AI, live apps and quality checks."
+      },
+      {
+        "q": "Who can join this IIT Patna AI course?",
+        "a": "Tech and non-tech professionals with 1 to 10+ years of experience, and leaders and entrepreneurs with 5 to 10+ years of experience. You do not need coding experience."
+      },
+      {
+        "q": "How long is the course, and what is the fee?",
+        "a": "24 weeks of live classes in eight terms, with the capstone in weeks 21 to 24. The fee is ₹1,20,000 + GST. You can pay at once, or in no-cost EMIs over 3, 6 or 9 months."
+      },
+      {
+        "q": "Are the classes live or recorded?",
+        "a": "Live. Your mentors take the sessions. Choose 100% live online classes and projects, or the hybrid mode: online coursework with offline projects."
+      },
+      {
+        "q": "Which career tracks can I choose from?",
+        "a": "Six. Pick the one closest to your work. Your projects and capstone follow your track:",
+        "list": [
+          "Managers & leaders",
+          "Marketing",
+          "HR",
+          "BFSI",
+          "Healthcare",
+          "Manufacturing & supply chain"
+        ]
+      },
+      {
+        "q": "Does the program include placement support?",
+        "a": "Yes, career support for your next role: mock interview sessions, resume optimization, 1:1 doubt-clearing and unlimited job calls from 350+ partner companies. It is open to learners who score at least 70% in coursework and projects."
+      }
+    ],
+    "source": ""
+  }
+}

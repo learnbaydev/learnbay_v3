@@ -1,0 +1,491 @@
+{
+  "slug": "marketing-analytics-course-vs-ai-course-for-marketing",
+  "layout": "v2",
+  "title": "Marketing Analytics Course or AI for Marketing? (2027)",
+  "description": "Marketing analytics course or AI for marketing? Compare skills, projects, cost and roles, and see why AI is the modern next step for marketers in India.",
+  "canonical": "https://www.learnbay.co/blogs/marketing-analytics-course-vs-ai-course-for-marketing",
+  "ogImage": "https://www.learnbay.co/adlearnbay/v3/images/share/p27-marketing.jpg",
+  "keywords": "marketing analytics course, digital marketing analytics course, marketing analyst course, ai course for marketing professionals",
+  "h1": "Marketing Analytics Course or AI Course for Marketing: Which Should You Choose?",
+  "h1Highlight": "Marketing Analytics Course",
+  "eyebrow": null,
+  "category": "Course guides",
+  "standfirst": "What marketing analytics covers, what a marketing analyst does, and how AI now builds brand assistants, campaign visuals and ad-copy agents, compared side by side on skills, projects, cost and time.",
+  "caption": null,
+  "facts": [
+    {
+      "value": "16",
+      "label": "weeks of live classes in AI for Marketing Professionals"
+    },
+    {
+      "value": "4",
+      "label": "marketing projects, from a brand assistant to ad copy"
+    },
+    {
+      "value": "3",
+      "label": "AI agents in the ad-copy team you build"
+    }
+  ],
+  "author": {
+    "name": "Sonalisha Mohanty",
+    "url": "/blogs/author/sonalisha-mohanty",
+    "initials": "SM",
+    "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+  },
+  "published": "2026-12-31T00:00:00+05:30",
+  "modified": "2026-12-31T00:00:00+05:30",
+  "readTime": "11 min",
+  "cover": {
+    "src": "/adlearnbay/v3/images/share/p27-marketing.jpg",
+    "alt": "Marketing analytics course or AI course for marketing: campaign dashboards beside AI-made campaign visuals and ad copy",
+    "width": 1200,
+    "height": 630
+  },
+  "program": {
+    "source": "live-card",
+    "label": "LEARNBAY PROGRAM",
+    "title": "AI for Marketing Professionals",
+    "meta": "16 weeks · 100% live classes · IIT Patna certification · ₹90,000 + GST",
+    "cta": "Explore the program",
+    "href": "/ai-course-for-marketing-professionals"
+  },
+  "bodyProgramLinks": [
+    {
+      "href": "/ai-course-for-marketing-professionals",
+      "count": 3
+    }
+  ],
+  "finalCta": {
+    "title": "Not sure which path fits your marketing role?",
+    "text": "Tell a counsellor what you work on today and where you want to be next. You will get a straight answer on whether analytics or AI for marketing fits your goal, and how the 16-week program fits around your job.",
+    "primaryCta": "Talk to a counsellor"
+  },
+  "breadcrumbName": "Marketing Analytics Course or AI for Marketing",
+  "itemList": null,
+  "liveLdTypes": [],
+  "related": [
+    "hr-analytics-course-vs-ai-course-for-hr-professionals",
+    "bfsi-analytics-vs-ai-course-for-banking-and-finance",
+    "masters-in-generative-ai-vs-genai-master-certification",
+    "iit-patna-ai-course-guide"
+  ],
+  "next": null,
+  "blocks": [
+    {
+      "type": "p",
+      "html": "A <strong>marketing analytics course</strong> teaches you to measure marketing: collect campaign data, track which channels bring in customers, build dashboards and report what worked. It suits people who want a marketing analyst role. If you already work in marketing and want to create, test and ship campaigns faster, an AI course for marketing professionals is the modern next step, because AI now drafts the copy, the visuals and the answers your team needs."
+    },
+    {
+      "type": "p",
+      "html": "This guide explains what each path covers, what a marketing analyst does day to day, how AI is changing marketing work, and how the two compare on skills, projects, cost and time. Then it shows how Learnbay's 16-week AI for Marketing Professionals program, certified with IIT Patna, fits a working marketer in India."
+    },
+    {
+      "type": "h2",
+      "id": "what-is-a-marketing-analytics-course",
+      "text": "What Is a Marketing Analytics Course?",
+      "live": "What Is a Marketing Analytics Course?",
+      "toc": "What marketing analytics is"
+    },
+    {
+      "type": "p",
+      "html": "Marketing analytics is the practice of using data to judge and improve marketing. A marketing analytics course teaches you to answer one question again and again: which of our efforts brought in customers, and at what cost?"
+    },
+    {
+      "type": "p",
+      "html": "Most courses cover the same core topics:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Campaign data.</strong> Pulling numbers from ad platforms, email tools, the website and the CRM into one place.",
+        "<strong>Web and app analytics.</strong> Sessions, conversions and funnels in tools such as Google Analytics 4.",
+        "<strong>Attribution.</strong> Deciding how much credit each touchpoint gets when a customer sees an ad, opens an email and then buys.",
+        "<strong>Dashboards and reporting.</strong> Views in Excel, Looker Studio or Power BI that a manager can read in a minute.",
+        "<strong>Testing.</strong> A/B tests on landing pages, subject lines and ad creatives, and reading the result honestly.",
+        "<strong>Segmentation.</strong> Grouping customers by behaviour so each group gets the right message."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "A <strong>digital marketing analytics course</strong> narrows this to online channels: search, social, display, email and the website. Some courses add SQL or Python so you can work with larger data sets. The output of all of it is insight: a clear view of what happened and what to try next."
+    },
+    {
+      "type": "h2",
+      "id": "what-does-a-marketing-analyst-do",
+      "text": "What Does a Marketing Analyst Do?",
+      "live": "What Does a Marketing Analyst Do?",
+      "toc": "The marketing analyst role"
+    },
+    {
+      "type": "p",
+      "html": "A marketing analyst turns campaign data into decisions. In a typical week, the analyst refreshes dashboards, checks why a campaign's cost per lead moved, sets up tracking for a new landing page and writes a short report for the marketing head."
+    },
+    {
+      "type": "p",
+      "html": "The role sits between the marketing team and the data. It needs three things:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Tool skills.</strong> Spreadsheets, an analytics tool, a dashboard tool and often SQL.",
+        "<strong>Marketing sense.</strong> Knowing how a funnel works, why a channel suits one product and fails for another, and which number the business cares about.",
+        "<strong>Clear writing.</strong> A dashboard helps only when someone acts on it, so the analyst explains each finding in plain words."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "A <strong>marketing analyst course</strong> is built for people who want this job as their main role. Many marketers, though, have no wish to become full-time analysts. They run campaigns, write copy, manage a brand or lead a team, and they want tools that help them do that work better and faster. For them, the question has changed."
+    },
+    {
+      "type": "h2",
+      "id": "how-is-ai-changing-marketing-work",
+      "text": "How Is AI Changing Marketing Work?",
+      "live": "How Is AI Changing Marketing Work?",
+      "toc": "How AI is changing marketing"
+    },
+    {
+      "type": "p",
+      "html": "Analytics tells you what happened. Generative AI helps you make the next thing. That shift is what employers now ask for when they look for AI-ready marketing professionals."
+    },
+    {
+      "type": "p",
+      "html": "Three kinds of marketing work have moved fastest:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Brand assistants.</strong> A chatbot that has read your brand guidelines and past campaign reports, so any team member can ask \"What tone should we use on social media?\" and get an answer with the source shown.",
+        "<strong>Campaign visuals.</strong> AI image tools that create one campaign picture in three sizes, a feed post, a story and a banner, all in one matching style.",
+        "<strong>Ad-copy agents.</strong> A small team of AI agents: one describes the target customer, one writes ad-copy options and one checks them against the brand rules. A person approves the result."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "AI also changes how marketers use data. An agent can sort customer comments by topic, work with a CRM or a spreadsheet, or update a campaign calendar once you approve the change. The analyst's question, what worked, still matters. The difference is that a marketer with AI skills can act on the answer the same day."
+    },
+    {
+      "type": "p",
+      "html": "These skills build on marketing judgement rather than on code. You set the brief, the tone and the line on what is safe to publish. AI drafts the work, and you approve it."
+    },
+    {
+      "type": "h2",
+      "id": "marketing-analytics-course-vs-ai-course-which-skills-do-you-get",
+      "text": "Marketing Analytics Course vs AI Course: Which Skills Do You Get?",
+      "live": "Marketing Analytics Course vs AI Course: Which Skills Do You Get?",
+      "toc": "Side-by-side comparison"
+    },
+    {
+      "type": "p",
+      "html": "Here is how the two paths compare for a working marketer in India:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "",
+        "Marketing analytics course",
+        "AI for Marketing Professionals (Learnbay)"
+      ],
+      "rows": [
+        [
+          "Main goal",
+          "Measure campaigns and report what worked",
+          "Use AI to create, check and ship marketing work faster"
+        ],
+        [
+          "Core skills",
+          "Campaign data, attribution, dashboards and A/B tests",
+          "Marketing prompts, brand assistants, campaign visuals, audience research, AI ad copy and brand AI checks"
+        ],
+        [
+          "What you build",
+          "Reports and dashboards",
+          "4 projects: a brand and campaign assistant, festive offer campaign visuals, an ad-copy agent team and a quality review of your assistant"
+        ],
+        [
+          "Coding",
+          "Often SQL or Python in deeper courses",
+          "No coding needed"
+        ],
+        [
+          "Best for",
+          "People aiming for a full-time analyst role",
+          "Marketing professionals with 1+ years of experience"
+        ],
+        [
+          "How you learn",
+          "Varies, from self-paced videos to classroom courses",
+          "100% live, instructor-led classes with 1:1 mentorship and doubt sessions"
+        ],
+        [
+          "Certificate",
+          "Varies by provider",
+          "IIT Patna certification"
+        ],
+        [
+          "Duration",
+          "Varies widely by provider",
+          "16 weeks, in 5 modules"
+        ]
+      ],
+      "caption": "The Learnbay column is taken from the AI for Marketing Professionals program page."
+    },
+    {
+      "type": "p",
+      "html": "Both paths use data. The analytics course teaches you to read it. The AI course teaches you to put AI to work on your brand documents, your campaigns and your copy, and then to measure how well that AI performs. In the last module of the Learnbay program, you score your brand assistant's answers and track AI usage and cost on BI dashboards, so your analytics habits carry straight over."
+    },
+    {
+      "type": "h2",
+      "id": "which-course-should-a-marketing-professional-choose",
+      "text": "Which Course Should a Marketing Professional Choose?",
+      "live": "Which Course Should a Marketing Professional Choose?",
+      "toc": "Which one fits you"
+    },
+    {
+      "type": "p",
+      "html": "Start from the job you want next, rather than from the course title."
+    },
+    {
+      "type": "p",
+      "html": "<strong>Choose a marketing analytics course if:</strong>"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "You want to move into a full-time marketing analyst or reporting role.",
+        "You enjoy SQL, spreadsheets and building dashboards more than making campaigns.",
+        "Your team needs one person to own tracking and attribution."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "<strong>Choose an AI course for marketing professionals if:</strong>"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "You work in marketing, have 1+ years of experience and want to grow in a marketing role.",
+        "You want AI to help with brand questions, campaign visuals and ad copy.",
+        "You have never written code. None is needed.",
+        "You want live classes and projects you can show at work or in an interview."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "For most working marketers, the AI course is the bigger step forward. It builds on what you already do every day, and the projects show up in your very next campaign. If your goal is deeper data work with GenAI on top, Learnbay's <a href=\"/artificial-intelligence/generative-ai-analytics-course\">Data &amp; Business Analytics with GenAI</a> program is built for that path."
+    },
+    {
+      "type": "h2",
+      "id": "what-do-you-learn-in-an-ai-course-for-marketing-professionals",
+      "text": "What Do You Learn in an AI Course for Marketing Professionals?",
+      "live": "What Do You Learn in an AI Course for Marketing Professionals?",
+      "toc": "What you learn"
+    },
+    {
+      "type": "p",
+      "html": "Learnbay's AI for Marketing Professionals runs for 16 weeks in 5 modules. Each module after the first ends with a project week, so every new skill turns into something you can show."
+    },
+    {
+      "type": "h3",
+      "id": "module-1-how-ai-works-and-prompting-weeks-1-2",
+      "text": "Module 1: How AI Works and Prompting (Weeks 1-2)",
+      "live": "Module 1: How AI Works and Prompting (Weeks 1-2)",
+      "toc": "Module 1: prompting"
+    },
+    {
+      "type": "p",
+      "html": "How modern AI models work, what tokens and temperature mean, and when to choose fine-tuning or RAG. You compare GPT, Claude, Gemini, Llama and Perplexity, then write prompts for everyday marketing tasks with frameworks such as R-T-C-F, CO-STAR and RISEN. In class, you run a marketing prompt at three temperature settings and compare the answers."
+    },
+    {
+      "type": "h3",
+      "id": "module-2-ai-on-your-own-documents-weeks-3-5",
+      "text": "Module 2: AI on Your Own Documents (Weeks 3-5)",
+      "live": "Module 2: AI on Your Own Documents (Weeks 3-5)",
+      "toc": "Module 2: your documents"
+    },
+    {
+      "type": "p",
+      "html": "How AI finds the right passage, and how Retrieval-Augmented Generation (RAG) keeps answers grounded in your own documents. You prepare and split brand guidelines, build a pipeline with LangChain, LangGraph and LangSmith in Google Colab with Hugging Face embeddings, Pinecone and Groq, and make every answer show its source. You also learn the safe use of company data in prompts."
+    },
+    {
+      "type": "h3",
+      "id": "module-3-ai-for-content-weeks-6-9",
+      "text": "Module 3: AI for Content (Weeks 6-9)",
+      "live": "Module 3: AI for Content (Weeks 6-9)",
+      "toc": "Module 3: AI content"
+    },
+    {
+      "type": "p",
+      "html": "Four weeks on AI content. You create images with the P.R.O.M.P.T. framework and negative prompts in ChatGPT, Gemini and Stable Diffusion tools, edit them with inpainting and keep a product the same across pictures. Then you move to text-to-speech, voice cloning, text-to-video and decks made from a brief. The last week covers responsible brand content: bias and representation, copyright, harm prevention and consent for voice cloning."
+    },
+    {
+      "type": "h3",
+      "id": "module-4-ai-agents-for-your-function-weeks-10-13",
+      "text": "Module 4: AI Agents for Your Function (Weeks 10-13)",
+      "live": "Module 4: AI Agents for Your Function (Weeks 10-13)",
+      "toc": "Module 4: AI agents"
+    },
+    {
+      "type": "p",
+      "html": "From generative AI to agentic AI. You build your first AI agent in a no-code tool, learn trust and safety for agents, including human approval for irreversible actions, and then build a team of agents with clear roles and hand-offs. You connect agents to CRMs, spreadsheets and communication platforms. In class, a practice agent updates a campaign calendar only after you approve."
+    },
+    {
+      "type": "h3",
+      "id": "module-5-aiops-keeping-ai-reliable-weeks-14-16",
+      "text": "Module 5: AIOps: Keeping AI Reliable (Weeks 14-16)",
+      "live": "Module 5: AIOps: Keeping AI Reliable (Weeks 14-16)",
+      "toc": "Module 5: reliable AI"
+    },
+    {
+      "type": "p",
+      "html": "What goes wrong after launch and how to catch it: KPIs for accuracy, latency, cost and drift, observability with LangSmith, test sets, AI evaluators, alerts, and AI usage and cost on BI dashboards. This is where marketing analytics thinking pays off, because you measure the AI the same way you measure a campaign."
+    },
+    {
+      "type": "p",
+      "html": "See the <a href=\"/ai-course-for-marketing-professionals\">full AI for Marketing Professionals syllabus, module by module</a>, with every class practice and project."
+    },
+    {
+      "type": "h2",
+      "id": "what-projects-do-you-build-in-an-ai-course-for-marketing",
+      "text": "What Projects Do You Build in an AI Course for Marketing?",
+      "live": "What Projects Do You Build in an AI Course for Marketing?",
+      "toc": "Projects you build"
+    },
+    {
+      "type": "p",
+      "html": "Projects are what you show your manager or an interviewer. The program has 4, one in each of Modules 2 to 5, and Module 1 has hands-on prompt exercises in class."
+    },
+    {
+      "type": "checklist",
+      "twoCol": true,
+      "items": [
+        {
+          "title": "Brand and campaign assistant.",
+          "html": "A chatbot that reads your brand guidelines and past campaign reports and answers team questions, with the source beside every answer. Sample documents are provided.",
+          "cross": false
+        },
+        {
+          "title": "Festive offer campaign visuals.",
+          "html": "One campaign picture for an online brand in three sizes: a feed post, a story and a banner, all in one matching style. No design skills needed.",
+          "cross": false
+        },
+        {
+          "title": "Ad-copy agent team.",
+          "html": "An audience researcher, a copywriter and a brand reviewer, built in a no-code tool. You get three ad-copy options that follow the brand rules, and you approve the result.",
+          "cross": false
+        },
+        {
+          "title": "Quality review of your assistant.",
+          "html": "A second AI scores every answer your brand assistant gives, so you see which questions it gets wrong and what to fix.",
+          "cross": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Together they form a marketing AI portfolio, with three campaign visuals ready to post. Use it to grow in your current role or to move to a new one."
+    },
+    {
+      "type": "p",
+      "html": "Read the story as an illustration. Priya runs social media for a consumer brand in Pune. Every week she answers the same tone and logo questions from agencies, waits for a designer to resize banners and writes ad copy late at night. After a program like this, she points agencies to a brand assistant, turns one visual into three formats herself and lets an agent team draft three ad options that she reviews in the morning. Her analytics report still lands every Monday. Now she has the time to act on it."
+    },
+    {
+      "type": "h2",
+      "id": "how-much-does-a-marketing-analytics-course-cost",
+      "text": "How Much Does a Marketing Analytics Course Cost?",
+      "live": "How Much Does a Marketing Analytics Course Cost?",
+      "toc": "Fee and duration"
+    },
+    {
+      "type": "p",
+      "html": "Fees vary widely. Short self-paced analytics courses cost the least, live cohort courses cost more, and university master's degrees cost the most and take the longest. The fee alone tells you little, so compare what each fee buys:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Live classes or recordings.</strong> Live classes keep you on track alongside a full-time job, and you can ask questions as you go.",
+        "<strong>Projects.</strong> Count the projects you finish, and check whether they use marketing work or generic data sets.",
+        "<strong>Certificate.</strong> Check who issues it and whether the fee covers it.",
+        "<strong>Career help.</strong> Mock interviews, resume reviews and job support add value long after the last class.",
+        "<strong>Time.</strong> A course you finish while working is worth more than a longer one you drop halfway."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Learnbay's AI for Marketing Professionals is ₹90,000 + GST, one fee with everything included: live, instructor-led classes, 5 modules in 16 weeks, 4 marketing projects, 1:1 mentorship and doubt sessions, resume and LinkedIn reviews, 3 mock interviews, 1 year of job support and IIT Patna certification. You can pay at once, or in no-cost EMIs, and your Program Advisor shares the monthly plan."
+    },
+    {
+      "type": "p",
+      "html": "On time, plan for 16 weeks of live classes, plus practice time on your projects. The program is designed for marketing professionals who keep working while they learn."
+    },
+    {
+      "type": "h2",
+      "id": "why-choose-learnbays-ai-for-marketing-professionals",
+      "text": "Why Choose Learnbay's AI for Marketing Professionals?",
+      "live": "Why Choose Learnbay's AI for Marketing Professionals?",
+      "toc": "The Learnbay program"
+    },
+    {
+      "type": "p",
+      "html": "Learnbay's <a href=\"/ai-course-for-marketing-professionals\">AI for Marketing Professionals</a> program is built around the work marketers do every day: brand questions, campaign visuals and ad copy. It is a 16-week, 100% live course for marketing professionals with 1+ years of experience, with IIT Patna certification from Vishlesan i-Hub Foundation, IIT Patna. No coding is needed."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Projects from marketing work.</strong> A brand assistant, campaign visuals, an ad-copy agent team and a quality review, each built around real marketing tasks.",
+        "<strong>Four weeks on AI content.</strong> Images, audio, video and presentations, made with AI tools.",
+        "<strong>You stay in control.</strong> Your brand assistant shows its source, a brand reviewer checks every ad option and you approve the result.",
+        "<strong>Responsible use of AI.</strong> Copyright, bias, consent for voice cloning and safe use of company data.",
+        "<strong>Career support.</strong> 1 year of job and placement support with unlimited job access, interview support and profile review, plus resume and LinkedIn reviews and 3 mock interviews with industry leaders."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Learnbay has upskilled 40,000+ professionals, with 9,000+ career transitions, and its learners work at 350+ companies. To get started, sit in a live demo class, talk to your Program Advisor about your role and goal, and then <a href=\"/ai-course-for-marketing-professionals\">reserve your seat in AI for Marketing Professionals</a>."
+    }
+  ],
+  "faq": {
+    "heading": "FAQs",
+    "live": null,
+    "id": "faqs",
+    "items": [
+      {
+        "q": "What is a marketing analytics course?",
+        "a": "A marketing analytics course teaches you to measure marketing with data: campaign data, attribution, web analytics, A/B tests and dashboards. It suits people who want to report on what worked and why. Many marketers now add AI skills on top, so they can act on those findings faster."
+      },
+      {
+        "q": "What is the difference between a marketing analytics course and an AI course for marketing professionals?",
+        "a": "A marketing analytics course teaches you to measure campaigns and report results. An AI course for marketing professionals teaches you to use AI in the work itself: brand assistants, campaign visuals and ad-copy agents. Learnbay's AI for Marketing Professionals also teaches you to measure your AI, by scoring your brand assistant's answers in Module 5."
+      },
+      {
+        "q": "Should I take a digital marketing analytics course or learn AI for marketing?",
+        "a": "Take a digital marketing analytics course if you want a full-time analyst role built around tracking and dashboards. If you run campaigns, write copy or manage a brand, AI skills help you create and check work faster in your current role. Learnbay's AI for Marketing Professionals is built for that, with 16 weeks of live classes and no coding."
+      },
+      {
+        "q": "What does a marketing analyst course teach?",
+        "a": "A marketing analyst course usually covers spreadsheets, an analytics tool, dashboards, attribution, A/B testing and often SQL. It prepares you to turn campaign data into reports and decisions. Marketers who want to grow in brand, content or campaign roles often choose an AI course for marketing professionals as their next step."
+      },
+      {
+        "q": "Which is the best AI course for marketing professionals in India?",
+        "a": "Look for live classes, real marketing projects and a recognised certificate. Learnbay's AI for Marketing Professionals gives you all three: 16 weeks of 100% live classes, 4 marketing projects and IIT Patna certification from Vishlesan i-Hub Foundation. No coding is needed."
+      },
+      {
+        "q": "Do I need coding for an AI course for marketing professionals?",
+        "a": "No coding is needed for Learnbay's AI for Marketing Professionals. You can join without a coding background, and you build your AI agents in a no-code tool. The program is for marketing professionals with 1+ years of experience."
+      },
+      {
+        "q": "How long is the AI for Marketing Professionals course?",
+        "a": "16 weeks, in 5 modules. Plan for live classes, plus practice time on your projects. Each module after the first ends with a project."
+      },
+      {
+        "q": "What is the fee for AI for Marketing Professionals, and can I pay in EMIs?",
+        "a": "The program fee is ₹90,000 + GST, one fee with everything included. You can pay at once, or in no-cost EMIs. Ask your Program Advisor for your monthly plan."
+      },
+      {
+        "q": "Is there placement support after the course?",
+        "a": "Yes. You get 1 year of job and placement support with unlimited job access, interview support and profile review, plus resume and LinkedIn reviews and 3 mock interviews with industry leaders."
+      }
+    ],
+    "source": ""
+  }
+}

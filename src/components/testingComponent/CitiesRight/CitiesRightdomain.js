@@ -1553,7 +1553,7 @@ const CitiesRightCopy = ({
               <li>Advance Data Science & AI Program</li>
               <li style={{ color: "#0072bc" }}>
                 <a
-                  href="https://www.learnbay.co/datascience/executive-program-in-data-science-and-ai-by-iit-guwahati"
+                  href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program"
                   target="_blank"
                 >
                   Executive Program in Data Science & AI from IIT Guwahati
@@ -1570,7 +1570,7 @@ const CitiesRightCopy = ({
               </li>
               <li style={{ color: "#0072bc" }}>
                 <a
-                  href="https://www.learnbay.co/datascience/advance-data-analytics-program-iit-guwahati"
+                  href="https://www.learnbay.co/artificial-intelligence/generative-ai-analytics-course"
                   target="_blank"
                 >
                   Advance Data Analytics Certification from IIT Guwahati

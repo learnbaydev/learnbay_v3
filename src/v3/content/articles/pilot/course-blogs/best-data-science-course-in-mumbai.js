@@ -11,7 +11,7 @@ import { AUTHOR, REVIEWER, a, ext, h2, h3, note, p, quick, readTime, slug } from
  * science course in Thane / Navi Mumbai"; no heading here uses those phrases, and the city page is linked once near the
  * top and once in the closing CTA (plus the lead blocks' buttons).
  *
- * Learnbay program: Data Science and GenAI Program (course-ds.ts, /data-science-genai-program): 9 months, ₹1,20,000 + GST,
+ * Learnbay program: Data Science and GenAI Program (course-ds.ts, /datascience/data-science-and-ai-master-certification-program): 9 months, ₹1,20,000 + GST,
  * no-cost EMI over 6, 9 or 12 months (no monthly figure), IBM course completion + capstone project certificates (client,
  * 10 Dec 2026: data science content names Learnbay "Learnbay + IBM"; the DS and AI Master Program "Learnbay + IBM +
  * Microsoft"; IIT Patna belongs to the AI and data analytics programs only), 8 to 15 live industry projects and 2 to 3
@@ -59,11 +59,11 @@ const CHECKED = "10 December 2026";
 const CITY = "/datascience/mumbai/data-science-course-training-in-mumbai";
 const AI_CITY = "/datascience/mumbai/artificial-intelligence-ai-course-training-mumbai";
 const ML_CITY = "/datascience/mumbai/machine-learning-course-training-in-mumbai";
-const PROGRAM = "/data-science-genai-program";
+const PROGRAM = "/datascience/data-science-and-ai-master-certification-program";
 const DS_MASTER = "/datascience/data-science-and-ai-master-certification-program";
 const GENAI_MASTER = "/genai-and-agentic-ai-master-program";
 const ML_PROGRAM = "/datascience/artificial-intelligence-certification-course";
-const BFSI = "/datascience/data-science-for-bfsi-professional";
+const BFSI = "/ai-course-for-bfsi-professionals";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const INDIA_BLOG = "/blogs/best-data-science-course-in-india";
 const AI_BLOG = "/blogs/best-ai-courses-in-mumbai";

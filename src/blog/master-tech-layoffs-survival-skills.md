@@ -118,7 +118,7 @@ Decision intelligence plays a vital role in today’s AI-powered era. It combine
 
 In short, decision intelligence bridges the quality and speed gaps that the majority of decision-makers face. Even the top <b>AI skills</b> prefer specialists with decision intelligence to tackle trade-offs with proactive solutions.
 
-Pursuing a <a href="https://www.learnbay.co/data-science-genai-program" target="_blank">data science course online</a> with AI-enriched modules can help you master <b>essential skills</b> to thrive in 2027.
+Pursuing a <a href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program" target="_blank">data science course online</a> with AI-enriched modules can help you master <b>essential skills</b> to thrive in 2027.
 
 ### Where will you apply these skills in real-world cases?
 
@@ -156,7 +156,7 @@ No wonder AI models are marking impressive growth. But they need a strong infras
 
 ### Why is it hard to replace in the AI age?
 
-Pursuing an AI course or a <a href="https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai" target="_blank">software engineer masters programs</a> has become crucial for aspirants to avoid layoffs. As AI expands its presence across major industries, experts with strong cloud and data literacy will remain in demand.
+Pursuing an AI course or a <a href="https://www.learnbay.co/ai-engineering-master-program" target="_blank">software engineer masters programs</a> has become crucial for aspirants to avoid layoffs. As AI expands its presence across major industries, experts with strong cloud and data literacy will remain in demand.
 
 Today, lean teams with solid cloud, data, and <b>AI skills</b> are in greater demand than a generic workforce. Hence, anyone with such skills will be hard for companies to replace.
 

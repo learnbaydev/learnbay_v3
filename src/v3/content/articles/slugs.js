@@ -98,7 +98,19 @@ export const CLOUD_GUIDE_SLUGS = [
     "it-support-to-cloud-engineer",
 ];
 
-export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS, ...CLOUD_GUIDE_SLUGS];
+/** the seven course guides of the 2027 program pages (reference branch A2P2-31-Dec, 31 Dec 2026); own stylesheet
+ *  (components/Blog/v3/BlogV3P27.jsx, `v3styles: p27` in the frontmatter) */
+export const P27_GUIDE_SLUGS = [
+    "hr-analytics-course-vs-ai-course-for-hr-professionals",
+    "marketing-analytics-course-vs-ai-course-for-marketing",
+    "bfsi-analytics-vs-ai-course-for-banking-and-finance",
+    "advanced-cyber-security-course-vs-ai-security-course",
+    "masters-in-generative-ai-vs-genai-master-certification",
+    "best-dsa-course-for-ai-engineers-in-india",
+    "iit-patna-ai-course-guide",
+];
+
+export const ARTICLE_SLUGS = [BLOG_SLUG, FDE_BLOG_SLUG, ...FDE_MORE_BLOG_SLUGS, ...RELEASE_1211_BLOG_SLUGS, ...COURSE_BLOG_SLUGS, ...CLOUD_GUIDE_SLUGS, ...P27_GUIDE_SLUGS];
 const SLUG_SET = new Set(ARTICLE_SLUGS);
 
 export function isArticleSlug(slug) {

@@ -1,0 +1,505 @@
+{
+  "slug": "best-dsa-course-for-ai-engineers-in-india",
+  "layout": "v2",
+  "title": "Best DSA Course in India for AI Engineers (2027)",
+  "description": "How to pick the best DSA course in India as a working professional: live practice, problem patterns, system design and mock interviews for AI roles.",
+  "canonical": "https://www.learnbay.co/blogs/best-dsa-course-for-ai-engineers-in-india",
+  "ogImage": "https://www.learnbay.co/adlearnbay/v3/images/share/p27-ai-engineering.jpg",
+  "keywords": "best dsa course in india, dsa course for working professionals, dsa and system design course, dsa for ai engineers",
+  "h1": "Best DSA Course in India for AI Engineers: What to Check and What to Learn",
+  "h1Highlight": "Best DSA Course in India",
+  "eyebrow": null,
+  "category": "Course guides",
+  "standfirst": "What to check before you pay for DSA prep, why AI engineering interviews now pair DSA with AI system design, and a learning order that works around a full-time job.",
+  "caption": null,
+  "facts": [
+    {
+      "value": "6",
+      "label": "things to check before you pick a DSA course"
+    },
+    {
+      "value": "5",
+      "label": "DSA layers, from arrays to dynamic programming"
+    },
+    {
+      "value": "5",
+      "label": "mock interviews in Learnbay's AI engineering program"
+    }
+  ],
+  "author": {
+    "name": "Sonalisha Mohanty",
+    "url": "/blogs/author/sonalisha-mohanty",
+    "initials": "SM",
+    "bio": "Writes Learnbay’s long-form course comparisons, reading published syllabi module by module against what hiring managers actually test for.",
+    "photo": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/v3/images/authors/sonalisha-mohanty.webp"
+  },
+  "published": "2026-12-31T00:00:00+05:30",
+  "modified": "2026-12-31T00:00:00+05:30",
+  "readTime": "11 min",
+  "cover": {
+    "src": "/adlearnbay/v3/images/share/p27-ai-engineering.jpg",
+    "alt": "Best DSA course in India for AI engineers: data structures, algorithms and AI system design for working developers",
+    "width": 1200,
+    "height": 630
+  },
+  "program": {
+    "source": "live-card",
+    "label": "LEARNBAY PROGRAM",
+    "title": "AI Engineering with GenAI & Agentic AI",
+    "meta": "32 weeks · 100% live classes · Microsoft certification · ₹1,59,000 + GST",
+    "cta": "Explore the program",
+    "href": "/ai-engineering-master-program"
+  },
+  "bodyProgramLinks": [
+    {
+      "href": "/ai-engineering-master-program",
+      "count": 3
+    }
+  ],
+  "finalCta": {
+    "title": "DSA alone, or DSA with AI engineering?",
+    "text": "Tell a counsellor what you code today and the role you want next. You will get a straight answer on which path fits your experience and how the AI engineering program prepares you for each interview round.",
+    "primaryCta": "Talk to a counsellor"
+  },
+  "breadcrumbName": "Best DSA Course for AI Engineers",
+  "itemList": null,
+  "liveLdTypes": [],
+  "related": [
+    "masters-in-generative-ai-vs-genai-master-certification",
+    "iit-patna-ai-course-guide",
+    "advanced-cyber-security-course-vs-ai-security-course"
+  ],
+  "next": null,
+  "blocks": [
+    {
+      "type": "p",
+      "html": "The <strong>best DSA course in India</strong> for a working developer has live problem-solving classes, practice organised by problem patterns, system design in the same course and mock interviews with real feedback. If you are aiming at AI engineering roles, add one more check: the course should connect DSA to AI system design and real AI projects, because interviews for those roles now test all three."
+    },
+    {
+      "type": "p",
+      "html": "This guide is for developers, Cloud, DevOps and QA professionals in India who want to prepare for product company interviews or move into AI engineering. It covers why DSA still matters for AI roles, what to check before you pay, a learning order, pure DSA prep against a combined path, the projects that prove your skills, cost and time, and how Learnbay's AI engineering program teaches DSA."
+    },
+    {
+      "type": "h2",
+      "id": "why-do-ai-engineering-interviews-test-dsa-and-system-design",
+      "text": "Why Do AI Engineering Interviews Test DSA and System Design?",
+      "live": "Why Do AI Engineering Interviews Test DSA and System Design?",
+      "toc": "Why DSA for AI roles"
+    },
+    {
+      "type": "p",
+      "html": "AI engineering is still software engineering. An AI engineer builds services that call models, search documents, run agents and serve real users. That code has to be fast, correct and affordable to run, and DSA is how interviewers check that you can write such code under pressure."
+    },
+    {
+      "type": "p",
+      "html": "An interview loop for an AI engineering role usually mixes three kinds of rounds:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Coding rounds.</strong> Arrays, hashing, trees, graphs and dynamic programming, solved live while you explain your thinking.",
+        "<strong>System design rounds.</strong> How you would build a service that scales: APIs, caching, queues, databases and failure handling.",
+        "<strong>AI system design and project rounds.</strong> How you would design a RAG system or an agent workflow, choose a model, control cost and latency, and keep answers safe. Interviewers often ask you to walk through something you built."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "This is why <strong>DSA for AI engineers</strong> looks different from DSA for a pure coding test. The problems are the same, but you also need to say where they show up in AI systems: a trie behind autocomplete, a heap for top-K results, a hash map as a cache, a graph for an agent workflow, and Big O when you estimate the cost of a retrieval step."
+    },
+    {
+      "type": "h2",
+      "id": "what-should-you-check-before-choosing-a-dsa-course-in-india",
+      "text": "What Should You Check Before Choosing a DSA Course in India?",
+      "live": "What Should You Check Before Choosing a DSA Course in India?",
+      "toc": "What to check"
+    },
+    {
+      "type": "p",
+      "html": "Most DSA courses cover a similar topic list. What separates a good one is how you practise and what it adds around the topics. Check these six things before you pay:"
+    },
+    {
+      "type": "checklist",
+      "twoCol": true,
+      "items": [
+        {
+          "title": "Live problem-solving classes.",
+          "html": "An instructor solves problems live, takes your questions and reviews your approach. Recorded videos alone make it easy to watch solutions without learning to find them.",
+          "cross": false
+        },
+        {
+          "title": "Practice by problem patterns.",
+          "html": "Sliding window, two pointers, binary search variations, backtracking, BFS, DFS and memoisation. Patterns let you solve problems you have never seen before.",
+          "cross": false
+        },
+        {
+          "title": "System design in the same course.",
+          "html": "Interviews for experienced developers ask for design as well as code. A course that stops at DSA leaves half of your preparation to you.",
+          "cross": false
+        },
+        {
+          "title": "Mock interviews with feedback.",
+          "html": "Timed rounds with an industry expert who tells you what to fix: your approach, your explanation and your code.",
+          "cross": false
+        },
+        {
+          "title": "Projects that use DSA.",
+          "html": "One project where your choice of data structure made a real service faster is worth more in an interview than a long list of solved problems.",
+          "cross": false
+        },
+        {
+          "title": "A plan that fits a full-time job.",
+          "html": "Live classes you can attend around work, a clear goal for each week and time set aside for practice.",
+          "cross": false
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "id": "red-flags-to-watch-for",
+      "text": "Red Flags to Watch For",
+      "live": "Red Flags to Watch For",
+      "toc": "Red flags"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>A job promise tied to a problem count.</strong> Solving a set number of problems does not decide an interview. How you think and explain does.",
+        "<strong>A topic list with no live practice.</strong> Reading solutions is not the same as finding them.",
+        "<strong>No system design, or design only as a short add-on.</strong> You will need it for most experienced roles.",
+        "<strong>Mock interviews that are only quizzes.</strong> You need a person who watches you solve, then gives feedback."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "which-dsa-path-fits-you",
+      "text": "Which DSA Path Fits You?",
+      "live": "Which DSA Path Fits You?",
+      "toc": "Which path fits you"
+    },
+    {
+      "type": "p",
+      "html": "Start from where you are today and the role you want next."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>You are preparing for your first developer job.</strong> A pure DSA course with plenty of practice is a sensible start. Get comfortable with one language and coding basics first.",
+        "<strong>You need a quick refresher before one interview.</strong> Focused revision of the main patterns and a few timed practice rounds may be enough.",
+        "<strong>You are a developer with 1+ years of experience aiming at product companies.</strong> You need DSA and system design together, because interviews at your level ask for both.",
+        "<strong>You are a developer, Cloud, DevOps or QA professional aiming at AI engineering roles.</strong> You need DSA, system design and AI engineering in one path: LLM apps, RAG, AI agents and LLMOps, with projects that show all of it. This is exactly the path <a href=\"/ai-engineering-master-program\">AI Engineering with GenAI & Agentic AI</a> is built for, and it is the strongest choice for a working professional who wants an AI role."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Not sure where you stand? A quick check of your current level helps. If trees, graphs or dynamic programming feel shaky, start the learning order below from the top."
+    },
+    {
+      "type": "h2",
+      "id": "which-dsa-topics-should-you-learn-and-in-what-order",
+      "text": "Which DSA Topics Should You Learn, and in What Order?",
+      "live": "Which DSA Topics Should You Learn, and in What Order?",
+      "toc": "Topics in order"
+    },
+    {
+      "type": "p",
+      "html": "Learn in layers. Each layer uses the one before it, and each ends with problems you can solve without a hint. This order follows Term 7 of Learnbay's AI engineering syllabus, Data Structures & Algorithms:"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "<strong>Complexity, arrays and hashing.</strong> Big O and space complexity made practical, array and matrix patterns, hash tables and collision handling, then two-sum, sliding window and frequency problems.",
+        "<strong>Linked lists, stacks and queues.</strong> Singly, doubly and circular lists; loop detection, reversal and merging; stacks, queues, deques and priority queues, with the interview patterns for each.",
+        "<strong>Searching, sorting and recursion.</strong> Binary search and its variations; merge, quick, heap and counting sort; divide and conquer; backtracking with N-Queens and Sudoku.",
+        "<strong>Trees, tries and heaps.</strong> Traversals, binary search trees and balanced trees; lowest common ancestor and serialisation; tries for prefix search; heaps for top-K problems.",
+        "<strong>Graphs, greedy methods and dynamic programming.</strong> BFS, DFS and cycle detection; Dijkstra and minimum spanning trees; greedy strategy for scheduling problems; memoisation, tabulation, knapsack and edit distance."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Give layers 4 and 5 the most time. Trees, graphs and dynamic programming are the topics many candidates find hardest, and they are also where AI systems lean on DSA: tries and heaps in search, graphs in agent workflows and routing."
+    },
+    {
+      "type": "h3",
+      "id": "how-to-practise-each-layer",
+      "text": "How to Practise Each Layer",
+      "live": "How to Practise Each Layer",
+      "toc": "How to practise"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Solve by pattern, not by count.</strong> Group problems by the pattern they use, and learn to spot the pattern from the question.",
+        "<strong>Say your approach out loud first.</strong> Interviews grade how you explain as much as the code you write.",
+        "<strong>State time and space complexity every time.</strong> Make it a habit, not an afterthought.",
+        "<strong>Revisit problems a week later.</strong> Solve them again without notes. If you cannot, you memorised the answer instead of the idea."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "pure-dsa-prep-or-dsa-with-ai-system-design-which-should-you-choose",
+      "text": "Pure DSA Prep or DSA With AI System Design: Which Should You Choose?",
+      "live": "Pure DSA Prep or DSA With AI System Design: Which Should You Choose?",
+      "toc": "DSA only vs combined"
+    },
+    {
+      "type": "p",
+      "html": "Pure DSA courses serve one goal well: clearing coding rounds. If your goal is an AI engineering role, the interview asks for more. Here are the two paths side by side:"
+    },
+    {
+      "type": "table",
+      "head": [
+        "What you get",
+        "Pure DSA prep",
+        "DSA with AI engineering (AI Engineering with GenAI & Agentic AI)"
+      ],
+      "rows": [
+        [
+          "Main goal",
+          "Clear coding rounds",
+          "Clear coding, system design and AI design rounds, and do the AI engineering job"
+        ],
+        [
+          "DSA coverage",
+          "Arrays to dynamic programming",
+          "Arrays to dynamic programming in Term 7, with an interview-style project"
+        ],
+        [
+          "System design",
+          "Varies; often taught separately",
+          "Term 6: system design foundations, AI system design, APIs, caching, Kafka and fault tolerance"
+        ],
+        [
+          "AI skills",
+          "Not part of the course",
+          "Python for AI, ML and Transformers, LLM apps and RAG, AI agents, LLMOps and guardrails"
+        ],
+        [
+          "Projects",
+          "Practice problems",
+          "12 hands-on projects and a capstone on your track"
+        ],
+        [
+          "Interview prep",
+          "Varies by course",
+          "5 mock interviews with an industry expert: technical and HR rounds, with detailed feedback"
+        ],
+        [
+          "Career support",
+          "Varies by course",
+          "GitHub portfolio, resume and LinkedIn reviews, and direct job referrals"
+        ],
+        [
+          "Certificate",
+          "Varies by course",
+          "Microsoft certification and 2 AI Co-Lab project certificates"
+        ]
+      ],
+      "caption": "The Learnbay column is from the 2027 syllabus of AI Engineering with GenAI & Agentic AI."
+    },
+    {
+      "type": "p",
+      "html": "Pure DSA prep is a good fit for a fresher or a short refresher. For a working professional who wants an AI role, the combined path is the stronger next step: you prepare for every round of the interview and build the AI work you will talk about in it."
+    },
+    {
+      "type": "h2",
+      "id": "how-does-system-design-fit-into-dsa-prep-for-ai-engineers",
+      "text": "How Does System Design Fit Into DSA Prep for AI Engineers?",
+      "live": "How Does System Design Fit Into DSA Prep for AI Engineers?",
+      "toc": "System design for AI"
+    },
+    {
+      "type": "p",
+      "html": "DSA is about the right structure inside one program. System design is about the right structure across a whole service. A strong <strong>DSA and system design course</strong> teaches them as one skill, because interviewers move from one to the other in the same conversation."
+    },
+    {
+      "type": "p",
+      "html": "For AI products, system design adds questions a classic backend round does not ask:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "How do you route requests across models, and fall back when one provider fails?",
+        "Where do retrieval, memory and orchestration sit in a RAG or multi-agent product?",
+        "How do you trade off cost, latency, accuracy and safety?",
+        "How do you keep an LLM API fast when traffic jumps, with streaming, queues, caching and rate limits?"
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Learnbay's program teaches this in Term 6, AI System Design & Backend Engineering, right before the DSA term. You cover high-level and low-level design, SOLID principles and design patterns, model gateways and fallbacks, FastAPI and gRPC services, Redis caching, CAP theorem, sharding and replication, and event-driven pipelines with Kafka. When you reach DSA, you already know where each data structure earns its place in a real system."
+    },
+    {
+      "type": "h2",
+      "id": "which-projects-prove-your-dsa-and-ai-engineering-skills",
+      "text": "Which Projects Prove Your DSA and AI Engineering Skills?",
+      "live": "Which Projects Prove Your DSA and AI Engineering Skills?",
+      "toc": "Projects that prove it"
+    },
+    {
+      "type": "p",
+      "html": "Interviewers trust what you built more than what you solved. These projects from Learnbay's AI engineering syllabus show DSA and design working together:"
+    },
+    {
+      "type": "checklist",
+      "twoCol": true,
+      "items": [
+        {
+          "title": "The Search Box Engine.",
+          "html": "Build autocomplete and a result cache from scratch with tries, heaps and hash maps, then explain the speed of each choice as you would in an interview.",
+          "cross": false
+        },
+        {
+          "title": "The API That Survives Launch Day.",
+          "html": "Build an LLM API that stays fast when traffic jumps, with streaming, queues and rate limits. Prove it with a load test.",
+          "cross": false
+        },
+        {
+          "title": "The Architecture Defence.",
+          "html": "Design a multi-tenant AI platform, estimate its cost and defend your choices in a design review.",
+          "cross": false
+        },
+        {
+          "title": "The AI Traffic Controller.",
+          "html": "A capstone choice: a model gateway that routes each request to the best model by cost, speed and quality, with caching and fallbacks, shown with a load test.",
+          "cross": false
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Each one gives you a clear interview story: the problem, the structure you chose, the trade-off and the result. Put them on GitHub with a short write-up of the design."
+    },
+    {
+      "type": "h3",
+      "id": "which-roles-do-these-skills-lead-to",
+      "text": "Which Roles Do These Skills Lead To?",
+      "live": "Which Roles Do These Skills Lead To?",
+      "toc": "Roles"
+    },
+    {
+      "type": "p",
+      "html": "The goal is the AI Engineer role, with the specialisation shaped by the work you already do. In Term 8 of the program you pick one of three tracks:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Developer track.</strong> AI product back ends and developer copilots, design reviews and trade-off documents, and system design interview practice.",
+        "<strong>Cloud & DevOps track.</strong> Kubernetes for AI workloads and GPU scaling, AIOps agents that watch and repair systems, and AI inside CI/CD pipelines.",
+        "<strong>QA track.</strong> LLM and agent testing, red teaming and safety testing, and AI-driven test automation."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "common-mistakes-in-dsa-preparation",
+      "text": "Common Mistakes in DSA Preparation",
+      "live": "Common Mistakes in DSA Preparation",
+      "toc": "Mistakes to avoid"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Counting problems instead of learning patterns.</strong> A big number on a practice site does not show an interviewer how you think.",
+        "<strong>Skipping complexity.</strong> Every answer needs its time and space cost, said clearly.",
+        "<strong>Practising in silence.</strong> Interviews are spoken. Practise explaining as you solve.",
+        "<strong>Leaving system design for later.</strong> For experienced roles, design rounds carry as much weight as coding rounds.",
+        "<strong>No project to talk about.</strong> Without something you built, the project round has nothing to stand on.",
+        "<strong>Preparing with no feedback.</strong> Mock interviews with an expert show you the gaps you cannot see yourself."
+      ]
+    },
+    {
+      "type": "h2",
+      "id": "how-does-learnbays-ai-engineering-program-teach-dsa",
+      "text": "How Does Learnbay's AI Engineering Program Teach DSA?",
+      "live": "How Does Learnbay's AI Engineering Program Teach DSA?",
+      "toc": "The Learnbay program"
+    },
+    {
+      "type": "p",
+      "html": "<a href=\"/ai-engineering-master-program\">AI Engineering with GenAI & Agentic AI</a> is Learnbay's 32-week, 100% live AI engineering course for developers, Cloud, DevOps and QA professionals with 1+ years of experience and basic coding. It takes you from Python to a live AI product across 8 terms, with AI system design and DSA as full terms of their own:"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "<strong>Term 1 (weeks 1-4):</strong> Python for AI Engineering.",
+        "<strong>Term 2 (weeks 5-7):</strong> Foundation for GenAI: machine learning, deep learning, NLP and Transformers.",
+        "<strong>Term 3 (weeks 8-13):</strong> Advanced Generative AI: prompt and context engineering, LLM apps, RAG, LangChain and LlamaIndex, and fine-tuning.",
+        "<strong>Term 4 (weeks 14-17):</strong> Agentic AI & Automation with LangGraph, CrewAI, Microsoft Agent Framework and MCP.",
+        "<strong>Term 5 (weeks 18-20):</strong> LLMOps, Guardrails & Responsible AI.",
+        "<strong>Term 6 (weeks 21-25):</strong> AI System Design & Backend Engineering.",
+        "<strong>Term 7 (weeks 26-29):</strong> Data Structures & Algorithms.",
+        "<strong>Term 8 (weeks 30-32):</strong> your track (Developer, Cloud & DevOps or QA) and your capstone."
+      ]
+    },
+    {
+      "type": "p",
+      "html": "Interview preparation is built in. You solve DSA and system design problems the way interviews ask them, take 5 mock interviews with an industry expert across technical and HR rounds with detailed feedback, and get resume and LinkedIn reviews plus direct job referrals, with complete support until you are placed. You finish with a GitHub portfolio, a live capstone and Microsoft certification."
+    },
+    {
+      "type": "p",
+      "html": "For a developer aiming at AI roles, this is the modern version of DSA prep: the coding rounds, the design rounds and the AI work employers now ask for, in one path. See the <a href=\"/ai-engineering-master-program\">full AI engineering syllabus, projects and tracks</a>."
+    },
+    {
+      "type": "h2",
+      "id": "how-much-does-a-dsa-course-cost-in-india-and-how-long-does-it-take",
+      "text": "How Much Does a DSA Course Cost in India, and How Long Does It Take?",
+      "live": "How Much Does a DSA Course Cost in India, and How Long Does It Take?",
+      "toc": "Cost and time"
+    },
+    {
+      "type": "p",
+      "html": "Fees for DSA courses in India vary widely with the format. Self-paced video courses cost the least, live mentored courses cost more, and longer programs that add system design, projects and placement support cost the most. Compare what you get for the fee, not the fee alone: live classes, feedback, mock interviews and projects."
+    },
+    {
+      "type": "p",
+      "html": "Time depends on where you start. A developer who codes every day moves through the five DSA layers faster than someone who has not written code for a while. Be careful with any promise of one fixed timeline for everyone."
+    },
+    {
+      "type": "p",
+      "html": "AI Engineering with GenAI & Agentic AI runs for 32 weeks: live classes, plus practice time on your projects. The fee is ₹1,59,000 + GST, with everything included: live, instructor-led classes, 12 hands-on projects, a capstone on your track, AI Co-Lab experience, a 3-year flexible subscription, 5 mock interviews, resume help and job referrals, and Microsoft certification. You can pay at once, or in no-cost EMIs from ₹7,999/month."
+    }
+  ],
+  "faq": {
+    "heading": "FAQs",
+    "live": null,
+    "id": "faqs",
+    "items": [
+      {
+        "q": "Which is the best DSA course in India?",
+        "a": "It depends on your goal. For a working professional aiming at AI roles, pick a course that teaches DSA beside system design and real AI projects, with live classes and mock interviews. In Learnbay's AI Engineering with GenAI & Agentic AI, Term 7 is Data Structures & Algorithms, after AI system design, and you take 5 mock interviews with an industry expert."
+      },
+      {
+        "q": "Which DSA course is best for working professionals?",
+        "a": "Choose live classes you can attend around a full-time job, practice by problem patterns, system design in the same course and mock interviews with feedback. AI Engineering with GenAI & Agentic AI is 32 weeks of 100% live classes for developers, Cloud, DevOps and QA professionals with 1+ years of experience."
+      },
+      {
+        "q": "Do AI engineers need DSA?",
+        "a": "Yes. AI engineers build services that must be fast, correct and affordable, and interviews for AI roles usually include coding rounds on DSA. You should also be able to explain where structures such as tries, heaps, hash maps and graphs show up in AI systems."
+      },
+      {
+        "q": "Is there a DSA and system design course in one program?",
+        "a": "Yes. Learnbay's AI Engineering with GenAI & Agentic AI teaches AI System Design & Backend Engineering in Term 6 and Data Structures & Algorithms in Term 7. The Developer track in Term 8 adds system design interview practice."
+      },
+      {
+        "q": "Which DSA topics should I learn for interviews?",
+        "a": "Learn complexity, arrays and hashing first, then linked lists, stacks and queues, then searching, sorting and recursion, then trees, tries and heaps, and finally graphs, greedy methods and dynamic programming. Practise by pattern and state time and space complexity for every answer."
+      },
+      {
+        "q": "How long does it take to learn DSA?",
+        "a": "It depends on how often you code and where you start. Someone who codes every day moves faster than someone returning after a break. In Learnbay's AI engineering program, the DSA term runs in weeks 26 to 29 of a 32-week live program."
+      },
+      {
+        "q": "Which language should I use for DSA as an AI engineer?",
+        "a": "Use the language you will code in at interviews and at work. For AI engineering that is usually Python, since AI services, models and agents are written in it. Term 1 of Learnbay's program builds the Python you need for AI."
+      },
+      {
+        "q": "Do I need to know coding to join Learnbay's AI engineering program?",
+        "a": "Yes, basic coding. The program is for developers, Cloud, DevOps and QA professionals with 1+ years of experience. Term 1 builds the Python you need for AI."
+      },
+      {
+        "q": "What is the fee for Learnbay's AI engineering program?",
+        "a": "The program fee is ₹1,59,000 + GST, with everything included. You can pay at once, or in no-cost EMIs from ₹7,999/month."
+      }
+    ],
+    "source": ""
+  }
+}

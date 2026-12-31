@@ -41,7 +41,7 @@ const ARVIND = "https://www.arvind.com/about-us";
 const MARUTI = "https://www.businesstoday.in/industry/story/maruti-suzuki-starts-production-at-fourth-gujarat-plant-takes-total-annual-capacity-to-2-9-million-units-546238-2026-07-30";
 const GUJ_CHEM = "https://egov.eletsonline.com/2026/11/central-gujarat-powering-indias-chemicals-and-petrochemicals-growth/";
 const MUMBAI = "/datascience/mumbai/data-science-course-training-in-mumbai";
-const MANAGERS = "/datascience/data-science-ai-for-managers";
+const MANAGERS = "/genai-agentic-ai-managers-leaders";
 export const DS_AHMEDABAD_CITY = {
     course: "ds",
     place: "india",
@@ -637,7 +637,7 @@ const COPY = {
     closing: {
         title: "Check how data-ready you are, in 10 minutes.",
         body: "A short online test measures your skills against data roles in Gujarat. Want to talk instead? Call or WhatsApp us.",
-        related: ["Exploring finance analytics? See the ", link("data science program for BFSI professionals", "/datascience/data-science-for-bfsi-professional"), "."],
+        related: ["Exploring finance analytics? See the ", link("data science program for BFSI professionals", "/ai-course-for-bfsi-professionals"), "."],
     },
     areasLede: "Learners take the live online classes from across Ahmedabad, Gandhinagar and GIFT City.",
     sources: [

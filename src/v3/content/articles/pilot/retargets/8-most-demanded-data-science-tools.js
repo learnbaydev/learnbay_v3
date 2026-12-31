@@ -13,7 +13,7 @@ import { a, at, ext, h2, p, quick, retargeted, scrub, table } from "./kit";
  * ("Jupyter supports over 40 programming languages, including Python, R, Julia, and Scala"); Stanford HAI 2026 AI
  * Index report page ("Organizational adoption reached 88%", report released 13 Apr 2026). Two long paragraphs split.
  */
-const DS = "/data-science-genai-program";
+const DS = "/datascience/data-science-and-ai-master-certification-program";
 const DS_HUB = "/datascience/data-science-course-training-in-india";
 const B = (s) => `/blogs/${s}`;
 const src = (href, label) => `(${ext(href, label)})`;

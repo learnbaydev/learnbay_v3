@@ -4,13 +4,13 @@ export const TabData = [
     title: 'Popular Program',
     courseName: [
       {
-        CName: 'Advanced Data Science & GenAI Master Program',
-        hours: '13 Months',
+        CName: 'Advanced Data Science & GenAI Master',
+        hours: '44 weeks',
         url: '/datascience/data-science-and-ai-master-certification-program',
       },
       {
-        CName: 'GenAI & Agentic AI Master Program',
-        hours: '9 Months',
+        CName: 'GenAI and Agentic AI Master Program',
+        hours: '28 weeks',
         url: '/genai-and-agentic-ai-master-program',
       },
       {
@@ -19,23 +19,18 @@ export const TabData = [
         url: '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
       },
       {
-        CName: 'SDE Master Program With GenAI & Agentic AI ',
-        hours: '11 Months',
-        url: '/artificial-intelligence/sde-master-program-genai-agentic-ai ',
-      },
-      {
         CName: 'GenAI & AgenticAI for Cloud & DevOps',
         hours: '5 Months',
         url: '/genai-agentic-ai-for-cloud-devops',
       },
       {
-        CName: 'Applied AI Practitioner Program ',
-        hours: '4 Months',
+        CName: 'AI Practitioner Master Certification',
+        hours: '24 weeks',
         url: '/artificial-intelligence/applied-ai-practitioner-program',
       },
       {
-        CName: 'AI Engineering Master Program',
-        hours: '9 Months',
+        CName: 'AI Engineering with GenAI & Agentic AI',
+        hours: '32 weeks',
         url: '/ai-engineering-master-program',
       },
     ],
@@ -45,13 +40,13 @@ export const TabData = [
     title: 'GenAI & Agentic AI',
     courseName: [
       {
-        CName: 'GenAI & Agentic AI Master Program',
-        hours: '9 Months',
+        CName: 'GenAI and Agentic AI Master Program',
+        hours: '28 weeks',
         url: '/genai-and-agentic-ai-master-program',
       },
       {
-        CName: 'GenAI & Agentic AI For Managers & Leaders ',
-        hours: '5 months ',
+        CName: 'AI for Managers & Leaders',
+        hours: '16 weeks',
         url: '/genai-agentic-ai-managers-leaders',
       },
       {
@@ -70,8 +65,8 @@ export const TabData = [
         url: '/genai-agentic-ai-program',
       },
       {
-        CName: 'Applied AI Practitioner Program ',
-        hours: '4 months ',
+        CName: 'AI Practitioner Master Certification',
+        hours: '24 weeks',
         url: '/artificial-intelligence/applied-ai-practitioner-program',
       },
       // {
@@ -127,8 +122,8 @@ export const TabData = [
     title: 'Master Certification',
     courseName: [
       {
-        CName: 'GenAI & Agentic AI Master Certification Program ',
-        hours: '9 months',
+        CName: 'GenAI and Agentic AI Master Program',
+        hours: '28 weeks',
         url: '/genai-and-agentic-ai-master-program',
       },
       {
@@ -137,14 +132,9 @@ export const TabData = [
         url: '/cloud-and-devops/ai-powered-cloud-devops-masters-certification',
       },
       {
-        CName: 'SDE Master Program With GenAI & Agentic AI',
-        hours: '11 months',
-        url: '/artificial-intelligence/sde-master-program-genai-agentic-ai ',
-      },
-      {
-        CName: 'Advanced Data Science & GenAI Master Program',
-        hours: '13 months',
-        url: '/datascience/data-science-and-ai-master-certification-program ',
+        CName: 'Advanced Data Science & GenAI Master',
+        hours: '44 weeks',
+        url: '/datascience/data-science-and-ai-master-certification-program',
       },
     ],
   },
@@ -152,11 +142,6 @@ export const TabData = [
     id: 'SDE',
     title: 'Software Developer Program',
     courseName: [
-      {
-        CName: 'SDE Master Program With GenAI & Agentic AI',
-        hours: '11 months',
-        url: '/artificial-intelligence/sde-master-program-genai-agentic-ai ',
-      },
       {
         CName: 'GenAI and Agentic AI for Software Developers',
         hours: '5 months',
@@ -173,8 +158,8 @@ export const TabData = [
         url: '/artificial-intelligence/forward-deployed-engineer-course-fde-career-transition',
       },
       {
-        CName: 'AI Engineering Master Program',
-        hours: '9 Months',
+        CName: 'AI Engineering with GenAI & Agentic AI',
+        hours: '32 weeks',
         url: '/ai-engineering-master-program',
       },
     ],
@@ -184,30 +169,14 @@ export const TabData = [
     title: 'Data Science & GenAI',
     courseName: [
       {
-        CName: 'Advanced Data Science & GenAI Master Program',
-        hours: '13 months',
+        CName: 'Advanced Data Science & GenAI Master',
+        hours: '44 weeks',
         url: '/datascience/data-science-and-ai-master-certification-program',
       },
       {
-        CName: 'Data Science & GenAI Program ',
-        hours: '9 months ',
-        url: '/data-science-genai-program',
-      },
-      {
-        CName: 'Data Analytics and Business Analytics with Generative AI',
-        hours: '6 months',
+        CName: 'Data & Business Analytics with GenAI',
+        hours: '28 weeks',
         url: '/artificial-intelligence/generative-ai-analytics-course',
-      },
-    ],
-  },
-  {
-    id: "Master's Degree",
-    title: "Master's Degree",
-    courseName: [
-      {
-        CName: "Master's Degree in CS: Data Science and Generative AI",
-        hours: '18 months',
-        url: '/datascience/data-science-and-ai-masters-in-cs',
       },
     ],
   },

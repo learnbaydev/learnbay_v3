@@ -23,7 +23,8 @@ const googleBotContent = (g) => {
     return parts.join(", ");
 };
 
-export function MetaHead({ m, preloads = [], children }) {
+/* `themeColor`: a page's own browser colour; `zoom`: pinch-zoom allowed (the 2027 pages, 31 Dec 2026) */
+export function MetaHead({ m, preloads = [], themeColor = "#ebebe6", zoom = false, children }) {
     const title = typeof m.title === "object" && m.title ? m.title.absolute : m.title;
     const og = m.openGraph ?? {};
     const tw = m.twitter ?? {};
@@ -32,9 +33,9 @@ export function MetaHead({ m, preloads = [], children }) {
     const tags = [];
     const meta = (k, attrs) => tags.push(<meta key={k} {...attrs} />);
 
-    tags.push(<meta key="viewport" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />);
+    tags.push(<meta key="viewport" name="viewport" content={zoom ? "width=device-width, initial-scale=1" : "width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"} />);
     preloads.forEach((p, i) => tags.push(<link key={`pl${i}`} rel="preload" as="image" {...p} />));
-    meta("theme-color", { name: "theme-color", content: "#ebebe6" });
+    meta("theme-color", { name: "theme-color", content: themeColor });
     tags.push(<title key="title">{title}</title>);
     if (m.description) meta("description", { name: "description", content: m.description });
     (m.authors ?? []).forEach((a, i) => {

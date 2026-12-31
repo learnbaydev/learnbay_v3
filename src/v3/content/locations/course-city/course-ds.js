@@ -5,7 +5,7 @@ import { ASSET } from "@/v3/lib/asset";
 /**
  * The Data Science city pages sell what they sell today: the Data Science and GenAI Program (₹1,20,000 + GST, the
  * live DS city pages' fee block; its modules are the program page's: Python for GenAI, Foundation for GenAI, ...).
- * Facts are the program page's (/data-science-genai-program): 9 months, live online / hybrid, IBM course completion
+ * Facts are the program page's (/datascience/data-science-and-ai-master-certification-program): 9 months, live online / hybrid, IBM course completion
  * certificate, capstone project certificate, no-cost EMI over 6, 9 or 12 months. Client, 10 Dec 2026: IIT Patna is not named on
  * data science pages (it belongs to the AI and data analytics programs); IBM is this program's certification partner.
  * No monthly EMI figure is published for this program, so the copy says "no-cost EMI" without a number.
@@ -55,7 +55,7 @@ const TOOL_GROUPS = [
 export const DS_COURSE = {
     key: "ds",
     program: "Data Science and GenAI Program",
-    programHref: "/data-science-genai-program",
+    programHref: "/datascience/data-science-and-ai-master-certification-program",
     crumb: { name: "Data Science Courses", href: "/data-science-courses" },
     hub: { href: `${DS_HUB}#faq`, label: "data science course in India page" },
     interest: "Data Science & AI Courses",
@@ -70,7 +70,7 @@ export const DS_COURSE = {
     flexi: "3-year",
     liveHours: null,
     modules: DS_MODULES,
-    modulesLink: { href: "/data-science-genai-program#curriculum", label: "See all {n} topics in the full syllabus" },
+    modulesLink: { href: "/datascience/data-science-and-ai-master-certification-program#curriculum", label: "See all {n} topics in the full syllabus" },
     projects: null,
     tools: TOOL_GROUPS,
     certLines: [

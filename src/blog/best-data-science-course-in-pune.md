@@ -658,7 +658,7 @@ _Program roadmap, Data Science & GenAI Master Program, as listed in the 2026 bro
 
 ::verdict{from=verdictLearnbay}
 
-A shorter 9-month [Data Science and GenAI Program](https://www.learnbay.co/data-science-genai-program) is available for learners who want a lighter track.
+A shorter 9-month [Data Science and GenAI Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program) is available for learners who want a lighter track.
 
 **Career help and credentials:** Career Services Pro brings resume reviews, 5 mock interviews and job referrals, and course access lasts 3 years. Learners earn IBM, Microsoft and IIT Patna certifications, plus AI Co-Lab project certificates.
 
@@ -920,7 +920,7 @@ In the end, the **best data science course in Pune** is the one that gives you l
 ### Related Learnbay programs
 
 - [Data Science & GenAI Master Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program) (13 months · 100% live · Viman Nagar lab): For working professionals · [Brochure](https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026_live/Data_Science_and_GenAI_Master_Program.pdf)
-- [Data Science and GenAI Program](https://www.learnbay.co/data-science-genai-program) (9 months): A shorter track for tech and non-tech learners · [Brochure](https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026_live/Data_Science_and_GenAI_Program.pdf)
+- [Data Science and GenAI Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program) (9 months): A shorter track for tech and non-tech learners · [Brochure](https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026_live/Data_Science_and_GenAI_Program.pdf)
 - [GenAI & Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program) (9 months · live): If you want to move into GenAI engineering
 
 ## FAQs

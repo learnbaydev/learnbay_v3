@@ -557,7 +557,7 @@ export function lineup(programs, discoveryCount) {
                 accent: "#048aca",
             },
             {
-                href: "/artificial-intelligence/sde-master-program-genai-agentic-ai",
+                href: "/ai-engineering-master-program",
                 cohort: "Live Cohort",
                 name: "SDE Master Program, GenAI & Agentic AI",
                 certified: "IBM & MICROSOFT CERTIFIED",

@@ -15,7 +15,7 @@ export const FDE_DELHI_BLOG_LINKS = [
     },
     {
         section: "which-program-suits-your-background-a-delhi-ncr-guide",
-        html: `Rather skip the client-facing work? Developers can consider the ${ln("/artificial-intelligence/sde-master-program-genai-agentic-ai", "SDE Master Program in GenAI and Agentic AI")}, cloud and DevOps engineers ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and analysts ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}.`,
+        html: `Rather skip the client-facing work? Developers can consider the ${ln("/ai-engineering-master-program", "SDE Master Program in GenAI and Agentic AI")}, cloud and DevOps engineers ${ln("/genai-agentic-ai-for-cloud-devops", "GenAI and Agentic AI for Cloud and DevOps")}, and analysts ${ln("/artificial-intelligence/generative-ai-analytics-course", "Data Analytics with Generative AI")}.`,
     },
     {
         section: "fde-pay-in-delhi-ncr-six-salary-sources-compared",

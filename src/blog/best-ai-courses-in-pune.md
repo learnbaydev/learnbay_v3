@@ -789,7 +789,7 @@ data:
       - 40-hour electives including Backend Engineering for RAG Microservices
       - IBM and Microsoft certification, hybrid project lab in Viman Nagar
     primaryCta: Explore the SDE program
-    primaryHref: https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai
+    primaryHref: https://www.learnbay.co/ai-engineering-master-program
     secondaryCta: Talk to a counsellor
     secondaryHref: popup
     stats:
@@ -1037,7 +1037,7 @@ data:
           - ₹1,59,000 + GST
         highlight: true
       - - Software developer or SDE
-        - '[SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai)'
+        - '[SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/ai-engineering-master-program)'
         - 7 to 8 months
         - ₹1,59,000 + GST
       - - AI or platform engineer
@@ -1505,7 +1505,7 @@ Learnbay also offers an [AI Engineering Master Program](https://www.learnbay.co/
 - **LLMOps and Production Deployment (1 month).** LLM lifecycle, evaluation traces, FastAPI, containers, inference serving, RAG and agent deployment pipelines, latency and token-cost monitoring, and rollback.
 - **Ethics, Guardrails and Responsible AI (2 weeks).** Bias, hallucination, input and output validation, human approval loops, audit logs and governance.
 
-**What sets it apart.** The program forks by role. Software developers can take the [SDE Master Program](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai) with DSA and System Design. Platform engineers can take the [AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program).
+**What sets it apart.** The program forks by role. Software developers can take the [SDE Master Program](https://www.learnbay.co/ai-engineering-master-program) with DSA and System Design. Platform engineers can take the [AI Engineering Master Program](https://www.learnbay.co/ai-engineering-master-program).
 
 Domain electives cover BFSI, healthcare, retail, manufacturing, cloud and DevOps, and managers and leaders. That matters in Pune, where BFSI and manufacturing GCCs hire heavily.
 
@@ -1799,7 +1799,7 @@ Anyone eager to crack an AI role as a fresher should focus on projects first and
 
 A developer with 3 years of Java or Python experience in Hinjewadi does not need six weeks of descriptive statistics. That developer needs to build LLM services, design retrieval microservices, orchestrate multi-agent workflows and still clear a DSA and system design round.
 
-The [Learnbay SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai) is built around that path:
+The [Learnbay SDE Master Program in GenAI and Agentic AI](https://www.learnbay.co/ai-engineering-master-program) is built around that path:
 
 - Python for GenAI, Foundation for GenAI and Advanced Generative AI
 - Agentic AI and Automation, and LLMOps and Production Deployment
@@ -1998,7 +1998,7 @@ The first group teaches agents and tools but skips classical ML and production w
 
 That third group matches how Pune’s GCCs hire in 2026.
 
-If you are a working professional who wants that full path with a Pune project lab, the [Learnbay GenAI and Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program), certified by IBM, Microsoft and IIT Patna, is the closest fit among the **best AI courses in Pune**. If you are a software engineer, the [SDE Master Program](https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai) keeps DSA and System Design in the same track.
+If you are a working professional who wants that full path with a Pune project lab, the [Learnbay GenAI and Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program), certified by IBM, Microsoft and IIT Patna, is the closest fit among the **best AI courses in Pune**. If you are a software engineer, the [SDE Master Program](https://www.learnbay.co/ai-engineering-master-program) keeps DSA and System Design in the same track.
 
 If you want a long, WES-recognised diploma and can study mostly through recorded content, upGrad + IIIT Bangalore is an option. If you already know ML and want research depth on agents, IISc + TalentSprint is worth the higher fee. If you are a fresher who can study full-time, C-DAC ACTS Pune remains a solid foundation.
 

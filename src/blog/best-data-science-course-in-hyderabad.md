@@ -709,7 +709,7 @@ _Program roadmap for the Data Science & GenAI Master Program, from the 2026 broc
 
 ::verdict{from=verdictLearnbay}
 
-The 9-month [Data Science and GenAI Program](https://www.learnbay.co/data-science-genai-program) is the shorter route for learners who want a lighter track.
+The 9-month [Data Science and GenAI Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program) is the shorter route for learners who want a lighter track.
 
 **Support and certificates:** Career Services Pro brings CV reviews, referrals to hiring partners and 5 mock interviews. Course access stays open for 3 years on the flexible subscription. IBM, Microsoft and IIT Patna each issue a certificate, and AI Co-Lab projects earn their own.
 
@@ -967,7 +967,7 @@ Put simply, the **best data science course in Hyderabad** fits your career stage
 ### Related Learnbay programs
 
 - [Data Science & GenAI Master Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program) (13 months · 100% live · HITEC City capstone sessions): The full program for working professionals · [Brochure](https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026_live/Data_Science_and_GenAI_Master_Program.pdf)
-- [Data Science and GenAI Program](https://www.learnbay.co/data-science-genai-program) (9 months): A lighter version for learners from tech and non-tech roles · [Brochure](https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026_live/Data_Science_and_GenAI_Program.pdf)
+- [Data Science and GenAI Program](https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program) (9 months): A lighter version for learners from tech and non-tech roles · [Brochure](https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026_live/Data_Science_and_GenAI_Program.pdf)
 - [GenAI & Agentic AI Master Program](https://www.learnbay.co/genai-and-agentic-ai-master-program) (9 months · live): The route into GenAI engineering roles
 
 ## FAQs

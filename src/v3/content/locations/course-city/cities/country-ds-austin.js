@@ -186,7 +186,7 @@ const COPY = {
         ],
         whoMore: [
             "Managing analysts rather than coding daily? Then the ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             " program fits better; more than 300 of its learners moved into data project lead or manager roles.",
         ],
         fitH3: "Does This Program Fit Your Situation?",

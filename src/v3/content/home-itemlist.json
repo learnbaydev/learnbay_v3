@@ -171,13 +171,13 @@
      "sameAs": "https://www.learnbay.co"
     },
     "educationalCredentialAwarded": "SDE Master Certification With GenAI & Agentic AI",
-    "url": "https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai",
+    "url": "https://www.learnbay.co/ai-engineering-master-program",
     "offers": {
      "@type": "Offer",
      "price": "159000",
      "priceCurrency": "INR",
      "availability": "https://schema.org/InStock",
-     "url": "https://www.learnbay.co/artificial-intelligence/sde-master-program-genai-agentic-ai",
+     "url": "https://www.learnbay.co/ai-engineering-master-program",
      "category": "Software Developer Program"
     },
     "hasCourseInstance": {

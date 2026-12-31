@@ -69,7 +69,7 @@ const Accordion = () => {
           <ul style={{ marginLeft: '20px' }}>
             <a
               style={{ color: '#2D9CD7', fontWeight: '600' }}
-              href="https://www.learnbay.co/datascience/data-science-certification-courses"
+              href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program"
               target="_blank"
             >
               <li>Data Science Foundation Program </li>
@@ -77,7 +77,7 @@ const Accordion = () => {
             <br />
             <a
               style={{ color: '#2D9CD7', fontWeight: '600' }}
-              href="https://www.learnbay.co/datascience/data-science-ai-for-freshers"
+              href="https://www.learnbay.co/artificial-intelligence/generative-ai-analytics-course"
               target="_blank"
             >
               {' '}
@@ -102,7 +102,7 @@ const Accordion = () => {
             <br />
             <a
               style={{ color: '#2D9CD7', fontWeight: '600' }}
-              href="https://www.learnbay.co/datascience/data-science-and-ai-masters-in-cs"
+              href="https://www.learnbay.co/datascience/data-science-and-ai-master-certification-program"
               target="_blank"
             >
               <li>Master’s Degree in CS: Data Science and AI</li>

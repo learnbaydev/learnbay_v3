@@ -191,7 +191,7 @@ const COPY = {
         ],
         whoMore: [
             "Do you already run a team at a bank or insurer? Then look at ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             " too; over 300 learners from it stepped into data science lead or manager jobs.",
         ],
         fitH3: "Will This Program Suit You?",

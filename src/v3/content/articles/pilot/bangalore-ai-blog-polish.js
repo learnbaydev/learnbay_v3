@@ -246,7 +246,7 @@ const APART = [
 /** the scenario table, for the bottom line */
 const SCENARIOS = [
     ["Working professional, 1+ years, want live training and interview prep", `<a href="${PROGRAM}">Learnbay GenAI and Agentic AI Master Program</a>`, "Live training, interview prep and a BTM Layout classroom"],
-    ["Software engineer, want to stay on the engineering track", `<a href="/artificial-intelligence/sde-master-program-genai-agentic-ai">Learnbay SDE Master Program</a>`, "The only program here combining GenAI, Agentic AI, LLMOps, production deployment, DSA and system design in one track"],
+    ["Software engineer, want to stay on the engineering track", `<a href="/ai-engineering-master-program">Learnbay SDE Master Program</a>`, "The only program here combining GenAI, Agentic AI, LLMOps, production deployment, DSA and system design in one track"],
     ["Product or business role, no coding wanted", `<a href="/artificial-intelligence/applied-ai-practitioner-program">Learnbay Applied AI & Business Analytics</a>`, "No coding needed; built for BAs, BFSI, marketing, supply chain, HR and consulting"],
     ["Already an ML engineer, want research depth on agents", "IISc Bangalore with TalentSprint", "Research-grade depth on agents, with IISc campus visits"],
     ["Want an institute brand name", "IIIT Bangalore with upGrad", "An IIIT Bangalore certificate at INR 1,40,000, with a Microsoft immersion"],

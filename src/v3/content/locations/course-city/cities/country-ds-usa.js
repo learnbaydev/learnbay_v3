@@ -187,7 +187,7 @@ const COPY = {
         ],
         whoMore: [
             "Managing a team? In that case, the ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             " program suits you better; 300+ of its learners now work as data science project leads or managers.",
         ],
         fitH3: "Is This Program a Good Fit?",

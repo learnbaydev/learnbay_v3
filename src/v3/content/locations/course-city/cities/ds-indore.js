@@ -201,7 +201,7 @@ const COPY = {
         ],
         whoMore: [
             "Managing a team? The ",
-            link("Data Science and AI for Managers", "/datascience/data-science-ai-for-managers"),
+            link("Data Science and AI for Managers", "/genai-agentic-ai-managers-leaders"),
             " program may fit better. Want GenAI depth alongside data science? Compare the ",
             link("Data Science and AI Master Program", "/datascience/data-science-and-ai-master-certification-program"),
             ".",

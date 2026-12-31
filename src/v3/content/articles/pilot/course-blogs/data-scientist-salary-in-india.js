@@ -26,7 +26,7 @@ import { a, ext, h2, h3, p, quick, note, readTime, slug, AUTHOR, REVIEWER } from
  */
 const SLUG = "data-scientist-salary-in-india";
 const URL = `https://www.learnbay.co/blogs/${SLUG}`;
-const PROGRAM = "/data-science-genai-program";
+const PROGRAM = "/datascience/data-science-and-ai-master-certification-program";
 const INDEED = "https://in.indeed.com/career/data-scientist/salaries";
 const INDEED_PUNE = "https://in.indeed.com/career/data-scientist/salaries/Pune--Maharashtra";
 const AB = "https://www.ambitionbox.com/profile/data-scientist-salary";
