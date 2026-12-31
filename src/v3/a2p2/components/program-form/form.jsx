@@ -44,7 +44,7 @@ const WORDS = {
     },
 };
 export const formTitle = (intent) => WORDS[intent].title;
-export function ProgramForm({ intent = "callback", interest, course, source, heading: Heading = "h2", className, }) {
+export function ProgramForm({ intent = "callback", interest, course, source, download, heading: Heading = "h2", className, }) {
     const w = WORDS[intent];
     const optIn = intent !== "emi";
     const uid = useId();
@@ -78,6 +78,15 @@ export function ProgramForm({ intent = "callback", interest, course, source, hea
                 return;
             }
             setSentTo(`+${dial} ${values.phone}`);
+            // learnbay_v3: the page's brochure PDF is served as an attachment, so the page stays open
+            if (download) {
+                const link = document.createElement("a");
+                link.href = download;
+                link.download = "";
+                document.body.appendChild(link);
+                link.click();
+                link.remove();
+            }
         }
         catch {
             setStatus("error");
@@ -86,8 +95,11 @@ export function ProgramForm({ intent = "callback", interest, course, source, hea
     if (sentTo)
         return (<div className={cn("pf-done", className)} role="status">
         <CircleCheck aria-hidden strokeWidth={1.75} className="size-9"/>
-        <Heading>{w.done}</Heading>
-        <p>{w.sent(sentTo)}</p>
+        <Heading>{download ? "Your brochure is downloading" : w.done}</Heading>
+        {download ? (<p>
+            An academic counsellor will call {sentTo} shortly. If the download did not start,{" "}
+            <a href={download} style={{ textDecoration: "underline" }}>open the brochure</a>.
+          </p>) : (<p>{w.sent(sentTo)}</p>)}
       </div>);
     const error = (k) => errors[k]?.message ? (<p id={id(`${k}-error`)} className="pf-error">
         <CircleAlert aria-hidden strokeWidth={2} className="size-4"/>
@@ -102,7 +114,7 @@ export function ProgramForm({ intent = "callback", interest, course, source, hea
     return (<form noValidate onSubmit={handleSubmit(onSubmit)} className={cn("pf-form", className)} aria-labelledby={id("title")}>
       <div className="pf-head">
         <Heading id={id("title")}>{w.title}</Heading>
-        <p>{w.sub}</p>
+        <p>{download ? "Share your details and the PDF downloads right away." : w.sub}</p>
       </div>
 
       <div>

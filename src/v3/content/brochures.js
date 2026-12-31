@@ -51,4 +51,18 @@ export const BROCHURES = {
     // the Advanced program: its 2027 brochure (190+ hours, INR 70,000) replaces the 19 Oct file under the same name (upload
     // it before deploying; 24 Dec 2026)
     "/cloud-and-devops/advanced-cloud-computing-and-devops-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Advanced_Cloud_and_Devops_Program.pdf",
+    // the 13 program pages of the 2027 release: each program's own brochure (client zip, 31 Dec 2026; upload before deploying)
+    "/ai-engineering-master-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_Engineering_with_GenAI_and_Agentic_AI_2027.pdf",
+    "/datascience/advance-data-science-certification-courses": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_for_Data_Professionals_2027.pdf",
+    "/datascience/data-science-and-ai-master-certification-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Data_Science_with_GenAI_and_Agentic_AI_2027.pdf",
+    "/artificial-intelligence/generative-ai-analytics-course": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Data_and_Business_Analytics_with_GenAI_2027.pdf",
+    "/genai-and-agentic-ai-master-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/GenAI_and_Agentic_AI_Master_Program_2027.pdf",
+    "/genai-agentic-ai-managers-leaders": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_for_Managers_and_Leaders_2027.pdf",
+    "/artificial-intelligence/applied-ai-practitioner-program": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Applied_AI_Practitioner_2027.pdf",
+    "/ai-course-for-hr-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_for_HR_Professionals_2027.pdf",
+    "/ai-course-for-marketing-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_for_Marketing_Professionals_2027.pdf",
+    "/ai-course-for-bfsi-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_for_BFSI_Professionals_2027.pdf",
+    "/ai-course-for-healthcare-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_for_Healthcare_Professionals_2027.pdf",
+    "/ai-course-for-manufacturing-and-supply-chain": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_for_Manufacturing_and_Supply_Chain_2027.pdf",
+    "/ai-security-and-governance-course": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/AI_Security_and_Governance_2027.pdf",
 };
