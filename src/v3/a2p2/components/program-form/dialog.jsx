@@ -1,4 +1,5 @@
 "use client";
+import { BROCHURES } from "@/v3/content/brochures";
 import { V3_PORTAL_ID } from "@/v3/lib/portal";
 import { Dialog } from "@base-ui/react/dialog";
 import { usePathname } from "next/navigation";
@@ -30,7 +31,7 @@ export default function ProgramFormDialog({ info, isOpen, setOpen, opts, version
             </p>
           </div>
           <div className="pf-side">
-            <ProgramForm key={version} intent={intent} interest={info.interest} course={info.name} source={`${intent === "callback" ? "dialog" : intent}:${path}`}/>
+            <ProgramForm key={version} download={intent === "brochure" ? BROCHURES[path] : undefined} intent={intent} interest={info.interest} course={info.name} source={`${intent === "callback" ? "dialog" : intent}:${path}`}/>
           </div>
           <Dialog.Close className="pf-close" aria-label="Close">
             <X aria-hidden strokeWidth={2} className="size-5"/>
