@@ -31,10 +31,11 @@ export const BROCHURES = {
     "/datascience/india/data-science-course-training-in-kochi": DS_GENAI,
     "/datascience/india/data-science-course-training-in-noida": DS_GENAI,
     "/datascience/bangalore/data-science-course-training-in-marathahalli": DS_GENAI,
-    // 28 to 30 Dec 2026: no-IBM pages; the brochure still names IBM, linked for now as on the DS blogs above
+    // 28 to 31 Dec 2026: no-IBM pages; the brochure still names IBM, linked for now as on the DS blogs above
     "/datascience/india/data-science-course-training-in-lucknow": DS_GENAI,
     "/datascience/india/data-science-course-training-in-chandigarh": DS_GENAI,
     "/datascience/india/data-science-course-training-in-ahmedabad": DS_GENAI,
+    "/datascience/india/data-science-course-training-in-dehradun": DS_GENAI,
     // the Cloud & DevOps role pages (22 Dec 2026): each role's 2027 brochure, uploaded 22 Dec under the same names; each
     // career guide offers its own role's brochure
     "/cloud-and-devops/cloud-computing-and-devops-for-network-professionals": "https://brochureslearnbay.s3.ap-south-1.amazonaws.com/2026/Cloud_and_Devops_Engineering_For_Network_Professionals.pdf",
