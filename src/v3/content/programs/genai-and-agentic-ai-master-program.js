@@ -460,7 +460,7 @@ export const genaiMasterProgram = {
                         ]
                     },
                     {
-                        "title": "Stable Defusion",
+                        "title": "Stable Diffusion",
                         "topics": [
                             "Diffusion Model Fundamentals",
                             "Text-to-Image Generation Pipelines",
@@ -607,7 +607,7 @@ export const genaiMasterProgram = {
                         "topics": [
                             "Packaging GenAI applications for consistent deployment.",
                             "Serving LLM-powered APIs using containers.",
-                            "Localand cloud-ready inference setups."
+                            "Local and cloud-ready inference setups."
                         ]
                     },
                     {
@@ -665,16 +665,16 @@ export const genaiMasterProgram = {
         eyebrowH3: "Industry Recognized Certification Course",
         h2: "Certification in Collaboration with Microsoft",
         points: [
-            "Earn an Industry-certified Microsoft certificate , validating your skills",
+            "Earn an Industry-certified Microsoft certificate, validating your skills",
             "Showcase your expertise & enhance your resume highlighting job ready skills",
             "Boost job opportunities and earnings with Microsoft’s certification"
         ],
         others: [
             {
-                "title": "Capstone Project Certificate from Renowened Industry",
+                "title": "Capstone Project Certificate from Renowned Industry",
                 "points": [
-                    "Globally recognized Renowened Industry certification based on industrial-level projects.",
-                    "Earn an industry recognized Capstone project certification from Renowened Industry.",
+                    "Globally recognized Renowned Industry certification based on industrial-level projects.",
+                    "Earn an industry recognized Capstone project certification from Renowned Industry.",
                     "Individualized project experience with easy access to premium job opportunities."
                 ]
             },

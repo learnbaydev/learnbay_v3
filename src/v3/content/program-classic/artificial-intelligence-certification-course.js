@@ -195,7 +195,7 @@ export const artificialIntelligenceCertificationCourse = {
                 {
                     "title": "Real Projects, Real Experience",
                     "body": "Master data science & AI by working on 100+ real-world projects with expert guidance.",
-                    "extra": "Get project Certification from: Renowened Industry"
+                    "extra": "Get project Certification from: Renowned Industry"
                 },
                 {
                     "title": "Reach your career goals",
@@ -552,7 +552,7 @@ export const artificialIntelligenceCertificationCourse = {
                         {
                             "title": "Fundamentals of Math and Probability",
                             "topics": [
-                                "Probability distributed function & cumulative distribution function.Conditional Probability, Baye’s Theorem",
+                                "Probability distributed function & cumulative distribution function. Conditional Probability, Baye’s Theorem",
                                 "Problem solving for probability assignments",
                                 "Random Experiments, Mutually Exclusive Events, Joint Events, Dependent & Independent Events"
                             ]
@@ -749,7 +749,7 @@ export const artificialIntelligenceCertificationCourse = {
                         {
                             "title": "Fundamentals of Generative AI",
                             "topics": [
-                                "Overview of generative models and their real-world applications,highlighting differences from traditional AI."
+                                "Overview of generative models and their real-world applications, highlighting differences from traditional AI."
                             ]
                         },
                         {
@@ -1269,15 +1269,15 @@ export const artificialIntelligenceCertificationCourse = {
                 },
                 {
                     "tab": "Project Certificate",
-                    "title": "Capstone Project Certificate from Renowened Industry",
+                    "title": "Capstone Project Certificate from Renowned Industry",
                     "points": [
-                        "Globally recognized Renowened Industry certification based on industrial-level projects.",
-                        "Earn an industry recognized Capstone project certification from Renowened Industry.",
+                        "Globally recognized Renowned Industry certification based on industrial-level projects.",
+                        "Earn an industry recognized Capstone project certification from Renowned Industry.",
                         "Individualized project experience with easy access to premium job opportunities."
                     ],
                     "image": {
                         "src": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
-                        "alt": "Sample certificate: Capstone Project Certificate from Renowened Industry",
+                        "alt": "Sample certificate: Capstone Project Certificate from Renowned Industry",
                         "width": 300,
                         "height": 270
                     }
@@ -1398,7 +1398,7 @@ export const artificialIntelligenceCertificationCourse = {
                 {
                     "rank": "",
                     "title": "Learn and develop classification techniques for the digital transformation of banking",
-                    "body": "JPMorgan offers tax-friendly insurance choices. You can help them forecastinsurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.",
+                    "body": "JPMorgan offers tax-friendly insurance choices. You can help them forecast insurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.",
                     "duration": "12 Hours",
                     "outcome": ""
                 },
@@ -1412,7 +1412,7 @@ export const artificialIntelligenceCertificationCourse = {
                 {
                     "rank": "",
                     "title": "Understanding in-depth about logging while drilling (LWD) technique",
-                    "body": "Saudi Aramco company is working onthe development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.",
+                    "body": "Saudi Aramco company is working on the development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.",
                     "duration": "14 Hours",
                     "outcome": ""
                 },

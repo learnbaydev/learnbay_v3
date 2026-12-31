@@ -45,7 +45,7 @@ export default function Home() {
         />
         <meta
           name="keywords"
-          content="dsa course in bangalore, data structures and algorithms training in bangalore, data structure training in bangalore, data structures and algorithms course in bangalore, best datastructures & algorithms training institute in bangalore, best institute for data structures and algorithms in bangalore, data structures and algorithms classes in bangalore, dsa courses in bangalore"
+          content="dsa course in bangalore, data structures and algorithms training in bangalore, data structure training in bangalore, data structures and algorithms course in bangalore, best data structures & algorithms training institute in bangalore, best institute for data structures and algorithms in bangalore, data structures and algorithms classes in bangalore, dsa courses in bangalore"
         />
 
         <meta
@@ -163,7 +163,7 @@ export default function Home() {
             duration1="18 Months"
             totalAmount1="₹70,000"
             monthlyPayment1="₹6,228"
-            greenDown1="Standard Intrest rate Applicable"
+            greenDown1="Standard Interest rate Applicable"
             duration2="12 Months"
             totalAmount2="₹70,000"
             monthlyPayment2="₹9,342"

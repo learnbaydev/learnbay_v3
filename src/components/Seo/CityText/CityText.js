@@ -195,7 +195,7 @@ const CityText = ({ CityText, CityTextB, CityTextLB, CityTextL, cityText, cityTe
             Science Training in Siruseri, Data Science Training in Perungudi,
             Data Science Training in OMR, Data Science Training Institute in
             Adyar, Data Science Course in Anna Nagar, Data Science Course in
-            chrompet, Data Science Course in Velchery, Data Science Course
+            chrompet, Data Science Course in Velachery, Data Science Course
             Nungambakkam, Data Science Training in Thoraipakkam, Data Science
             Course in OMR, Data Science Training in Madras university, Data
             Science Training in Tambaram, Data Science Online Classes in Anna

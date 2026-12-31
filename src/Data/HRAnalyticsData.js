@@ -213,9 +213,9 @@ export const HRDataScienceCourseData = [
       projectCertificate: {
         id: 3,
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp',
-        title: 'Capstone Project Certificate from Renowened Industry',
+        title: 'Capstone Project Certificate from Renowned Industry',
         para: [
-          'Globally recognized Renowened Industry certification based on industrial-level projects.',
+          'Globally recognized Renowned Industry certification based on industrial-level projects.',
           'Earn 1 capstone project certification from IBM.',
           'Individualized project experience with easy access to premium job opportunities.',
         ],
@@ -635,7 +635,7 @@ export const HRDataScienceCourseData = [
           {
             id: 0,
             ques: 'What is the total fee for the HR Program?',
-            ans: 'We offer industry-specific full-stack HR modules, via which you learn the respective industry’s best practices.The total program fee for the HR Program is INR 1,20,000 + 18% GST.',
+            ans: 'We offer industry-specific full-stack HR modules, via which you learn the respective industry’s best practices. The total program fee for the HR Program is INR 1,20,000 + 18% GST.',
             open: true,
           },
           {

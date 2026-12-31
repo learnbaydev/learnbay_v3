@@ -116,7 +116,7 @@ export const FullStackDubaiCourseData = [
           {
             id: 1,
             ques: 'What types of topics will this full-stack development course cover?',
-            ans: 'It includes front-end and back-end development skills, covering a variety of responsibilities in the development and maintenance of digital entities (e.g., software and apps). Moreover, it offers comprehensive training in GenAI and System.The position necessitates agility, originality, and a combination of technical programming capabilities.',
+            ans: 'It includes front-end and back-end development skills, covering a variety of responsibilities in the development and maintenance of digital entities (e.g., software and apps). Moreover, it offers comprehensive training in GenAI and System. The position necessitates agility, originality, and a combination of technical programming capabilities.',
             open: false,
           },
           {
@@ -226,7 +226,7 @@ export const FullStackDubaiCourseData = [
           {
             id: 1,
             ques: 'Is there any Installment / EMI option available for this course in Dubai?',
-            ans: 'Yes, you can pay in instalments using a credit card with a no-cost EMI option for up upto 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.',
+            ans: 'Yes, you can pay in instalments using a credit card with a no-cost EMI option for up up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.',
             open: false,
           },
           {
@@ -307,7 +307,7 @@ export const FullStackDubaiCourseData = [
             id: 0,
             ques: 'Can I still apply for a full stack developer course even though I do not hold a Bachelor of Technology or Bachelor of Engineering degree?',
 
-            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or Btech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
+            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or BTech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
             open: true,
           },
           {
@@ -473,7 +473,7 @@ export const FullStackDubaiCourseData = [
     src3: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/5.png',
     alt4: 'Expedia Logo',
     Projectsp3:
-      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, a order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
+      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, an order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
     src4: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/6.png',
     alt5: 'Zoom Logo',
     Projectsp4:

@@ -218,7 +218,7 @@
   },
   {
    "type": "p",
-   "html": "<strong>TensorFlow</strong> is one of the best tools in data science and has wider applications.Recent uses include <a href=\"https://blog.learnbay.co/nlp-and-deep-learning-for-data-scientists\" target=\"_blank\" rel=\"noopener noreferrer\">NLP</a> for creating machines capable of understanding human language, <a href=\"https://blog.learnbay.co/handwriting-recognition-an-excellent-ai-innovation-in-ocr-technology\" target=\"_blank\" rel=\"noopener noreferrer\">handwriting recognition</a>, image classification, and recurrent neural networks."
+   "html": "<strong>TensorFlow</strong> is one of the best tools in data science and has wider applications. Recent uses include <a href=\"https://blog.learnbay.co/nlp-and-deep-learning-for-data-scientists\" target=\"_blank\" rel=\"noopener noreferrer\">NLP</a> for creating machines capable of understanding human language, <a href=\"https://blog.learnbay.co/handwriting-recognition-an-excellent-ai-innovation-in-ocr-technology\" target=\"_blank\" rel=\"noopener noreferrer\">handwriting recognition</a>, image classification, and recurrent neural networks."
   },
   {
    "type": "p",

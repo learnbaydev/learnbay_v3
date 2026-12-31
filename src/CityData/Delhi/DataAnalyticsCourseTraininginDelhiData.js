@@ -93,7 +93,7 @@ export const DADelhiCourseData = [
     //       name: 'Can I pay in installments for INR 1,20,000/-?',
     //       acceptedAnswer: {
     //         '@type': 'Answer',
-    //         text: 'Yes you, can pay in instalments using credit card with a no-cost EMI option for upto 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN car, and 3-month salary slip.',
+    //         text: 'Yes you, can pay in instalments using credit card with a no-cost EMI option for up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN car, and 3-month salary slip.',
     //       },
     //     },
     //     {
@@ -574,7 +574,7 @@ export const DADelhiCourseData = [
           {
             id: 1,
             ques: 'Can I pay in installments for INR 1,20,000/-?',
-            ans: 'Yes you, can pay in instalments using credit card with a no-cost EMI option for upto 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN car, and 3-month salary slip.',
+            ans: 'Yes you, can pay in instalments using credit card with a no-cost EMI option for up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN car, and 3-month salary slip.',
             open: false,
           },
           {
@@ -800,7 +800,7 @@ export const DADelhiCourseData = [
     Projectsp4:
       'BMW allows existing customers to sell used cars  but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, and so on. Develop your analytical skills through such projects.',
     AlumniBot1:
-      'Learnbay has over 250+ company collabrations across the globe, such as Adobe, IBM, Salesforce, Oracle, and many more. Numerous students have been successfully placed in profitable positions within 2 to 3  months of completing our data analytics course in Delhi.',
+      'Learnbay has over 250+ company collaborations across the globe, such as Adobe, IBM, Salesforce, Oracle, and many more. Numerous students have been successfully placed in profitable positions within 2 to 3  months of completing our data analytics course in Delhi.',
     Asrc1: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg',
     AlumniH1: 'Deveraj',
     Alumnip1:

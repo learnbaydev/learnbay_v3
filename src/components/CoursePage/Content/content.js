@@ -216,7 +216,7 @@ function DataAnalytics({
                     getting their dream jobs. The IBM and Microsoft
                     certifications are provided to learners after they complete
                     their courses. These certify the candidate's skills and
-                    knowledge of tools in front of recruiters.Learners can
+                    knowledge of tools in front of recruiters. Learners can
                     leverage their certifications in coding interview rounds to
                     impress recruiters.
                   </p>
@@ -3241,7 +3241,7 @@ function DataAnalytics({
                   </li>
                   <li>
                     <b>Job Assistance :</b> We provide job support to help you
-                    successed in this field after completion of the course.
+                    succeed in this field after completion of the course.
                     We’ll help you cherish all of your existing potential to
                     land at your desired career level.{' '}
                   </li>
@@ -4147,7 +4147,7 @@ function DataAnalytics({
                 GenAI experts grows, the urgency for upskilling keeps
                 triggering. Experts prefer joining a{' '}
                 <b>data analytics and AI course </b>with globally valued
-                certificates for proven success.Learnbay promises swift career
+                certificates for proven success. Learnbay promises swift career
                 growth under the industry alliance with IBM & Microsoft. It
                 offers career-driven recognition of your skills via course
                 completion and project certifications. Experts enrolling in our
@@ -4157,7 +4157,7 @@ function DataAnalytics({
                   <li>•One Course Completion Certificate from IBM</li>
                   <li>• One Azure AI Certificate from Microsoft</li>
                   <li>
-                    • One Capstone Project Certificate from Renowened Industry
+                    • One Capstone Project Certificate from Renowned Industry
                   </li>
                 </ul>
               </p>
@@ -4265,7 +4265,7 @@ function DataAnalytics({
                     </p>
                     <p>
                       <b>Note</b> Learners will receive assured job calls (8 –
-                      10) from the leading leading MNCs & unicorn startups until
+                      10) from the leading MNCs & unicorn startups until
                       they land their promising roles.
                     </p>
                   </li>

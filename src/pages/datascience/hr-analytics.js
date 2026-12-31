@@ -132,7 +132,7 @@ function Blockchain({ DataScienceCourseDataJson }) {
             "@context": "http://schema.org",
             "@type": "Course",
             "name": "HR Analytics Certification Program",
-            "description": "Upskill yourself with cutting edge HR Analytics Skills and Techniques by enrolling into the Learnbay's Business Analaytics certification Course.",
+            "description": "Upskill yourself with cutting edge HR Analytics Skills and Techniques by enrolling into the Learnbay's Business Analytics certification Course.",
             "url": "https://www.learnbay.co/datascience/hr-analytics",
             "offers": {
               "@type": "Offer",

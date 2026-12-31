@@ -8,7 +8,7 @@ export const genaiAgenticAiProgram = {
         "description": "Advance your career with Learnbay's GenAI & Agentic AI program. Get live classes, IBM certification and projects to learn LLMs, AI agents and real-world AI.",
         "canonical": "https://www.learnbay.co/genai-agentic-ai-program",
         "ogImage": "https://d32and0ii3b8oy.cloudfront.net/adlearnbay/og-twitter-Learnbay_logo.webp",
-        "ogTitle": "Gen AI and Agentic AI Certification Program - Learnaby",
+        "ogTitle": "Gen AI and Agentic AI Certification Program - Learnbay",
         "keywords": "genai and agentic ai program, genai certification course, agentic ai training program, genai and agentic ai certification"
     },
     "breadcrumb": [
@@ -817,7 +817,7 @@ export const genaiAgenticAiProgram = {
                         "topics": [
                             "Packaging GenAI applications for consistent deployment.",
                             "Serving LLM-powered APIs using containers.",
-                            "Localand cloud-ready inference setups."
+                            "Local and cloud-ready inference setups."
                         ]
                     },
                     {

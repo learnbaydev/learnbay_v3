@@ -536,7 +536,7 @@ export const BADelhiCourseData = [
           },
           {
             id: 5,
-            ques: 'What if I dont have any prior experience in any domain?',
+            ques: 'What if I don’t have any prior experience in any domain?',
             ans: `If you don't have any prior work experience, you can opt for any electives to gain domain expertise and work on real-time industrial projects.`,
             open: false,
           },

@@ -46,7 +46,7 @@ export default function AiPrograms() {
                 <li>
                   ₹₹₹ (per team or person)
                   <br />
-                  ideal for intial upskilling
+                  ideal for initial upskilling
                 </li>
               </ul>
 

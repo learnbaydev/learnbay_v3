@@ -593,7 +593,7 @@ export const FSSPDataScienceCourseData = [
           {
             id: 4,
             ques: 'How long it takes to complete the Data Structures and Algorithms Course?',
-            ans: 'The DSA online course lasts 3 – 4 months including weekday and weekend btaches. During the course, freshers will improve their problem-solving skills to crack top interviews, instructions from MAANG experts, and live training sessions.',
+            ans: 'The DSA online course lasts 3 – 4 months including weekday and weekend batches. During the course, freshers will improve their problem-solving skills to crack top interviews, instructions from MAANG experts, and live training sessions.',
             open: false,
           },
           {

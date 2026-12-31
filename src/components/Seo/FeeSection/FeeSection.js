@@ -124,7 +124,7 @@ const FeeSection = ({
           </div>
           <p style={{ marginTop: "10px" }}>
             Scholarships are awarded based on profile review. Eligible
-            candidates can avail upto 25% scholarship on desired program. Click
+            candidates can avail up to 25% scholarship on desired program. Click
             the button below to apply.
           </p>
           <div className={styles.divButton} onClick={popupShow}>

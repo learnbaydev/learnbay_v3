@@ -49,10 +49,10 @@ export const NewDSAData = [
               chap: {
                 title: "Generative & Multimodal AI for Real-World Content",
                 desc: [
-                  "Text-to-image, text-to-video, and text-to-audiogeneration",
+                  "Text-to-image, text-to-video, and text-to-audio generation",
                   "Understanding diffusion and multimodal creativity",
                   "Building content workflows: ideation → generation→ feedback → iteration",
-                  "Using AI for brand assets, marketing visuals, andlearning design",
+                  "Using AI for brand assets, marketing visuals, and learning design",
                   "Applying AI ethics in synthetic media and responsible creation",
                 ],
               },

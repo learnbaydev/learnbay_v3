@@ -682,7 +682,7 @@ export const GENAIPROCourseDataIBM = [
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp',
         title: 'Capstone Project Certificate from Learnbay',
         para: [
-          'Globally recognized Renowened Industry certification based on industrial-level projects.',
+          'Globally recognized Renowned Industry certification based on industrial-level projects.',
           'Earn 1 capstone project certification from Learnbay.',
           'Individualized project experience with easy access to premium job opportunities.',
         ],

@@ -109,8 +109,8 @@ function Blockchain({ DataScienceCourseDataJson }) {
             __html: `{
             "@context": "http://schema.org",
             "@type": "Course",
-            "name": "Businesss Analytics Master Certification Program",
-            "description": "Upskill yourself with cutting edge Business Analytics master Skills and Techniques by enrolling into the Learnbay's Business Analaytics certification Course.",
+            "name": "Business Analytics Master Certification Program",
+            "description": "Upskill yourself with cutting edge Business Analytics master Skills and Techniques by enrolling into the Learnbay's Business Analytics certification Course.",
             "url": "https://www.learnbay.co/datascience/business-analytics-certification-course",
             "offers": {
               "@type": "Offer",

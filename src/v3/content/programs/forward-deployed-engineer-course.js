@@ -1348,16 +1348,16 @@ export const fdeProgram = {
         h2: "Forward Deployed Engineer Certification: IIT Patna, IBM and Microsoft",
         points: [
             "Earn a certification in collaboration with Vishlesan I-Hub Foundation, IIT Patna",
-            "Earn an Industry-certified Microsoft certificate , validating your skills",
+            "Earn an Industry-certified Microsoft certificate, validating your skills",
             "Showcase your expertise & enhance your resume highlighting job ready skills",
             "Boost job opportunities and earnings with Microsoft’s certification"
         ],
         others: [
             {
-                "title": "Capstone Project Certificate from Renowened Industry",
+                "title": "Capstone Project Certificate from Renowned Industry",
                 "points": [
-                    "Globally recognized Renowened Industry certification based on industrial-level projects.",
-                    "Earn an industry recognized Capstone project certification from Renowened Industry.",
+                    "Globally recognized Renowned Industry certification based on industrial-level projects.",
+                    "Earn an industry recognized Capstone project certification from Renowned Industry.",
                     "Individualized project experience with easy access to premium job opportunities."
                 ]
             },

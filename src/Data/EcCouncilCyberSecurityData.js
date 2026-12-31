@@ -73,7 +73,7 @@ export const ECCyberSecurityData = [
         imageAlt: 'Certification',
         extraImageSrc:
           'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/ec-mc-black.webp',
-        extraImageAlt: 'EC Counsil',
+        extraImageAlt: 'EC Council',
         extraImageSrcWidth: '180',
         extraImageSrcHeight: '26',
       },
@@ -314,7 +314,7 @@ export const ECCyberSecurityData = [
                 desc: [
                   'System Hacking Techniques and Privilege Escalation',
                   'Password Cracking Tools (Hydra, John the Ripper)',
-                  'Evading Security Measures: Bypassing IDS, Firewalls,and Honeypots',
+                  'Evading Security Measures: Bypassing IDS, Firewalls, and Honeypots',
                 ],
               },
             },

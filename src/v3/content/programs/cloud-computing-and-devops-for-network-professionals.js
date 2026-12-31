@@ -364,7 +364,7 @@ export const cloudComputingAndDevopsForNetworkProfessionals = {
             {
                 "rank": "#4",
                 "title": "Serverless Application Deployment with DevOps",
-                "description": "Build and deploy a serverless application using cloud functions, ensuring that the entire process follows a DevOps workflow. · Tools: AWS Lambda, Azure Functions, Google Cloud Functions, GitHub Actions · Outcome: Develop and deploy ascalable serverless application.",
+                "description": "Build and deploy a serverless application using cloud functions, ensuring that the entire process follows a DevOps workflow. · Tools: AWS Lambda, Azure Functions, Google Cloud Functions, GitHub Actions · Outcome: Develop and deploy a scalable serverless application.",
                 "duration": "",
                 "icon": "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/project-41.webp"
             }
@@ -518,7 +518,7 @@ export const cloudComputingAndDevopsForNetworkProfessionals = {
                             "Global routing acceleration with CloudFront and Global Accelerator, PrivateLink and VPC Endpoints, redundant VPN/Direct Connect routing with BGP, and advanced health checks with intelligent DNS routing policies.",
                             "Week 3: Network security controls, security groups vs NACLs, access rules, flow logs, monitoring, and network-level troubleshooting.",
                             "AWS Network Firewall and WAF essentials, IAM-based network restriction models, GuardDuty and IDS/IPS threat detection, TLS termination and encryption-in-transit, and certificate-based secure communication.",
-                            "Week 4: Service mesh fundamentals, east–west vs north–south traffic, Envoy decars, zero-trust architecture principles, microservices networking, and distributed traffic observability.",
+                            "Week 4: Service mesh fundamentals, east–west vs north–south traffic, Envoy sidecars, zero-trust architecture principles, microservices networking, and distributed traffic observability.",
                             "Week 5: Network automation using Infrastructure-as-Code (Terraform, CloudFormation basics), reusable modules, automated VPC deployments, managing multi-environment networking, and CI/CD pipelines for network configuration delivery.",
                             "Week 6: Cloud-native firewalls, advanced routing (transit gateways, peering), multi-cloud networking design, performance optimisation, cost-efficient traffic routing, log analytics for optimisation, and hands-on troubleshooting of production-like distributed systems."
                         ]

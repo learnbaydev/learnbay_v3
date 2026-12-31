@@ -1173,7 +1173,7 @@ export const FSSPDataScienceCourseData = [
           {
             id: 1,
             ques: "What learning modules are covered in the DSA courses at Learnbay?",
-            ans: `The learning module is developed individually for basic and advanced levels.In the introductory course, you will learn Basic programming, data types, code flow, I/O and exceptions, and more.The advanced course will teach functions, recursion, sorting, queues, advanced data structures, and more.`,
+            ans: `The learning module is developed individually for basic and advanced levels.In the introductory course, you will learn Basic programming, data types, code flow, I/O and exceptions, and more. The advanced course will teach functions, recursion, sorting, queues, advanced data structures, and more.`,
             open: false,
           },
           {

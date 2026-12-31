@@ -219,7 +219,7 @@ const CyberSecurityECCouncil = ({ NewCyberSecurityECCouncilDataJson }) => {
           duration1="18 Months"
           totalAmount1="₹70,000"
           monthlyPayment1="₹4,588"
-          greenDown1="Standard Intrest rate Applicable"
+          greenDown1="Standard Interest rate Applicable"
           duration2="12 Months"
           totalAmount2="₹70,000"
           monthlyPayment2="₹6,883"

@@ -157,7 +157,7 @@ export const FScanadaCourseData = [
     //       name: 'Can I pay in installments for these AI Certification courses in Canada?',
     //       acceptedAnswer: {
     //         "@type": "Answer",
-    //         text: "Yes, you can pay in instalments using a credit card with a no-cost EMI option for up upto 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.",
+    //         text: "Yes, you can pay in instalments using a credit card with a no-cost EMI option for up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.",
     //       },
     //     },
     //     {
@@ -600,7 +600,7 @@ export const FScanadaCourseData = [
           {
             id: 1,
             ques: 'Is there any Installment / EMI option available for this course in Canada?',
-            ans: 'Yes, you can pay in instalments using a credit card with a no-cost EMI option for up upto 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.',
+            ans: 'Yes, you can pay in instalments using a credit card with a no-cost EMI option for up up to 12 months. You can also choose an interest-free loan by submitting an Aadhar card, PAN card, and a 3-month salary slip.',
             open: false,
           },
           {
@@ -728,7 +728,7 @@ export const FScanadaCourseData = [
       },
     ],
     ProgramBot1:
-      'Tech aspirants in Canada can enroll in the job-ready full-stack developer course from Learnbay. Our 360° full-stack stack developer course in Canada provides full-fledged, industry-paced training with domain specialization. Candidates who aspire to become expert full-stack software developers can choose the domain they want to be experts in.',
+      'Tech aspirants in Canada can enroll in the job-ready full-stack developer course from Learnbay. Our 360° full-stack developer course in Canada provides full-fledged, industry-paced training with domain specialization. Candidates who aspire to become expert full-stack software developers can choose the domain they want to be experts in.',
     ProgramBot2:
       "Learnbay's full stack developer course in Canada holds the amazing feature of live online classes. Full stack experts with 8+ years of MNC working experience are the architect of our full stack software developer course in Canada.",
     ProgramBot3:
@@ -738,7 +738,7 @@ export const FScanadaCourseData = [
     ProgramBot4:
       "Learnbay's 360° full stack software developer course is conducted by a flock of full stack software developer experts working around Canada for more than 8 years. Our course has a Q&A forum for students to clear all their doubts and queries. Apart from that, students can connect with their instructor for 1-on-1 discussion on request. Self-paced learning via recorded video is not available, but a student can alter their live batches at any time as per their convenience based on learning topics. ",
     ProgramBot5:
-      'There are basic coding classes for professionals from non-tech backgrounds so that they can learn with the same speed as their techie classmates.There are basic coding classes for professionals from non-tech backgrounds so that they can learn with the same speed as their techie classmates.',
+      'There are basic coding classes for professionals from non-tech backgrounds so that they can learn with the same speed as their techie classmates. There are basic coding classes for professionals from non-tech backgrounds so that they can learn with the same speed as their techie classmates.',
     ProgramBot6:
       "We even have career counseling experts for students; they analyze a student's profile on their academic achievements and prior work experience. They suggest to candidates the best domain that suits their profile.",
     ProgramHead7:
@@ -791,13 +791,13 @@ export const FScanadaCourseData = [
     src3: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/5.png',
     alt4: 'Expedia Logo',
     Projectsp3:
-      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, a order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
+      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, an order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
     src4: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/6.png',
     alt5: 'Zoom Logo',
     Projectsp4:
       'This is a full-stack web development project at the advanced level that includes seamless audio-video call management services.',
     AlumniBot1:
-      'Learnbay has reshaped and restarted many careers via this full stack developer course, emplacing the candidates in top organizations. Our alumni got recruited 3 months after completing the full stack software developer course in Canada, and others got recruited in the following few months.',
+      'Learnbay has reshaped and restarted many careers via this full stack developer course, placing the candidates in top organizations. Our alumni got recruited 3 months after completing the full stack software developer course in Canada, and others got recruited in the following few months.',
     AlumniHead1: 'Our Alumni sharing their success and learning experiences:',
     Asrc1: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/akanksha.jpg',
     AlumniH1: 'Neha Gour',

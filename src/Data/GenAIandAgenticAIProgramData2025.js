@@ -7404,7 +7404,7 @@ export const NewDSAData = [
                 desc: [
                   'Packaging GenAI applications for consistent deployment.',
                   'Serving LLM-powered APIs using containers.',
-                  'Localand cloud-ready inference setups.',
+                  'Local and cloud-ready inference setups.',
                 ],
               },
             },
@@ -7480,7 +7480,7 @@ export const NewDSAData = [
         height: 260,
         title: 'Certification in Collaboration with Microsoft',
         para: [
-          'Earn an Industry-certified Microsoft certificate , validating your skills',
+          'Earn an Industry-certified Microsoft certificate, validating your skills',
           'Showcase your expertise & enhance your resume highlighting job ready skills',
           'Boost job opportunities and earnings with Microsoft’s certification',
         ],

@@ -558,13 +558,13 @@ export const FullStackMumbaiCourseData = [
       },
       {
         id: 8,
-        sectionName: 'Eligiblity Criteria',
+        sectionName: 'Eligibility Criteria',
         data: [
           {
             id: 0,
             ques: 'Can I still apply for a full stack developer course even though I do not hold a Bachelor of Technology or Bachelor of Engineering degree?',
 
-            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or Btech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
+            ans: 'A person with basic computation and mathematical knowledge is also eligible to participate in this course; a BE or BTech degree is not essential to be part of a Full stack software developer course. Only you have to own the passion for coding.',
             open: true,
           },
           {
@@ -717,7 +717,7 @@ export const FullStackMumbaiCourseData = [
     JobBot1:
       'A full-stack software developer course in Mumbai by Learnbay helps students with resume building, describing all the skills and tools you have expertise from availing our courses. We not only work with students until the course completion, but our experts even help our alumni after the course completion with resume building and job referrals to top organizations and MNCs.',
     ProjectsBot1:
-      'Our Full-stack software developer projects in Mumbai are real-world capstone projects for learning about real-world tech problems and finding a solution for them. We have special hybrid classes for project completion powered by an offline project innovation lab.Our Full-stack software developer projects in Mumbai are real-world capstone projects for learning about real-world tech problems and finding a solution for them. We have special hybrid classes for project completion powered by an offline project innovation lab.',
+      'Our Full-stack software developer projects in Mumbai are real-world capstone projects for learning about real-world tech problems and finding a solution for them. We have special hybrid classes for project completion powered by an offline project innovation lab. Our Full-stack software developer projects in Mumbai are real-world capstone projects for learning about real-world tech problems and finding a solution for them. We have special hybrid classes for project completion powered by an offline project innovation lab.',
     ProjectsHead2:
       'Learnbay project innovation labs for Full-stack software development projects. Examples are:',
     src1: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/2.png',
@@ -731,13 +731,13 @@ export const FullStackMumbaiCourseData = [
     src3: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/5.png',
     alt4: 'Expedia Logo',
     Projectsp3:
-      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, a order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
+      'The connected website must offer signup, login/logout, and profile creation/editing. This must include a wishlist box, an order tracker, personalized suggestions, personalized and occasional discount features, a chatbot, etc.',
     src4: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/project/6.png',
     alt5: 'Zoom Logo',
     Projectsp4:
       'This is a full-stack web development project at the advanced level that includes seamless audio-video call management services.',
     AlumniBot1:
-      'We have transited more than 1000+ careers of our alumni to land top-notch lucrative jobs. Around 80% of our alumni who have completed our full stack developer course got emplaced within three months and others in the following months.',
+      'We have transited more than 1000+ careers of our alumni to land top-notch lucrative jobs. Around 80% of our alumni who have completed our full stack developer course got placed within three months and others in the following months.',
     AlumniHead1: 'Our Alumni sharing their success and learning experiences:',
     Asrc1: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/akanksha.jpg',
     AlumniH1: 'Neha Gour',

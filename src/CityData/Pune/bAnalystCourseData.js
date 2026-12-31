@@ -925,7 +925,7 @@ export const BAnalystPuneCourseData = [
     listJob10:
       'The person creates reports, gives useful insights, and keeps up with the latest trends in the financial services sector. Any graduate with certification in business analysis is most welcome for the spot. This profile also needs to talk with different teams to offer curated solutions to the client.',
     listJob11:
-      'Wipro- They are into IT services and consulting. The job title is data management data analyst, and it is a full-time offer for fresher aspirants. Identify data doubling and unfinishness.',
+      'Wipro- They are into IT services and consulting. The job title is data management data analyst, and it is a full-time offer for fresher aspirants. Identify data doubling and incompleteness.',
     listJob12:
       'Performing data enrichment tasks, applying data cleansing processes & maintaining data accuracy and integrity. This job role involves a great change of words with the clients. It is a well-known MNC with exciting career roles. Starting your career as a fresher in this organization will provide many future aids. ',
     listJob13:

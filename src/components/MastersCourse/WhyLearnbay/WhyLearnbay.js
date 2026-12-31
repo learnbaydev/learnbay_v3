@@ -293,8 +293,8 @@ function WhyLearnbay({ idss, NoGuwahati, woolfMsc }) {
                 <p className={Styles.head}>250%</p>
                 <p className={Styles.Para}>Highest Salary Hike</p>
                 <p style={{ color: "#fff", margin: "10px 0px 0px" }}>
-                  Get read to crack highest paying jobs with mokcup interviews
-                  led by industry experst
+                  Get ready to crack highest paying jobs with mock interviews
+                  led by industry experts
                 </p>
               </div>
             </div>

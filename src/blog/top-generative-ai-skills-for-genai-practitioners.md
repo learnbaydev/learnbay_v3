@@ -236,7 +236,7 @@ style="width:100%; border-collapse:collapse; font-family:'Times New Roman', seri
 
 ### 5. Generative AI Architecture
 
-<Image src="https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Generative+AI+Architecture.webp" style="width:100%" class="img" alt="An illustration shows advanced incepts into production GenAI pipeline."/></br>
+<Image src="https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Generative+AI+Architecture.webp" style="width:100%" class="img" alt="An illustration shows advanced concepts into production GenAI pipeline."/></br>
 
 Generative AI is the sub-domain of AI that produces novel content — text, images, audio, video — from a prompt. The Attention Is All You Need paper (2017) introduced the transformer architecture that made this possible at scale. Professionals with an in-depth knowledge of <a href="https://www.learnbay.co/blogs/top-generative-ai-skills-to-get-hired" target="_blank">top generative AI skills</a> can accelerate their careers in 2026.
 

@@ -176,7 +176,7 @@ const DABAFirstPart = ({ SecondSectionData, TestimonialData, courseId }) => {
       <GetHire />
       <ContactConsellor
         dataScience={true}
-        titleCourse="Businesss Analytics Master Certification Program"
+        titleCourse="Business Analytics Master Certification Program"
         interstedInHide={true}
         brochureLink="https://brochureslearnbay.s3.ap-south-1.amazonaws.com/New+Brochure/Data+Analytics+and+Business+Analytics+with+GenAI+Certification+Program_compv1.pdf"
         brochurePdf={pdfUrl}

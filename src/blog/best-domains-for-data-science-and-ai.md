@@ -336,7 +336,7 @@ Hyderabad hosts many of these pharma and healthcare GCCs. If you are based there
 - LLMs + prompt engineering
 - MarTech & CDP platforms
 
-<Image src="https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Cloud_computing_and_DevOps.webp" style="width:100%" class="img" alt="Two professionals working on Clound & DevOps domain."/></br>
+<Image src="https://learnbay-s3.s3.us-east-2.amazonaws.com/adlearnbay/Cloud_computing_and_DevOps.webp" style="width:100%" class="img" alt="Two professionals working on Cloud & DevOps domain."/></br>
 
 ### 5. Cloud, DevOps & MLOps (AI Platform)
 

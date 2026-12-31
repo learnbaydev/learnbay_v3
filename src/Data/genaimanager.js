@@ -6410,10 +6410,10 @@ export const NewDSAData = [
         img: "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp",
         width: 300,
         height: 270,
-        title: "Capstone Project Certificate from Renowened Industry",
+        title: "Capstone Project Certificate from Renowned Industry",
         para: [
-          "Globally recognized Renowened Industry certification based on industrial-level projects.",
-          "Earn an industry recognized Capstone project certification from Renowened Industry.",
+          "Globally recognized Renowned Industry certification based on industrial-level projects.",
+          "Earn an industry recognized Capstone project certification from Renowned Industry.",
           "Individualized project experience with easy access to premium job opportunities.",
         ],
       },
@@ -7050,7 +7050,7 @@ export const NewDSAData = [
                 desc: [
                   "Topics: Introduction to transformers, attention mechanisms.",
                   "Overview of LLMs (GPT-3, ChatGPT, LLaMA),business applications of LLMs.",
-                  "Hands-on Project: Customize prompts for a conversational AI model tailored to a company’scustomer service requirements.",
+                  "Hands-on Project: Customize prompts for a conversational AI model tailored to a company’s customer service requirements.",
                 ],
               },
             },
@@ -7118,7 +7118,7 @@ export const NewDSAData = [
 
       {
         Module0: {
-          title: "Module 6 :- RetrievalAugmented Generation Fudamentals (RAG)",
+          title: "Module 6 :- RetrievalAugmented Generation Fundamentals (RAG)",
           hours: "(20 Hours)",
           imageUrl:
             "https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/SyllabusIcon/lazy-rounds.webp",

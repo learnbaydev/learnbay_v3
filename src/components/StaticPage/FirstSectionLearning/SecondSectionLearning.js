@@ -7,7 +7,7 @@ import { SecondSectionLearningData } from "./SecondSectionLearningData";
 function SecondSectionLearning() {
   return (
     <section className={styles.secondSection}>
-      <h4>Get Links Here for Learning Resourses, Projects & Datasets</h4>
+      <h4>Get Links Here for Learning Resources, Projects & Datasets</h4>
         <div className={styles.boxes}>
 
           {SecondSectionLearningData.map((data) => {

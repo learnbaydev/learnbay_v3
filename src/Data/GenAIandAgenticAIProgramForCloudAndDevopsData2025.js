@@ -7411,7 +7411,7 @@ export const NewDSAData = [
                 desc: [
                   "Packaging GenAI applications for consistent deployment.",
                   "Serving LLM-powered APIs using containers.",
-                  "Localand cloud-ready inference setups.",
+                  "Local and cloud-ready inference setups.",
                 ],
               },
             },

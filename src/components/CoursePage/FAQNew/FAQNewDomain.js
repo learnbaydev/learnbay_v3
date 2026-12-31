@@ -17,7 +17,7 @@ function FAQNew({ FAQNewData, isGuwahati, isSpecial,background  }) {
     { title: "Job Assistance", value: false },
     { title: "Mentorship", value: false },
     { title: "Support", value: false },
-    { title: "Eligiblity Criteria", value: false },
+    { title: "Eligibility Criteria", value: false },
     { title: "Generic Queries", value: false },
 
   ]);

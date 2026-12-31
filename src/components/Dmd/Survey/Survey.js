@@ -21,7 +21,7 @@ const Survey = ({ topPara, para, header }) => {
             <div className={styles.leftContent}>
               <h4>1. Enrol in our Program</h4>
               <p>
-                Supercharge your career by enrolling in our industryrelevant
+                Supercharge your career by enrolling in our industry-relevant
                 program, designed to shape your professional trajectory.{" "}
               </p>
             </div>
@@ -68,7 +68,7 @@ const Survey = ({ topPara, para, header }) => {
             <div className={styles.leftContent}>
               <h4>4. Get IBM Course Completion Certificate</h4>
               <p>
-                Supercharge your career by enrolling in our industryrelevant
+                Supercharge your career by enrolling in our industry-relevant
                 program, designed to shape your professional trajectory.{" "}
               </p>
             </div>

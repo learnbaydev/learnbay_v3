@@ -21,7 +21,7 @@ function Transpro() {
           <div className={styles.firstinside}>
             <h4>1. Enrol in our Program</h4>
             <p>
-              Supercharge your career by enrolling in our industryrelevant
+              Supercharge your career by enrolling in our industry-relevant
               program, designed to shape your professional trajectory.
             </p>
           </div>

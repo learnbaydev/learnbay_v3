@@ -866,7 +866,7 @@ export const DSBangaloreCourseData = [
     Projectsp4:
       'BMW allows existing customers to sell used cars  but many competitors are now offering better resale values. A data science-powered statistical app from BMW will provide the best market value for used cars based on parameters like Km driven, daily pricing up and down, manufacturing dates, etc. Develop your analytical skills through such projects.',
     AlumniBot1:
-      'Learnbay has emplaced thousands of Data science aspirants in top Startups and MNCs. Students have started working in their careers as Data scientists and have completed their course from Learnbay data science training in Bangalore.',
+      'Learnbay has placed thousands of Data science aspirants in top Startups and MNCs. Students have started working in their careers as Data scientists and have completed their course from Learnbay data science training in Bangalore.',
     Asrc1: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/devraj.jpg',
     AlumniH1: 'Deveraj',
 

@@ -308,7 +308,7 @@ export function retarget(art) {
             ["Indeed, Learnbay’s vision empowers many experts to stay aligned with the data science latest trends.", "Indeed, Learnbay’s vision helps many experts keep up with the latest data science trends."],
             ["Professionals from IT/non-IT domains can pursue executive or master’s level programs with", "Professionals from IT and non-IT fields can join executive or master’s level programs with"],
             ["</a> is such a stunning course offered by Learnbay. It is best for professionals wanting minimal coding AI skill upgradation.", "</a> is one such stunning course by Learnbay. It is best for professionals who want to upgrade their AI skills with minimal coding."],
-            ["business leader,the <a", "business leader, the <a"],
+            ["business leader, the <a", "business leader, the <a"],
             ["empowers many professionals to build competitive careers.", "helps many professionals build strong careers."],
             [
                 "</em> to have an honored career. In any other case, you can opt for the industry’s other trending training courses. Numerous data science training programs by",

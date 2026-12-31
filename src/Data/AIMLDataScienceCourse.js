@@ -150,7 +150,7 @@ export const AIMLDataScienceCourseData = [
         heading:
           'Learn and develop classification techniques for the digital transformation of banking',
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/image+675+(1)-min.png',
-        para: 'JPMorgan offers tax-friendly insurance choices. You can help them forecastinsurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.',
+        para: 'JPMorgan offers tax-friendly insurance choices. You can help them forecast insurance premiums. Targeted marketing using your random forest algorithm skills can help obtain better premium values.',
         toolImg:
           'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/morgan-strip.webp',
         learnMore: 'Learn more',
@@ -174,7 +174,7 @@ export const AIMLDataScienceCourseData = [
         heading:
           'Understanding in-depth about logging while drilling (LWD) technique',
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/image+683-min.png',
-        para: 'Saudi Aramco company is working onthe development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.',
+        para: 'Saudi Aramco company is working on the development of high-efficiency drilling models. Use the bright sides of big data analytics to identify the most cost-effective and highly productive drilling sites.',
         toolImg:
           'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/saudi-aramco-strip.webp',
         learnMore: 'Learn more',
@@ -215,7 +215,7 @@ export const AIMLDataScienceCourseData = [
         height: 260,
         title: 'Certification in Collaboration with Microsoft',
         para: [
-          'Earn an Industry-certified Microsoft certificate , validating your skills',
+          'Earn an Industry-certified Microsoft certificate, validating your skills',
           'Showcase your expertise & enhance your resume highlighting job ready skills',
           'Boost job opportunities and earnings with Microsoft’s certification',
         ],
@@ -226,10 +226,10 @@ export const AIMLDataScienceCourseData = [
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp',
         width: 300,
         height: 270,
-        title: 'Capstone Project Certificate from Renowened Industry',
+        title: 'Capstone Project Certificate from Renowned Industry',
         para: [
-          'Globally recognized Renowened Industry certification based on industrial-level projects.',
-          'Earn an industry recognized Capstone project certification from Renowened Industry.',
+          'Globally recognized Renowned Industry certification based on industrial-level projects.',
+          'Earn an industry recognized Capstone project certification from Renowned Industry.',
           'Individualized project experience with easy access to premium job opportunities.',
         ],
       },
@@ -442,7 +442,7 @@ export const AIMLDataScienceCourseData = [
                 section: 'Section 1 - Statistics ',
                 title: 'Fundamentals of Math and Probability',
                 desc: [
-                  'Probability distributed function & cumulative distribution function.Conditional Probability, Baye’s Theorem',
+                  'Probability distributed function & cumulative distribution function. Conditional Probability, Baye’s Theorem',
                   'Problem solving for probability assignments',
                   'Random Experiments, Mutually Exclusive Events, Joint Events, Dependent & Independent Events',
                 ],
@@ -701,7 +701,7 @@ export const AIMLDataScienceCourseData = [
                 section: 'Section 1: Generative AI ',
                 title: 'Fundamentals of Generative AI',
                 desc: [
-                  'Overview of generative models and their real-world applications,highlighting differences from traditional AI.',
+                  'Overview of generative models and their real-world applications, highlighting differences from traditional AI.',
                 ],
               },
             },

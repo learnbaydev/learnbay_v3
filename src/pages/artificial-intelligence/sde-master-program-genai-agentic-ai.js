@@ -605,7 +605,7 @@ Software developer master program
     "name": "What types of support are available for learners joining the SDE Master Program?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "After enrolling in the course, learners will get support for –\\n\\nTechnical/non-technical concerns\\nMentorship\\nDomain-specific career guidance\\nPersonalized (1:1) doubt-clearing sessions\\nCaptone project preparation\\nAI CoLab experience \\nIBM & AI Startup certifications\\nJob assistance"
+      "text": "After enrolling in the course, learners will get support for –\\n\\nTechnical/non-technical concerns\\nMentorship\\nDomain-specific career guidance\\nPersonalized (1:1) doubt-clearing sessions\\nCapstone project preparation\\nAI CoLab experience \\nIBM & AI Startup certifications\\nJob assistance"
     }
   },{
     "@type": "Question",

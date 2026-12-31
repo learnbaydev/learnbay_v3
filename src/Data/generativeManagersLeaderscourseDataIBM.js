@@ -467,7 +467,7 @@ export const GENAIManagersLeadersCourseDataIBM = [
                 desc: [
                   'Topics: Introduction to transformers, attention mechanisms.',
                   'Overview of LLMs (GPT-3, ChatGPT, LLaMA),business applications of LLMs.',
-                  'Hands-on Project: Customize prompts for a conversational AI model tailored to a company’scustomer service requirements.',
+                  'Hands-on Project: Customize prompts for a conversational AI model tailored to a company’s customer service requirements.',
                 ],
               },
             },
@@ -535,7 +535,7 @@ export const GENAIManagersLeadersCourseDataIBM = [
 
       {
         Module0: {
-          title: 'Module 6 :- RetrievalAugmented Generation Fudamentals (RAG)',
+          title: 'Module 6 :- RetrievalAugmented Generation Fundamentals (RAG)',
           hours: '(20 Hours)',
           imageUrl:
             'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/Course-home/SyllabusIcon/lazy-rounds.webp',
@@ -687,7 +687,7 @@ export const GENAIManagersLeadersCourseDataIBM = [
         img: 'https://d32and0ii3b8oy.cloudfront.net/web/s3_main/learnbayMain/new-project-cer-s.webp',
         title: 'Capstone Project Certificate from Learnbay',
         para: [
-          'Globally recognized Renowened Industry certification based on industrial-level projects.',
+          'Globally recognized Renowned Industry certification based on industrial-level projects.',
           'Earn 1 capstone project certification from Learnbay.',
           'Individualized project experience with easy access to premium job opportunities.',
         ],

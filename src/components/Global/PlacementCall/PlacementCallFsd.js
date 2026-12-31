@@ -12,7 +12,7 @@ import Image from "next/image";
 import { EffectFade, Autoplay } from "swiper";
 const courseData = [
   { title: "Software Developer" },
-  { title: "Systems Architech" },
+  { title: "Systems Architect" },
   { title: "Web Developer" },
   { title: "Front-end Developer" },
   { title: "Product Manager" },

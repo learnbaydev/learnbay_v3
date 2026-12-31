@@ -315,7 +315,7 @@ genai and agentic ai certification
         <meta property="og:type" content="website" />
         <meta
           property="og:title"
-          content="Gen AI and Agentic AI Certification Program - Learnaby"
+          content="Gen AI and Agentic AI Certification Program - Learnbay"
         />
         <meta
           property="og:description"
@@ -335,7 +335,7 @@ genai and agentic ai certification
         />
         <meta
           name="twitter:title"
-          content="Gen AI and Agentic AI Certification Program - Learnaby"
+          content="Gen AI and Agentic AI Certification Program - Learnbay"
         />
         <meta
           name="twitter:description"
@@ -364,7 +364,7 @@ genai and agentic ai certification
      
       "@context": "http://schema.org",
   "@type": "Course",
-  "name": "Gen AI and Agentic AI Certification Program - Learnaby",
+  "name": "Gen AI and Agentic AI Certification Program - Learnbay",
   "description": "Advance your career with Learnbay's GenAI & Agentic AI program. Get live classes, IBM certification and projects to learn LLMs, AI agents and real-world AI.",
   "url": "https://www.learnbay.co/genai-agentic-ai-program",
   "offers": {
